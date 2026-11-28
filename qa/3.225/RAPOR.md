@@ -1,0 +1,8 @@
+# Kırık Mühür 3.225 — Kısa ekran görev paneli
+Temel: 3.224 HTML SHA256 df9636b689333633cd4ef12d502d45a10bae1e1d571d80d420b2a3109fd87ed8. Yeni HTML SHA256 ad929ce0ab3b68e0fd09a6e9a4d40487f6cc99a3c4c029c7f7a79a336823e439.
+## Recon ve kök neden
+KFS_Referans_01.zip içindeki 5. ve 7. ekran (19:28:57 ve 19:29:24) HUD düzeni için incelendi. BlueStacks görev rehberi: https://www.bluestacks.com/blog/game-guides/avatars-saga/avs-beginner-guide-en.html . Kısa ekranda giriş eğitimi atlama düğmesi ile yan görev düğmesi ayrı görünüyordu. km188Compact yalnız yan görev ve sonraki eğitim birlikteliğini grupluyordu. Yeni tasarım eklenmedi; 650px ve altı dikey ekranlarda mevcut açılır bölüm ilk eğitim için de kullanıldı. Açılan bölümde mevcut düğmeler erişilebilir.
+## TDD ve sonuç
+Eski kod hedef testte beklenen nedenle başarısız oldu. İlk düzeltmede 28px açma düğmesi yakalandı ve 44px'e yükseltildi. Son testte 320x568 panel yüksekliği 242 → 198px (44px, %18.2 azalma), ekran alanı %15.76 → %12.90 (2.86 yüzde puanı). Ana görev ve açma düğmesi 44px. 360x800, 393x852, 412x915 geometrileri değişmedi. Dört ekran yatay taşmasız, kısa ekranda aç/kapa ve panel daralt/aç başarılı; sayfa hatası yok. 17/17 Node testi başarılı. Gömülü raster URI listesi byte eşit.
+## Sınırlar
+Kontrollü Chromium set_content, zorlanmış kayıtsız inceleme, storage engelli. Fiziksel Android, normal kayıt, doğal oynanış veya performans kabulü yapılmadı. Replica Recon/Test yöntemi ve Playwright kullanıldı; Replica imgdiff/parity scriptleri çalıştırılmadı. Yeni ekran görselleri karşılaştırıldı; oyun sistemi veya yeni içerik kabul edilmedi. Ana index.html GitHub üzerinde değiştirilmedi; yalnız kaynak yaması ve test dosyaları ayrı dalda tutulacak.
