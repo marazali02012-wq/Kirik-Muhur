@@ -3,7 +3,7 @@
 Amaç: poster veya sahte ekran değil, mevcut HTML5 oyununa ayrı ayrı bağlanabilen özgün grafik varlıkları. Aynı ailedeki ikonlar/çerçeveler set halinde üretilebilir; her parça ayrı dosya olarak ayrılır. Ekranlar tek tek gerçek oyun kodunda kurulur.
 Sanat yönü: mevcut KayKit 2.5D/piksel dünyasıyla uyumlu özgün doğu-fantastik, eskitilmiş altın/bronz, koyu yeşim ve sıcak parşömen; okunabilirlik, küçük ekran ve performans öncelikli. Referans grafikleri kopyalanmaz.
 ## A — Panel parçaları
-- [ ] A01 Ana panel çerçevesi — ilk çizim; dikey, şeffaf merkez ve dış alan, yazı/ikon/karakter yok, köşe ve kenarları 9 dilim için uygun.
+- [ ] A01 Ana panel çerçevesi — ilk çizim; dikey, şeffaf merkez ve dış alan, yazı/ikon/karakter yok, köşe ve kenarları 9 dilim için uygun. **Çizildi:** 1024×1536 RGBA PNG, merkez ve dış köşelerin şeffaflığı kontrol edildi. 9 dilim, optimizasyon, GitHub varlık dosyası ve HTML entegrasyonu açık.
 - [ ] A02 Küçük bilgi paneli
 - [ ] A03 Sekme paneli
 - [ ] A04 Açılır pencere
