@@ -35,3 +35,6 @@
 - [ ] Kaynak yamasını, test ve önce/sonra kanıtını ayrı geliştirme dalına kaydet; tek index.html içeren ZIP teslim et. Ana oyun index.html değişmez.
 
 Referanslar: kullanıcının KFS Rol ve Çanta ekranları; https://www.malavida.com/en/soft/avatars-saga/android/ ; https://www.bluestacks.com/blog/game-guides/avatars-saga/avs-beginner-guide-en.html ; https://www.appquantum.com/news/february-2023/appquantum-deconstructs-dragon-trail-hunter-world-what-makes-this-classic-mmorpg-tick.html . Bunlar yerleşim ilkeleridir, birebir sanat kopyası değildir.
+
+## Gerçek görsel varlık çizim sırası
+[G01 çizim listesi](G01_CIZIM_LISTESI.md) — ilk varlık A01 ana panel çerçevesi. Ayrı üretim, optimizasyon ve gerçek oyun entegrasyon kabulü zorunlu.
