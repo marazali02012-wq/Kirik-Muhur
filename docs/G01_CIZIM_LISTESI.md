@@ -3,8 +3,8 @@
 Amaç: poster veya sahte ekran değil, mevcut HTML5 oyununa ayrı ayrı bağlanabilen özgün grafik varlıkları. Aynı ailedeki ikonlar/çerçeveler set halinde üretilebilir; her parça ayrı dosya olarak ayrılır. Ekranlar tek tek gerçek oyun kodunda kurulur.
 Sanat yönü: mevcut KayKit 2.5D/piksel dünyasıyla uyumlu özgün doğu-fantastik, eskitilmiş altın/bronz, koyu yeşim ve sıcak parşömen; okunabilirlik, küçük ekran ve performans öncelikli. Referans grafikleri kopyalanmaz.
 ## A — Panel parçaları
-- [ ] A01 Ana panel çerçevesi — ilk çizim; dikey, şeffaf merkez ve dış alan, yazı/ikon/karakter yok, köşe ve kenarları 9 dilim için uygun. **Çizildi:** 1024×1536 RGBA PNG, merkez ve dış köşelerin şeffaflığı kontrol edildi. 9 dilim, optimizasyon, GitHub varlık dosyası ve HTML entegrasyonu açık.
-- [ ] A02 Küçük bilgi paneli — **Çizildi:** 2172×724 RGBA PNG, dış köşe alfa 0, iç dolgu mevcut. GitHub ikili dosya aktarımı ve HTML entegrasyonu açık.
+- [ ] A01 Ana panel çerçevesi — ilk çizim; dikey, şeffaf merkez ve dış alan, yazı/ikon/karakter yok, köşe ve kenarları 9 dilim için uygun. **Çizildi:** 1024×1536 RGBA PNG, merkez ve dış köşelerin şeffaflığı kontrol edildi. **GitHub PNG kaydı doğrulandı.** 9 dilim, optimizasyon ve HTML entegrasyonu açık.
+- [ ] A02 Küçük bilgi paneli — **Çizildi:** 2172×724 RGBA PNG, dış köşe alfa 0, iç dolgu mevcut. **GitHub PNG kaydı doğrulandı.** Optimizasyon ve HTML entegrasyonu açık.
 - [ ] A03 Sekme paneli
 - [ ] A04 Açılır pencere
 - [ ] A05 Ödül paneli
@@ -27,7 +27,7 @@ Sanat yönü: mevcut KayKit 2.5D/piksel dünyasıyla uyumlu özgün doğu-fantas
 3. Ana index.html, mevcut kayıt ve mekanikler korunur. Bu belge oluşturulduğunda hiçbir yeni varlık entegre edilmiş değildir.
 
 ## Görsel kaynak dalı — 29.11.2026
-`g01-gorsel-varliklar` yalnız görseller için main üzerinden açıldı. İki orijinal PNG yerel olarak doğrulandı; bu dalda henüz ikili dosya yok (yerel ortamdan GitHub DNS erişimi yok, bağlı araç ham yerel dosyayı kabul etmiyor). Yükleme hedefleri:
+`g01-gorsel-varliklar` yalnız görseller için main üzerinden açıldı. İki orijinal PNG Base64 → Git blob → tree → commit → dal güncelleme yöntemiyle başarıyla yüklendi; GitHub dosya boyutu ve blob SHA yerel orijinallerle eşleşti. Kayıtlı dosyalar:
 - `assets/ui/g01/A01_ana_panel.png` — 1597904 bayt, SHA256 `056984ac3525b6ed0c529bff12b3594ecfdc568eea48fd38844d2995688bc6d8`
 - `assets/ui/g01/A02_kucuk_bilgi_paneli.png` — 1437384 bayt, SHA256 `001a38c287447224cf4b4155f86f7750c963a59af749e20e4a86b2d5e44782b8`
-ZIP: `Kirik_Muhur_G01_A01_A02.zip`, 2878789 bayt, SHA256 `9d0b30ed436c0645fd6e7b5a035f0bc6ee35483e8715c116808775f0abac3e86`. CRC ve orijinal dosya baytları doğrulandı. A03'e devam etmeden önce iki dosyanın yüklenmesini doğrula.
+ZIP: `Kirik_Muhur_G01_A01_A02.zip`, 2878789 bayt, SHA256 `9d0b30ed436c0645fd6e7b5a035f0bc6ee35483e8715c116808775f0abac3e86`. CRC ve orijinal dosya baytları doğrulandı. A01/A02 yüklemeleri doğrulandı; sıradaki çizim A03. PNG/ZIP doğrudan aktarılamazsa aynı Base64 yöntemini kullan: yerelde 4096 karakterlik satırlar halinde kodla, dosyayı bağlayıcı üzerinden eksiksiz oku, Git blob oluştur, ağaca ekle ve dalı güncelle; SHA ve boyutu doğrula. HTML entegrasyonu ayrı aşamadır.
