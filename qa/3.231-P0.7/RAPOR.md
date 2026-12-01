@@ -13,7 +13,7 @@ Oyun mekaniği, ekonomi, kayıt şeması ve görseller değişmedi.
 - **P2 (yeniden üretildi, düzeltildi):** P0.6'da aynı silah kimliği çantada iki kez, depoda veya postada varken kuşanma `true` döndü; eşya yuvaya girdi ama savaş kuralı (km209GemGear) bonusunu saymadığı için saldırı 22→18 düştü, sağlam silah kaybedildi. P0.7'de üç durumda da `false`, silah ve saldırı 22 korunur. Betik: tests/playwright/repro237.js.
 - **P2 (düzeltildi):** karşılaştırma ham kritik farkını gösteriyordu; savaş formülündeki tavan ve zırh kırma yoktu (3.237 raporundaki ölçüm: fark -4 görünür, gerçek 0). Şimdi savaş hesabından gelir. Saldırı/Savunma/Can/Kritik/Zırh kırma satırları dört genişlikte görüntüde incelendi.
 - **P2 (düzeltildi):** malzeme kaynak açıklamaları gerçek av ve dünya ganimetini içermiyordu (gem236 testi 2/3 → 3/3).
-- **Test altyapısı (ürün hatası değil):** loot226 (3 test), loot228 (5 test) eski test düzeneklerinde sonradan eklenen km238FusionSeq ve km213Amount yardımcıları yüklenmediği için hem P0.6 hem P0.7 üzerinde başarısız; düzeltilmeli, ürün kodunda hata kanıtı yok.
+- **Test altyapısı (ürün hatası değil):** loot226 (3 test), loot228 (5 test) eski test düzeneklerinde sonradan eklenen km238FusionSeq ve km213Amount yardımcıları yüklenmediği için hem P0.6 hem P0.7 üzerinde başarısız; ürün kodunda hata kanıtı yok. Sonradan düzeltildi: test düzeneklerine km238FusionSeq eklendi ve km213Amount kesit başlangıcı güncellendi; P0.7 HTML üzerinde loot226 4/4, loot228 5/5 (Node toplamı tüm repo testleri geçer).
 - P0 ve P1 sınıfında bu turda yeniden üretilebilen hata bulunmadı. Aşağıdaki kapsam dışı alanlar için "hata yok" denmez.
 
 ## Testler (gerçek Chromium, kayıtsız ve kalıcı bağlam)
