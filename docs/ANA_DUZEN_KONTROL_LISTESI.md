@@ -1239,3 +1239,6 @@ Kullanıcı talimatı: öncelikli temel maddeler bitmeden oyunun ortasındaki bo
 
 ## 3.231-P0.7 TEST — Denetim turu 1 ve 3.237 kurtarması (01.12.2026)
 Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması ve çift sahiplik kuşanma kapısı geri alındı; iki malzeme kaynağı metni düzeltildi. P2 hata yeniden üretildi ve düzeltildi (çift kimlikli silah kuşanınca bonus kaybı). Menü taraması 85 tıklama ölü düğme yok; ödül, kayıt, ölüm ve 60 sn performans kontrolleri geçti. P0/P1 hata bulunmadı; kapsam dışı alanlar açık. 3.232, 3.241–3.243 kaynakları kurtarılamadı. Tam HTML ZIP parçaları releases/3.231-P0.7/ ve P0.6 parçaları releases/3.231-P0.6/. 08.1 AÇIK. Ayrıntı: qa/3.231-P0.7/RAPOR.md.
+
+## 3.231-P0.8-FBX08 TEST — P0.7 / FBX08 birleşimi (01.12.2026)
+- Claude'un 3.237 ekipman ve kaynak açıklaması düzeltmeleri FBX08 üzerinde doğrulanmış şekilde uygulandı; iki savaş animasyonu ve mobil optimizasyonlar korundu. 30 JS syntax, 50/50 Node, kontrollü Chromium ganimet→çanta→kuşan→demirci +1, dört genişlikte yatay taşma yok. Tam doğal akış ve fiziksel Android açık. Eski 3.232/3.241/3.242 kaynakları bulunamadı, 3.243 doğru temeli bekliyor. 08.1 açık. P0.8-FBX08 güncel temel. Tam ZIP ve QA kaynakları Drive'da, rapor qa/3.231-P0.8-FBX08/RAPOR.md. Üçüncü saldırı ve 09'a geçilmedi.
