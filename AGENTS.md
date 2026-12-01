@@ -13,3 +13,6 @@ Kalıcı yedek: https://drive.google.com/file/d/1kN52Y7Zv3j0xN0-oOllq8dDp157FQd-
 
 ## Tam kaynak kaydı — 01.12.2026
 3.231-P0.6 (HTML SHA256 3fa9ec11617c0eab5d03631a207e3325ef82db7715eb5752d7b9111bd7fda84d) ve 3.231-P0.7 (HTML SHA256 0863bd0997db706c6cf5386a7d26d5510174dd0c908b7365a95490c863bb6540) tam ZIP'leri iki parça olarak releases/ altında saklanır; birleştirme ve hash değerleri BIRLESTIRME.txt ve SHA256SUMS.txt içindedir. Güncel çalışma temeli P0.7. 3.232, 3.241, 3.242 yamaları depoda yok; 3.243 ancak 3.242 HTML'i ile uygulanır.
+
+## Güncel birleşik geliştirme temeli — 01.12.2026
+Kırık Mühür 3.231-P0.8-FBX08, P0.7 ekipman düzeltmelerinin FBX08 üzerine uygulanmış halidir. Bundan sonraki görevler için P0.7 veya FBX08 tek başına değil, bu doğrulanmış birleşik HTML'i kullan. HTML SHA256 2825f2c961c52a5d40e2ad5fd4f7806fedfe1be8735374631431f26b05901ebf; tam ZIP 56240691 bayt SHA256 0045338fd5901019135b11c44c48a06b78d270ee3353f9f0f231d5f166929f54. Drive https://drive.google.com/file/d/1abzLyzcPWBjO4lbNLK2AfxnGOVqg3Dr9/view ; kaynak/test/rapor paketi https://drive.google.com/file/d/1Fs_vmJsNa4-TjDcIyx4V1vfT5kQ8ch14/view . 50/50 kontrollü test başarılı. Mobil kasma, çökme, çift görüntü ve 08.1 doğal akış açık; üçüncü saldırıya geçme. Ana index değiştirilmedi. Rapor qa/3.231-P0.8-FBX08/RAPOR.md.
