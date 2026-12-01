@@ -1271,3 +1271,7 @@ P0 → 08.1 → 09–15; çizim beklemede. Tam güncel HTML ile varlık/işlev d
 ## 01.12.2026 — 3.231-P0.4 / 08.1 mücevher güvenliği
 - [ ] 08.1 devam: üretim, birleştirme, takma ve çıkarma güvenliği. Eski 17/21, yeni 21/21 kontrollü Node testi; önceki demirci 17/17; gerçek Chromium düğmeleri ile üretim x3, birleştirme, takma, farklı taş seçiliyken doğru taşı çıkarma geçti. Dört mobil ölçüde yatay taşma yok; küçük ekranda kaydırma gerekir. Fiziksel Android ve kalıcı kayıt açık. [Rapor, yama, tam HTML yedeği](https://github.com/marazali02012-wq/Kirik-Muhur/blob/kirik-muhur-3-224-superpowers-qa/qa/3.231-P0.4/RAPOR.md).
 - Sırada 08.1 envanter/füzyon/eritme güvenliği. Ana index korunur; 3.232–3.243 kaynak kurtarma ve P0 nihai cihaz kabulü açık.
+
+## 01.12.2026 — 3.231-P0.5 / 08.1 envanter ve füzyon güvenliği
+- [ ] 08.1 devam: füzyonda ayrılmış eşya kimlikleri korunur, hatalı sayaç reddedilir; depo aktarımında çift kayıt ve posta çakışması engellenir; toplu eritme postadaki çakışmalı eşyayı atlar. Eski 4/16, yeni 16/16 kontrollü Node; demirci 17/17, mücevher 21/21, toplam 54/54. Gerçek Chromium füzyon düğmesi ve 4 mobil ekran geçti; küçük ekran kaydırma, fiziksel Android, kalıcı kayıt ve gerçek depo/eritme tıklama testleri açık. [Rapor, kaynak yaması ve tam HTML yedeği](https://github.com/marazali02012-wq/Kirik-Muhur/blob/kirik-muhur-3-224-superpowers-qa/qa/3.231-P0.5/RAPOR.md).
+- Sırada 08.1 ganimet, görev ve kule ödülü kimlik güvenliği. Ana index korunur; 3.232–3.243 kaynak kurtarma ve P0 cihaz kabulü açık.
