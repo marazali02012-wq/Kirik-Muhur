@@ -10,3 +10,6 @@ Kalıcı yedek: https://drive.google.com/file/d/1kN52Y7Zv3j0xN0-oOllq8dDp157FQd-
 
 ## Her geliştirme turunda zorunlu referans ve QA — 01.12.2026
 - Kullanıcı talimatı: Kung Fu Saga resmi mağaza sayfasını ve ilgili web görsellerini her tur yeniden oku/incele; ilgili ekran ve işlevi Replica Recon ile karşılaştır, Replica Test ile önce hatayı yeniden üret, sonra düzelt ve test et. Replica Diff çalıştırılabiliyorsa önce/sonra karşılaştır. Çalıştırılamadıysa sebebi bildir; elle görsel denetim otomatik diff değildir. Referans görsellerini oyuna kopyalama; özgün varlıkları ve gelecek ikon/çerçeve yerlerini koru. Güncel kaynak, testler, tam HTML ZIP yedeği ve rapor zorunlu. Sıra dışı özellik ve harcama yok.
+
+## Tam kaynak kaydı — 01.12.2026
+3.231-P0.6 (HTML SHA256 3fa9ec11617c0eab5d03631a207e3325ef82db7715eb5752d7b9111bd7fda84d) ve 3.231-P0.7 (HTML SHA256 0863bd0997db706c6cf5386a7d26d5510174dd0c908b7365a95490c863bb6540) tam ZIP'leri iki parça olarak releases/ altında saklanır; birleştirme ve hash değerleri BIRLESTIRME.txt ve SHA256SUMS.txt içindedir. Güncel çalışma temeli P0.7. 3.232, 3.241, 3.242 yamaları depoda yok; 3.243 ancak 3.242 HTML'i ile uygulanır.
