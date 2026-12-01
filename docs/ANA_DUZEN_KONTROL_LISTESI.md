@@ -1242,3 +1242,6 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 
 ## 3.231-P0.8-FBX08 TEST — P0.7 / FBX08 birleşimi (01.12.2026)
 - Claude'un 3.237 ekipman ve kaynak açıklaması düzeltmeleri FBX08 üzerinde doğrulanmış şekilde uygulandı; iki savaş animasyonu ve mobil optimizasyonlar korundu. 30 JS syntax, 50/50 Node, kontrollü Chromium ganimet→çanta→kuşan→demirci +1, dört genişlikte yatay taşma yok. Tam doğal akış ve fiziksel Android açık. Eski 3.232/3.241/3.242 kaynakları bulunamadı, 3.243 doğru temeli bekliyor. 08.1 açık. P0.8-FBX08 güncel temel. Tam ZIP ve QA kaynakları Drive'da, rapor qa/3.231-P0.8-FBX08/RAPOR.md. Üçüncü saldırı ve 09'a geçilmedi.
+
+## 3.231-P0.9-Mail TEST — 08.1 posta kimliği (01.12.2026)
+- [ ] P0.7 ve FBX10 temellerinde çift posta kimliği ve kuşanılmış kimlik aktarımı engellendi. Her temel 13/16 → 16/16, toplam 32/32 kontrollü Node; 60 JS ayrıştırma. Sadece 42 baytlık koruma değişikliği, diğer tüm baytlar aynı. Gerçek tarayıcı/Android, görsel kabul ve doğal görev/ganimet açık. Ana index/main korunur. [Kaynak ve rapor](../qa/3.231-P0.9-Mail/RAPOR.md). Sırada görev durdurma/devam ve kayıt güvenliği; 08.1 açık, 09'a geçilmedi.
