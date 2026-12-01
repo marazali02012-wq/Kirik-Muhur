@@ -1,0 +1,9 @@
+# Kırık Mühür — zorunlu geliştirme ve yedekleme kuralları
+Kullanıcı talimatı, 01.12.2026: Her gelişmeyi kaydet; tam HTML'yi bir daha kaybetme.
+- Her sürümün tam çalışan HTML'sini ve tek index.html içeren ZIP'ini sürüm numarasıyla ayrı sakla. Sadece yama, rapor, ekran görüntüsü veya eski index.html yeterli değildir.
+- GitHub'da sürüm, kaynak/yama, test raporu, açık hata, SHA256, boyut, kalıcı tam kaynak/ZIP bağlantısı ve sonraki adım kaydı zorunlu. Mümkünse tam kaynağı ayrı sürüm dalında veya sürüm varlığında sakla; ana index'i onaysız değiştirme. Büyük dosya aktarımı engellenirse Google Drive'daki Kirik Muhur Yedekleri klasörüne tam ZIP yükle; yüklemeyi okuyarak doğrula. Eski yedeği silme/üzerine yazma.
+- ZIP CRC ve HTML SHA256 doğrulanmadan yeni sürüme geçme. Kalıcı yedek başarısızsa açıkça bildir, başarılı diye gösterme. Test edilmemiş değişiklikleri tamamlanmış sayma.
+- Öncelik: P0 otomatik görev durdurma hatası, ardından ana kontrol listesi 08.1–15; G01 çizim geçici olarak beklemede. Arena Forge ve Forge Studio'ya dokunma.
+## Kurtarılan kaynak 3.230 (01.12.2026)
+Kullanıcı yüklemesi: Kirik_Muhur_3_230_HTML.zip; 54,418,247 bayt, CRC başarılı. ZIP SHA256 cca5ba68800b5f6353b1ad5fd9c5ffed07c3fecc83d668f8cf583a79b0b59834. İçindeki index.html 72,725,423 bayt, SHA256 066c559f6ace2352ea3bcb6787823ce09c85b6e0b5e32998e5268564fd94e8e7; qa/3.230/RAPOR.md ile eşleşiyor.
+Kalıcı yedek: https://drive.google.com/file/d/1kN52Y7Zv3j0xN0-oOllq8dDp157FQd-x/view?usp=drivesdk ; Drive dosya listesinde boyut doğrulandı. ChatGPT Library kotası dolu. GitHub'a bu committe tam HTML baytları değil bu kurtarma kaydı yazıldı. 3.231–3.243 henüz tam kaynak olarak kurtarılmadı; mevcut yamalar ve hash zinciriyle doğrulanarak ilerlenmeli.
