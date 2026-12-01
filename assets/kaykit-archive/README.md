@@ -27,3 +27,10 @@ Kullanıcı 9 orijinal ZIP'i tekrar yükledi. Yerel CRC ve SHA256 yukarıdaki do
 - KayKit_FantasyWeaponsBits_1.0_FREE.zip: https://drive.google.com/file/d/12O2-mxGWsAxQ2GzD8VrCX2mexagOxvmk/view?usp=drivesdk
 - KayKit_Character_Animations_1.1.zip: https://drive.google.com/file/d/1m40mtAmuSgumUkhkpNgcgkxErD12YWSU/view?usp=drivesdk
 - KayKit_Adventurers_2.0_FREE.zip: https://drive.google.com/file/d/1zR0fcPkoY3oxw6D9yn1NRQyOuVHXQsnv/view?usp=drivesdk
+
+## 01.12.2026 — FBX orijinal kaynak yedeği
+32 ayrı FBX ve iki orijinal animasyon ZIP'i (içlerinde 13+50 FBX), toplam 95 FBX girdisi. Üç bağımsız ZIP arşivi, her biri 30 MB altında. Yerel CRC ve her orijinal dosyanın SHA256 eşitliği doğrulandı. Drive yüklemeleri ve liste boyutları doğrulandı; Drive'dan tekrar indirilip hash hesaplanmadı. Envanter JSON orijinal dosya ve arşiv hashlerini içerir.
+- Kirik_Muhur_FBX_Envanter.json (6056 bayt): https://drive.google.com/file/d/1pA4PNjmIZTJkB9gZkzToBNzKFuxbAyMF/view?usp=drivesdk
+- Kirik_Muhur_FBX_Orijinal_03.zip (14445686 bayt): https://drive.google.com/file/d/1S8peRhlOoNBMU0eZ6RhWv9Rxa7ZVDu-x/view?usp=drivesdk
+- Kirik_Muhur_FBX_Orijinal_02.zip (17513340 bayt): https://drive.google.com/file/d/1EDLzkwdqnsaKfKIk2S3U4KFV_PttGfg2/view?usp=drivesdk
+- Kirik_Muhur_FBX_Orijinal_01.zip (17512530 bayt): https://drive.google.com/file/d/14jPygOlHoIw_juprOT0vHSsPYqw9i4k-/view?usp=drivesdk
