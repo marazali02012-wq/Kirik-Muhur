@@ -19,3 +19,6 @@ Kırık Mühür 3.231-P0.8-FBX08, P0.7 ekipman düzeltmelerinin FBX08 üzerine u
 
 ## Güncel temel 3.231-P0.8-FBX09 — 01.12.2026
 Tam tek ZIP: https://drive.google.com/file/d/1uchGe6a5wnFf7vNgbVE0YhsWSLGTm6Rr/view ; HTML SHA256 130afab19e4ddd907b4f54b3cac47c68b0a20ac018fb459aaab6a4497c4f10d6. QA: qa/3.231-P0.8-FBX09/RAPOR.md. Önce fiziksel Android kasma/çökme/çift görüntü doğrula, üçüncü saldırıya geçme. Kullanıcının açık izni olmadan ZIP bölünmez; büyükse Drive'dan tek tam ZIP verilir.
+
+## FBX10 test temeli — 01.12.2026
+Tam tek ZIP: https://drive.google.com/file/d/1uwifG_shnecLCSZOpTBWnb8wUokXZ7x7/view ; HTML SHA256 f0e659cf7d553b43fd1f1fd68326455f0d958900acfae1e432d10a6864514239. QA qa/3.231-P0.8-FBX10/RAPOR.md. Köy/orman geçişi iyileşti, arena ilk yükleme 99.8 ms ve fiziksel Android doğrulaması açık. Üçüncü saldırıya geçme. ZIP bölünmez.
