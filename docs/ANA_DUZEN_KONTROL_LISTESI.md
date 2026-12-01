@@ -1258,3 +1258,8 @@ P0 → 08.1 → 09–15; çizim beklemede. Tam güncel HTML ile varlık/işlev d
 - [ ] P0: 3.231-P0.1 ayrı test sürümünde eski hata yeniden üretildi ve ana/yan görev durdur-devam, hareket/savaş/NPC dönüşü, 900ms yeniden başlamama, dört mobil HUD ölçüsü (44px düğme) kontrollü Chromium testleri geçti. Fiziksel Android, kalıcı kayıt ve tam regresyon açık; P0 nihai kabul değil.
 - 3.231 tam HTML eski SHA256 ile birebir kurtarıldı. 3.232 yaması yüklenmemiş; 3.232–3.243 kurtarma açık. [P0.1 rapor/yedek/hash](https://github.com/marazali02012-wq/Kirik-Muhur/blob/kirik-muhur-3-224-superpowers-qa/qa/3.231-P0.1/RAPOR.md). Tam ZIP Google Drive'da, boyutu doğrulandı. Ana index ve mevcut ilerleme korunur.
 - Yeni geliştirme önceliği: P0 nihai doğrulama ve güncel kaynak kurtarma, sonra 08.1 ekipman/kaynak güvenliği; G01 çizimler beklemede, mevcut sabit HUD ve ikon yerleri korunur.
+
+
+## 01.12.2026 — 3.231-P0.2, 08.1 ekipman uygunluğu (kontrollü)
+- [ ] 08.1 devam: kurtarılan P0.1 üzerine 3.233 uygunluk düzeltmesi uyarlanmıştır; yanlış sınıf/seviye/yuva, çantada olmayan, çift kayıt, depo/posta çakışmalı ekipman temel güç, yükseltme, mücevher/set bonusu vermez. 8/8 kontrollü test ve P0 görev regresyonu geçti. 4 ekran çanta denetimi: yatay taşma yok; 320x568 çanta alanı dar, G04 görsel kabulünde açık. Fiziksel Android, normal kayıt ve 3.232–3.243 kurtarma açık. [P0.2 yama ve rapor/yedek](https://github.com/marazali02012-wq/Kirik-Muhur/blob/kirik-muhur-3-224-superpowers-qa/qa/3.231-P0.2/RAPOR.md).
+- Yeni harcama ve Tripo üretimi beklemede. Sırada mevcut 08.1 kaynak-tüketim/gerçek envanter işlemleri güvenliği; P0 nihai cihaz testi açık. Ana HTML değiştirilmedi.
