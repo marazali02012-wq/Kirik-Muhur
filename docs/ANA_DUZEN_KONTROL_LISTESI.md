@@ -1240,3 +1240,15 @@ Kullanıcı talimatı: öncelikli temel maddeler bitmeden oyunun ortasındaki bo
 ## Görsel kalite önceliği — 29.11.2026
 
 Kullanıcının son kararı: önce görsel tasarım temelini düzelt, sonra işlevsel geliştirmeyle birlikte ilerle. [G01–G10 görsel kalite ve düzen uygulama listesi](GORSEL_KALITE_DUZEN_UYGULAMA_LISTESI.md) ayrı kabul dizisi olarak eklendi. 3.241 temel denetimi 19 ekran/76 ölçüm; nihai görsel kabul yok. İlk G01 pilotu Rol ekranı. Mevcut 01–15 ve 08.1 işlevsel sıradaki açık maddeler korunur; görsel kabul, kod testi ile karıştırılmaz. Ana oyun dosyası korunur.
+
+
+## 01.12.2026 — Sistem önceliği ve Kung Fu Saga ek denetimi
+Kullanıcının son talimatı: G01 görsel çizimi geçici olarak durdur; önce sistem hataları ve referans eksikleri. Var olan 37 KFS-E maddesi ve 15 sıra korunur. Ayrıntı ve kaynaklar: [KFS ek sistem denetimi](https://github.com/marazali02012-wq/Kirik-Muhur/blob/kirik-muhur-3-224-superpowers-qa/docs/KFS_EK_SISTEM_DENETIMI_2026-12-01.md).
+- [ ] P0 (04/05): otomatik görev durdur/devam regresyonu; rota, görev kaynaklı otomatik savaş ve yeniden başlama tetikleri durmalı; ilerleme/ödül korunmalı; manuel tekrar başlatma ve gerçek Android testi.
+- [ ] EK01 (12/E27,E29): süreli hazine sandığı etkinliği, gerçek kazanım ve tek ödül; kesin referans ekonomisi araştırılır.
+- [ ] EK02 (09/E07): pet ekipmanı parçalama, ayrı malzeme ve güvenli kayıt.
+- [ ] EK03 (10): mevsim/iklim işleyişi araştırması; dinamik hava etkisi henüz kanıtlanmadı.
+- [ ] EK04 (13): dönüşüme özel hareketler ve set etkileri, kaynak/kayıt/çıkış.
+- [ ] EK05 (13/K21): ilahi yaratık beceri gösterimi ve özgün çift kılıç ruhu varyantı, gerçek etki.
+- [ ] EK06 (14): gerçek bölgesel sunucu açılışı ve erişimi; sahte sunucu yok.
+P0 → 08.1 → 09–15; çizim beklemede. Tam güncel HTML ile varlık/işlev doğrulanmadan yeni kod uygulanmaz. 500+100 seviye, 500 kule ve mevcut kayıtlar korunur.
