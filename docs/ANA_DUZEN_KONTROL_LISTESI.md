@@ -1252,3 +1252,9 @@ Kullanıcının son talimatı: G01 görsel çizimi geçici olarak durdur; önce 
 - [ ] EK05 (13/K21): ilahi yaratık beceri gösterimi ve özgün çift kılıç ruhu varyantı, gerçek etki.
 - [ ] EK06 (14): gerçek bölgesel sunucu açılışı ve erişimi; sahte sunucu yok.
 P0 → 08.1 → 09–15; çizim beklemede. Tam güncel HTML ile varlık/işlev doğrulanmadan yeni kod uygulanmaz. 500+100 seviye, 500 kule ve mevcut kayıtlar korunur.
+
+
+## 01.12.2026 — P0.1 kontrollü kabul (kurtarılan 3.231)
+- [ ] P0: 3.231-P0.1 ayrı test sürümünde eski hata yeniden üretildi ve ana/yan görev durdur-devam, hareket/savaş/NPC dönüşü, 900ms yeniden başlamama, dört mobil HUD ölçüsü (44px düğme) kontrollü Chromium testleri geçti. Fiziksel Android, kalıcı kayıt ve tam regresyon açık; P0 nihai kabul değil.
+- 3.231 tam HTML eski SHA256 ile birebir kurtarıldı. 3.232 yaması yüklenmemiş; 3.232–3.243 kurtarma açık. [P0.1 rapor/yedek/hash](https://github.com/marazali02012-wq/Kirik-Muhur/blob/kirik-muhur-3-224-superpowers-qa/qa/3.231-P0.1/RAPOR.md). Tam ZIP Google Drive'da, boyutu doğrulandı. Ana index ve mevcut ilerleme korunur.
+- Yeni geliştirme önceliği: P0 nihai doğrulama ve güncel kaynak kurtarma, sonra 08.1 ekipman/kaynak güvenliği; G01 çizimler beklemede, mevcut sabit HUD ve ikon yerleri korunur.
