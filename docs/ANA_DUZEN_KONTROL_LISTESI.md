@@ -1263,3 +1263,7 @@ P0 → 08.1 → 09–15; çizim beklemede. Tam güncel HTML ile varlık/işlev d
 ## 01.12.2026 — 3.231-P0.2, 08.1 ekipman uygunluğu (kontrollü)
 - [ ] 08.1 devam: kurtarılan P0.1 üzerine 3.233 uygunluk düzeltmesi uyarlanmıştır; yanlış sınıf/seviye/yuva, çantada olmayan, çift kayıt, depo/posta çakışmalı ekipman temel güç, yükseltme, mücevher/set bonusu vermez. 8/8 kontrollü test ve P0 görev regresyonu geçti. 4 ekran çanta denetimi: yatay taşma yok; 320x568 çanta alanı dar, G04 görsel kabulünde açık. Fiziksel Android, normal kayıt ve 3.232–3.243 kurtarma açık. [P0.2 yama ve rapor/yedek](https://github.com/marazali02012-wq/Kirik-Muhur/blob/kirik-muhur-3-224-superpowers-qa/qa/3.231-P0.2/RAPOR.md).
 - Yeni harcama ve Tripo üretimi beklemede. Sırada mevcut 08.1 kaynak-tüketim/gerçek envanter işlemleri güvenliği; P0 nihai cihaz testi açık. Ana HTML değiştirilmedi.
+
+## 01.12.2026 — 3.231-P0.3 / 08.1 yükseltme güvenliği
+- [ ] 08.1 devam: geçersiz ekipman kaynak harcamaz ve +10 görevine sayılmaz; eski 10/17, yeni 17/17 kontrollü Node testi; gerçek demirci düğmesi ve 4 mobil ölçü kontrolü. Uyarı kontrastı düzeltildi. 320px kaydırma ve fiziksel Android/kalıcı kayıt açık. [Rapor, yama ve tam yedek](https://github.com/marazali02012-wq/Kirik-Muhur/blob/kirik-muhur-3-224-superpowers-qa/qa/3.231-P0.3/RAPOR.md).
+- Her tur Kung Fu Saga resmi mağaza, ilgili web görseli, Replica Recon/Test/Diff (erişilebildiğinde) ve görsel denetim zorunlu; sonraki 08.1 mücevher/işlem güvenliği. Ana HTML korunur.
