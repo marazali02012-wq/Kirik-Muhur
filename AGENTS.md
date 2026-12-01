@@ -16,3 +16,6 @@ Kalıcı yedek: https://drive.google.com/file/d/1kN52Y7Zv3j0xN0-oOllq8dDp157FQd-
 
 ## Güncel birleşik geliştirme temeli — 01.12.2026
 Kırık Mühür 3.231-P0.8-FBX08, P0.7 ekipman düzeltmelerinin FBX08 üzerine uygulanmış halidir. Bundan sonraki görevler için P0.7 veya FBX08 tek başına değil, bu doğrulanmış birleşik HTML'i kullan. HTML SHA256 2825f2c961c52a5d40e2ad5fd4f7806fedfe1be8735374631431f26b05901ebf; tam ZIP 56240691 bayt SHA256 0045338fd5901019135b11c44c48a06b78d270ee3353f9f0f231d5f166929f54. Drive https://drive.google.com/file/d/1abzLyzcPWBjO4lbNLK2AfxnGOVqg3Dr9/view ; kaynak/test/rapor paketi https://drive.google.com/file/d/1Fs_vmJsNa4-TjDcIyx4V1vfT5kQ8ch14/view . 50/50 kontrollü test başarılı. Mobil kasma, çökme, çift görüntü ve 08.1 doğal akış açık; üçüncü saldırıya geçme. Ana index değiştirilmedi. Rapor qa/3.231-P0.8-FBX08/RAPOR.md.
+
+## Güncel temel 3.231-P0.8-FBX09 — 01.12.2026
+Tam tek ZIP: https://drive.google.com/file/d/1uchGe6a5wnFf7vNgbVE0YhsWSLGTm6Rr/view ; HTML SHA256 130afab19e4ddd907b4f54b3cac47c68b0a20ac018fb459aaab6a4497c4f10d6. QA: qa/3.231-P0.8-FBX09/RAPOR.md. Önce fiziksel Android kasma/çökme/çift görüntü doğrula, üçüncü saldırıya geçme. Kullanıcının açık izni olmadan ZIP bölünmez; büyükse Drive'dan tek tam ZIP verilir.
