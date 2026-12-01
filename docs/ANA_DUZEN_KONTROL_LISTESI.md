@@ -1267,3 +1267,7 @@ P0 → 08.1 → 09–15; çizim beklemede. Tam güncel HTML ile varlık/işlev d
 ## 01.12.2026 — 3.231-P0.3 / 08.1 yükseltme güvenliği
 - [ ] 08.1 devam: geçersiz ekipman kaynak harcamaz ve +10 görevine sayılmaz; eski 10/17, yeni 17/17 kontrollü Node testi; gerçek demirci düğmesi ve 4 mobil ölçü kontrolü. Uyarı kontrastı düzeltildi. 320px kaydırma ve fiziksel Android/kalıcı kayıt açık. [Rapor, yama ve tam yedek](https://github.com/marazali02012-wq/Kirik-Muhur/blob/kirik-muhur-3-224-superpowers-qa/qa/3.231-P0.3/RAPOR.md).
 - Her tur Kung Fu Saga resmi mağaza, ilgili web görseli, Replica Recon/Test/Diff (erişilebildiğinde) ve görsel denetim zorunlu; sonraki 08.1 mücevher/işlem güvenliği. Ana HTML korunur.
+
+## 01.12.2026 — 3.231-P0.4 / 08.1 mücevher güvenliği
+- [ ] 08.1 devam: üretim, birleştirme, takma ve çıkarma güvenliği. Eski 17/21, yeni 21/21 kontrollü Node testi; önceki demirci 17/17; gerçek Chromium düğmeleri ile üretim x3, birleştirme, takma, farklı taş seçiliyken doğru taşı çıkarma geçti. Dört mobil ölçüde yatay taşma yok; küçük ekranda kaydırma gerekir. Fiziksel Android ve kalıcı kayıt açık. [Rapor, yama, tam HTML yedeği](https://github.com/marazali02012-wq/Kirik-Muhur/blob/kirik-muhur-3-224-superpowers-qa/qa/3.231-P0.4/RAPOR.md).
+- Sırada 08.1 envanter/füzyon/eritme güvenliği. Ana index korunur; 3.232–3.243 kaynak kurtarma ve P0 nihai cihaz kabulü açık.
