@@ -15,3 +15,15 @@ Kaynak: Kay Lousberg (https://kaylousberg.itch.io/). Paketlerin orijinal ZIP dos
 | KayKit_Skeletons_1.1_FREE.zip | 8177445 | 21fbad59ee6cc1d7bed12d0e425acab8ebe564b8620bbc1d017aedb29dd8a3d2 |
 
 Savaşçı güncellemesi 3.67: Adventurers Barbarian.glb + sword_1handed modeli, Rig_Medium animasyonları. 16 yön, 544 atlas hücresi; 128 yürüyüş hücresi birbirinden farklıdır. Kaynak ZIP'leri yüklenene kadar bu envanter tam yedek sayılmaz.
+
+## 01.12.2026 — Orijinal paketler kurtarıldı
+Kullanıcı 9 orijinal ZIP'i tekrar yükledi. Yerel CRC ve SHA256 yukarıdaki dokuz kayıtla birebir eşleşti. Google Drive'da tam ZIP yedekleri oluşturuldu; liste boyutları doğrulandı, Drive'dan yeniden indirme hash testi yapılmadı. GitHub dalında binary ZIP yerine kalıcı erişim kayıtları bulunuyor.
+- KayKit_Medieval_Hexagon_Pack_1.0_FREE.zip: https://drive.google.com/file/d/1SmnPO6g4vxIs4dK-S4y7oCycaX0g50m8/view?usp=drivesdk
+- KayKit Character Pack - Skeletons 1.0.zip: https://drive.google.com/file/d/1CR3oj6q_XRIs1iTj6OnrDJNwUyAgcAwK/view?usp=drivesdk
+- KayKit_Skeletons_1.1_FREE.zip: https://drive.google.com/file/d/17NRg7OiyRSA7otvsFKe7fw-u2U0Iwu0D/view?usp=drivesdk
+- KayKit_Dungeon_Pack_1.1_FREE.zip: https://drive.google.com/file/d/1TBFgBidxr0F0K43dnhXw5XroUDbwSk1b/view?usp=drivesdk
+- KayKit_Forest_Nature_Pack_1.0_FREE.zip: https://drive.google.com/file/d/1sfun6vakO2J1Mrx-DIOV1CZwfOwDeVWG/view?usp=drivesdk
+- KayKit_ResourceBits_1.0_FREE.zip: https://drive.google.com/file/d/1co9VNZo4HCIaxo2l56ww39iV4h5EBiZV/view?usp=drivesdk
+- KayKit_FantasyWeaponsBits_1.0_FREE.zip: https://drive.google.com/file/d/12O2-mxGWsAxQ2GzD8VrCX2mexagOxvmk/view?usp=drivesdk
+- KayKit_Character_Animations_1.1.zip: https://drive.google.com/file/d/1m40mtAmuSgumUkhkpNgcgkxErD12YWSU/view?usp=drivesdk
+- KayKit_Adventurers_2.0_FREE.zip: https://drive.google.com/file/d/1zR0fcPkoY3oxw6D9yn1NRQyOuVHXQsnv/view?usp=drivesdk
