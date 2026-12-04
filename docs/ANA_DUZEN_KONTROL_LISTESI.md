@@ -1432,3 +1432,7 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ### FBX15 P0 / Q03: Bölge geçişi, görünürlük ve kayıt
 - 4/4 Chromium görünürlük benzetiminde 1/3 ve kayıt konumu korundu. Aktif rota geri dönüşte yürüdü; durmuş rota yalnız DEVAM ET ile yürüdü. Native yaşam döngüsü ve fiziksel Android doğrulanmadı. [Kanıt ve başarısız native denemesi](../qa/fbx15-p0-q03-bolge-gorunurluk/RAPOR.md).
 - Oyun kodu değişmedi, av test ZIP'i aynı. Sırada gizli olaydan sonra sekmeyi sonlandırma ve temiz açılış.
+
+### FBX15 P0 / Q03: Geçit önünde gizli olaydan sonra sekme kapanışı
+- 4/4 Chromium koşulu: gizli olay benzetimi → gerçek sekmeyi kapat → yeniden aç. 1/3, kayıt konumu ve duraklatma korundu; aktif rota sürdü, durdurulan rota yalnız DEVAM ET ile açıldı. [Kanıt](../qa/fbx15-p0-q03-arka-plan-kapanis/RAPOR.md).
+- Oyun dosyası ve ZIP aynı. Fiziksel Android ve gerçek yerel yaşam döngüsü ayrı açık, P0/Q03 genel kabul yok.

@@ -1,0 +1,8 @@
+# FBX15 / P0–Q03: Kapı önünde gizli olaydan sonra sekmeyi kapatıp açma
+
+Aktif dal: `kirik-muhur-3-224-superpowers-qa`. Önceki görünürlük deneyi `42910e155f55c4d0ee89a5879dafaa6cc079af01`. Oyun dosyası değiştirilmedi; yalnız test ve kanıt. Tam [mevcut test ZIP'i](https://drive.google.com/file/d/1nPDE8XRBuWSufsUA1UpjHtZzEL56D6Pq/view) aynı. HTML SHA-256 `36da3e8bff08d877dbe65d6ee380d459ee9a5f9de7ba02152494752b432888d7`.
+
+- 393×852 / 360×800 Chromium emülasyonunda, Fener Köyü'nde kapıya yaklaşırken Diken Sürüsü 1/3 aktif veya elle duraklatılmış: test sekmesine gizli olayı verildi, gerçek sekme görünür olayı verilmeden kapatıldı. Aynı tarayıcı profiline yeni sekme açıldı. Dört koşul da geçti; başlangıç konumu kayıt noktasına, görev 1/3 ve 0 teslim makbuzu değerlerine uydu. Aktif oyun normal yoldan Ruh Ormanı'na yöneldi; durdurulmuş av açıkça Devam Et'e basılmadan yerinden oynamadı. Orman girişinde yaşayan Diken Kurdu seçildi ve 1/3 kaldı.
+- [Gerçek oyun kareleri](kapanis-acilis.jpg): durdurulan 1/3'ün yeni sekmede görünüşü, ardından hedef çubuğu. [Bir önceki testteki](../fbx15-p0-q03-bolge-gorunurluk/RAPOR.md) teknik ve Kung Fu Saga referanslarıyla aynı görsel yaklaşım; yeni Kung Fu Saga karesi iddia edilmez.
+- Gizli sinyal test tarafından verildi; gerçek Chromium sekmesi kapandı fakat Android işletim sistemi/işlem sonlandırması veya uygulama yaşam döngüsü değildir. Fiziksel Android açık; ayrıca Chrome'da gerçek gizli/donmuş yaşam döngüsü bu başsız ortamda doğrulanmadı. Oyun/ana dal/yayın ve aşama kilitleri değişmedi.
+- Sırada yetkili fiziksel Android doğrulaması; donanım gelmezse Q03'te geçit sonrası kaydın geri yüklenmesi ve teslim sırasında kayıt/rota önceliği kontrollü olarak ayrı sınanabilir. Bu test tekrar edilmemeli.
