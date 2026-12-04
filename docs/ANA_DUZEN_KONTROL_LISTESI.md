@@ -1480,3 +1480,7 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
 ### FBX15 P0 — Tek bozuk kayıt kopyası
 - 360/393 Chromium 8/8: yerel/IndexedDB bozuk kopya ham yedeğe alındı; yedek yazılamazken iki asıl alan aynı ve oyun kapalı. Kurtarma sonrası 691 altın, tek makbuz ve duraklama. [Test, ekran ve aynı ZIP](../qa/FBX15-P0-Kayit-Sekme/bozuk-kopya/RAPOR.md).
 - Oyun kodu değişmedi. Sırada iki bozuk kopya ve eksik makbuz; fiziksel Android/P0 ve ileri kapılar açık.
+
+### FBX15 P0 — İki bozuk kopya ve eksik makbuz
+- [x] 360/393 Chromium 8/8. İki geçersiz kayıtta otomatik açılış/sıfırlama yok; asıl baytlar korunuyor. Tek geçerli kopyadan geri açılış: 16 görev, 4509 altın, tek makbuz. [Test ve gerçek ekran](../qa/FBX15-P0-Kayit-Sekme/cift-bozuk/RAPOR.md).
+- Oyun ve V2 ZIP aynı. Fiziksel Android ve genel P0 açık.
