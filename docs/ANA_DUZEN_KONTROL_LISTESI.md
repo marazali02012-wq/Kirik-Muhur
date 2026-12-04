@@ -1311,3 +1311,7 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ## 04.12.2026 · P0/Q01: Kıvılcım Özü yan görevi
 - [x] 14. ana görev kilitliyken gerçek Kıvılcım Özü: dört av, Münzevi Sela, +170 XP, +130 altın, ayrıca ayrı seviye 10 +300; av +36 dahil 2.061→2.527. İki ayrı tek makbuz, kalıcı kayıt ve yan ödülde çift teslim reddi. [Kanıt](../qa/FBX15-Q01-Kivilcim-Ozu/RAPOR.md). V2 oyun/ZIP aynı.
 - [ ] 14. Dikenli Tehdit: seviye 11/güç 300. Doğal yan görev ve ekipman; Q01/08.1 ve P1 kilitleri sürüyor.
+
+## 04.12.2026 · P0/Q01: Kül Nöbeti yan görevi
+- [x] Altı Kül Kıvılcımı, Varan teslimi tek +180 altın/+350 XP; av +54, 2.527→2.761, Sv10/442 XP. Normal av XP 95/95, ana görev ve şartı değişmedi. Yeniden giriş ve çift teslim reddi. [Kanıt](../qa/FBX15-Q01-Kul-Nobeti/RAPOR.md).
+- [ ] 14. Dikenli Tehdit öncesi kalan yan görev, Lv11/güç300. P1 kapısı ve fiziksel Android açık.

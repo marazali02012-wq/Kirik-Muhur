@@ -1,0 +1,192 @@
+{
+  "before": {
+    "m": 13,
+    "phase": "ready",
+    "zone": "ashpass",
+    "hp": 351,
+    "gold": 2527,
+    "lv": 10,
+    "xp": 92,
+    "power": 245,
+    "gate": {
+      "kind": "growth",
+      "lv": 11,
+      "power": 300
+    },
+    "av": {
+      "day": 20791,
+      "lastAt": 1796389734236,
+      "budget": 95,
+      "used": 95
+    },
+    "side": null,
+    "step": null,
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "side327-pages",
+      "mission-10",
+      "mission-11",
+      "mission-12",
+      "side327-ember",
+      "lv335-10"
+    ],
+    "rendered": null,
+    "open": false,
+    "pos": [
+      1182,
+      360
+    ],
+    "auto": false,
+    "autoMain": false
+  },
+  "definition": {
+    "id": "ashPatrol",
+    "npc": "keeper",
+    "zone": "ashpass",
+    "title": "Kül Nöbeti",
+    "detail": "6 Kül Kıvılcımı yen",
+    "kind": "hunt",
+    "target": "wisp",
+    "count": 6,
+    "from": 13,
+    "coin": 180,
+    "xp": 350,
+    "mat": 5,
+    "status": "available",
+    "need": 6
+  },
+  "completion": {
+    "m": 13,
+    "phase": "ready",
+    "zone": "ashpass",
+    "hp": 163,
+    "gold": 2761,
+    "lv": 10,
+    "xp": 442,
+    "power": 245,
+    "gate": {
+      "kind": "growth",
+      "lv": 11,
+      "power": 300
+    },
+    "av": {
+      "day": 20791,
+      "lastAt": 1796389760569,
+      "budget": 95,
+      "used": 95
+    },
+    "side": null,
+    "step": {
+      "st": "done",
+      "n": 6
+    },
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "side327-pages",
+      "mission-10",
+      "mission-11",
+      "mission-12",
+      "side327-ember",
+      "lv335-10",
+      "side327-ashPatrol"
+    ],
+    "rendered": "side327-ashPatrol",
+    "open": true,
+    "pos": [
+      382,
+      667
+    ],
+    "auto": false,
+    "autoMain": false
+  },
+  "reward": {
+    "id": "side327-ashPatrol",
+    "title": "Kül Nöbeti",
+    "npc": "Geçit Bekçisi Varan",
+    "coin": 180,
+    "xp": 350,
+    "mat": 5
+  },
+  "reload": {
+    "m": 13,
+    "phase": "ready",
+    "zone": "ashpass",
+    "hp": 163,
+    "gold": 2761,
+    "lv": 10,
+    "xp": 442,
+    "power": 245,
+    "gate": {
+      "kind": "growth",
+      "lv": 11,
+      "power": 300
+    },
+    "av": {
+      "day": 20791,
+      "lastAt": 1796389765093,
+      "budget": 95,
+      "used": 95
+    },
+    "side": null,
+    "step": {
+      "st": "done",
+      "n": 6
+    },
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "side327-pages",
+      "mission-10",
+      "mission-11",
+      "mission-12",
+      "side327-ember",
+      "lv335-10",
+      "side327-ashPatrol"
+    ],
+    "rendered": null,
+    "open": false,
+    "pos": [
+      382,
+      667
+    ],
+    "auto": false,
+    "autoMain": false
+  },
+  "blockedDuplicate": 1,
+  "pageErrors": []
+}
