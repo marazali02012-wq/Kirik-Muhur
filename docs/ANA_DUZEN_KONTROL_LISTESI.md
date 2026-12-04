@@ -1279,3 +1279,7 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 - [x] Son HTML'de ilk 6 ana görev doğal Chromium profillerinde doğrulandı. İlk üç taze 393; 4–6 iki genişlikte doğal önceki kayıt. Ruh parçaları 1/3'te durdur–yeniden giriş–sürdür; Tapınağın Yitik Yazıtı +118 görev ve ayrı +150 seviye ödülü, tekil makbuz; son 959 altın.
 - [ ] **Sırada 7. görev Kırık Mühür Taşları.** Q01/08.1 ve kalan ana/yan görevler, Q02–Q04 ve fiziksel Android açık. Kule Kat 4 ve ileri P1–P6 işleri P0 kapısı arkasında. Önceki “sıradaki” satırları tarihsel kanıttır.
 - Tam özel tek HTML ZIP 52427104 bayt SHA-256 `7d5275374b7fcbc62f4aaddfc3fbf68cb81908ecca8da01a8e19d3369fe9f736`, HTML `149c3fba207251d58e12077b9011b2cdac6f43707e4cf9737a3df8cb8146d6bb`; CRC ve özel Drive okuması. ZIP bağlantısı Activity'de; fiziksel Android ve canlı/Play yapılmadı.
+
+## 04.12.2026 · P0/Q01: Kırık Mühür Taşları
+- [x] 7. görev gerçek 393×852 Chromium: Tapınak'ta iki taş, Yazman Tara, 959→1089 altın ve tek +130, yeniden girişte sıra ve makbuz aynı, iki çift teslim reddi. [Kanıt](../qa/FBX15-Q01-Kirik-Muhur-Taslari/RAPOR.md). FBX15-P0 Ödül Sırası V2 HTML/ZIP değişmedi.
+- [ ] Sırada 8. görev Yolculuğa Hazırlık: seviye 7 kapısı, doğal binek açılışı ve görev kaydı. Tüm Q01/08.1, gerçek binek oturuşu ve fiziksel Android açık.
