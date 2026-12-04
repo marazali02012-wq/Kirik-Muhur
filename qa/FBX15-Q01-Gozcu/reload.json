@@ -1,0 +1,23 @@
+{
+  "mission": 4,
+  "phase": "hunt",
+  "zone": "forest",
+  "kills": 0,
+  "coins": 595,
+  "receipts": [
+    "mission-0",
+    "side324-regions",
+    "mission-1",
+    "mission-2",
+    "side324-shadows",
+    "mission-3"
+  ],
+  "shown": [],
+  "auto": true,
+  "intro": false,
+  "manual": false,
+  "paused": false,
+  "hp": 227,
+  "bosses": [],
+  "reward": null
+}

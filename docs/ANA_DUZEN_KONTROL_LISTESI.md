@@ -1266,3 +1266,8 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 
 - [x] İkinci görevin gerçek kaydından üçüncü görev: iz inceleme, Bilge’ye otomatik teslim, 348 → 426 altın, yeniden giriş ve yinelenen teslim reddi. [Kanıtlar](../qa/FBX15-Q01-Kayip-Iz/RAPOR.md).
 - [ ] Dördüncü görevin seviye şartı ve sonraki doğal rota açık. Önceki boss kabulü c3dcf6237f4ef2cc8667105c04af985f6c334464.
+
+## FBX15-Q01 · Gözcünün İmdat Çağrısı
+
+- [x] Seviye şartı: köyden gelişim avını durdur, yeniden gir, sürdür; normal av ve Gölge Avcısı ödülüyle seviye 4. İki görev düşmanı → Gözcü Nera → tek +90 altın → kayıt. [Doğal akış ve kanıtlar](../qa/FBX15-Q01-Gozcu/RAPOR.md).
+- [ ] Ormandaki Ruh Parçaları (5. görev), kalan Q01 ve fiziksel Android açık.

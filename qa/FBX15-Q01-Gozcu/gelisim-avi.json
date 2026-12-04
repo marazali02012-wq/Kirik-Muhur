@@ -1,0 +1,276 @@
+[
+  [
+    "initial",
+    {
+      "zone": "village",
+      "mission": 3,
+      "phase": "ready",
+      "lv": 3,
+      "xp": 190,
+      "goal": {
+        "kind": "growth",
+        "lv": 4,
+        "power": 0
+      },
+      "used": 45,
+      "budget": 95,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2"
+      ],
+      "train": false,
+      "route": null,
+      "manual": false,
+      "button": "GELİŞİM ŞARTLARI ›",
+      "paused": false
+    }
+  ],
+  [
+    "started",
+    {
+      "zone": "village",
+      "mission": 3,
+      "phase": "ready",
+      "lv": 3,
+      "xp": 190,
+      "goal": {
+        "kind": "growth",
+        "lv": 4,
+        "power": 0
+      },
+      "used": 45,
+      "budget": 95,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2"
+      ],
+      "train": true,
+      "route": "km3130Train",
+      "manual": false,
+      "button": "AVI DURDUR",
+      "paused": false
+    }
+  ],
+  [
+    "stop",
+    {
+      "zone": "village",
+      "mission": 3,
+      "phase": "ready",
+      "lv": 3,
+      "xp": 190,
+      "goal": {
+        "kind": "growth",
+        "lv": 4,
+        "power": 0
+      },
+      "used": 45,
+      "budget": 95,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2"
+      ],
+      "train": false,
+      "route": null,
+      "manual": false,
+      "button": "GELİŞİM ŞARTLARI ›",
+      "paused": false
+    }
+  ],
+  [
+    "reload",
+    {
+      "zone": "village",
+      "mission": 3,
+      "phase": "ready",
+      "lv": 3,
+      "xp": 190,
+      "goal": {
+        "kind": "growth",
+        "lv": 4,
+        "power": 0
+      },
+      "used": 45,
+      "budget": 95,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2"
+      ],
+      "train": false,
+      "route": null,
+      "manual": false,
+      "button": "GELİŞİM ŞARTLARI ›",
+      "paused": false
+    }
+  ],
+  [
+    0.0,
+    {
+      "zone": "village",
+      "mission": 3,
+      "phase": "ready",
+      "lv": 3,
+      "xp": 190,
+      "goal": {
+        "kind": "growth",
+        "lv": 4,
+        "power": 0
+      },
+      "used": 45,
+      "budget": 95,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2"
+      ],
+      "train": true,
+      "route": null,
+      "manual": false,
+      "button": "GELİŞİM ŞARTLARI ›",
+      "paused": false
+    }
+  ],
+  [
+    0.3,
+    {
+      "zone": "village",
+      "mission": 3,
+      "phase": "ready",
+      "lv": 3,
+      "xp": 190,
+      "goal": {
+        "kind": "growth",
+        "lv": 4,
+        "power": 0
+      },
+      "used": 45,
+      "budget": 95,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2"
+      ],
+      "train": true,
+      "route": "km3130Train",
+      "manual": false,
+      "button": "AVI DURDUR",
+      "paused": false
+    }
+  ],
+  [
+    2.3,
+    {
+      "zone": "forest",
+      "mission": 3,
+      "phase": "ready",
+      "lv": 3,
+      "xp": 190,
+      "goal": {
+        "kind": "growth",
+        "lv": 4,
+        "power": 0
+      },
+      "used": 45,
+      "budget": 95,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2"
+      ],
+      "train": true,
+      "route": "km3130Train",
+      "manual": false,
+      "button": "AVI DURDUR",
+      "paused": false
+    }
+  ],
+  [
+    4.3,
+    {
+      "zone": "forest",
+      "mission": 3,
+      "phase": "ready",
+      "lv": 3,
+      "xp": 190,
+      "goal": {
+        "kind": "growth",
+        "lv": 4,
+        "power": 0
+      },
+      "used": 45,
+      "budget": 95,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2"
+      ],
+      "train": true,
+      "route": null,
+      "manual": false,
+      "button": "AVI DURDUR",
+      "paused": false
+    }
+  ],
+  [
+    5.8,
+    {
+      "zone": "forest",
+      "mission": 3,
+      "phase": "ready",
+      "lv": 4,
+      "xp": 0,
+      "goal": null,
+      "used": 75,
+      "budget": 95,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows"
+      ],
+      "train": true,
+      "route": null,
+      "manual": false,
+      "button": "AVI DURDUR",
+      "paused": true
+    }
+  ],
+  [
+    "end",
+    {
+      "zone": "forest",
+      "mission": 3,
+      "phase": "ready",
+      "lv": 4,
+      "xp": 0,
+      "goal": null,
+      "used": 75,
+      "budget": 95,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows"
+      ],
+      "train": true,
+      "route": null,
+      "manual": false,
+      "button": "AVI DURDUR",
+      "paused": true
+    }
+  ]
+]

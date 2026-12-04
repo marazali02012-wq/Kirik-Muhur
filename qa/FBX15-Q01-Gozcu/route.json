@@ -1,0 +1,161 @@
+[
+  {
+    "seconds": 0.0,
+    "state": {
+      "mission": 3,
+      "phase": "hunt",
+      "zone": "forest",
+      "kills": 0,
+      "coins": 493,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 232,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 0.26,
+    "state": {
+      "mission": 3,
+      "phase": "hunt",
+      "zone": "forest",
+      "kills": 1,
+      "coins": 499,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 232,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 1.08,
+    "state": {
+      "mission": 3,
+      "phase": "hunt",
+      "zone": "forest",
+      "kills": 1,
+      "coins": 499,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 227,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 2.64,
+    "state": {
+      "mission": 3,
+      "phase": "return",
+      "zone": "forest",
+      "kills": 2,
+      "coins": 505,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 227,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 4.44,
+    "state": {
+      "mission": 4,
+      "phase": "ready",
+      "zone": "forest",
+      "kills": 0,
+      "coins": 595,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3"
+      ],
+      "shown": [],
+      "auto": false,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 227,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 12.39,
+    "state": {
+      "mission": 4,
+      "phase": "ready",
+      "zone": "forest",
+      "kills": 0,
+      "coins": 595,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3"
+      ],
+      "shown": [
+        "mission-3"
+      ],
+      "auto": false,
+      "intro": false,
+      "manual": false,
+      "paused": true,
+      "hp": 227,
+      "bosses": [],
+      "reward": {
+        "id": "mission-3",
+        "coins": 90,
+        "title": "GÖZCÜNÜN İMDAT ÇAĞRISI",
+        "npc": "Gözcü Nera"
+      }
+    }
+  }
+]
