@@ -1,0 +1,8 @@
+# P0 / Q01: Kül Geçidi’ne Çağrı (11. görev)
+- Sürüm: FBX15-P0 Ödül Sırası V2; aktif dal `kirik-muhur-3-224-superpowers-qa`. Başlangıç GitHub: `939cc9873320804e3f0b97da5222be9021aeb1d7`. Bu raporun SHA’sı GitHub dosya geçmişinde.
+- Oyun kodu, çizimler ve ZIP değişmedi. HTML SHA-256 `149c3fba207251d58e12077b9011b2cdac6f43707e4cf9737a3df8cb8146d6bb`. [Doğrulanmış tam test ZIP'i](https://drive.google.com/file/d/14BMKWafoyylaVe-ZMMtRO6KBzJES06Am/view).
+- Sadece QA: bu rapor, `kanit.json`, `oyun-kaniti.jpg`, `natural_ash.py` ve ana çalışma listesi. Test aracı Playwright + Chromium 147, 393×852 dokunmatik emülasyon. İlk çalıştırma bu oturumda sistem Chromium ikilisi bulunamadığından oyun açılmadan durdu. npm üzerinden sabitlenmiş 147.0.2 Chromium paketiyle gerçek tarayıcı testi tamamlandı.
+- Doğal 1–10 zincirinden kaydedilmiş yerel test profili: seviye 8 / 28 XP / güç 215, altın 1.459; normal av 95/95, XP Arena 2 hak, XP Zindanı 0. Bölgenin açık olması, hikâye şartı olan seviye 9 ve güç 220'yi atlatmadı.
+- İki yerel PvE XP Arena mücadelesi, her biri +342 XP; ana görev, açık dünya ve altın değişmedi. Kayıp Sayfalar alınarak iki nesne toplandı, Yazman Tara teslimi +100 XP/+80 altın; seviye 9/güç 230, normal av limiti aynı. Yeniden girişte ödül kaldı, yeniden teslim reddedildi.
+- Tapınak→Kül Geçidi, Geçit Bekçisi Varan hedefi, Münzevi Sela teslimi. Tek +150 altın/+220 XP, 1.539→1.689 altın. Makbuz `mission-10` bir adet, yeniden giriş ve iki çift teslim reddi. Ödül uyarısı okunuyor. JavaScript sayfa hatası 0.
+- [Önce/sonra ve gerçek ödül ekranları](oyun-kaniti.jpg), [olay kayıtları](kanit.json). Görsel tasarım değiştirilmedi. Fiziksel Android, Q01/08.1 genel kabulü ve P1 kapısı açık. Sıradaki doğal görev 12, Kül Kıvılcımları.

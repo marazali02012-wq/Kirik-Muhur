@@ -1295,3 +1295,7 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ## 04.12.2026 · P0/Q01: Mührün Kaynağı
 - [x] Doğal 10. görev, 393 Chromium: orman→tapınak, Kadim Sunak, Yazman Tara, tek +165 (1.294→1.459), yeniden giriş ve iki çift teslim reddi. [Kanıt](../qa/FBX15-Q01-Muhrun-Kaynagi/RAPOR.md). V2 oyun ve test ZIP'i aynı.
 - [ ] Sırada 11. görev Kül Geçidi'ne Çağrı; Lv9/güç 220, gerçek rota ve NPC. Q01/08.1 ve fiziksel Android açık.
+
+## 04.12.2026 · P0/Q01: Kül Geçidi’ne Çağrı
+- [x] 11. görev doğal 393 Chromium. Günlük normal av 95/95; iki PvE XP Arena +342/+342 ve Kayıp Sayfalar +100 XP ile seviye 9/güç 230. Yan görev +80; ana görev tapınak→Kül Geçidi, Varan hedefi ve Münzevi Sela teslimi, ayrı +150 altın. 1.459→1.539→1.689, yeniden giriş ve çift teslim reddi. [Test ve dört gerçek ekran](../qa/FBX15-Q01-Kul-Gecidine-Cagri/RAPOR.md). V2 HTML/ZIP aynı.
+- [ ] Sırada doğal 12. görev Kül Kıvılcımları; Q01/08.1, fiziksel Android ve P1 kapısı açık.
