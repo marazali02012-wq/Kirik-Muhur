@@ -1,0 +1,241 @@
+[
+  {
+    "step": "before",
+    "zone": "arena",
+    "mission": 7,
+    "level": 5,
+    "xp": 173,
+    "coins": 1089,
+    "mountOpen": false,
+    "gate": {
+      "kind": "growth",
+      "lv": 7,
+      "power": 0
+    },
+    "budget": {
+      "day": 20791,
+      "lastAt": 1796388950944,
+      "budget": 95,
+      "used": 95
+    },
+    "arena": 3,
+    "dungeon": 2,
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6"
+    ]
+  },
+  {
+    "step": "entered-1",
+    "status": "active",
+    "left": 89.9333,
+    "waves": 1,
+    "auto": true,
+    "initial": 1,
+    "enemies": [
+      300
+    ]
+  },
+  {
+    "step": "finished-1",
+    "status": "won",
+    "reward": {
+      "xp": 213,
+      "levels": 0
+    },
+    "wave": 1,
+    "expected": 213,
+    "mission": 7,
+    "coins": 1089,
+    "lv": 5,
+    "xp": 386
+  },
+  {
+    "step": "returned-1",
+    "zone": "arena",
+    "mission": 7,
+    "level": 5,
+    "xp": 386,
+    "coins": 1089,
+    "mountOpen": false,
+    "gate": {
+      "kind": "growth",
+      "lv": 7,
+      "power": 0
+    },
+    "budget": {
+      "day": 20791,
+      "lastAt": 1796388956676,
+      "budget": 95,
+      "used": 95
+    },
+    "arena": 2,
+    "dungeon": 2,
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6"
+    ]
+  },
+  {
+    "step": "entered-2",
+    "status": "active",
+    "left": 150,
+    "waves": 3,
+    "auto": true,
+    "initial": 2,
+    "enemies": [
+      139,
+      139
+    ]
+  },
+  {
+    "step": "finished-2",
+    "status": "won",
+    "reward": {
+      "xp": 380,
+      "levels": 1
+    },
+    "wave": 3,
+    "expected": 380,
+    "mission": 7,
+    "coins": 1089,
+    "lv": 6,
+    "xp": 291
+  },
+  {
+    "step": "returned-2",
+    "zone": "arena",
+    "mission": 7,
+    "level": 6,
+    "xp": 291,
+    "coins": 1089,
+    "mountOpen": false,
+    "gate": {
+      "kind": "growth",
+      "lv": 7,
+      "power": 0
+    },
+    "budget": {
+      "day": 20791,
+      "lastAt": 1796388974234,
+      "budget": 95,
+      "used": 95
+    },
+    "arena": 2,
+    "dungeon": 1,
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6"
+    ]
+  },
+  {
+    "step": "entered-3",
+    "status": "active",
+    "left": 150,
+    "waves": 3,
+    "auto": true,
+    "initial": 2,
+    "enemies": [
+      152,
+      152
+    ]
+  },
+  {
+    "step": "finished-3",
+    "status": "won",
+    "reward": {
+      "xp": 456,
+      "levels": 1
+    },
+    "wave": 3,
+    "expected": 456,
+    "mission": 7,
+    "coins": 1089,
+    "lv": 7,
+    "xp": 177
+  },
+  {
+    "step": "returned-3",
+    "zone": "arena",
+    "mission": 7,
+    "level": 7,
+    "xp": 177,
+    "coins": 1089,
+    "mountOpen": false,
+    "gate": null,
+    "budget": {
+      "day": 20791,
+      "lastAt": 1796388991199,
+      "budget": 95,
+      "used": 95
+    },
+    "arena": 2,
+    "dungeon": 0,
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6"
+    ]
+  },
+  {
+    "step": "level-gate",
+    "zone": "arena",
+    "mission": 7,
+    "level": 7,
+    "xp": 177,
+    "coins": 1089,
+    "mountOpen": false,
+    "gate": null,
+    "budget": {
+      "day": 20791,
+      "lastAt": 1796388991201,
+      "budget": 95,
+      "used": 95
+    },
+    "arena": 2,
+    "dungeon": 0,
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6"
+    ]
+  }
+]

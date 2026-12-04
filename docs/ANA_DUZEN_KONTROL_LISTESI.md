@@ -1283,3 +1283,7 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ## 04.12.2026 · P0/Q01: Kırık Mühür Taşları
 - [x] 7. görev gerçek 393×852 Chromium: Tapınak'ta iki taş, Yazman Tara, 959→1089 altın ve tek +130, yeniden girişte sıra ve makbuz aynı, iki çift teslim reddi. [Kanıt](../qa/FBX15-Q01-Kirik-Muhur-Taslari/RAPOR.md). FBX15-P0 Ödül Sırası V2 HTML/ZIP değişmedi.
 - [ ] Sırada 8. görev Yolculuğa Hazırlık: seviye 7 kapısı, doğal binek açılışı ve görev kaydı. Tüm Q01/08.1, gerçek binek oturuşu ve fiziksel Android açık.
+
+## 04.12.2026 · P0/Q01: Yolculuğa Hazırlık
+- [x] 8. görev seviye kapısı: doğal Sv5/173 XP, av 95/95; bir yerel PvE XP Arena ve iki üç dalgalı XP Zindanı +213/+380/+456 ile Sv7. Ana görev/bakiye dönerken değişmedi. Ahır→Seyis Tolga, tek +94 altın ve Ay Işığı Geyiği; 1.089→1.183, yeniden girişte binek ve tek makbuz, çift teslim reddi. [Test ve oyun ekranı](../qa/FBX15-Q01-Yolculuga-Hazirlik/RAPOR.md). FBX15-P0 V2 HTML/ZIP aynı; 393 Chromium, fiziksel Android ve binek oturuşu ayrı.
+- [ ] **Sıradaki doğal 9. görev.** P0/Q01/08.1 genel kabulü açık; çekirdek tamamlanmadan Kat 4/P1 ve ileri içerik yok.

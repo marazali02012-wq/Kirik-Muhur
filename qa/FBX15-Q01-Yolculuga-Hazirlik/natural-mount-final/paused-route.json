@@ -1,0 +1,44 @@
+[
+  {
+    "seconds": 0.0,
+    "state": {
+      "mission": 7,
+      "phase": "travel",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 1089,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6"
+      ],
+      "shown": [],
+      "rewardQueue": [],
+      "rewardOpen": false,
+      "modalHidden": true,
+      "modal": "ZİNDAN",
+      "reveal": null,
+      "petOpen": true,
+      "suspended": false,
+      "target": null,
+      "pos": [
+        445,
+        734
+      ],
+      "auto": false,
+      "intro": false,
+      "manual": true,
+      "paused": false,
+      "hp": 301,
+      "bosses": [],
+      "reward": null
+    }
+  }
+]
