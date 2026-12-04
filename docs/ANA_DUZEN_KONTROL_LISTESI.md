@@ -1452,3 +1452,7 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ### FBX15 P0 / Q03: NPC tesliminde Durdur, yazma dönüşü ve yeniden açılış
 - 360/393 Chromium 4/4: Diken Sürüsü 3/3, ilk kayıt reddinden sonra DURDUR; kayıt geri geldiğinde veya sekme yeniden açıldığında 0 makbuz. Açıkça DEVAM ET ile tek +110/+140, yeniden giriş ve çift teslim reddi. [Gerçek ekran ve test](../qa/fbx15-p0-q03-npc-durdur-devam/RAPOR.md).
 - HTML/ZIP aynı. Fiziksel Android ve genel Q03/P0 açık. Sırada güncel adayda ölüm/dirilme ve etkin rota/ödül regresyonu, önce mevcut kanıtı kontrol et.
+
+### FBX15 P0 — Eski sekme beşinci görev ödülünü geri alıyor
+
+FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. İlk dört görev normal oyunla tamamlandı. İkinci sekmede Ormandaki Ruh Parçaları teslimi 595 → 691 altın ve tek makbuz verdi. Eski sekmeden çıkınca üçüncü sekmede 595 altın görüldü, görev yeniden açıldı. 393×852 Chromium koşusunda hata yeniden üretildi. Sonraki iş iki sekmenin aynı kayda yazmasını engellemek ve yeniden açılışı doğrulamak. [Başlangıç, teslim, çıkış ve yeniden açılış ölçümleri](../qa/FBX15-P0-Kayit-Sekme/once/sonuc.json) · [Ödül ekranı](../qa/FBX15-P0-Kayit-Sekme/once/teslim.jpg) · [Yeniden açılış](../qa/FBX15-P0-Kayit-Sekme/once/yeniden-acilis.jpg).

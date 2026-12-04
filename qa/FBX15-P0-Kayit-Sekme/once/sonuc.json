@@ -1,0 +1,488 @@
+{
+  "expected": "regression",
+  "viewport": [
+    393,
+    852
+  ],
+  "pageErrors": [],
+  "old": {
+    "mission": 4,
+    "coins": 595,
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3"
+    ],
+    "inventory": [
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ],
+    "gear": {
+      "weapon": "sword",
+      "helm": null,
+      "armor": null,
+      "gloves": null,
+      "boots": null,
+      "talisman": null,
+      "necklace": null,
+      "ring": null,
+      "earring": null,
+      "legs": null
+    },
+    "level": 4
+  },
+  "delivery": {
+    "mission": 5,
+    "coins": 691,
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4"
+    ],
+    "inventory": [
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ],
+    "gear": {
+      "weapon": "sword",
+      "helm": null,
+      "armor": null,
+      "gloves": null,
+      "boots": null,
+      "talisman": null,
+      "necklace": null,
+      "ring": null,
+      "earring": null,
+      "legs": null
+    },
+    "level": 4
+  },
+  "deliveredToDisk": {
+    "local": {
+      "mission": 5,
+      "coins": 691,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4"
+      ],
+      "inventory": [
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ]
+      ],
+      "gear": {
+        "weapon": "sword",
+        "helm": null,
+        "armor": null,
+        "gloves": null,
+        "boots": null,
+        "talisman": null,
+        "necklace": null,
+        "ring": null,
+        "earring": null,
+        "legs": null
+      },
+      "level": 4
+    },
+    "backup": {
+      "mission": 5,
+      "coins": 691,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4"
+      ],
+      "inventory": [
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ]
+      ],
+      "gear": {
+        "weapon": "sword",
+        "helm": null,
+        "armor": null,
+        "gloves": null,
+        "boots": null,
+        "talisman": null,
+        "necklace": null,
+        "ring": null,
+        "earring": null,
+        "legs": null
+      },
+      "level": 4
+    }
+  },
+  "oldCanPlay": true,
+  "afterOldExit": {
+    "local": {
+      "mission": 4,
+      "coins": 595,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3"
+      ],
+      "inventory": [
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ]
+      ],
+      "gear": {
+        "weapon": "sword",
+        "helm": null,
+        "armor": null,
+        "gloves": null,
+        "boots": null,
+        "talisman": null,
+        "necklace": null,
+        "ring": null,
+        "earring": null,
+        "legs": null
+      },
+      "level": 4
+    },
+    "backup": {
+      "mission": 5,
+      "coins": 691,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4"
+      ],
+      "inventory": [
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ]
+      ],
+      "gear": {
+        "weapon": "sword",
+        "helm": null,
+        "armor": null,
+        "gloves": null,
+        "boots": null,
+        "talisman": null,
+        "necklace": null,
+        "ring": null,
+        "earring": null,
+        "legs": null
+      },
+      "level": 4
+    }
+  },
+  "reopened": {
+    "mission": 4,
+    "coins": 595,
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3"
+    ],
+    "inventory": [
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ],
+    "gear": {
+      "weapon": "sword",
+      "helm": null,
+      "armor": null,
+      "gloves": null,
+      "boots": null,
+      "talisman": null,
+      "necklace": null,
+      "ring": null,
+      "earring": null,
+      "legs": null
+    },
+    "level": 4
+  },
+  "reopenedDisk": {
+    "local": {
+      "mission": 4,
+      "coins": 595,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3"
+      ],
+      "inventory": [
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ]
+      ],
+      "gear": {
+        "weapon": "sword",
+        "helm": null,
+        "armor": null,
+        "gloves": null,
+        "boots": null,
+        "talisman": null,
+        "necklace": null,
+        "ring": null,
+        "earring": null,
+        "legs": null
+      },
+      "level": 4
+    },
+    "backup": {
+      "mission": 4,
+      "coins": 595,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3"
+      ],
+      "inventory": [
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ]
+      ],
+      "gear": {
+        "weapon": "sword",
+        "helm": null,
+        "armor": null,
+        "gloves": null,
+        "boots": null,
+        "talisman": null,
+        "necklace": null,
+        "ring": null,
+        "earring": null,
+        "legs": null
+      },
+      "level": 4
+    }
+  },
+  "result": "reproduced"
+}
