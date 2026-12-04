@@ -1,0 +1,622 @@
+[
+  {
+    "width": 360,
+    "case": "idb",
+    "errors": [],
+    "before": {
+      "local": {
+        "sha256": "874ac4b5bdfef4cc33854f44347becddbf3461824ee764fa370d12a728b4870d",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "874ac4b5bdfef4cc33854f44347becddbf3461824ee764fa370d12a728b4870d",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": []
+    },
+    "warning": "DİKKAT: Yeni oyun kayıtlı ilerlemeni siler. Emin misin?",
+    "after": {
+      "local": {
+        "sha256": "874ac4b5bdfef4cc33854f44347becddbf3461824ee764fa370d12a728b4870d",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "874ac4b5bdfef4cc33854f44347becddbf3461824ee764fa370d12a728b4870d",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "delete",
+          "idb"
+        ]
+      ]
+    },
+    "reopen": {
+      "local": {
+        "sha256": "617cfcb02f4e2504719a93080c729ffe00c519395da57f45410c70c063dd5081",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "617cfcb02f4e2504719a93080c729ffe00c519395da57f45410c70c063dd5081",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "passed": true
+  },
+  {
+    "width": 360,
+    "case": "marker",
+    "errors": [],
+    "before": {
+      "local": {
+        "sha256": "75e7f5b855394c0d9ff10335061b31d1e84d590a75dfba5ac5193d6a87195e77",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "75e7f5b855394c0d9ff10335061b31d1e84d590a75dfba5ac5193d6a87195e77",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": []
+    },
+    "warning": "DİKKAT: Yeni oyun kayıtlı ilerlemeni siler. Emin misin?",
+    "after": {
+      "local": {
+        "sha256": "6fe0da958f57689c7e8bade522da520edf7bddaf42535f38ba055acd48b0572a",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "6fe0da958f57689c7e8bade522da520edf7bddaf42535f38ba055acd48b0572a",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "delete",
+          "idb"
+        ],
+        [
+          "set",
+          "marker"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "reopen": {
+      "local": {
+        "sha256": "f4f330cc2da85ebf8f8889194de84a67dd3eb32cebe03a4f175296cf5100380d",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "f4f330cc2da85ebf8f8889194de84a67dd3eb32cebe03a4f175296cf5100380d",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "passed": true
+  },
+  {
+    "width": 360,
+    "case": "remove",
+    "errors": [],
+    "before": {
+      "local": {
+        "sha256": "06596070ba9e95266ca2cb18cf024bdd99c03dd450c94a1dcf5b9ed4dbb32177",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "06596070ba9e95266ca2cb18cf024bdd99c03dd450c94a1dcf5b9ed4dbb32177",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": []
+    },
+    "warning": "DİKKAT: Yeni oyun kayıtlı ilerlemeni siler. Emin misin?",
+    "after": {
+      "local": {
+        "sha256": "3b169118d636dc548d4bd3f14b16385db444f5af622ad4fd0b21c3a82b8e2f96",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "3b169118d636dc548d4bd3f14b16385db444f5af622ad4fd0b21c3a82b8e2f96",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "delete",
+          "idb"
+        ],
+        [
+          "set",
+          "marker"
+        ],
+        [
+          "remove",
+          "local"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "reopen": {
+      "local": {
+        "sha256": "44124983f1e0dda0a0d0679529f54edfc07c0f2d2425344c8af4e3495ecb2cf4",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "44124983f1e0dda0a0d0679529f54edfc07c0f2d2425344c8af4e3495ecb2cf4",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "passed": true
+  },
+  {
+    "width": 360,
+    "case": "success",
+    "errors": [],
+    "before": {
+      "local": {
+        "sha256": "24b226996e4d98ee56d0bc49b2c9b31b364d92080d46dd513e569ba0e5347ef3",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "24b226996e4d98ee56d0bc49b2c9b31b364d92080d46dd513e569ba0e5347ef3",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": []
+    },
+    "warning": "DİKKAT: Yeni oyun kayıtlı ilerlemeni siler. Emin misin?",
+    "after": {
+      "local": null,
+      "marker": "1",
+      "idb": null,
+      "ops": []
+    },
+    "reopen": {
+      "local": null,
+      "marker": "1",
+      "idb": null,
+      "ops": []
+    },
+    "passed": true
+  },
+  {
+    "width": 393,
+    "case": "idb",
+    "errors": [],
+    "before": {
+      "local": {
+        "sha256": "2a256b9452b19c89cd91600a26ae5016f90514f3f21801e34af89f4c07cc2249",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "2a256b9452b19c89cd91600a26ae5016f90514f3f21801e34af89f4c07cc2249",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": []
+    },
+    "warning": "DİKKAT: Yeni oyun kayıtlı ilerlemeni siler. Emin misin?",
+    "after": {
+      "local": {
+        "sha256": "2a256b9452b19c89cd91600a26ae5016f90514f3f21801e34af89f4c07cc2249",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "2a256b9452b19c89cd91600a26ae5016f90514f3f21801e34af89f4c07cc2249",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "delete",
+          "idb"
+        ]
+      ]
+    },
+    "reopen": {
+      "local": {
+        "sha256": "af0d2c828704406b1351d7906430619a5deffbc50270b28d2a40e19e8575fed2",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "af0d2c828704406b1351d7906430619a5deffbc50270b28d2a40e19e8575fed2",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "passed": true
+  },
+  {
+    "width": 393,
+    "case": "marker",
+    "errors": [],
+    "before": {
+      "local": {
+        "sha256": "31a1a6b18e900a4a80d2b2cb525daf0dc19173f03fb91a3daad9fc73bf179ddf",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "31a1a6b18e900a4a80d2b2cb525daf0dc19173f03fb91a3daad9fc73bf179ddf",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": []
+    },
+    "warning": "DİKKAT: Yeni oyun kayıtlı ilerlemeni siler. Emin misin?",
+    "after": {
+      "local": {
+        "sha256": "1df56d995be1bae1d58cbb8dbcac8fe744a9db3b3cc824f560cb664ad933d8d8",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "1df56d995be1bae1d58cbb8dbcac8fe744a9db3b3cc824f560cb664ad933d8d8",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "delete",
+          "idb"
+        ],
+        [
+          "set",
+          "marker"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "reopen": {
+      "local": {
+        "sha256": "182d951254004c530d5e99c47628181b7219f5fd18e930f86aeb5d09dac7760f",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "182d951254004c530d5e99c47628181b7219f5fd18e930f86aeb5d09dac7760f",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "passed": true
+  },
+  {
+    "width": 393,
+    "case": "remove",
+    "errors": [],
+    "before": {
+      "local": {
+        "sha256": "fd6d8b7d5478fcc4e08ce2a1d06610d155e03febc6b5de7b731b96b658bb6f88",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "fd6d8b7d5478fcc4e08ce2a1d06610d155e03febc6b5de7b731b96b658bb6f88",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": []
+    },
+    "warning": "DİKKAT: Yeni oyun kayıtlı ilerlemeni siler. Emin misin?",
+    "after": {
+      "local": {
+        "sha256": "180e7b9db1ef4fe5de05114eeeef3619b97c91f2216ca74f5dbe281f0bcde96a",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "180e7b9db1ef4fe5de05114eeeef3619b97c91f2216ca74f5dbe281f0bcde96a",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "delete",
+          "idb"
+        ],
+        [
+          "set",
+          "marker"
+        ],
+        [
+          "remove",
+          "local"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "reopen": {
+      "local": {
+        "sha256": "668dcb8579a168ed68c86c598c90bc85e763b37f9bcbddf14c86ad0bf818a415",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "668dcb8579a168ed68c86c598c90bc85e763b37f9bcbddf14c86ad0bf818a415",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "passed": true
+  },
+  {
+    "width": 393,
+    "case": "success",
+    "errors": [],
+    "before": {
+      "local": {
+        "sha256": "026fa69d5119e8c16cdd14ed9880639a15d39cbb93566818e8281dced1bc73df",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "026fa69d5119e8c16cdd14ed9880639a15d39cbb93566818e8281dced1bc73df",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": []
+    },
+    "warning": "DİKKAT: Yeni oyun kayıtlı ilerlemeni siler. Emin misin?",
+    "after": {
+      "local": null,
+      "marker": "1",
+      "idb": null,
+      "ops": []
+    },
+    "reopen": {
+      "local": null,
+      "marker": "1",
+      "idb": null,
+      "ops": []
+    },
+    "passed": true
+  }
+]

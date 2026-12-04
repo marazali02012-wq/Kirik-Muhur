@@ -1488,3 +1488,7 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
 ### FBX15 P0 — Açık güvenli kayıt kurtarma
 - [x] 360/393 Chromium 6/6: yeni oyun işareti çelişkisi, iptal, yazma reddi ve iki sekmede tek sahip. Açık onay sonrası 16 görev, 4509 altın, tek makbuz, işaret kalktı. [Test ve ekran](../qa/FBX15-P0-Kayit-Sekme/acik-kurtarma/RAPOR.md).
 - Oyun/V2 ZIP değişmedi; fiziksel Android ve genel P0 açık.
+
+### FBX15 P0 — Açık yeni oyunda depolama reddi
+- [x] 360/393 Chromium 8/8: IndexedDB silme iptali, yerel işaret ve yerel ana kayıt silme reddi, normal sıfırlama. Hata koşullarında 16 görev/4509 altın/tek makbuz korundu. [QA ve gerçek ekran](../qa/FBX15-P0-Kayit-Sekme/yeni-oyun-sifirlama/RAPOR.md).
+- V2 ZIP ve oyun değişmedi; fiziksel Android, eşzamanlı reset/devralma ve genel P0 açık.
