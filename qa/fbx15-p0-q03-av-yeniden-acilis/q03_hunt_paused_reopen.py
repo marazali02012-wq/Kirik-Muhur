@@ -54,7 +54,8 @@ with sync_playwright() as w:
  assert ev['fresh']['enemies']==ev['afterWait']['enemies'],ev
  p.screenshot(path=out/'02-reopened-paused.jpg',quality=86)
  p.locator('#trackBtn').tap()
- p.wait_for_function("()=>!km3156Manual()&&state.autoBattle&&state.enemies.some(e=>e.id===state.targetId&&e.type==='thorn'&&!e.dead)",timeout=6500)
+ p.wait_for_function("()=>!km3156Manual()&&state.autoBattle&&document.querySelector('#trackBtn').textContent.includes('DURDUR')&&state.enemies.some(e=>e.id===state.targetId&&e.type==='thorn'&&!e.dead)",timeout=6500)
+ p.evaluate('()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))')
  ev['resumed']=get();assert ev['resumed']['progress']['n']==2 and ev['resumed']['receipt']==0 and ev['resumed']['route'] is None,ev
  p.screenshot(path=out/'03-explicit-resume.jpg',quality=86)
  assert not errors,errors

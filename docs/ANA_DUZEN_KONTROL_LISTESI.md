@@ -1427,3 +1427,4 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ### FBX15 P0 / Q03: Av duraklatıldığı yerden açılıyor
 - 393×852 ve 360×800 gerçek Chromium: sekme kapanınca Diken Sürüsü 2/3 ve seçim kaldı, oyuncu hareketsizdi, savaş kendi kendine başlamadı; DEVAM ET canlı kurdu hedefledi. 360'da köy–orman geçişi de doğrulandı. [Test ve gerçek kareler](../qa/fbx15-p0-q03-av-yeniden-acilis/RAPOR.md).
 - Oyun değişmedi, aynı tam ZIP geçerli. Fiziksel Android arka plan/geri dönüş açık, yoksa laboratuvarda seyahatte arka plan/geri dönüş ve kayıt kenar durumunu dene. P0/Q03 genel kabul, P1 ve Kat 4 kilitli.
+- 393/360 yeniden denendi; gerçek DURDUR etiketi ve çizilen canlı hedef çubuğu beklenerek [görsel kanıt](../qa/fbx15-p0-q03-av-yeniden-acilis/av-yeniden-acilis.jpg) daha açık hale getirildi. Oyun ve tam ZIP aynı.

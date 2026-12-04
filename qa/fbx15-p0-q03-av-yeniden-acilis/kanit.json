@@ -6,8 +6,8 @@
       "manual": true,
       "battle": false,
       "pos": {
-        "x": 308.56054278952354,
-        "y": 766.688307948149
+        "x": 324.1177850178411,
+        "y": 767.6079478828278
       },
       "route": null,
       "target": {
@@ -31,8 +31,8 @@
       "manual": true,
       "battle": false,
       "pos": {
-        "x": 309,
-        "y": 767
+        "x": 324,
+        "y": 768
       },
       "route": null,
       "target": {
@@ -56,8 +56,8 @@
       "manual": true,
       "battle": false,
       "pos": {
-        "x": 309,
-        "y": 767
+        "x": 324,
+        "y": 768
       },
       "route": null,
       "target": {
@@ -81,8 +81,8 @@
       "manual": false,
       "battle": true,
       "pos": {
-        "x": 309,
-        "y": 767
+        "x": 340.06394912483756,
+        "y": 766.5633866636324
       },
       "route": null,
       "target": {
@@ -96,7 +96,7 @@
         "n": 2
       },
       "status": "active",
-      "button": "▶ DEVAM ET",
+      "button": "Ⅱ DURDUR",
       "desc": "3 Diken Kurdu yen (Ruh Ormanı) · 2/3",
       "receipt": 0
     }
@@ -108,8 +108,8 @@
       "manual": true,
       "battle": false,
       "pos": {
-        "x": 305.95988267728234,
-        "y": 766.534574345455
+        "x": 311.1300572716782,
+        "y": 766.8402004298528
       },
       "route": null,
       "target": {
@@ -133,7 +133,7 @@
       "manual": true,
       "battle": false,
       "pos": {
-        "x": 306,
+        "x": 311,
         "y": 767
       },
       "route": null,
@@ -158,7 +158,7 @@
       "manual": true,
       "battle": false,
       "pos": {
-        "x": 306,
+        "x": 311,
         "y": 767
       },
       "route": null,
@@ -183,8 +183,8 @@
       "manual": false,
       "battle": true,
       "pos": {
-        "x": 306,
-        "y": 767
+        "x": 323.0237064649226,
+        "y": 765.9927785160273
       },
       "route": null,
       "target": {
