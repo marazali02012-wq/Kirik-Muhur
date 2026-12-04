@@ -1444,3 +1444,7 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ### FBX15 P0 / Q03: NPC'ye yürüyüşte kayıt reddi ve tek ödül
 - 360/393 gerçek Chromium: Diken Sürüsü 3/3'te Nera'ya gerçek otomatik dönüş; tek başarısız kayıtta rota ve 3/3 kaldı, altın/XP artmadı. Sonraki otomatik teslim tek +110/+140, yeniden açılış ve iki çift teslim reddi. [Üç gerçek ekran ve ölçüm](../qa/fbx15-p0-q03-npc-teslim-kayit-reddi/RAPOR.md).
 - Aynı HTML ve test ZIP. Sırada sürekli yazma reddi ve kurtarma; fiziksel Android/genel Q03/P0/P1 kilitleri açık.
+
+### FBX15 P0 / Q03: Sürekli NPC kayıt reddinde tekrarlı uyarı düzeltildi
+- 360/393 Chromium: dört başarısız yazmada 4→1 bildirim; uzun koşuda 7 reddin 2 uyarısı ~9,10 sn aralıklı. 3/3 ve rota kaldı, yazma geri gelince tek +110/+140; Q02 Fener Yağı + seviye regresyonu ve 31 JS geçti. [Yama, ekran, ölçüm ve doğrulanmış tam ZIP](../qa/fbx15-p0-q03-npc-kayit-uyarisi/RAPOR.md).
+- Q03/P0 genel kabul ve düşük donanım fiziksel Android açık. Sıradaki test: hata sonrası NPC başında durdurma, ardından yazma geri geldiğinde elle Devam Et. P1/Kat 4 bekliyor.
