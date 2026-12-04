@@ -1380,3 +1380,7 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ## 04.12.2026 · Q02: ödül sırası ve oyun kapanışı
 - [x] Dört normal kapatma (ana panel, paneller arası, seviye, geyik), dört zorunlu Chromium süreç kapanışı (ödül kaydından hemen sonra, ana, seviye, geyik). 16 gerçek soğuk açılışta +94/+300, seviye, bir eşya ve binek hakkı korundu; 16 yinelenen teslim reddi. Kalan bilgi panelleri yeniden oynatılmadı; sayfa hatası 0. [Test, ekran ve kayıt](../qa/FBX15-P0-Q02-Odul-Sirasinda-Kapanis/RAPOR.md). Oyun ve ZIP aynı.
 - [ ] Q02 sonraki dolu çantada seviye/gelişim ödül teslimi; fiziksel Android, Q03 ve P0 genel kabulü ayrı. P1 kapısı açılmadı.
+
+## 04.12.2026 · Q02: dolu çantada ödül postası
+- [x] 54/54 dolu çanta, oyuncu seviyesi 9→10; ekipman postaya tek geçti. Dolu çantada alım reddedildi. Bir yer açıldı; kayıt hatası eşyayı postada bıraktı, daha sonra gerçek arayüzden bir kez alındı. Yeniden giriş, ikinci alım reddi ve sayfa hatası 0. [Kanıt](../qa/FBX15-P0-Q02-Dolu-Canta-Odul-Postasi/RAPOR.md). Oyun/ZIP aynı.
+- [ ] P0 altında Q03 hedef/işaret, arena ve zindan dönüşü, joystick ve fiziksel Android. Genel kabul, 08.1 ve P1 kilitleri korunur.
