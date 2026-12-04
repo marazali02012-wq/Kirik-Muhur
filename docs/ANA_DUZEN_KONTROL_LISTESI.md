@@ -1299,3 +1299,7 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ## 04.12.2026 · P0/Q01: Kül Geçidi’ne Çağrı
 - [x] 11. görev doğal 393 Chromium. Günlük normal av 95/95; iki PvE XP Arena +342/+342 ve Kayıp Sayfalar +100 XP ile seviye 9/güç 230. Yan görev +80; ana görev tapınak→Kül Geçidi, Varan hedefi ve Münzevi Sela teslimi, ayrı +150 altın. 1.459→1.539→1.689, yeniden giriş ve çift teslim reddi. [Test ve dört gerçek ekran](../qa/FBX15-Q01-Kul-Gecidine-Cagri/RAPOR.md). V2 HTML/ZIP aynı.
 - [ ] Sırada doğal 12. görev Kül Kıvılcımları; Q01/08.1, fiziksel Android ve P1 kapısı açık.
+
+## 04.12.2026 · P0/Q01: Kül Kıvılcımları
+- [x] 12. görev doğal Chromium: 7 hedef içinden 3 farklı hedef, gerçek otomatik vuruş ve 2/3. beceri sayaçları; 3 av +27, Varan teslimi +175 (1.689→1.716→1.891), bir makbuz ve yeniden girişte iki yinelenen teslim reddi. [Kanıt](../qa/FBX15-Q01-Kul-Kivilcimlari/RAPOR.md). FBX15-P0 V2 oyun/ZIP aynı.
+- [ ] 13. Kül Tepesi ve Yıkık Köprü. Q01/08.1 ve Android fiziksel açık; P1 beklemede.
