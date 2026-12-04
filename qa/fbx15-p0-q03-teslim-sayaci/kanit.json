@@ -1,0 +1,793 @@
+{
+  "red2": {
+    "initial": {
+      "zone": "forest",
+      "pos": {
+        "x": 257,
+        "y": 447
+      },
+      "side": "moss",
+      "target": {
+        "zone": "forest",
+        "x": 560,
+        "y": 330
+      },
+      "manual": true,
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "receipt": 0,
+      "coins": 4509,
+      "xp": 807,
+      "npc": {
+        "name": "Otacı Lin",
+        "x": 300,
+        "y": 340,
+        "d": 115.31695452100702
+      },
+      "heading": "Şifalı Yosun",
+      "desc": "Ormandan üç yosun demeti topla · 2/3",
+      "button": "▶ DEVAM ET",
+      "toast": "Kaldığın yerden devam",
+      "log": "Kaldığın yerden devamGörev hazır. Hedefe gitmek için göreve dokun."
+    },
+    "paused": {
+      "zone": "forest",
+      "pos": {
+        "x": 286.67768202947116,
+        "y": 434.3630515229348
+      },
+      "side": "moss",
+      "target": {
+        "zone": "forest",
+        "x": 560,
+        "y": 330
+      },
+      "manual": true,
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "receipt": 0,
+      "coins": 4509,
+      "xp": 807,
+      "npc": {
+        "name": "Otacı Lin",
+        "x": 300,
+        "y": 340,
+        "d": 95.29884390079414
+      },
+      "heading": "Şifalı Yosun",
+      "desc": "Ormandan üç yosun demeti topla · 2/3",
+      "button": "▶ DEVAM ET",
+      "toast": "Manuel kontrol • görev duraklatıldı",
+      "log": "Manuel kontrol • görev duraklatıldıYan görev takibi: Şifalı Yosun"
+    },
+    "still": {
+      "zone": "forest",
+      "pos": {
+        "x": 286.67768202947116,
+        "y": 434.3630515229348
+      },
+      "side": "moss",
+      "target": {
+        "zone": "forest",
+        "x": 560,
+        "y": 330
+      },
+      "manual": true,
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "receipt": 0,
+      "coins": 4509,
+      "xp": 807,
+      "npc": {
+        "name": "Otacı Lin",
+        "x": 300,
+        "y": 340,
+        "d": 95.29884390079414
+      },
+      "heading": "Şifalı Yosun",
+      "desc": "Ormandan üç yosun demeti topla · 2/3",
+      "button": "▶ DEVAM ET",
+      "toast": "Manuel kontrol • görev duraklatıldı",
+      "log": "Manuel kontrol • görev duraklatıldıYan görev takibi: Şifalı Yosun"
+    },
+    "reloaded": {
+      "zone": "forest",
+      "pos": {
+        "x": 287,
+        "y": 434
+      },
+      "side": "moss",
+      "target": {
+        "zone": "forest",
+        "x": 560,
+        "y": 330
+      },
+      "manual": true,
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "receipt": 0,
+      "coins": 4509,
+      "xp": 807,
+      "npc": {
+        "name": "Otacı Lin",
+        "x": 300,
+        "y": 340,
+        "d": 94.89467845985885
+      },
+      "heading": "Şifalı Yosun",
+      "desc": "Ormandan üç yosun demeti topla · 2/3",
+      "button": "▶ DEVAM ET",
+      "toast": "Kaldığın yerden devam",
+      "log": "Kaldığın yerden devamGörev hazır. Hedefe gitmek için göreve dokun."
+    },
+    "returning": {
+      "zone": "forest",
+      "pos": {
+        "x": 525.839291764765,
+        "y": 332.49330099997485
+      },
+      "side": "moss",
+      "target": {
+        "zone": "forest",
+        "x": 300,
+        "y": 340
+      },
+      "manual": false,
+      "progress": {
+        "st": "active",
+        "n": 3
+      },
+      "status": "turnin",
+      "receipt": 0,
+      "coins": 4509,
+      "xp": 807,
+      "npc": {
+        "name": "Otacı Lin",
+        "x": 300,
+        "y": 340,
+        "d": 225.964015353524
+      },
+      "heading": "Şifalı Yosun",
+      "desc": "Teslim için Otacı Lin’a dönülüyor",
+      "button": "Ⅱ DURDUR",
+      "toast": "Harita hedefine ulaşıldı",
+      "log": "Harita hedefine ulaşıldıŞifalı Yosun: 3/3 • teslim: Otacı Lin"
+    },
+    "returnPaused": {
+      "zone": "forest",
+      "pos": {
+        "x": 487.11559943588753,
+        "y": 336.9943115285636
+      },
+      "side": "moss",
+      "target": {
+        "zone": "forest",
+        "x": 300,
+        "y": 340
+      },
+      "manual": true,
+      "progress": {
+        "st": "active",
+        "n": 3
+      },
+      "status": "turnin",
+      "receipt": 0,
+      "coins": 4509,
+      "xp": 807,
+      "npc": {
+        "name": "Otacı Lin",
+        "x": 300,
+        "y": 340,
+        "d": 187.13973847218776
+      },
+      "heading": "Şifalı Yosun",
+      "desc": "Otacı Lin • görev duraklatıldı",
+      "button": "▶ DEVAM ET",
+      "toast": "Manuel kontrol • görev duraklatıldı",
+      "log": "Manuel kontrol • görev duraklatıldıHarita hedefine ulaşıldı"
+    },
+    "paid": {
+      "zone": "forest",
+      "pos": {
+        "x": 360.5779157393641,
+        "y": 351.7022955127393
+      },
+      "side": null,
+      "target": null,
+      "manual": false,
+      "progress": {
+        "st": "done",
+        "n": 3
+      },
+      "status": "done",
+      "receipt": 1,
+      "coins": 4579,
+      "xp": 897,
+      "npc": {
+        "name": "Otacı Lin",
+        "x": 300,
+        "y": 340,
+        "d": 61.69787350948954
+      },
+      "heading": "HİKÂYE KİLİTLİ",
+      "desc": "Sv 12/14",
+      "button": "GELİŞİM ŞARTLARI ›",
+      "toast": "YAN GÖREV TAMAMLANDI: Şifalı Yosun",
+      "log": "YAN GÖREV TAMAMLANDI: Şifalı YosunYan görev takibi: Şifalı Yosun"
+    },
+    "postReload": {
+      "zone": "forest",
+      "pos": {
+        "x": 361,
+        "y": 352
+      },
+      "side": null,
+      "target": null,
+      "manual": false,
+      "progress": {
+        "st": "done",
+        "n": 3
+      },
+      "status": "done",
+      "receipt": 1,
+      "coins": 4579,
+      "xp": 897,
+      "npc": {
+        "name": "Otacı Lin",
+        "x": 300,
+        "y": 340,
+        "d": 62.169124169478216
+      },
+      "heading": "HİKÂYE KİLİTLİ",
+      "desc": "Sv 12/14",
+      "button": "GELİŞİM ŞARTLARI ›",
+      "toast": "Kaldığın yerden devam",
+      "log": "Kaldığın yerden devamGörev hazır. Hedefe gitmek için göreve dokun."
+    },
+    "errors": [],
+    "width": 393,
+    "mode": "red"
+  },
+  "green2": {
+    "initial": {
+      "zone": "forest",
+      "pos": {
+        "x": 257,
+        "y": 447
+      },
+      "side": "moss",
+      "target": {
+        "zone": "forest",
+        "x": 560,
+        "y": 330
+      },
+      "manual": true,
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "receipt": 0,
+      "coins": 4509,
+      "xp": 807,
+      "npc": {
+        "name": "Otacı Lin",
+        "x": 300,
+        "y": 340,
+        "d": 115.31695452100702
+      },
+      "heading": "Şifalı Yosun",
+      "desc": "Ormandan üç yosun demeti topla · 2/3",
+      "button": "▶ DEVAM ET",
+      "toast": "Kaldığın yerden devam",
+      "log": "Kaldığın yerden devamGörev hazır. Hedefe gitmek için göreve dokun."
+    },
+    "paused": {
+      "zone": "forest",
+      "pos": {
+        "x": 305.20954794442565,
+        "y": 426.4720634559221
+      },
+      "side": "moss",
+      "target": {
+        "zone": "forest",
+        "x": 560,
+        "y": 330
+      },
+      "manual": true,
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "receipt": 0,
+      "coins": 4509,
+      "xp": 807,
+      "npc": {
+        "name": "Otacı Lin",
+        "x": 300,
+        "y": 340,
+        "d": 86.62884708981352
+      },
+      "heading": "Şifalı Yosun",
+      "desc": "Ormandan üç yosun demeti topla · 2/3",
+      "button": "▶ DEVAM ET",
+      "toast": "Manuel kontrol • görev duraklatıldı",
+      "log": "Manuel kontrol • görev duraklatıldıYan görev takibi: Şifalı Yosun"
+    },
+    "still": {
+      "zone": "forest",
+      "pos": {
+        "x": 305.20954794442565,
+        "y": 426.4720634559221
+      },
+      "side": "moss",
+      "target": {
+        "zone": "forest",
+        "x": 560,
+        "y": 330
+      },
+      "manual": true,
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "receipt": 0,
+      "coins": 4509,
+      "xp": 807,
+      "npc": {
+        "name": "Otacı Lin",
+        "x": 300,
+        "y": 340,
+        "d": 86.62884708981352
+      },
+      "heading": "Şifalı Yosun",
+      "desc": "Ormandan üç yosun demeti topla · 2/3",
+      "button": "▶ DEVAM ET",
+      "toast": "Manuel kontrol • görev duraklatıldı",
+      "log": "Manuel kontrol • görev duraklatıldıYan görev takibi: Şifalı Yosun"
+    },
+    "reloaded": {
+      "zone": "forest",
+      "pos": {
+        "x": 305,
+        "y": 426
+      },
+      "side": "moss",
+      "target": {
+        "zone": "forest",
+        "x": 560,
+        "y": 330
+      },
+      "manual": true,
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "receipt": 0,
+      "coins": 4509,
+      "xp": 807,
+      "npc": {
+        "name": "Otacı Lin",
+        "x": 300,
+        "y": 340,
+        "d": 86.14522621712709
+      },
+      "heading": "Şifalı Yosun",
+      "desc": "Ormandan üç yosun demeti topla · 2/3",
+      "button": "▶ DEVAM ET",
+      "toast": "Kayıt güvenli kopyadan (IndexedDB) yüklendi",
+      "log": "Kayıt güvenli kopyadan (IndexedDB) yüklendiKaldığın yerden devam"
+    },
+    "returning": {
+      "zone": "forest",
+      "pos": {
+        "x": 525.6032431420357,
+        "y": 332.5383206535652
+      },
+      "side": "moss",
+      "target": {
+        "zone": "forest",
+        "x": 300,
+        "y": 340
+      },
+      "manual": false,
+      "progress": {
+        "st": "active",
+        "n": 3
+      },
+      "status": "turnin",
+      "receipt": 0,
+      "coins": 4509,
+      "xp": 807,
+      "npc": {
+        "name": "Otacı Lin",
+        "x": 300,
+        "y": 340,
+        "d": 225.72660449063923
+      },
+      "heading": "Şifalı Yosun",
+      "desc": "Teslim: Otacı Lin · 3/3",
+      "button": "Ⅱ DURDUR",
+      "toast": "Şifalı Yosun: 3/3 • teslim: Otacı Lin",
+      "log": "Şifalı Yosun: 3/3 • teslim: Otacı LinYan görev takibi: Şifalı Yosun"
+    },
+    "returnPaused": {
+      "zone": "forest",
+      "pos": {
+        "x": 502.35950786552525,
+        "y": 335.2380929394266
+      },
+      "side": "moss",
+      "target": {
+        "zone": "forest",
+        "x": 300,
+        "y": 340
+      },
+      "manual": true,
+      "progress": {
+        "st": "active",
+        "n": 3
+      },
+      "status": "turnin",
+      "receipt": 0,
+      "coins": 4509,
+      "xp": 807,
+      "npc": {
+        "name": "Otacı Lin",
+        "x": 300,
+        "y": 340,
+        "d": 202.41552851110785
+      },
+      "heading": "Şifalı Yosun",
+      "desc": "Teslim: Otacı Lin · 3/3",
+      "button": "▶ DEVAM ET",
+      "toast": "Manuel kontrol • görev duraklatıldı",
+      "log": "Manuel kontrol • görev duraklatıldıŞifalı Yosun: 3/3 • teslim: Otacı Lin"
+    },
+    "paid": {
+      "zone": "forest",
+      "pos": {
+        "x": 360.3247895025286,
+        "y": 351.7355014542308
+      },
+      "side": null,
+      "target": null,
+      "manual": false,
+      "progress": {
+        "st": "done",
+        "n": 3
+      },
+      "status": "done",
+      "receipt": 1,
+      "coins": 4579,
+      "xp": 897,
+      "npc": {
+        "name": "Otacı Lin",
+        "x": 300,
+        "y": 340,
+        "d": 61.455693169198206
+      },
+      "heading": "HİKÂYE KİLİTLİ",
+      "desc": "Sv 12/14",
+      "button": "GELİŞİM ŞARTLARI ›",
+      "toast": "YAN GÖREV TAMAMLANDI: Şifalı Yosun",
+      "log": "YAN GÖREV TAMAMLANDI: Şifalı YosunYan görev takibi: Şifalı Yosun"
+    },
+    "postReload": {
+      "zone": "forest",
+      "pos": {
+        "x": 360,
+        "y": 352
+      },
+      "side": null,
+      "target": null,
+      "manual": false,
+      "progress": {
+        "st": "done",
+        "n": 3
+      },
+      "status": "done",
+      "receipt": 1,
+      "coins": 4579,
+      "xp": 897,
+      "npc": {
+        "name": "Otacı Lin",
+        "x": 300,
+        "y": 340,
+        "d": 61.18823416311342
+      },
+      "heading": "HİKÂYE KİLİTLİ",
+      "desc": "Sv 12/14",
+      "button": "GELİŞİM ŞARTLARI ›",
+      "toast": "Kayıt güvenli kopyadan (IndexedDB) yüklendi",
+      "log": "Kayıt güvenli kopyadan (IndexedDB) yüklendiKaldığın yerden devam"
+    },
+    "errors": [],
+    "width": 393,
+    "mode": "green"
+  },
+  "green360b": {
+    "initial": {
+      "zone": "forest",
+      "pos": {
+        "x": 257,
+        "y": 447
+      },
+      "side": "moss",
+      "target": {
+        "zone": "forest",
+        "x": 560,
+        "y": 330
+      },
+      "manual": true,
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "receipt": 0,
+      "coins": 4509,
+      "xp": 807,
+      "npc": {
+        "name": "Otacı Lin",
+        "x": 300,
+        "y": 340,
+        "d": 115.31695452100702
+      },
+      "heading": "Şifalı Yosun",
+      "desc": "Ormandan üç yosun demeti topla · 2/3",
+      "button": "▶ DEVAM ET",
+      "toast": "Kaldığın yerden devam",
+      "log": "Kaldığın yerden devamGörev hazır. Hedefe gitmek için göreve dokun."
+    },
+    "paused": {
+      "zone": "forest",
+      "pos": {
+        "x": 301.4942759062538,
+        "y": 428.05405025927274
+      },
+      "side": "moss",
+      "target": {
+        "zone": "forest",
+        "x": 560,
+        "y": 330
+      },
+      "manual": true,
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "receipt": 0,
+      "coins": 4509,
+      "xp": 807,
+      "npc": {
+        "name": "Otacı Lin",
+        "x": 300,
+        "y": 340,
+        "d": 88.06672826639208
+      },
+      "heading": "Şifalı Yosun",
+      "desc": "Ormandan üç yosun demeti topla · 2/3",
+      "button": "▶ DEVAM ET",
+      "toast": "Manuel kontrol • görev duraklatıldı",
+      "log": "Manuel kontrol • görev duraklatıldıYan görev takibi: Şifalı Yosun"
+    },
+    "still": {
+      "zone": "forest",
+      "pos": {
+        "x": 301.4942759062538,
+        "y": 428.05405025927274
+      },
+      "side": "moss",
+      "target": {
+        "zone": "forest",
+        "x": 560,
+        "y": 330
+      },
+      "manual": true,
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "receipt": 0,
+      "coins": 4509,
+      "xp": 807,
+      "npc": {
+        "name": "Otacı Lin",
+        "x": 300,
+        "y": 340,
+        "d": 88.06672826639208
+      },
+      "heading": "Şifalı Yosun",
+      "desc": "Ormandan üç yosun demeti topla · 2/3",
+      "button": "▶ DEVAM ET",
+      "toast": "Manuel kontrol • görev duraklatıldı",
+      "log": "Manuel kontrol • görev duraklatıldıYan görev takibi: Şifalı Yosun"
+    },
+    "reloaded": {
+      "zone": "forest",
+      "pos": {
+        "x": 301,
+        "y": 428
+      },
+      "side": "moss",
+      "target": {
+        "zone": "forest",
+        "x": 560,
+        "y": 330
+      },
+      "manual": true,
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "receipt": 0,
+      "coins": 4509,
+      "xp": 807,
+      "npc": {
+        "name": "Otacı Lin",
+        "x": 300,
+        "y": 340,
+        "d": 88.0056816347672
+      },
+      "heading": "Şifalı Yosun",
+      "desc": "Ormandan üç yosun demeti topla · 2/3",
+      "button": "▶ DEVAM ET",
+      "toast": "Kaldığın yerden devam",
+      "log": "Kaldığın yerden devamGörev hazır. Hedefe gitmek için göreve dokun."
+    },
+    "returning": {
+      "zone": "forest",
+      "pos": {
+        "x": 520.2563079294944,
+        "y": 334.0469432950031
+      },
+      "side": "moss",
+      "target": {
+        "zone": "forest",
+        "x": 300,
+        "y": 340
+      },
+      "manual": false,
+      "progress": {
+        "st": "active",
+        "n": 3
+      },
+      "status": "turnin",
+      "receipt": 0,
+      "coins": 4509,
+      "xp": 807,
+      "npc": {
+        "name": "Otacı Lin",
+        "x": 300,
+        "y": 340,
+        "d": 220.33674243499462
+      },
+      "heading": "Şifalı Yosun",
+      "desc": "Teslim: Otacı Lin · 3/3",
+      "button": "Ⅱ DURDUR",
+      "toast": "Şifalı Yosun: 3/3 • teslim: Otacı Lin",
+      "log": "Şifalı Yosun: 3/3 • teslim: Otacı LinYan görev takibi: Şifalı Yosun"
+    },
+    "returnPaused": {
+      "zone": "forest",
+      "pos": {
+        "x": 481.49789440973035,
+        "y": 338.3811538841384
+      },
+      "side": "moss",
+      "target": {
+        "zone": "forest",
+        "x": 300,
+        "y": 340
+      },
+      "manual": true,
+      "progress": {
+        "st": "active",
+        "n": 3
+      },
+      "status": "turnin",
+      "receipt": 0,
+      "coins": 4509,
+      "xp": 807,
+      "npc": {
+        "name": "Otacı Lin",
+        "x": 300,
+        "y": 340,
+        "d": 181.5051138065054
+      },
+      "heading": "Şifalı Yosun",
+      "desc": "Teslim: Otacı Lin · 3/3",
+      "button": "▶ DEVAM ET",
+      "toast": "Manuel kontrol • görev duraklatıldı",
+      "log": "Manuel kontrol • görev duraklatıldıŞifalı Yosun: 3/3 • teslim: Otacı Lin"
+    },
+    "paid": {
+      "zone": "forest",
+      "pos": {
+        "x": 360.0755365350139,
+        "y": 351.95936881778204
+      },
+      "side": null,
+      "target": null,
+      "manual": false,
+      "progress": {
+        "st": "done",
+        "n": 3
+      },
+      "status": "done",
+      "receipt": 1,
+      "coins": 4579,
+      "xp": 897,
+      "npc": {
+        "name": "Otacı Lin",
+        "x": 300,
+        "y": 340,
+        "d": 61.25435978352502
+      },
+      "heading": "HİKÂYE KİLİTLİ",
+      "desc": "Sv 12/14",
+      "button": "GELİŞİM ŞARTLARI ›",
+      "toast": "YAN GÖREV TAMAMLANDI: Şifalı Yosun",
+      "log": "YAN GÖREV TAMAMLANDI: Şifalı YosunYan görev takibi: Şifalı Yosun"
+    },
+    "postReload": {
+      "zone": "forest",
+      "pos": {
+        "x": 360,
+        "y": 352
+      },
+      "side": null,
+      "target": null,
+      "manual": false,
+      "progress": {
+        "st": "done",
+        "n": 3
+      },
+      "status": "done",
+      "receipt": 1,
+      "coins": 4579,
+      "xp": 897,
+      "npc": {
+        "name": "Otacı Lin",
+        "x": 300,
+        "y": 340,
+        "d": 61.18823416311342
+      },
+      "heading": "HİKÂYE KİLİTLİ",
+      "desc": "Sv 12/14",
+      "button": "GELİŞİM ŞARTLARI ›",
+      "toast": "Kaldığın yerden devam",
+      "log": "Kaldığın yerden devamGörev hazır. Hedefe gitmek için göreve dokun."
+    },
+    "errors": [],
+    "width": 360,
+    "mode": "green"
+  },
+  "manualMap": {
+    "manual": false,
+    "side": null,
+    "route": null,
+    "zone": "forest",
+    "d": 46.173860939778294,
+    "toast": "Harita hedefine ulaşıldı"
+  }
+}

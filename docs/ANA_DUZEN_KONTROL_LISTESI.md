@@ -1414,3 +1414,8 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 - Eski oyunda tekrarlanan hata giderildi; 393×852 ve 360×800 Chromium testlerinde Şifalı Yosun 1/3 ve harita işareti yenilemeden sonra da kaldı, açık Arena Geçidi rotası çalıştı. [Rapor, kaynak yaması ve görsel kanıt](../qa/fbx15-p0-q03-kilitli-dunya-rotasi/RAPOR.md).
 - [Kung Fu Saga oynanış rehberi](https://www.youtube.com/watch?v=sx9Jm2SDStg) seçili 00:16 ve 00:49 karelerinde süreli karşılaşma ile görev satırı kontrol edildi. İlgili eski ve yeni görevlerde web/video karşılaştırması sürer; yalnızca gerçekten görülen kareler kanıt sayılır.
 - Q03 açık: birleşik durdur/devam/teslim ve fiziksel Android testleri sırada. Ana dal ve yayın yok.
+
+### FBX15 P0 / Q03: Teslimde hedef ve 3/3 görünür
+- Kung Fu Saga oyun referansıyla toplama, NPC'ye dönüş ve ödül ayrı denetlendi. [Web kaynakları, gerçek önce/sonra ve kaynak yaması](../qa/fbx15-p0-q03-teslim-sayaci/RAPOR.md).
+- Yosun 2/3'ten durdur–yeniden aç–devam–3/3–durdur–devam–Otacı Lin'e tek teslim 360/393 emülasyonda geçti. Yan rotada yanlış genel harita bildirimi kalktı, normal harita rotasında korundu. 31 JS ve yeni tam ZIP geri indirme/CRC doğrulandı.
+- Q03 fiziksel Android ve av görevinde birleşik rota, P0 genel kabulü ve diğer aşama kilitleri açık. Ana dal/yayın yok.
