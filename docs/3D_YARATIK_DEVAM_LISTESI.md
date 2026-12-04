@@ -6,7 +6,8 @@ Bu liste ana P0 görev sırasının yerine geçmez. Yalnız sanat ve mevcut oyun
 - [x] Kadim Kolos: dört ayaklı yeni 3D dünya bossu test adayına bağlandı; ikinci doğrulama aşağıda.
 - [x] Diken Kurdu: beş animasyonla test adayına bağlandı; aşağıdaki doğrulama.
 - [x] Birinci Orman Gölgesi (shade1): yeni model gerçek Q01 ile doğrulandı.
-- [ ] İkinci ve Üçüncü Orman Gölgesi (shade2/3), ardından Taş Nöbetçi ve Kül Kıvılcımı.
+- [x] İkinci ve Üçüncü Orman Gölgesi: ayrı 3D görünümler ve gerçek Q01 doğrulaması.
+- [ ] Taş Nöbetçi, ardından Kül Kıvılcımı.
 - [ ] Yankı, Kristal ve Demir Teras yaratıkları.
 - [ ] Kule/mahzen boss aileleri.
 - [ ] Ay Işığı Geyiği V4: model prototipi hazır (`1666b28`); gerçek altı karakterin kaynakları/ekipmanı ve eyer sekiz yön doğrulaması açık, mevcut binek korunuyor.
@@ -41,3 +42,12 @@ Oyunun ve 3D kanıtın özel Drive kopyaları yeniden indirilip doğrulandı. QA
 - Taze kayıt ve normal arayüzle Q01: üç av ve Bilge’ye dönüş; 63 → 133 altın, tek `mission-0` makbuzu, yeniden girişte aynı, iki çift teslim çağrısı reddedildi.
 - HTML `285bc1f1f7ed168598a7394e5e0bb6585a24fab0b56fe07b67de96f7917199f4`. Tek index.html ZIP SHA-256 `334b0feeed4d5155ff8600b9636e2e9c0060164075329b4335271015f6dcc737`, CRC sağlam. Kaynak/GLB/QA SHA-256 `2bb6db85f6ad2aa2aa0e8d42ef8a51d9bcce1bc94c5a603259e6e8e3394492bd`. Özel Drive'daki üç dosya yeniden indirilip doğrulandı.
 - Sırada Gölge II (`shade2`, hızlı düellocu) ve Gölge III (`shade3`, büyücü); ayrı 3D biçimler. Sonra Taş Nöbetçi. Fiziksel Android, ana dal, canlı ve Play Store yok.
+
+## FBX15-Q01 · İkinci ve üçüncü orman gölgesi
+Kung Fu Saga ana referans, 101 ve 144–149 kayıtları stil/okunabilirlik için; varlık kopyası yok. Gölge II çift hilal, kızıl atkı ve öne eğik koşuşlu düellocu; Gölge III çan pelerin, açık mavi kol ve yüzen yeşim fenerli büyücü. Ortak iskelet şablonu veya renk değişimi değil; ayrı Blender sahnesi ve özgün GLB.
+- II 1.192 ve III 1.280 üçgen, Khronos 0/0. 2 × 144 alfa kare, sekiz yön, beş hareket; kesilme yok. 320/393 Chromium'da toplam 576 kare çizim kontrolü ve oyun içinde gerçek hedef çizimi. Model yüklenemezse önceki çizim devralıyor. Bölgesel varyantlar bu atlaslara bağlanmıyor.
+- Yalnız shade2/3 atlası ve var olan çizim kancasında kimlik eşlemesi. İlk Gölge dahil 22 mevcut atlas ve kanca dışı tüm oyun baytları aynı. Can, konum, sınıf ve davranış aynı.
+- Q01 temiz kayıt ve doğal akış: üç av → 63 altın → Bilge ve tek ödül → 133 altın → aynı makbuz ve bakiye ile yeniden giriş. İkinci teslim reddi iki kez doğrulandı.
+- HTML b1d245fd96f5f6d274e0243fe7498eddde0349445a0ff47eeedd27c512a08b54. Tek index.html ZIP, 50.045.731 bayt, SHA-256 85955dbac52ffe683ef83b60125d02477148b782830c1430fdd8e95474105280; CRC geçti. Replica erişilebilir araç olarak bulunmadı; yerel Chromium ve gerçek görsel önce/sonra kullanıldı. Fiziksel Android veya canlı yok.
+
+- Özel tam ZIP, QA ve karşılaştırma yeniden indirilip doğrulandı. QA SHA-256 `19fb1b5ae112d23c8e0448d794f62d61b8f0a46056540c4b248ae1c6d5388c6e`. Sırada Taş Nöbetçi.
