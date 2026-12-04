@@ -1,0 +1,312 @@
+[
+  {
+    "seconds": 0.0,
+    "state": {
+      "phase": "ready",
+      "zone": "village",
+      "kills": 0,
+      "mission": 0,
+      "gold": 45,
+      "receipts": [],
+      "paused": false,
+      "shown": [],
+      "pos": [
+        494,
+        572
+      ]
+    }
+  },
+  {
+    "seconds": 1.0,
+    "state": {
+      "phase": "ready",
+      "zone": "village",
+      "kills": 0,
+      "mission": 0,
+      "gold": 45,
+      "receipts": [],
+      "paused": false,
+      "shown": [],
+      "pos": [
+        641,
+        513
+      ]
+    }
+  },
+  {
+    "seconds": 2.0,
+    "state": {
+      "phase": "travel",
+      "zone": "village",
+      "kills": 0,
+      "mission": 0,
+      "gold": 45,
+      "receipts": [],
+      "paused": false,
+      "shown": [],
+      "pos": [
+        786,
+        491
+      ]
+    }
+  },
+  {
+    "seconds": 3.1,
+    "state": {
+      "phase": "travel",
+      "zone": "village",
+      "kills": 0,
+      "mission": 0,
+      "gold": 45,
+      "receipts": [],
+      "paused": false,
+      "shown": [],
+      "pos": [
+        932,
+        547
+      ]
+    }
+  },
+  {
+    "seconds": 4.1,
+    "state": {
+      "phase": "travel",
+      "zone": "village",
+      "kills": 0,
+      "mission": 0,
+      "gold": 45,
+      "receipts": [],
+      "paused": false,
+      "shown": [],
+      "pos": [
+        1079,
+        605
+      ]
+    }
+  },
+  {
+    "seconds": 5.2,
+    "state": {
+      "phase": "hunt",
+      "zone": "forest",
+      "kills": 0,
+      "mission": 0,
+      "gold": 45,
+      "receipts": [],
+      "paused": false,
+      "shown": [],
+      "pos": [
+        243,
+        610
+      ]
+    }
+  },
+  {
+    "seconds": 6.2,
+    "state": {
+      "phase": "hunt",
+      "zone": "forest",
+      "kills": 1,
+      "mission": 0,
+      "gold": 51,
+      "receipts": [],
+      "paused": false,
+      "shown": [],
+      "pos": [
+        339,
+        609
+      ]
+    }
+  },
+  {
+    "seconds": 7.2,
+    "state": {
+      "phase": "hunt",
+      "zone": "forest",
+      "kills": 1,
+      "mission": 0,
+      "gold": 51,
+      "receipts": [],
+      "paused": false,
+      "shown": [],
+      "pos": [
+        392,
+        536
+      ]
+    }
+  },
+  {
+    "seconds": 8.2,
+    "state": {
+      "phase": "hunt",
+      "zone": "forest",
+      "kills": 1,
+      "mission": 0,
+      "gold": 51,
+      "receipts": [],
+      "paused": false,
+      "shown": [],
+      "pos": [
+        403,
+        528
+      ]
+    }
+  },
+  {
+    "seconds": 10.2,
+    "state": {
+      "phase": "hunt",
+      "zone": "forest",
+      "kills": 2,
+      "mission": 0,
+      "gold": 57,
+      "receipts": [],
+      "paused": false,
+      "shown": [],
+      "pos": [
+        531,
+        508
+      ]
+    }
+  },
+  {
+    "seconds": 11.2,
+    "state": {
+      "phase": "hunt",
+      "zone": "forest",
+      "kills": 2,
+      "mission": 0,
+      "gold": 57,
+      "receipts": [],
+      "paused": false,
+      "shown": [],
+      "pos": [
+        678,
+        480
+      ]
+    }
+  },
+  {
+    "seconds": 12.2,
+    "state": {
+      "phase": "hunt",
+      "zone": "forest",
+      "kills": 2,
+      "mission": 0,
+      "gold": 57,
+      "receipts": [],
+      "paused": false,
+      "shown": [],
+      "pos": [
+        681,
+        465
+      ]
+    }
+  },
+  {
+    "seconds": 13.2,
+    "state": {
+      "phase": "return",
+      "zone": "forest",
+      "kills": 3,
+      "mission": 0,
+      "gold": 63,
+      "receipts": [],
+      "paused": false,
+      "shown": [],
+      "pos": [
+        584,
+        526
+      ]
+    }
+  },
+  {
+    "seconds": 14.3,
+    "state": {
+      "phase": "return",
+      "zone": "forest",
+      "kills": 3,
+      "mission": 0,
+      "gold": 63,
+      "receipts": [],
+      "paused": false,
+      "shown": [],
+      "pos": [
+        431,
+        555
+      ]
+    }
+  },
+  {
+    "seconds": 15.3,
+    "state": {
+      "phase": "return",
+      "zone": "forest",
+      "kills": 3,
+      "mission": 0,
+      "gold": 63,
+      "receipts": [],
+      "paused": false,
+      "shown": [],
+      "pos": [
+        275,
+        585
+      ]
+    }
+  },
+  {
+    "seconds": 16.3,
+    "state": {
+      "phase": "return",
+      "zone": "village",
+      "kills": 3,
+      "mission": 0,
+      "gold": 63,
+      "receipts": [],
+      "paused": false,
+      "shown": [],
+      "pos": [
+        1001,
+        564
+      ]
+    }
+  },
+  {
+    "seconds": 17.3,
+    "state": {
+      "phase": "return",
+      "zone": "village",
+      "kills": 3,
+      "mission": 0,
+      "gold": 63,
+      "receipts": [],
+      "paused": false,
+      "shown": [],
+      "pos": [
+        869,
+        475
+      ]
+    }
+  },
+  {
+    "seconds": 18.3,
+    "state": {
+      "phase": "ready",
+      "zone": "village",
+      "kills": 0,
+      "mission": 1,
+      "gold": 133,
+      "receipts": [
+        "mission-0"
+      ],
+      "paused": true,
+      "shown": [
+        "mission-0"
+      ],
+      "pos": [
+        861,
+        469
+      ]
+    }
+  }
+]
