@@ -22,3 +22,6 @@ Tam tek ZIP: https://drive.google.com/file/d/1uchGe6a5wnFf7vNgbVE0YhsWSLGTm6Rr/v
 
 ## FBX10 test temeli — 01.12.2026
 Tam tek ZIP: https://drive.google.com/file/d/1uwifG_shnecLCSZOpTBWnb8wUokXZ7x7/view ; HTML SHA256 f0e659cf7d553b43fd1f1fd68326455f0d958900acfae1e432d10a6864514239. QA qa/3.231-P0.8-FBX10/RAPOR.md. Köy/orman geçişi iyileşti, arena ilk yükleme 99.8 ms ve fiziksel Android doğrulaması açık. Üçüncü saldırıya geçme. ZIP bölünmez.
+
+## 04.12.2026 — FBX15-G01 ekipman test adayı
+Tam FBX15 hash zincirinden oluşturulan ayrı aday. Oyun ZIP SHA-256 `d3292d8f2af156538de12f3eb455197dd9d36f8d8b8fdbd1ed4e7dd569683bbb`, HTML SHA-256 `8f0eb4fefbfd4d918665c0a1be0a0f3a6c1eda13d72de22da6c2135f0d5a68a6`. 123/123 yerel regresyon; ayrı gerçek oyun çanta ve kuşanma QA. [Rapor](qa/3.231-FBX15-G01-Ekipman/RAPOR.md). Fiziksel Android ve canlı yayın yapılmadı. Tam tek index.html ZIP'i özel Drive yedeğinde doğrulandı.
