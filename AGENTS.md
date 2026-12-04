@@ -37,3 +37,6 @@ HTML `0b6478a2c353ffb70ff7785e3f525badc97ff4e68a40bc950785e67320ca382a`; tek ind
 
 ## 04.12.2026 — Yeni 3D Kadro test adayı
 HTML `708b1c8e776efe0cfb378a2977eca3c510c4b66dd65a4f77413dd2868104dd97`; özel Drive tek index.html ZIP `ec053744f90c58d9ba7d872f498a68837877f64f17a55005789b788c0f8685e6`. 21 özgün animasyonlu model, 1056 kare ve 123/123 regresyon. [Rapor](qa/3.231-FBX15-3D-Kadro/RAPOR.md). Binek ve kalan boss/yaratıklar ile fiziksel Android açık; canlıya yayınlanmadı.
+
+## 04.12.2026 — Kolos/Tilki ayrıntı testi
+HTML `7073f7687b3aff5886556f9d0f07d5099a44b3922952e76fd1475f3d5258413a`; tek index.html özel Drive ZIP `364e855a03252a9e18a1dae3c4ffc5943418aee512f5cc344bd7918bced00db1`. Yalnız iki model yeniden yapıldı; 19 atlas aynı, 123/123 regresyon. [Rapor](qa/3.231-FBX15-Kolos-Tilki-Detay/RAPOR.md). Binek/diğer modeller, fiziksel Android ve canlı açık.

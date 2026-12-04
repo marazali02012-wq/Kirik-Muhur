@@ -1,0 +1,56 @@
+[
+  {
+    "kind": "once",
+    "w": 393,
+    "fight": {
+      "ok": true,
+      "art": "muhur-kolosu",
+      "hp": 572,
+      "id": "seal_trial",
+      "foes": 1,
+      "status": "active"
+    },
+    "frames": {
+      "checked": 64,
+      "viewportWidth": 393,
+      "artBudget": 3154176
+    },
+    "errors": []
+  },
+  {
+    "kind": "sonra",
+    "w": 393,
+    "fight": {
+      "ok": true,
+      "art": "muhur-kolosu",
+      "hp": 572,
+      "id": "seal_trial",
+      "foes": 1,
+      "status": "active"
+    },
+    "frames": {
+      "checked": 64,
+      "viewportWidth": 393,
+      "artBudget": 3154176
+    },
+    "errors": []
+  },
+  {
+    "kind": "sonra",
+    "w": 320,
+    "fight": {
+      "ok": true,
+      "art": "muhur-kolosu",
+      "hp": 572,
+      "id": "seal_trial",
+      "foes": 1,
+      "status": "active"
+    },
+    "frames": {
+      "checked": 64,
+      "viewportWidth": 320,
+      "artBudget": 3154176
+    },
+    "errors": []
+  }
+]

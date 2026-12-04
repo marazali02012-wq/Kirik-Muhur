@@ -1,0 +1,34 @@
+[
+  {
+    "key": "muhur-kolosu",
+    "phase": "old",
+    "triangles": 376,
+    "animationCount": 6,
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "key": "muhur-kolosu",
+    "phase": "new",
+    "triangles": 3680,
+    "animationCount": 8,
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "key": "ruh-tilkisi",
+    "phase": "old",
+    "triangles": 1504,
+    "animationCount": 7,
+    "errors": 0,
+    "warnings": 0
+  },
+  {
+    "key": "ruh-tilkisi",
+    "phase": "new",
+    "triangles": 2372,
+    "animationCount": 12,
+    "errors": 0,
+    "warnings": 0
+  }
+]
