@@ -1256,3 +1256,8 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 
 - [x] Taze kayıtta Bilge → orman → üç gölge → Bilge → tek ödül → yeniden giriş. İkinci avdan sonra ganimet alınca eski Chromium’da duran oyun döngüsü onarıldı. 63 → 133 altın ve tek mission-0 makbuzu yeniden girişte korundu.
 - [ ] Sonraki doğal deneme Kırık Mühür Muhafızı: tapınağa ulaşma, tek boss, dönüş, ikinci ödül. Q01 ve 08.1 açık. [Kanıt ve paket](../qa/FBX15-Q01/RAPOR.md)
+
+## FBX15-Q01 · Kırık Mühür Muhafızı
+
+- [x] Kemik Nöbetçisi sürümünde iki temiz profilden ikinci hikâye görevi: gerçek köy → orman → tapınak, tek muhafızla savaş, köyde 208 → 348 altın, tek ödül ve yeniden giriş. [Test, ekranlar ve tekrar çalıştırma](../qa/FBX15-Q01-Muhafiz/RAPOR.md).
+- [ ] Köydeki Kayıp İz, sonraki doğal şartlar, kalan Q01 ve fiziksel Android açık. 08.1 genel kabulü açık.

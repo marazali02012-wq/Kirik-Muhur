@@ -1,0 +1,10 @@
+# Kırık Mühür Muhafızı · ikinci hikâye görevi
+
+**Sürüm** FBX15-Q01 Kemik Nöbetçisi. **Dal** kirik-muhur-3-224-superpowers-qa. Test edilen GitHub kaydı 6c237b058ad2e541f80c28d6f5f50d66f20c7d53. Tam HTML SHA256 1c204f9c38a47ba2454aa41dcd87f3f6baa27e15fe49eb297a89bba2373c047f. Mevcut tek index.html ZIP 51.885.533 bayt, SHA256 e879830c6fbe29ddc029522b2aff2be7a59365ac0c10f48471730d16bbc65662. İndirilen paket açıldı ve her iki özet doğrulandı. Oyun dosyasında bu adımda değişiklik gerekmedi.
+
+İki ayrı temiz Chromium 92 profilinde, 393×852 dikey görünümde oyun girişinden başlanarak üç gölge görevi tamamlandı. Yeniden girişten sonra karakter köyden ormana, oradan Kırık Tapınak’a yürüdü. Oyun hızına, savaş değerlerine, görev sayacına ve kayıt verisine müdahale edilmedi. Tapınak açılışındaki ayrı yan ödül ilk görevin 133 altın bakiyesini 178 yaptı. Savaş ganimetiyle bakiye 208 oldu. Köyde Bilge Işın teslimi bakiyeyi 348’e çıkardı. Görev için 140 altın, bir ödül penceresi, tek mission-1 makbuzu. Yeniden girişte görev sırası 2, bakiye 348 ve makbuzlar aynı. İki yinelenen teslim çağrısı reddedildi. Gözlemlenen savaş örneklerinde aynı tek boss kimliği vardı. Başka sahnelerde boss sayısı hakkında sonuç çıkarılmadı.
+
+- story.py gerçek giriş ve oynanış testidir. Örnek çalıştırma: `python story.py index.html /path/to/chromium /tmp/km-fresh /tmp/km-results --last 1`. Boş bir test profili kullanılır. Aynı profil sıradaki görevde kaldığı yerden denenebilir.
+- route.json, reload.json, page-errors.json son turun durumlarıdır. JSON hatalar listesi boştur. combat.jpg ilk isabetten sonra, delivery.jpg teslim anında alındı. savas-teslim.jpg yan yana görünüm.
+- Kung Fu Saga resmî Play sayfası ve referans dalındaki 049 numaralı NPC teslim/ikonlu ödül kaydı esas alındı. Oyuna dış görsel eklenmedi. Ödül panelinde dört kaynak/eşya kutusu ve güç değişimi okunuyor. Savaş sırasında sol üst HUD alanındaki sıkışıklık önceki görsel listede açık.
+- Gerçek telefon, 30 FPS ve bütün boss türleri için kabul verilmedi. Q01 açık. Sırada Köydeki Kayıp İz ve kayıttan devam.
