@@ -34,3 +34,6 @@ Aday HTML `4487029234b7ac0de402b99d6411daa6e5358c6af7d8c9b490bfc147113ab2dd`; ö
 
 ## 04.12.2026 — FBX15 Sahne Sanatı test adayı
 HTML `0b6478a2c353ffb70ff7785e3f525badc97ff4e68a40bc950785e67320ca382a`; tek index.html özel Drive ZIP `3e9fe7abf542df96fd1720c3a0834fd383265b17565a4432c8ee264773770d4b`. Üç özgün 3D dekor 2.5D oyuna bağlandı; çarpışmalar değişmedi. [Rapor](qa/3.231-FBX15-Sahne-Sanat/RAPOR.md). Fiziksel Android ve dört ileri dış bölge açık.
+
+## 04.12.2026 — Yeni 3D Kadro test adayı
+HTML `708b1c8e776efe0cfb378a2977eca3c510c4b66dd65a4f77413dd2868104dd97`; özel Drive tek index.html ZIP `ec053744f90c58d9ba7d872f498a68837877f64f17a55005789b788c0f8685e6`. 21 özgün animasyonlu model, 1056 kare ve 123/123 regresyon. [Rapor](qa/3.231-FBX15-3D-Kadro/RAPOR.md). Binek ve kalan boss/yaratıklar ile fiziksel Android açık; canlıya yayınlanmadı.

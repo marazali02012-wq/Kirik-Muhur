@@ -1,0 +1,23 @@
+[
+  {
+    "ok": true,
+    "model": "muhur-kolosu",
+    "hp": 572,
+    "kind": "individual",
+    "actor": "individual"
+  },
+  {
+    "ok": true,
+    "model": "kul-lordu",
+    "hp": 1265,
+    "kind": "elite",
+    "actor": "elite"
+  },
+  {
+    "ok": true,
+    "model": "kadim-kolos",
+    "hp": 1716,
+    "kind": "world",
+    "actor": "world"
+  }
+]
