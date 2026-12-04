@@ -1339,3 +1339,7 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ## 04.12.2026 · P0/Q01: Fener Yağı
 - [x] 6/12 doğal NPC yan görevi. Kül Geçidi→Kırık Tapınak→Fener Köyü, iki yağ küpü, Bilge Işın teslimi +50 altın/+60 XP. 3.849→3.899, Sv11/992 XP; tek makbuz, reload, çift teslim reddi. 17. ana görev Sv14 kilidi ve normal av hakkı korundu. [Kanıt](../qa/FBX15-Q01-Fener-Yagi/RAPOR.md).
 - [ ] Sırada Şifalı Yosun, Nöbetçi Çekirdeği, Diken Sürüsü, Köyün Erzakları, Gece Otu ve Unutulan Kayıtlar. İlk 16 ana geçti; Q01/08.1, Android ve P1 henüz açık.
+
+## 04.12.2026 · P0/Q01: Şifalı Yosun
+- [x] Doğal NPC yan görevler 7/12; 3 hedef, +70 altın/+90 XP, tek makbuz, yeniden giriş ve yinelenen teslim reddi. [Oyun kanıtı](../qa/FBX15-Q01-Sifali-Yosun/RAPOR.md). İlk 16 ana görev korundu; oyun/ZIP aynı.
+- [ ] Sırada Nobetci Cekirdegi. Fiziksel Android ve P0 genel kabulü açık.
