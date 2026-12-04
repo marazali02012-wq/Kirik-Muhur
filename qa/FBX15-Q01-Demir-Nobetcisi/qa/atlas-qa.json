@@ -1,0 +1,14 @@
+{
+  "source": "8d1ef3c8cb34524e071670688be440891c21222e490c43356006272d7790cc5d",
+  "candidate": "739cb1d20bf66907451b95f592fbb0cacac5d82b4a724d71275460ea2aa1f31c",
+  "unchangedModelCount": 28,
+  "frames": 144,
+  "edge_clip_count": 0,
+  "assets": [
+    "demir-nobetcisi-attack.webp",
+    "demir-nobetcisi-death.webp",
+    "demir-nobetcisi-hit.webp",
+    "demir-nobetcisi-idle.webp",
+    "demir-nobetcisi-walk.webp"
+  ]
+}

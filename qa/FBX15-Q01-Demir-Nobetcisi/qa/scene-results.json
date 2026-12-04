@@ -1,0 +1,254 @@
+[
+  {
+    "stage": "base",
+    "w": 393,
+    "zone": "ironterrace",
+    "terraceRunes": [
+      {
+        "id": "terraceRune0",
+        "hp": 593,
+        "x": 690,
+        "y": 735,
+        "attack": 55,
+        "def": 26,
+        "speed": 45
+      },
+      {
+        "id": "terraceRune1",
+        "hp": 593,
+        "x": 1000,
+        "y": 750,
+        "attack": 55,
+        "def": 26,
+        "speed": 45
+      },
+      {
+        "id": "terraceRune2",
+        "hp": 593,
+        "x": 1210,
+        "y": 585,
+        "attack": 55,
+        "def": 26,
+        "speed": 45
+      }
+    ],
+    "blades": [
+      {
+        "id": "terraceBlade0",
+        "x": 475,
+        "y": 420,
+        "hp": 548,
+        "attack": 49,
+        "def": 24,
+        "speed": 55
+      },
+      {
+        "id": "terraceBlade1",
+        "x": 685,
+        "y": 555,
+        "hp": 548,
+        "attack": 49,
+        "def": 24,
+        "speed": 55
+      },
+      {
+        "id": "terraceBlade2",
+        "x": 960,
+        "y": 420,
+        "hp": 548,
+        "attack": 49,
+        "def": 24,
+        "speed": 55
+      },
+      {
+        "id": "terraceBlade3",
+        "x": 1200,
+        "y": 390,
+        "hp": 548,
+        "attack": 49,
+        "def": 24,
+        "speed": 55
+      }
+    ],
+    "early": 0,
+    "unlocked": 4,
+    "frames": 0,
+    "inWorld": 0,
+    "bound": 0,
+    "runeUntouched": 0,
+    "unrelated": 0,
+    "fallback": 0,
+    "death": 0,
+    "minAlphaPixels": null,
+    "scroll": 393,
+    "errors": []
+  },
+  {
+    "stage": "release",
+    "w": 393,
+    "zone": "ironterrace",
+    "terraceRunes": [
+      {
+        "id": "terraceRune0",
+        "hp": 593,
+        "x": 690,
+        "y": 735,
+        "attack": 55,
+        "def": 26,
+        "speed": 45
+      },
+      {
+        "id": "terraceRune1",
+        "hp": 593,
+        "x": 1000,
+        "y": 750,
+        "attack": 55,
+        "def": 26,
+        "speed": 45
+      },
+      {
+        "id": "terraceRune2",
+        "hp": 593,
+        "x": 1210,
+        "y": 585,
+        "attack": 55,
+        "def": 26,
+        "speed": 45
+      }
+    ],
+    "blades": [
+      {
+        "id": "terraceBlade0",
+        "x": 475,
+        "y": 420,
+        "hp": 548,
+        "attack": 49,
+        "def": 24,
+        "speed": 55
+      },
+      {
+        "id": "terraceBlade1",
+        "x": 685,
+        "y": 555,
+        "hp": 548,
+        "attack": 49,
+        "def": 24,
+        "speed": 55
+      },
+      {
+        "id": "terraceBlade2",
+        "x": 960,
+        "y": 420,
+        "hp": 548,
+        "attack": 49,
+        "def": 24,
+        "speed": 55
+      },
+      {
+        "id": "terraceBlade3",
+        "x": 1200,
+        "y": 390,
+        "hp": 548,
+        "attack": 49,
+        "def": 24,
+        "speed": 55
+      }
+    ],
+    "early": 0,
+    "unlocked": 4,
+    "frames": 144,
+    "inWorld": 2,
+    "bound": 4,
+    "runeUntouched": 1,
+    "unrelated": 0,
+    "fallback": 1,
+    "death": 1,
+    "minAlphaPixels": 1683,
+    "scroll": 393,
+    "errors": []
+  },
+  {
+    "stage": "release",
+    "w": 320,
+    "zone": "ironterrace",
+    "terraceRunes": [
+      {
+        "id": "terraceRune0",
+        "hp": 593,
+        "x": 690,
+        "y": 735,
+        "attack": 55,
+        "def": 26,
+        "speed": 45
+      },
+      {
+        "id": "terraceRune1",
+        "hp": 593,
+        "x": 1000,
+        "y": 750,
+        "attack": 55,
+        "def": 26,
+        "speed": 45
+      },
+      {
+        "id": "terraceRune2",
+        "hp": 593,
+        "x": 1210,
+        "y": 585,
+        "attack": 55,
+        "def": 26,
+        "speed": 45
+      }
+    ],
+    "blades": [
+      {
+        "id": "terraceBlade0",
+        "x": 475,
+        "y": 420,
+        "hp": 548,
+        "attack": 49,
+        "def": 24,
+        "speed": 55
+      },
+      {
+        "id": "terraceBlade1",
+        "x": 685,
+        "y": 555,
+        "hp": 548,
+        "attack": 49,
+        "def": 24,
+        "speed": 55
+      },
+      {
+        "id": "terraceBlade2",
+        "x": 960,
+        "y": 420,
+        "hp": 548,
+        "attack": 49,
+        "def": 24,
+        "speed": 55
+      },
+      {
+        "id": "terraceBlade3",
+        "x": 1200,
+        "y": 390,
+        "hp": 548,
+        "attack": 49,
+        "def": 24,
+        "speed": 55
+      }
+    ],
+    "early": 0,
+    "unlocked": 4,
+    "frames": 144,
+    "inWorld": 2,
+    "bound": 4,
+    "runeUntouched": 1,
+    "unrelated": 0,
+    "fallback": 1,
+    "death": 1,
+    "minAlphaPixels": 1683,
+    "scroll": 320,
+    "errors": []
+  }
+]
