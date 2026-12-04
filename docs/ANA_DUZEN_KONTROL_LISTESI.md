@@ -547,7 +547,7 @@ Kung Fu Saga ana görsel referans; özgün Kırık Mühür sanat dili. Önce mev
 - Kök neden: ana görev progress/kill/collect/deliver fonksiyonları yan görev sırasında da çalışıyordu; seçili yan görev kayıt alanı yoktu. Ana ilerleme yan görev, gelişim avı ve manuel harita rotası sırasında duraklatılır. Otomatik yan görev sayaçları yalnız seçili göreve aittir; NPC kabul/teslim mesafesi 62 birim; seçili görev track140 alanında mevcut kayıt anahtarıyla saklanır ve doğrulanarak geri yüklenir. Ana görev/yan görev hedefi mini harita ve dünya haritasında aynı veriden gösterilir. Eski ana görev balonu ve gelişim önerisi yan rota sırasında gizlenir. Ödül ekranında üst üste binen seviye bildirimi kapatılır; ödüldeki seviye ve güç bilgisi korunur.
 - Test: Chromium set_content, kontrollü hızlandırılmış gerçek tick motoru ile ilk ana görev (NPC, ormana geçiş, savaş, geri dönüş, tek ödül, sonraki görev başlangıcı) ve Fener Yağı yan görevi (kabul, iki toplama, NPC teslimi, tek ödül) tamamlandı; ana ilerleme korundu. Seçili yan görev kaydet/restore, iki ortak toplama noktasının ayrımı, yanlış NPC mesafesi, geçersiz takip, harita işareti, 360x800/393x852/412x915 yatay taşma, dinamik joystick bas/sürükle/bırak/iptal ve rota dönüşü geçti. Son görsel düzeltme sonrası ilk ana görev tekrar geçti; yan görev tekrar koşusu süre aşımı nedeniyle tamamlanmadı (önceki aynı sürüm kodunda geçti). localStorage bellek taklidi, fiziksel Android ve kalıcı gerçek depolama açık.
 - Paket: Kirik_Muhur_3_140_Gorev_Takip_Motoru_TEST.zip, 40.669.550 bayt, SHA256 5d6b6ee71c1f3ab2755c94c665186dbb36f23e92440fa768662110888a09d4b7. JS sözdizimi ve ZIP CRC başarılı. ZIP depoya yüklenmedi.
-- [ ] Q01 16 ana ve 12 NPC yan görevin tamamını doğal oynanışta ayrı ayrı doğrula; kilitler, bölge geçişleri, görev türleri, savaş, teslim, kayıt/yeniden giriş.
+- [x] Q01 doğal oynanış denetimi (Chromium): 16/16 başlangıç ana görevi ve 12/12 NPC yan görevi. Her biri doğal rota/hedef, teslim, tek ödül ve yeniden giriş ile GitHub QA kaydında. Fiziksel Android/Q03 ve P0 genel kabulü ayrı ve açık.
 - [ ] Q02 Görev ödülü ve seviye/gelişim açılışları, aynı anda modal/uyarı çakışması; tüm görev türlerinde tek ödül.
 - [ ] Q03 Görev takip işaretleri, doğru hedef/NPC, ölüm/dirilme, joystick ve zindan/arena sonrası doğru göreve dönüş; gerçek Android.
 - [ ] Q04 İleri hikaye ve 1–500+ doğal ilerleme, XP kaynakları ve kilit dengesi; mevcut liste sırasını koru. Q01–Q03 nihai kabulü olmadan görev motorunu tamamlandı sayma; görsel V02–V06 ve kader/kule, meridyen, ruh, ilahi donanım işleri listede açık kalır.
@@ -1363,3 +1363,7 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ## 04.12.2026 · P0/Q01: Unutulan Kayıtlar
 - [x] Doğal NPC yan görevler 12/12; 2 hedef, +120 altın/+220 XP, tek makbuz, yeniden giriş ve yinelenen teslim reddi. [Oyun kanıtı](../qa/FBX15-Q01-Unutulan-Kayitlar/RAPOR.md). İlk 16 ana görev korundu; oyun/ZIP aynı.
 - [ ] Sırada Q02 kayıt ile görev kontrolleri; Q01 görsel/fiziksel kabul bağımsız. Fiziksel Android ve P0 genel kabulü açık.
+
+## 04.12.2026 · Q01 doğal test bölümünün kapanışı
+- [x] 16/16 ana ve 12/12 NPC yan görevi. [Tek sayfalık test dizini](../qa/FBX15-P0-Q01-Kabul/RAPOR.md).
+- [ ] Q02 ödül/kayıt ve panel sırası. Q03 fiziksel Android, Q04 ve P1 ayrı.
