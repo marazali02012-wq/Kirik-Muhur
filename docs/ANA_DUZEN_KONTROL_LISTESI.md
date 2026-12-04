@@ -1464,3 +1464,7 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
 ### FBX15 P0 — Eşzamanlı sekmelerde tek yazıcı
 - 360/393 Chromium, 6 doğal + 2 kontrollü yakın açılış: 8/8 tek yazıcı; diğer sekme kayıt/sıfırlayamadı. 5. görev +96, 691 altın ve tek makbuz yeniden açılışta iki kayıt kopyasında aynı. [Test, ekran, kaynak](../qa/FBX15-P0-Kayit-Sekme/es-zamanli/RAPOR.md).
 - QA kaydı; ayrı adayın HTML/ZIP'i değişmedi. Sırada iki kayıt alanı aynı anda yazmayı reddederken sekme devrinin güvenliği. Fiziksel Android ve genel P0 açık.
+
+### FBX15 P0 — Çift yazma reddi sonrası güvenli sekme devri
+- Eski kaynak, yazma geri gelince yeni sekmeyi iki genişlikte kilitli bıraktı. V2 toplam 5/5 Chromium: 2 yeniden açma, 1 aynı bekleyişte toparlanma, 2 tek yazıcı regresyonu. 691 altın, tek makbuz ve duraklama kalıcı. [Kod yaması, test/ekran ve doğrulanmış ZIP](../qa/FBX15-P0-Kayit-Sekme/cift-ret/RAPOR.md).
+- Sırada tek kayıt alanı yazmayı reddederken aktarım ve iki kopyanın toparlanması; fiziksel Android/P0 ve ileri kapılar açık.
