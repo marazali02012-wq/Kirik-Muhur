@@ -1,0 +1,310 @@
+{
+  "firstSurvey": {
+    "seconds": 2.63,
+    "state": {
+      "mission": 12,
+      "phase": "hunt",
+      "zone": "ashpass",
+      "kills": 1,
+      "coins": 1891,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "side327-pages",
+        "mission-10",
+        "mission-11"
+      ],
+      "shown": [],
+      "rewardQueue": [],
+      "rewardOpen": false,
+      "modalHidden": true,
+      "modal": "KIRIK MÜHÜR",
+      "reveal": null,
+      "petOpen": true,
+      "suspended": false,
+      "target": {
+        "x": 1330,
+        "y": 480
+      },
+      "pos": [
+        709,
+        290
+      ],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 229,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  "thenBridge": {
+    "seconds": 6.27,
+    "state": {
+      "mission": 12,
+      "phase": "return",
+      "zone": "ashpass",
+      "kills": 2,
+      "coins": 1891,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "side327-pages",
+        "mission-10",
+        "mission-11"
+      ],
+      "shown": [],
+      "rewardQueue": [],
+      "rewardOpen": false,
+      "modalHidden": true,
+      "modal": "KIRIK MÜHÜR",
+      "reveal": null,
+      "petOpen": true,
+      "suspended": false,
+      "target": {
+        "x": 1180,
+        "y": 300
+      },
+      "pos": [
+        1280,
+        460
+      ],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 192,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  "oneOfTwo": {
+    "seconds": 2.63,
+    "state": {
+      "mission": 12,
+      "phase": "hunt",
+      "zone": "ashpass",
+      "kills": 1,
+      "coins": 1891,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "side327-pages",
+        "mission-10",
+        "mission-11"
+      ],
+      "shown": [],
+      "rewardQueue": [],
+      "rewardOpen": false,
+      "modalHidden": true,
+      "modal": "KIRIK MÜHÜR",
+      "reveal": null,
+      "petOpen": true,
+      "suspended": false,
+      "target": {
+        "x": 1330,
+        "y": 480
+      },
+      "pos": [
+        709,
+        290
+      ],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 229,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  "twoOfTwo": {
+    "seconds": 6.27,
+    "state": {
+      "mission": 12,
+      "phase": "return",
+      "zone": "ashpass",
+      "kills": 2,
+      "coins": 1891,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "side327-pages",
+        "mission-10",
+        "mission-11"
+      ],
+      "shown": [],
+      "rewardQueue": [],
+      "rewardOpen": false,
+      "modalHidden": true,
+      "modal": "KIRIK MÜHÜR",
+      "reveal": null,
+      "petOpen": true,
+      "suspended": false,
+      "target": {
+        "x": 1180,
+        "y": 300
+      },
+      "pos": [
+        1280,
+        460
+      ],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 192,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  "reward": {
+    "seconds": 7.3,
+    "state": {
+      "mission": 13,
+      "phase": "ready",
+      "zone": "ashpass",
+      "kills": 0,
+      "coins": 2061,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "side327-pages",
+        "mission-10",
+        "mission-11",
+        "mission-12"
+      ],
+      "shown": [
+        "mission-12"
+      ],
+      "rewardQueue": [],
+      "rewardOpen": true,
+      "modalHidden": false,
+      "modal": "✦ GÖREV TAMAMLANDI",
+      "reveal": null,
+      "petOpen": true,
+      "suspended": false,
+      "target": null,
+      "pos": [
+        1216,
+        348
+      ],
+      "auto": false,
+      "intro": false,
+      "manual": false,
+      "paused": true,
+      "hp": 192,
+      "bosses": [],
+      "reward": {
+        "id": "mission-12",
+        "coins": 170,
+        "title": "KÜL TEPESİ VE YIKIK KÖPRÜ",
+        "npc": "Münzevi Sela"
+      }
+    }
+  },
+  "reload": {
+    "mission": 13,
+    "phase": "ready",
+    "zone": "ashpass",
+    "kills": 0,
+    "coins": 2061,
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "side327-pages",
+      "mission-10",
+      "mission-11",
+      "mission-12"
+    ],
+    "shown": [],
+    "rewardQueue": [],
+    "rewardOpen": false,
+    "modalHidden": true,
+    "modal": "KIRIK MÜHÜR",
+    "reveal": null,
+    "petOpen": true,
+    "suspended": false,
+    "target": null,
+    "pos": [
+      1216,
+      348
+    ],
+    "auto": false,
+    "intro": false,
+    "manual": false,
+    "paused": false,
+    "hp": 192,
+    "bosses": [],
+    "reward": null
+  },
+  "blockedDuplicateAttempts": 2,
+  "pageErrors": []
+}

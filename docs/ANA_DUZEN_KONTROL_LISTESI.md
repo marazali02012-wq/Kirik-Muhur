@@ -1303,3 +1303,7 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ## 04.12.2026 · P0/Q01: Kül Kıvılcımları
 - [x] 12. görev doğal Chromium: 7 hedef içinden 3 farklı hedef, gerçek otomatik vuruş ve 2/3. beceri sayaçları; 3 av +27, Varan teslimi +175 (1.689→1.716→1.891), bir makbuz ve yeniden girişte iki yinelenen teslim reddi. [Kanıt](../qa/FBX15-Q01-Kul-Kivilcimlari/RAPOR.md). FBX15-P0 V2 oyun/ZIP aynı.
 - [ ] 13. Kül Tepesi ve Yıkık Köprü. Q01/08.1 ve Android fiziksel açık; P1 beklemede.
+
+## 04.12.2026 · P0/Q01: Kül Tepesi ve Yıkık Köprü
+- [x] 13. görev doğal Chromium: iki ayrı keşif 0→1→2, Münzevi Sela teslimi +170 (1.891→2.061), bir makbuz, yeniden giriş, iki çift teslim reddi. [Kanıt](../qa/FBX15-Q01-Kul-Tepesi-Kopru/RAPOR.md). FBX15-P0 V2 oyun/ZIP aynı.
+- [ ] 14. doğal Dikenli Tehdit. Q01/08.1, fiziksel Android ve P1 kapısı açık.
