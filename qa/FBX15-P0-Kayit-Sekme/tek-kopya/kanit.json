@@ -1,0 +1,1266 @@
+{
+  "longsingle360-idb": {
+    "width": 360,
+    "store": "idb",
+    "errors": [],
+    "initial": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 595,
+      "mission": 4,
+      "receipt": 0,
+      "notice": "Mühür parçalarını topla!",
+      "paused": false,
+      "manual": false
+    },
+    "paid": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Gözcü Nera: Görev tamamlandı! +96 altın • +125 XP • +4 toz",
+      "paused": true,
+      "manual": false
+    },
+    "paidDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "pausedUnsaved": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Manuel kontrol • görev duraklatıldı",
+      "paused": false,
+      "manual": true
+    },
+    "oldCopiesBeforeHandoff": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "refused": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kaldığın yerden devam",
+      "paused": true,
+      "manual": true
+    },
+    "retained": {
+      "owner": false,
+      "mode": "select",
+      "held": true,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Manuel kontrol • görev duraklatıldı",
+      "paused": true,
+      "manual": true
+    },
+    "fault": {
+      "local": 0,
+      "idb": 4,
+      "on": true,
+      "at": 14753.899999999907
+    },
+    "new": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kaldığın yerden devam",
+      "paused": false,
+      "manual": true
+    },
+    "oldAfter": {
+      "owner": false,
+      "mode": "select",
+      "held": true,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Manuel kontrol • görev duraklatıldı",
+      "paused": true,
+      "manual": true
+    },
+    "newDuringFault": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "contenderFault": {
+      "local": 0,
+      "idb": 3,
+      "on": true,
+      "at": 7.7000000001862645
+    },
+    "healedCopies": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "reopen": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kaldığın yerden devam",
+      "paused": false,
+      "manual": true
+    },
+    "finalDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "PASS": true,
+    "duplicateRejections": 2
+  },
+  "longsingle360-local": {
+    "width": 360,
+    "store": "local",
+    "errors": [],
+    "initial": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 595,
+      "mission": 4,
+      "receipt": 0,
+      "notice": "Mühür parçalarını topla!",
+      "paused": false,
+      "manual": false
+    },
+    "paid": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Gözcü Nera: Görev tamamlandı! +96 altın • +125 XP • +4 toz",
+      "paused": true,
+      "manual": false
+    },
+    "paidDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "pausedUnsaved": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Manuel kontrol • görev duraklatıldı",
+      "paused": false,
+      "manual": true
+    },
+    "oldCopiesBeforeHandoff": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "refused": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kayıt güvenli kopyadan (IndexedDB) yüklendi",
+      "paused": true,
+      "manual": true
+    },
+    "retained": {
+      "owner": false,
+      "mode": "select",
+      "held": true,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Manuel kontrol • görev duraklatıldı",
+      "paused": true,
+      "manual": true
+    },
+    "fault": {
+      "local": 3,
+      "idb": 0,
+      "on": true,
+      "at": 13087.699999999953
+    },
+    "new": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kayıt güvenli kopyadan (IndexedDB) yüklendi",
+      "paused": false,
+      "manual": true
+    },
+    "oldAfter": {
+      "owner": false,
+      "mode": "select",
+      "held": true,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Manuel kontrol • görev duraklatıldı",
+      "paused": true,
+      "manual": true
+    },
+    "newDuringFault": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "contenderFault": {
+      "local": 4,
+      "idb": 0,
+      "on": true,
+      "at": 11.5
+    },
+    "healedCopies": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "reopen": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kaldığın yerden devam",
+      "paused": false,
+      "manual": true
+    },
+    "finalDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "PASS": true,
+    "duplicateRejections": 2
+  },
+  "longsingle393-idb": {
+    "width": 393,
+    "store": "idb",
+    "errors": [],
+    "initial": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 595,
+      "mission": 4,
+      "receipt": 0,
+      "notice": "Mühür parçalarını topla!",
+      "paused": false,
+      "manual": false
+    },
+    "paid": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Gözcü Nera: Görev tamamlandı! +96 altın • +125 XP • +4 toz",
+      "paused": true,
+      "manual": false
+    },
+    "paidDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "pausedUnsaved": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Manuel kontrol • görev duraklatıldı",
+      "paused": false,
+      "manual": true
+    },
+    "oldCopiesBeforeHandoff": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "refused": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kaldığın yerden devam",
+      "paused": true,
+      "manual": true
+    },
+    "retained": {
+      "owner": false,
+      "mode": "select",
+      "held": true,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Manuel kontrol • görev duraklatıldı",
+      "paused": true,
+      "manual": true
+    },
+    "fault": {
+      "local": 0,
+      "idb": 4,
+      "on": true,
+      "at": 15750.799999999814
+    },
+    "new": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kaldığın yerden devam",
+      "paused": false,
+      "manual": true
+    },
+    "oldAfter": {
+      "owner": false,
+      "mode": "select",
+      "held": true,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Manuel kontrol • görev duraklatıldı",
+      "paused": true,
+      "manual": true
+    },
+    "newDuringFault": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "contenderFault": {
+      "local": 0,
+      "idb": 3,
+      "on": true,
+      "at": 8
+    },
+    "healedCopies": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "reopen": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kaldığın yerden devam",
+      "paused": false,
+      "manual": true
+    },
+    "finalDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "PASS": true,
+    "duplicateRejections": 2
+  },
+  "longsingle393-local": {
+    "width": 393,
+    "store": "local",
+    "errors": [],
+    "initial": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 595,
+      "mission": 4,
+      "receipt": 0,
+      "notice": "Mühür parçalarını topla!",
+      "paused": false,
+      "manual": false
+    },
+    "paid": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Gözcü Nera: Görev tamamlandı! +96 altın • +125 XP • +4 toz",
+      "paused": true,
+      "manual": false
+    },
+    "paidDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "pausedUnsaved": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Manuel kontrol • görev duraklatıldı",
+      "paused": false,
+      "manual": true
+    },
+    "oldCopiesBeforeHandoff": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "refused": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kayıt güvenli kopyadan (IndexedDB) yüklendi",
+      "paused": true,
+      "manual": true
+    },
+    "retained": {
+      "owner": false,
+      "mode": "select",
+      "held": true,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Manuel kontrol • görev duraklatıldı",
+      "paused": true,
+      "manual": true
+    },
+    "fault": {
+      "local": 3,
+      "idb": 0,
+      "on": true,
+      "at": 12912
+    },
+    "new": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kayıt güvenli kopyadan (IndexedDB) yüklendi",
+      "paused": false,
+      "manual": true
+    },
+    "oldAfter": {
+      "owner": false,
+      "mode": "select",
+      "held": true,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Manuel kontrol • görev duraklatıldı",
+      "paused": true,
+      "manual": true
+    },
+    "newDuringFault": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "contenderFault": {
+      "local": 4,
+      "idb": 0,
+      "on": true,
+      "at": 14.099999999860302
+    },
+    "healedCopies": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "reopen": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kaldığın yerden devam",
+      "paused": false,
+      "manual": true
+    },
+    "finalDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "PASS": true,
+    "duplicateRejections": 2
+  },
+  "single360-idb": {
+    "width": 360,
+    "store": "idb",
+    "errors": [],
+    "initial": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 595,
+      "mission": 4,
+      "receipt": 0,
+      "notice": "Mühür parçalarını topla!",
+      "paused": false,
+      "manual": false
+    },
+    "paid": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Gözcü Nera: Görev tamamlandı! +96 altın • +125 XP • +4 toz",
+      "paused": true,
+      "manual": false
+    },
+    "paidDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "pausedUnsaved": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Manuel kontrol • görev duraklatıldı",
+      "paused": false,
+      "manual": true
+    },
+    "oldCopiesBeforeHandoff": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "refused": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kaldığın yerden devam",
+      "paused": true,
+      "manual": true
+    },
+    "retained": {
+      "owner": false,
+      "mode": "select",
+      "held": true,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Manuel kontrol • görev duraklatıldı",
+      "paused": true,
+      "manual": true
+    },
+    "fault": {
+      "local": 0,
+      "idb": 4,
+      "on": true,
+      "at": 13994.399999999907
+    },
+    "new": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kaldığın yerden devam",
+      "paused": false,
+      "manual": true
+    },
+    "oldAfter": {
+      "owner": false,
+      "mode": "select",
+      "held": true,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Manuel kontrol • görev duraklatıldı",
+      "paused": true,
+      "manual": true
+    },
+    "healedCopies": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "reopen": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kaldığın yerden devam",
+      "paused": false,
+      "manual": true
+    },
+    "finalDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "PASS": true,
+    "duplicateRejections": 2
+  },
+  "single360-local": {
+    "width": 360,
+    "store": "local",
+    "errors": [],
+    "initial": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 595,
+      "mission": 4,
+      "receipt": 0,
+      "notice": "Mühür parçalarını topla!",
+      "paused": false,
+      "manual": false
+    },
+    "paid": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Gözcü Nera: Görev tamamlandı! +96 altın • +125 XP • +4 toz",
+      "paused": true,
+      "manual": false
+    },
+    "paidDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "pausedUnsaved": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Manuel kontrol • görev duraklatıldı",
+      "paused": false,
+      "manual": true
+    },
+    "oldCopiesBeforeHandoff": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "refused": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kayıt güvenli kopyadan (IndexedDB) yüklendi",
+      "paused": true,
+      "manual": true
+    },
+    "retained": {
+      "owner": false,
+      "mode": "select",
+      "held": true,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Manuel kontrol • görev duraklatıldı",
+      "paused": true,
+      "manual": true
+    },
+    "fault": {
+      "local": 3,
+      "idb": 0,
+      "on": true,
+      "at": 14131.800000000047
+    },
+    "new": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kayıt güvenli kopyadan (IndexedDB) yüklendi",
+      "paused": false,
+      "manual": true
+    },
+    "oldAfter": {
+      "owner": false,
+      "mode": "select",
+      "held": true,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Manuel kontrol • görev duraklatıldı",
+      "paused": true,
+      "manual": true
+    },
+    "healedCopies": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "reopen": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kaldığın yerden devam",
+      "paused": false,
+      "manual": true
+    },
+    "finalDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "PASS": true,
+    "duplicateRejections": 2
+  },
+  "single393-idb": {
+    "width": 393,
+    "store": "idb",
+    "errors": [],
+    "initial": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 595,
+      "mission": 4,
+      "receipt": 0,
+      "notice": "Mühür parçalarını topla!",
+      "paused": false,
+      "manual": false
+    },
+    "paid": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Gözcü Nera: Görev tamamlandı! +96 altın • +125 XP • +4 toz",
+      "paused": true,
+      "manual": false
+    },
+    "paidDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "pausedUnsaved": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Manuel kontrol • görev duraklatıldı",
+      "paused": false,
+      "manual": true
+    },
+    "oldCopiesBeforeHandoff": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "refused": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kaldığın yerden devam",
+      "paused": true,
+      "manual": true
+    },
+    "retained": {
+      "owner": false,
+      "mode": "select",
+      "held": true,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Manuel kontrol • görev duraklatıldı",
+      "paused": true,
+      "manual": true
+    },
+    "fault": {
+      "local": 0,
+      "idb": 4,
+      "on": true,
+      "at": 14002
+    },
+    "new": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kaldığın yerden devam",
+      "paused": false,
+      "manual": true
+    },
+    "oldAfter": {
+      "owner": false,
+      "mode": "select",
+      "held": true,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Manuel kontrol • görev duraklatıldı",
+      "paused": true,
+      "manual": true
+    },
+    "healedCopies": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "reopen": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kaldığın yerden devam",
+      "paused": false,
+      "manual": true
+    },
+    "finalDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "PASS": true,
+    "duplicateRejections": 2
+  },
+  "single393-local": {
+    "width": 393,
+    "store": "local",
+    "errors": [],
+    "initial": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 595,
+      "mission": 4,
+      "receipt": 0,
+      "notice": "Mühür parçalarını topla!",
+      "paused": false,
+      "manual": false
+    },
+    "paid": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Gözcü Nera: Görev tamamlandı! +96 altın • +125 XP • +4 toz",
+      "paused": true,
+      "manual": false
+    },
+    "paidDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "pausedUnsaved": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Manuel kontrol • görev duraklatıldı",
+      "paused": false,
+      "manual": true
+    },
+    "oldCopiesBeforeHandoff": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "refused": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kayıt güvenli kopyadan (IndexedDB) yüklendi",
+      "paused": true,
+      "manual": true
+    },
+    "retained": {
+      "owner": false,
+      "mode": "select",
+      "held": true,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Manuel kontrol • görev duraklatıldı",
+      "paused": true,
+      "manual": true
+    },
+    "fault": {
+      "local": 3,
+      "idb": 0,
+      "on": true,
+      "at": 14918.699999999953
+    },
+    "new": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kayıt güvenli kopyadan (IndexedDB) yüklendi",
+      "paused": false,
+      "manual": true
+    },
+    "oldAfter": {
+      "owner": false,
+      "mode": "select",
+      "held": true,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Manuel kontrol • görev duraklatıldı",
+      "paused": true,
+      "manual": true
+    },
+    "healedCopies": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "reopen": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kaldığın yerden devam",
+      "paused": false,
+      "manual": true
+    },
+    "finalDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "PASS": true,
+    "duplicateRejections": 2
+  }
+}
