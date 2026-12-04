@@ -1327,3 +1327,7 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ## 04.12.2026 · P0/Q01: Dikenli Tehdit
 - [x] 14. ana görev doğal 393 Chromium: Sv11/güç326 şart sonrası gerçek Ruh Ormanı ve iki av; +22 av, Otacı Lin +160, 3.142→3.324. Bir makbuz, yeniden giriş ve iki çift teslim reddi. [Kanıt](../qa/FBX15-Q01-Dikenli-Tehdit/RAPOR.md). Yan Göreve Devam TEST HTML ve ZIP aynı.
 - [ ] Sırada 15. Uyanan Nöbetçiler, sonra 16. Kül Lordu. Q01/08.1, fiziksel Android ve P1 açık.
+
+## 04.12.2026 · P0/Q01: Uyanan Nöbetçiler
+- [x] 15. ana görev, doğal 393 Chromium. Ruh Ormanı→Kırık Tapınak, iki Taş Nöbetçi, +20 av, Yazman Tara +185, 3.324→3.529. Tek makbuz, yeniden giriş ve iki çift teslim reddi. [Kanıt](../qa/FBX15-Q01-Uyanan-Nobetciler/RAPOR.md). Oyun/ZIP aynı.
+- [ ] 16. Kül Lordu, aynı anda tek canlı hedef ve tek teslim. 12 NPC yan görevlerin genel kabulü, Android, Q01/08.1 ve P1 kapısı açık.
