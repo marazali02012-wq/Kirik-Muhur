@@ -1,0 +1,1018 @@
+{
+  "before393": {
+    "mode": "red",
+    "locked": {
+      "zone": "village",
+      "idx": 16,
+      "stage": "ready",
+      "gate": {
+        "kind": "growth",
+        "lv": 14,
+        "power": 0
+      },
+      "side": null,
+      "manual": true,
+      "gold": 4509,
+      "progress": 0,
+      "moss": {
+        "st": "done",
+        "n": 3
+      },
+      "active": null,
+      "marker": [
+        66,
+        56,
+        10,
+        10
+      ],
+      "target": {
+        "zone": "village",
+        "x": 800,
+        "y": 460
+      },
+      "worldSize": [
+        1440,
+        960
+      ]
+    },
+    "side": {
+      "zone": "forest",
+      "idx": 16,
+      "stage": "ready",
+      "gate": {
+        "kind": "growth",
+        "lv": 14,
+        "power": 0
+      },
+      "side": "moss",
+      "manual": true,
+      "gold": 4509,
+      "progress": 0,
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "active": null,
+      "marker": [
+        82,
+        70,
+        10,
+        10
+      ],
+      "target": {
+        "zone": "forest",
+        "x": 980,
+        "y": 560
+      },
+      "worldSize": [
+        1440,
+        960
+      ]
+    },
+    "sideReload": {
+      "zone": "forest",
+      "idx": 16,
+      "stage": "ready",
+      "gate": {
+        "kind": "growth",
+        "lv": 14,
+        "power": 0
+      },
+      "side": "moss",
+      "manual": true,
+      "gold": 4509,
+      "progress": 0,
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "active": null,
+      "marker": [
+        82,
+        70,
+        10,
+        10
+      ],
+      "target": {
+        "zone": "forest",
+        "x": 980,
+        "y": 560
+      },
+      "worldSize": [
+        1440,
+        960
+      ]
+    },
+    "sideReturn": {
+      "zone": "forest",
+      "idx": 16,
+      "stage": "ready",
+      "gate": {
+        "kind": "growth",
+        "lv": 14,
+        "power": 0
+      },
+      "side": "moss",
+      "manual": true,
+      "gold": 4509,
+      "progress": 0,
+      "moss": {
+        "st": "active",
+        "n": 3
+      },
+      "active": null,
+      "marker": [
+        22,
+        40,
+        10,
+        10
+      ],
+      "target": {
+        "zone": "forest",
+        "x": 300,
+        "y": 340
+      },
+      "worldSize": [
+        1440,
+        960
+      ]
+    },
+    "sideNpc": {
+      "zone": "forest",
+      "x": 300,
+      "y": 340,
+      "id": "herbalist",
+      "name": "Otacı Lin"
+    },
+    "mainCollect": {
+      "zone": "arena",
+      "idx": 6,
+      "stage": "hunt",
+      "gate": null,
+      "side": null,
+      "manual": true,
+      "gold": 4509,
+      "progress": 1,
+      "moss": {
+        "st": "active",
+        "n": 3
+      },
+      "active": null,
+      "marker": [
+        94,
+        94,
+        10,
+        10
+      ],
+      "target": {
+        "zone": "arena",
+        "x": 1110,
+        "y": 746
+      },
+      "worldSize": [
+        1440,
+        960
+      ]
+    },
+    "mainReturn": {
+      "zone": "arena",
+      "idx": 6,
+      "stage": "return",
+      "gate": null,
+      "side": null,
+      "manual": true,
+      "gold": 4509,
+      "progress": 2,
+      "moss": {
+        "st": "active",
+        "n": 3
+      },
+      "active": null,
+      "marker": [
+        30,
+        95,
+        10,
+        10
+      ],
+      "target": {
+        "zone": "arena",
+        "x": 391,
+        "y": 751
+      },
+      "worldSize": [
+        1440,
+        960
+      ]
+    },
+    "activeHunt": {
+      "zone": "forest",
+      "idx": 8,
+      "stage": "hunt",
+      "gate": null,
+      "side": null,
+      "manual": true,
+      "gold": 4509,
+      "progress": 0,
+      "moss": {
+        "st": "active",
+        "n": 3
+      },
+      "active": "shade2",
+      "marker": [
+        39,
+        52,
+        10,
+        10
+      ],
+      "target": {
+        "zone": "forest",
+        "x": 500,
+        "y": 425
+      },
+      "worldSize": [
+        1440,
+        960
+      ]
+    },
+    "expectedLive": {
+      "zone": "forest",
+      "x": 840,
+      "y": 620,
+      "id": "shade2",
+      "deadId": "shade1"
+    },
+    "emptyHunt": {
+      "zone": "forest",
+      "idx": 8,
+      "stage": "hunt",
+      "gate": null,
+      "side": null,
+      "manual": true,
+      "gold": 4509,
+      "progress": 0,
+      "moss": {
+        "st": "active",
+        "n": 3
+      },
+      "active": "shade2",
+      "marker": [
+        39,
+        52,
+        10,
+        10
+      ],
+      "target": {
+        "zone": "forest",
+        "x": 500,
+        "y": 425
+      },
+      "worldSize": [
+        1440,
+        960
+      ]
+    },
+    "errors": []
+  },
+  "after393": {
+    "width": 393,
+    "extra": {
+      "ignoreUnrelatedSelectedEnemy": {
+        "zone": "forest",
+        "idx": 8,
+        "stage": "hunt",
+        "gate": null,
+        "side": null,
+        "manual": true,
+        "gold": 4509,
+        "progress": 0,
+        "moss": {
+          "st": "active",
+          "n": 3
+        },
+        "active": "not-a-quest-target",
+        "marker": [
+          34,
+          73,
+          10,
+          10
+        ],
+        "target": {
+          "zone": "forest",
+          "x": 435,
+          "y": 585
+        },
+        "worldSize": [
+          1440,
+          960
+        ]
+      },
+      "crossZone": {
+        "zone": "arena",
+        "idx": 8,
+        "stage": "hunt",
+        "gate": null,
+        "side": null,
+        "manual": true,
+        "gold": 4509,
+        "progress": 0,
+        "moss": {
+          "st": "active",
+          "n": 3
+        },
+        "active": null,
+        "marker": null,
+        "target": {
+          "zone": "forest",
+          "x": 500,
+          "y": 425
+        },
+        "worldSize": [
+          1440,
+          960
+        ]
+      }
+    },
+    "mode": "green",
+    "locked": {
+      "zone": "village",
+      "idx": 16,
+      "stage": "ready",
+      "gate": {
+        "kind": "growth",
+        "lv": 14,
+        "power": 0
+      },
+      "side": null,
+      "manual": true,
+      "gold": 4509,
+      "progress": 0,
+      "moss": {
+        "st": "done",
+        "n": 3
+      },
+      "active": null,
+      "marker": null,
+      "target": null,
+      "worldSize": [
+        1440,
+        960
+      ]
+    },
+    "side": {
+      "zone": "forest",
+      "idx": 16,
+      "stage": "ready",
+      "gate": {
+        "kind": "growth",
+        "lv": 14,
+        "power": 0
+      },
+      "side": "moss",
+      "manual": true,
+      "gold": 4509,
+      "progress": 0,
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "active": null,
+      "marker": [
+        82,
+        70,
+        10,
+        10
+      ],
+      "target": {
+        "zone": "forest",
+        "x": 980,
+        "y": 560
+      },
+      "worldSize": [
+        1440,
+        960
+      ]
+    },
+    "sideReload": {
+      "zone": "forest",
+      "idx": 16,
+      "stage": "ready",
+      "gate": {
+        "kind": "growth",
+        "lv": 14,
+        "power": 0
+      },
+      "side": "moss",
+      "manual": true,
+      "gold": 4509,
+      "progress": 0,
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "active": null,
+      "marker": [
+        82,
+        70,
+        10,
+        10
+      ],
+      "target": {
+        "zone": "forest",
+        "x": 980,
+        "y": 560
+      },
+      "worldSize": [
+        1440,
+        960
+      ]
+    },
+    "sideReturn": {
+      "zone": "forest",
+      "idx": 16,
+      "stage": "ready",
+      "gate": {
+        "kind": "growth",
+        "lv": 14,
+        "power": 0
+      },
+      "side": "moss",
+      "manual": true,
+      "gold": 4509,
+      "progress": 0,
+      "moss": {
+        "st": "active",
+        "n": 3
+      },
+      "active": null,
+      "marker": [
+        22,
+        40,
+        10,
+        10
+      ],
+      "target": {
+        "zone": "forest",
+        "x": 300,
+        "y": 340
+      },
+      "worldSize": [
+        1440,
+        960
+      ]
+    },
+    "sideNpc": {
+      "zone": "forest",
+      "x": 300,
+      "y": 340,
+      "id": "herbalist",
+      "name": "Otacı Lin"
+    },
+    "sideNpcWorldMark": {
+      "label": {
+        "left": 238.46923828125,
+        "right": 293.53076171875,
+        "top": 215,
+        "bottom": 245,
+        "id": "herbalist",
+        "name": "Otacı Lin",
+        "x": 266,
+        "y": 242
+      },
+      "mark": {
+        "x": 266,
+        "y": 227
+      }
+    },
+    "mainCollect": {
+      "zone": "arena",
+      "idx": 6,
+      "stage": "hunt",
+      "gate": null,
+      "side": null,
+      "manual": true,
+      "gold": 4509,
+      "progress": 1,
+      "moss": {
+        "st": "active",
+        "n": 3
+      },
+      "active": null,
+      "marker": [
+        94,
+        94,
+        10,
+        10
+      ],
+      "target": {
+        "zone": "arena",
+        "x": 1110,
+        "y": 746
+      },
+      "worldSize": [
+        1440,
+        960
+      ]
+    },
+    "mainReturn": {
+      "zone": "arena",
+      "idx": 6,
+      "stage": "return",
+      "gate": null,
+      "side": null,
+      "manual": true,
+      "gold": 4509,
+      "progress": 2,
+      "moss": {
+        "st": "active",
+        "n": 3
+      },
+      "active": null,
+      "marker": [
+        30,
+        95,
+        10,
+        10
+      ],
+      "target": {
+        "zone": "arena",
+        "x": 391,
+        "y": 751
+      },
+      "worldSize": [
+        1440,
+        960
+      ]
+    },
+    "activeHunt": {
+      "zone": "forest",
+      "idx": 8,
+      "stage": "hunt",
+      "gate": null,
+      "side": null,
+      "manual": true,
+      "gold": 4509,
+      "progress": 0,
+      "moss": {
+        "st": "active",
+        "n": 3
+      },
+      "active": "shade2",
+      "marker": [
+        70,
+        78,
+        10,
+        10
+      ],
+      "target": {
+        "zone": "forest",
+        "x": 840,
+        "y": 620
+      },
+      "worldSize": [
+        1440,
+        960
+      ]
+    },
+    "expectedLive": {
+      "zone": "forest",
+      "x": 840,
+      "y": 620,
+      "id": "shade2",
+      "deadId": "shade1"
+    },
+    "emptyHunt": {
+      "zone": "forest",
+      "idx": 8,
+      "stage": "hunt",
+      "gate": null,
+      "side": null,
+      "manual": true,
+      "gold": 4509,
+      "progress": 0,
+      "moss": {
+        "st": "active",
+        "n": 3
+      },
+      "active": "shade2",
+      "marker": null,
+      "target": null,
+      "worldSize": [
+        1440,
+        960
+      ]
+    },
+    "errors": []
+  },
+  "after360": {
+    "width": 360,
+    "extra": {
+      "ignoreUnrelatedSelectedEnemy": {
+        "zone": "forest",
+        "idx": 8,
+        "stage": "hunt",
+        "gate": null,
+        "side": null,
+        "manual": true,
+        "gold": 4509,
+        "progress": 0,
+        "moss": {
+          "st": "active",
+          "n": 3
+        },
+        "active": "not-a-quest-target",
+        "marker": [
+          34,
+          73,
+          10,
+          10
+        ],
+        "target": {
+          "zone": "forest",
+          "x": 435,
+          "y": 585
+        },
+        "worldSize": [
+          1440,
+          960
+        ]
+      },
+      "crossZone": {
+        "zone": "arena",
+        "idx": 8,
+        "stage": "hunt",
+        "gate": null,
+        "side": null,
+        "manual": true,
+        "gold": 4509,
+        "progress": 0,
+        "moss": {
+          "st": "active",
+          "n": 3
+        },
+        "active": null,
+        "marker": null,
+        "target": {
+          "zone": "forest",
+          "x": 500,
+          "y": 425
+        },
+        "worldSize": [
+          1440,
+          960
+        ]
+      }
+    },
+    "mode": "green",
+    "locked": {
+      "zone": "village",
+      "idx": 16,
+      "stage": "ready",
+      "gate": {
+        "kind": "growth",
+        "lv": 14,
+        "power": 0
+      },
+      "side": null,
+      "manual": true,
+      "gold": 4509,
+      "progress": 0,
+      "moss": {
+        "st": "done",
+        "n": 3
+      },
+      "active": null,
+      "marker": null,
+      "target": null,
+      "worldSize": [
+        1440,
+        960
+      ]
+    },
+    "side": {
+      "zone": "forest",
+      "idx": 16,
+      "stage": "ready",
+      "gate": {
+        "kind": "growth",
+        "lv": 14,
+        "power": 0
+      },
+      "side": "moss",
+      "manual": true,
+      "gold": 4509,
+      "progress": 0,
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "active": null,
+      "marker": [
+        82,
+        70,
+        10,
+        10
+      ],
+      "target": {
+        "zone": "forest",
+        "x": 980,
+        "y": 560
+      },
+      "worldSize": [
+        1440,
+        960
+      ]
+    },
+    "sideReload": {
+      "zone": "forest",
+      "idx": 16,
+      "stage": "ready",
+      "gate": {
+        "kind": "growth",
+        "lv": 14,
+        "power": 0
+      },
+      "side": "moss",
+      "manual": true,
+      "gold": 4509,
+      "progress": 0,
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "active": null,
+      "marker": [
+        82,
+        70,
+        10,
+        10
+      ],
+      "target": {
+        "zone": "forest",
+        "x": 980,
+        "y": 560
+      },
+      "worldSize": [
+        1440,
+        960
+      ]
+    },
+    "sideReturn": {
+      "zone": "forest",
+      "idx": 16,
+      "stage": "ready",
+      "gate": {
+        "kind": "growth",
+        "lv": 14,
+        "power": 0
+      },
+      "side": "moss",
+      "manual": true,
+      "gold": 4509,
+      "progress": 0,
+      "moss": {
+        "st": "active",
+        "n": 3
+      },
+      "active": null,
+      "marker": [
+        22,
+        40,
+        10,
+        10
+      ],
+      "target": {
+        "zone": "forest",
+        "x": 300,
+        "y": 340
+      },
+      "worldSize": [
+        1440,
+        960
+      ]
+    },
+    "sideNpc": {
+      "zone": "forest",
+      "x": 300,
+      "y": 340,
+      "id": "herbalist",
+      "name": "Otacı Lin"
+    },
+    "mainCollect": {
+      "zone": "arena",
+      "idx": 6,
+      "stage": "hunt",
+      "gate": null,
+      "side": null,
+      "manual": true,
+      "gold": 4509,
+      "progress": 1,
+      "moss": {
+        "st": "active",
+        "n": 3
+      },
+      "active": null,
+      "marker": [
+        94,
+        94,
+        10,
+        10
+      ],
+      "target": {
+        "zone": "arena",
+        "x": 1110,
+        "y": 746
+      },
+      "worldSize": [
+        1440,
+        960
+      ]
+    },
+    "mainReturn": {
+      "zone": "arena",
+      "idx": 6,
+      "stage": "return",
+      "gate": null,
+      "side": null,
+      "manual": true,
+      "gold": 4509,
+      "progress": 2,
+      "moss": {
+        "st": "active",
+        "n": 3
+      },
+      "active": null,
+      "marker": [
+        30,
+        95,
+        10,
+        10
+      ],
+      "target": {
+        "zone": "arena",
+        "x": 391,
+        "y": 751
+      },
+      "worldSize": [
+        1440,
+        960
+      ]
+    },
+    "activeHunt": {
+      "zone": "forest",
+      "idx": 8,
+      "stage": "hunt",
+      "gate": null,
+      "side": null,
+      "manual": true,
+      "gold": 4509,
+      "progress": 0,
+      "moss": {
+        "st": "active",
+        "n": 3
+      },
+      "active": "shade2",
+      "marker": [
+        70,
+        78,
+        10,
+        10
+      ],
+      "target": {
+        "zone": "forest",
+        "x": 840,
+        "y": 620
+      },
+      "worldSize": [
+        1440,
+        960
+      ]
+    },
+    "expectedLive": {
+      "zone": "forest",
+      "x": 840,
+      "y": 620,
+      "id": "shade2",
+      "deadId": "shade1"
+    },
+    "emptyHunt": {
+      "zone": "forest",
+      "idx": 8,
+      "stage": "hunt",
+      "gate": null,
+      "side": null,
+      "manual": true,
+      "gold": 4509,
+      "progress": 0,
+      "moss": {
+        "st": "active",
+        "n": 3
+      },
+      "active": "shade2",
+      "marker": null,
+      "target": null,
+      "worldSize": [
+        1440,
+        960
+      ]
+    },
+    "errors": []
+  },
+  "portalRegression412": {
+    "width": 412,
+    "height": 915,
+    "variant": "green",
+    "overlapPose": {
+      "zone": "forest",
+      "p": [
+        257,
+        447
+      ],
+      "m": 16,
+      "coins": 4509,
+      "side": "moss",
+      "sq": {
+        "st": "active",
+        "n": 1
+      },
+      "manual": true,
+      "action": "resume",
+      "label": "▶ DEVAM ET",
+      "questRect": {
+        "left": 5,
+        "right": 137,
+        "top": 490,
+        "bottom": 685
+      },
+      "panelBackground": "rgba(10, 25, 30, 0.28)",
+      "gate": {
+        "x": 145,
+        "y": 620,
+        "to": "village",
+        "open": true
+      },
+      "portalSample": {
+        "x": 200.5198217641455,
+        "y": 587.3156034573913,
+        "world": [
+          233.8318923534277,
+          559
+        ],
+        "left": 145.70371087500826,
+        "right": 255.33593265328273,
+        "top": 570.4333775141276,
+        "bottom": 593.0462673096918,
+        "at": 6208.300000000047,
+        "t": "FENER KÖYÜ"
+      },
+      "heroSample": null,
+      "overlap": false
+    },
+    "otherPose": {
+      "zone": "forest",
+      "p": [
+        257,
+        575
+      ],
+      "m": 16,
+      "coins": 4509,
+      "side": "moss",
+      "sq": {
+        "st": "active",
+        "n": 1
+      },
+      "manual": true,
+      "action": "resume",
+      "label": "▶ DEVAM ET",
+      "questRect": {
+        "left": 5,
+        "right": 137,
+        "top": 490,
+        "bottom": 685
+      },
+      "panelBackground": "rgba(10, 25, 30, 0.28)",
+      "gate": {
+        "x": 145,
+        "y": 620,
+        "to": "village",
+        "open": true
+      },
+      "portalSample": {
+        "x": 89.212496727705,
+        "y": 429.95467172935605,
+        "world": [
+          145,
+          559
+        ],
+        "left": 34.39638583856777,
+        "right": 144.02860761684224,
+        "top": 413.07244578609243,
+        "bottom": 435.68533558165655,
+        "at": 6666.300000000047,
+        "t": "FENER KÖYÜ"
+      },
+      "heroSample": null,
+      "overlap": false
+    },
+    "errors": []
+  }
+}
