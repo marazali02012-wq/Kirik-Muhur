@@ -1,0 +1,324 @@
+{
+  "before": {
+    "maxHp": 410,
+    "mode": "game",
+    "mp": 59,
+    "maxMp": 134,
+    "m": 16,
+    "phase": "ready",
+    "zone": "village",
+    "hp": 255,
+    "gold": 4289,
+    "lv": 12,
+    "xp": 407,
+    "power": 341,
+    "gate": {
+      "kind": "growth",
+      "lv": 14,
+      "power": 0
+    },
+    "av": {
+      "day": 20791,
+      "lastAt": 1796390901708,
+      "budget": 95,
+      "used": 95
+    },
+    "side": null,
+    "step": null,
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "side327-pages",
+      "mission-10",
+      "mission-11",
+      "mission-12",
+      "side327-ember",
+      "lv335-10",
+      "side327-ashPatrol",
+      "side327-stonePatrol",
+      "side327-thornPatrol",
+      "mission-13",
+      "mission-14",
+      "mission-15",
+      "side327-lamp",
+      "side327-moss",
+      "side327-core",
+      "side327-pack",
+      "side327-villageSupply"
+    ],
+    "rendered": null,
+    "open": false,
+    "pos": [
+      839,
+      505
+    ],
+    "auto": false,
+    "autoMain": false,
+    "manual": false,
+    "label": "GELİŞİM ŞARTLARI ›",
+    "aria": null,
+    "action": null
+  },
+  "definition": {
+    "id": "forestHerbs",
+    "npc": "herbalist",
+    "zone": "forest",
+    "title": "Gece Otu",
+    "detail": "Üç şifalı ot demeti topla",
+    "kind": "collect",
+    "target": "forest",
+    "points": [
+      {
+        "x": 230,
+        "y": 470,
+        "label": "Gece otu"
+      },
+      {
+        "x": 980,
+        "y": 560,
+        "label": "Gece otu"
+      },
+      {
+        "x": 560,
+        "y": 330,
+        "label": "Gece otu"
+      }
+    ],
+    "from": 5,
+    "coin": 100,
+    "xp": 180,
+    "mat": 3,
+    "status": "available",
+    "need": 3
+  },
+  "completion": {
+    "maxHp": 410,
+    "mode": "game",
+    "mp": 78,
+    "maxMp": 134,
+    "m": 16,
+    "phase": "ready",
+    "zone": "forest",
+    "hp": 176,
+    "gold": 4389,
+    "lv": 12,
+    "xp": 587,
+    "power": 341,
+    "gate": {
+      "kind": "growth",
+      "lv": 14,
+      "power": 0
+    },
+    "av": {
+      "day": 20791,
+      "lastAt": 1796390914823,
+      "budget": 95,
+      "used": 95
+    },
+    "side": null,
+    "step": {
+      "st": "done",
+      "n": 3
+    },
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "side327-pages",
+      "mission-10",
+      "mission-11",
+      "mission-12",
+      "side327-ember",
+      "lv335-10",
+      "side327-ashPatrol",
+      "side327-stonePatrol",
+      "side327-thornPatrol",
+      "mission-13",
+      "mission-14",
+      "mission-15",
+      "side327-lamp",
+      "side327-moss",
+      "side327-core",
+      "side327-pack",
+      "side327-villageSupply",
+      "side327-forestHerbs"
+    ],
+    "rendered": "side327-forestHerbs",
+    "open": true,
+    "pos": [
+      358,
+      357
+    ],
+    "auto": false,
+    "autoMain": false,
+    "manual": false,
+    "label": "GELİŞİM ŞARTLARI ›",
+    "aria": null,
+    "action": null
+  },
+  "reward": {
+    "id": "side327-forestHerbs",
+    "title": "Gece Otu",
+    "npc": "Otacı Lin",
+    "coin": 100,
+    "xp": 180,
+    "mat": 3
+  },
+  "reload": {
+    "maxHp": 410,
+    "mode": "game",
+    "mp": 78,
+    "maxMp": 134,
+    "m": 16,
+    "phase": "ready",
+    "zone": "forest",
+    "hp": 176,
+    "gold": 4389,
+    "lv": 12,
+    "xp": 587,
+    "power": 341,
+    "gate": {
+      "kind": "growth",
+      "lv": 14,
+      "power": 0
+    },
+    "av": {
+      "day": 20791,
+      "lastAt": 1796390918281,
+      "budget": 95,
+      "used": 95
+    },
+    "side": null,
+    "step": {
+      "st": "done",
+      "n": 3
+    },
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "side327-pages",
+      "mission-10",
+      "mission-11",
+      "mission-12",
+      "side327-ember",
+      "lv335-10",
+      "side327-ashPatrol",
+      "side327-stonePatrol",
+      "side327-thornPatrol",
+      "mission-13",
+      "mission-14",
+      "mission-15",
+      "side327-lamp",
+      "side327-moss",
+      "side327-core",
+      "side327-pack",
+      "side327-villageSupply",
+      "side327-forestHerbs"
+    ],
+    "rendered": null,
+    "open": false,
+    "pos": [
+      358,
+      357
+    ],
+    "auto": false,
+    "autoMain": false,
+    "manual": false,
+    "label": "GELİŞİM ŞARTLARI ›",
+    "aria": null,
+    "action": null
+  },
+  "blockedDuplicate": 1,
+  "deaths": [],
+  "pageErrors": [],
+  "zoneAndProgressTransitions": [
+    [
+      [
+        "village",
+        null,
+        null
+      ],
+      0.0
+    ],
+    [
+      [
+        "forest",
+        null,
+        null
+      ],
+      1.77
+    ],
+    [
+      [
+        "forest",
+        0,
+        "active"
+      ],
+      2.79
+    ],
+    [
+      [
+        "forest",
+        1,
+        "active"
+      ],
+      3.2
+    ],
+    [
+      [
+        "forest",
+        2,
+        "active"
+      ],
+      7.37
+    ],
+    [
+      [
+        "forest",
+        3,
+        "active"
+      ],
+      11.65
+    ],
+    [
+      [
+        "forest",
+        3,
+        "done"
+      ],
+      12.88
+    ]
+  ]
+}

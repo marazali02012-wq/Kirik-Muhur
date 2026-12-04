@@ -1355,3 +1355,7 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ## 04.12.2026 · P0/Q01: Köyün Erzakları
 - [x] Doğal NPC yan görevler 10/12; 2 hedef, +70 altın/+120 XP, tek makbuz, yeniden giriş ve yinelenen teslim reddi. [Oyun kanıtı](../qa/FBX15-Q01-Koyun-Erzaklari/RAPOR.md). İlk 16 ana görev korundu; oyun/ZIP aynı.
 - [ ] Sırada Gece Otu. Fiziksel Android ve P0 genel kabulü açık.
+
+## 04.12.2026 · P0/Q01: Gece Otu
+- [x] Doğal NPC yan görevler 11/12; 3 hedef, +100 altın/+180 XP, tek makbuz, yeniden giriş ve yinelenen teslim reddi. [Oyun kanıtı](../qa/FBX15-Q01-Gece-Otu/RAPOR.md). İlk 16 ana görev korundu; oyun/ZIP aynı.
+- [ ] Sırada Unutulan Kayitlar. Fiziksel Android ve P0 genel kabulü açık.
