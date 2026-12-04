@@ -1,0 +1,898 @@
+{
+  "race360--120": {
+    "width": 360,
+    "launch_gap_ms": -120,
+    "deniedBefore": {
+      "save": false,
+      "reset": false,
+      "active": false
+    },
+    "deniedAfter": {
+      "save": false,
+      "reset": false,
+      "active": false
+    },
+    "initialDisk": {
+      "local": {
+        "m": 4,
+        "c": 595,
+        "n": 0
+      },
+      "backup": {
+        "m": 4,
+        "c": 595,
+        "n": 0
+      }
+    },
+    "afterLoser": {
+      "local": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      },
+      "backup": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      }
+    },
+    "reopenedDisk": {
+      "local": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      },
+      "backup": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      }
+    },
+    "pass": true,
+    "errors": [],
+    "owners": [
+      true,
+      false
+    ],
+    "firstOpenGap": 15.9,
+    "timings": [
+      [
+        {
+          "version": null,
+          "open": 0.0,
+          "events": [
+            [
+              "success",
+              53.0
+            ]
+          ]
+        },
+        {
+          "version": 8,
+          "open": 53.2,
+          "events": [
+            [
+              "upgradeneeded",
+              65.9
+            ],
+            [
+              "success",
+              66.6
+            ]
+          ]
+        }
+      ],
+      [
+        {
+          "version": null,
+          "open": 15.9,
+          "events": [
+            [
+              "success",
+              65.2
+            ]
+          ]
+        },
+        {
+          "version": 8,
+          "open": 65.3,
+          "events": [
+            [
+              "success",
+              77.9
+            ]
+          ]
+        }
+      ]
+    ]
+  },
+  "race360-0": {
+    "width": 360,
+    "launch_gap_ms": 0,
+    "deniedBefore": {
+      "save": false,
+      "reset": false,
+      "active": false
+    },
+    "deniedAfter": {
+      "save": false,
+      "reset": false,
+      "active": false
+    },
+    "initialDisk": {
+      "local": {
+        "m": 4,
+        "c": 595,
+        "n": 0
+      },
+      "backup": {
+        "m": 4,
+        "c": 595,
+        "n": 0
+      }
+    },
+    "afterLoser": {
+      "local": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      },
+      "backup": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      }
+    },
+    "reopenedDisk": {
+      "local": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      },
+      "backup": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      }
+    },
+    "pass": true,
+    "errors": [],
+    "owners": [
+      true,
+      false
+    ],
+    "firstOpenGap": 1534.9,
+    "timings": [
+      [
+        {
+          "version": null,
+          "open": 1534.9,
+          "events": [
+            [
+              "success",
+              1560.8
+            ]
+          ]
+        },
+        {
+          "version": 9,
+          "open": 1561,
+          "events": [
+            [
+              "blocked",
+              1570.2
+            ],
+            [
+              "upgradeneeded",
+              1570.2
+            ],
+            [
+              "success",
+              1570.7
+            ]
+          ]
+        }
+      ],
+      [
+        {
+          "version": null,
+          "open": 0,
+          "events": [
+            [
+              "success",
+              15
+            ]
+          ]
+        },
+        {
+          "version": 8,
+          "open": 15.2,
+          "events": [
+            [
+              "upgradeneeded",
+              28.2
+            ],
+            [
+              "success",
+              28.7
+            ]
+          ]
+        }
+      ]
+    ]
+  },
+  "race360-120": {
+    "width": 360,
+    "launch_gap_ms": 120,
+    "deniedBefore": {
+      "save": false,
+      "reset": false,
+      "active": false
+    },
+    "deniedAfter": {
+      "save": false,
+      "reset": false,
+      "active": false
+    },
+    "initialDisk": {
+      "local": {
+        "m": 4,
+        "c": 595,
+        "n": 0
+      },
+      "backup": {
+        "m": 4,
+        "c": 595,
+        "n": 0
+      }
+    },
+    "afterLoser": {
+      "local": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      },
+      "backup": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      }
+    },
+    "reopenedDisk": {
+      "local": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      },
+      "backup": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      }
+    },
+    "pass": true,
+    "errors": [],
+    "owners": [
+      true,
+      false
+    ],
+    "firstOpenGap": 863.3,
+    "timings": [
+      [
+        {
+          "version": null,
+          "open": 863.3,
+          "events": [
+            [
+              "success",
+              888.1
+            ]
+          ]
+        },
+        {
+          "version": 9,
+          "open": 888.2,
+          "events": [
+            [
+              "blocked",
+              899.9
+            ],
+            [
+              "upgradeneeded",
+              899.9
+            ],
+            [
+              "success",
+              905.0
+            ]
+          ]
+        }
+      ],
+      [
+        {
+          "version": null,
+          "open": 0.0,
+          "events": [
+            [
+              "success",
+              24.8
+            ]
+          ]
+        },
+        {
+          "version": 8,
+          "open": 25.0,
+          "events": [
+            [
+              "upgradeneeded",
+              35.2
+            ],
+            [
+              "success",
+              35.5
+            ]
+          ]
+        }
+      ]
+    ]
+  },
+  "race393--120": {
+    "width": 393,
+    "launch_gap_ms": -120,
+    "deniedBefore": {
+      "save": false,
+      "reset": false,
+      "active": false
+    },
+    "deniedAfter": {
+      "save": false,
+      "reset": false,
+      "active": false
+    },
+    "initialDisk": {
+      "local": {
+        "m": 4,
+        "c": 595,
+        "n": 0
+      },
+      "backup": {
+        "m": 4,
+        "c": 595,
+        "n": 0
+      }
+    },
+    "afterLoser": {
+      "local": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      },
+      "backup": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      }
+    },
+    "reopenedDisk": {
+      "local": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      },
+      "backup": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      }
+    },
+    "pass": true,
+    "errors": [],
+    "owners": [
+      true,
+      false
+    ],
+    "firstOpenGap": 7.0,
+    "timings": [
+      [
+        {
+          "version": null,
+          "open": 0.0,
+          "events": [
+            [
+              "success",
+              21.0
+            ]
+          ]
+        },
+        {
+          "version": 8,
+          "open": 21.2,
+          "events": [
+            [
+              "upgradeneeded",
+              29.3
+            ],
+            [
+              "success",
+              29.5
+            ]
+          ]
+        }
+      ],
+      [
+        {
+          "version": null,
+          "open": 7.0,
+          "events": [
+            [
+              "success",
+              25.7
+            ]
+          ]
+        },
+        {
+          "version": 8,
+          "open": 26.2,
+          "events": [
+            [
+              "success",
+              36.2
+            ]
+          ]
+        }
+      ]
+    ]
+  },
+  "race393-0": {
+    "width": 393,
+    "launch_gap_ms": 0,
+    "deniedBefore": {
+      "save": false,
+      "reset": false,
+      "active": false
+    },
+    "deniedAfter": {
+      "save": false,
+      "reset": false,
+      "active": false
+    },
+    "initialDisk": {
+      "local": {
+        "m": 4,
+        "c": 595,
+        "n": 0
+      },
+      "backup": {
+        "m": 4,
+        "c": 595,
+        "n": 0
+      }
+    },
+    "afterLoser": {
+      "local": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      },
+      "backup": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      }
+    },
+    "reopenedDisk": {
+      "local": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      },
+      "backup": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      }
+    },
+    "pass": true,
+    "errors": [],
+    "owners": [
+      true,
+      false
+    ],
+    "firstOpenGap": 1631.4,
+    "timings": [
+      [
+        {
+          "version": null,
+          "open": 1631.4,
+          "events": [
+            [
+              "success",
+              1647.1
+            ]
+          ]
+        },
+        {
+          "version": 9,
+          "open": 1647.3,
+          "events": [
+            [
+              "blocked",
+              1660.2
+            ],
+            [
+              "upgradeneeded",
+              1665.9
+            ],
+            [
+              "success",
+              1668.4
+            ]
+          ]
+        }
+      ],
+      [
+        {
+          "version": null,
+          "open": 0.0,
+          "events": [
+            [
+              "success",
+              17.0
+            ]
+          ]
+        },
+        {
+          "version": 8,
+          "open": 17.3,
+          "events": [
+            [
+              "upgradeneeded",
+              24.4
+            ],
+            [
+              "success",
+              24.6
+            ]
+          ]
+        }
+      ]
+    ]
+  },
+  "race393-120": {
+    "width": 393,
+    "launch_gap_ms": 120,
+    "deniedBefore": {
+      "save": false,
+      "reset": false,
+      "active": false
+    },
+    "deniedAfter": {
+      "save": false,
+      "reset": false,
+      "active": false
+    },
+    "initialDisk": {
+      "local": {
+        "m": 4,
+        "c": 595,
+        "n": 0
+      },
+      "backup": {
+        "m": 4,
+        "c": 595,
+        "n": 0
+      }
+    },
+    "afterLoser": {
+      "local": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      },
+      "backup": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      }
+    },
+    "reopenedDisk": {
+      "local": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      },
+      "backup": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      }
+    },
+    "pass": true,
+    "errors": [],
+    "owners": [
+      true,
+      false
+    ],
+    "firstOpenGap": 514.1,
+    "timings": [
+      [
+        {
+          "version": null,
+          "open": 514.1,
+          "events": [
+            [
+              "success",
+              541.2
+            ]
+          ]
+        },
+        {
+          "version": 9,
+          "open": 541.4,
+          "events": [
+            [
+              "blocked",
+              552.8
+            ],
+            [
+              "upgradeneeded",
+              552.9
+            ],
+            [
+              "success",
+              553.1
+            ]
+          ]
+        }
+      ],
+      [
+        {
+          "version": null,
+          "open": 0.0,
+          "events": [
+            [
+              "success",
+              11.5
+            ]
+          ]
+        },
+        {
+          "version": 8,
+          "open": 11.8,
+          "events": [
+            [
+              "upgradeneeded",
+              43.3
+            ],
+            [
+              "success",
+              43.5
+            ]
+          ]
+        }
+      ]
+    ]
+  },
+  "barrier360": {
+    "width": 360,
+    "launch_gap_ms": 0,
+    "deniedBefore": {
+      "save": false,
+      "reset": false,
+      "active": false
+    },
+    "deniedAfter": {
+      "save": false,
+      "reset": false,
+      "active": false
+    },
+    "initialDisk": {
+      "local": {
+        "m": 4,
+        "c": 595,
+        "n": 0
+      },
+      "backup": {
+        "m": 4,
+        "c": 595,
+        "n": 0
+      }
+    },
+    "afterLoser": {
+      "local": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      },
+      "backup": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      }
+    },
+    "reopenedDisk": {
+      "local": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      },
+      "backup": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      }
+    },
+    "pass": true,
+    "errors": [],
+    "owners": [
+      true,
+      false
+    ],
+    "firstOpenGap": 0.4,
+    "timings": [
+      [
+        {
+          "version": null,
+          "open": 0.4,
+          "events": [
+            [
+              "success",
+              4.6
+            ]
+          ]
+        },
+        {
+          "version": 8,
+          "open": 4.8,
+          "events": [
+            [
+              "upgradeneeded",
+              5.4
+            ],
+            [
+              "success",
+              5.8
+            ]
+          ]
+        }
+      ],
+      [
+        {
+          "version": null,
+          "open": 0.0,
+          "events": [
+            [
+              "success",
+              4.5
+            ]
+          ]
+        },
+        {
+          "version": 8,
+          "open": 5.7,
+          "events": [
+            [
+              "success",
+              9.1
+            ]
+          ]
+        }
+      ]
+    ]
+  },
+  "barrier393": {
+    "width": 393,
+    "launch_gap_ms": 0,
+    "deniedBefore": {
+      "save": false,
+      "reset": false,
+      "active": false
+    },
+    "deniedAfter": {
+      "save": false,
+      "reset": false,
+      "active": false
+    },
+    "initialDisk": {
+      "local": {
+        "m": 4,
+        "c": 595,
+        "n": 0
+      },
+      "backup": {
+        "m": 4,
+        "c": 595,
+        "n": 0
+      }
+    },
+    "afterLoser": {
+      "local": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      },
+      "backup": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      }
+    },
+    "reopenedDisk": {
+      "local": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      },
+      "backup": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      }
+    },
+    "pass": true,
+    "errors": [],
+    "owners": [
+      true,
+      false
+    ],
+    "firstOpenGap": 8.2,
+    "timings": [
+      [
+        {
+          "version": null,
+          "open": 8.2,
+          "events": [
+            [
+              "success",
+              8.8
+            ]
+          ]
+        },
+        {
+          "version": 9,
+          "open": 8.9,
+          "events": [
+            [
+              "blocked",
+              296.0
+            ],
+            [
+              "upgradeneeded",
+              303.3
+            ],
+            [
+              "success",
+              304.6
+            ]
+          ]
+        }
+      ],
+      [
+        {
+          "version": null,
+          "open": 0.0,
+          "events": [
+            [
+              "success",
+              5.9
+            ]
+          ]
+        },
+        {
+          "version": 8,
+          "open": 6.3,
+          "events": [
+            [
+              "upgradeneeded",
+              6.9
+            ],
+            [
+              "success",
+              7.2
+            ]
+          ]
+        }
+      ]
+    ]
+  }
+}

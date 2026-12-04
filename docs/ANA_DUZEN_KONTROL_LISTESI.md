@@ -1460,3 +1460,7 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
 ### FBX15 P0 — Beşinci görevde eski sekme kayıp regresyonu ayrı adayda geçti
 - 360/393 Chromium: aynı doğal ilk dört görev, 595→691→691; eski sekme yazamadı, iki kayıt ve bir makbuz korundu. [Kanıt, kaynak ve doğrulanan GitHub test ZIP'i](../qa/FBX15-P0-Kayit-Sekme/dogrulama/RAPOR.md).
 - Bağımsız QA kaydı; oyun kodu birleştirilmedi. Fiziksel Android ve genel P0 kabulü açık, P1 bekliyor.
+
+### FBX15 P0 — Eşzamanlı sekmelerde tek yazıcı
+- 360/393 Chromium, 6 doğal + 2 kontrollü yakın açılış: 8/8 tek yazıcı; diğer sekme kayıt/sıfırlayamadı. 5. görev +96, 691 altın ve tek makbuz yeniden açılışta iki kayıt kopyasında aynı. [Test, ekran, kaynak](../qa/FBX15-P0-Kayit-Sekme/es-zamanli/RAPOR.md).
+- QA kaydı; ayrı adayın HTML/ZIP'i değişmedi. Sırada iki kayıt alanı aynı anda yazmayı reddederken sekme devrinin güvenliği. Fiziksel Android ve genel P0 açık.
