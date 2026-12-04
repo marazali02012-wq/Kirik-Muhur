@@ -1448,3 +1448,7 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ### FBX15 P0 / Q03: Sürekli NPC kayıt reddinde tekrarlı uyarı düzeltildi
 - 360/393 Chromium: dört başarısız yazmada 4→1 bildirim; uzun koşuda 7 reddin 2 uyarısı ~9,10 sn aralıklı. 3/3 ve rota kaldı, yazma geri gelince tek +110/+140; Q02 Fener Yağı + seviye regresyonu ve 31 JS geçti. [Yama, ekran, ölçüm ve doğrulanmış tam ZIP](../qa/fbx15-p0-q03-npc-kayit-uyarisi/RAPOR.md).
 - Q03/P0 genel kabul ve düşük donanım fiziksel Android açık. Sıradaki test: hata sonrası NPC başında durdurma, ardından yazma geri geldiğinde elle Devam Et. P1/Kat 4 bekliyor.
+
+### FBX15 P0 / Q03: NPC tesliminde Durdur, yazma dönüşü ve yeniden açılış
+- 360/393 Chromium 4/4: Diken Sürüsü 3/3, ilk kayıt reddinden sonra DURDUR; kayıt geri geldiğinde veya sekme yeniden açıldığında 0 makbuz. Açıkça DEVAM ET ile tek +110/+140, yeniden giriş ve çift teslim reddi. [Gerçek ekran ve test](../qa/fbx15-p0-q03-npc-durdur-devam/RAPOR.md).
+- HTML/ZIP aynı. Fiziksel Android ve genel Q03/P0 açık. Sırada güncel adayda ölüm/dirilme ve etkin rota/ödül regresyonu, önce mevcut kanıtı kontrol et.
