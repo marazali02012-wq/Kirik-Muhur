@@ -1,0 +1,32 @@
+{
+  "mode": "layout",
+  "original": {
+    "width": 393,
+    "height": 88
+  },
+  "clone": {
+    "width": 393,
+    "height": 88
+  },
+  "compared_at": {
+    "width": 393,
+    "height": 88
+  },
+  "height_delta_pct": 0.0,
+  "score": 34.7,
+  "verdict": "different",
+  "regions": [
+    {
+      "x": 0,
+      "y": 0,
+      "w": 384,
+      "h": 88,
+      "cells": 28,
+      "where": "middle centre"
+    }
+  ],
+  "files": {
+    "original": "km-p0/qa/q03-hunt-proof/0-target.png",
+    "clone": "km-p0/qa/q03-hunt-proof/1-target.png"
+  }
+}

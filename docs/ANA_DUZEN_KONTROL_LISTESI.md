@@ -1419,3 +1419,7 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 - Kung Fu Saga oyun referansıyla toplama, NPC'ye dönüş ve ödül ayrı denetlendi. [Web kaynakları, gerçek önce/sonra ve kaynak yaması](../qa/fbx15-p0-q03-teslim-sayaci/RAPOR.md).
 - Yosun 2/3'ten durdur–yeniden aç–devam–3/3–durdur–devam–Otacı Lin'e tek teslim 360/393 emülasyonda geçti. Yan rotada yanlış genel harita bildirimi kalktı, normal harita rotasında korundu. 31 JS ve yeni tam ZIP geri indirme/CRC doğrulandı.
 - Q03 fiziksel Android ve av görevinde birleşik rota, P0 genel kabulü ve diğer aşama kilitleri açık. Ana dal/yayın yok.
+
+### FBX15 P0 / Q03: Av rotası canlı hedefi izliyor
+- Diken Sürüsü 2/3 sonrası yeniden başlatmada sabit doğma noktası yerine doğru canlı kurt hedefleniyor. Köyden ormana geçiş ve tek Gözcü Nera ödülü; 360/393 Chromium, toplama regresyonu, 31 JS ve doğrulanmış tam ZIP. [Kaynak, test, web referansı ve önce/sonra](../qa/fbx15-p0-q03-canli-av/RAPOR.md).
+- Sırada av duraklatılmışken kapanış sonrası kayıt/odak; fiziksel Android ve genel Q03/P0 kabulü açık. Ana dal/yayın yok.
