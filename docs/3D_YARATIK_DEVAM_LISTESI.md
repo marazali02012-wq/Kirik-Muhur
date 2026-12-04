@@ -7,7 +7,8 @@ Bu liste ana P0 görev sırasının yerine geçmez. Yalnız sanat ve mevcut oyun
 - [x] Diken Kurdu: beş animasyonla test adayına bağlandı; aşağıdaki doğrulama.
 - [x] Birinci Orman Gölgesi (shade1): yeni model gerçek Q01 ile doğrulandı.
 - [x] İkinci ve Üçüncü Orman Gölgesi: ayrı 3D görünümler ve gerçek Q01 doğrulaması.
-- [ ] Taş Nöbetçi, ardından Kül Kıvılcımı.
+- [x] Taş Nöbetçi: özgün model, Kırık Tapınak ve Q01 denetimi.
+- [ ] Kül Kıvılcımı.
 - [ ] Yankı, Kristal ve Demir Teras yaratıkları.
 - [ ] Kule/mahzen boss aileleri.
 - [ ] Ay Işığı Geyiği V4: model prototipi hazır (`1666b28`); gerçek altı karakterin kaynakları/ekipmanı ve eyer sekiz yön doğrulaması açık, mevcut binek korunuyor.
@@ -51,3 +52,11 @@ Kung Fu Saga ana referans, 101 ve 144–149 kayıtları stil/okunabilirlik için
 - HTML b1d245fd96f5f6d274e0243fe7498eddde0349445a0ff47eeedd27c512a08b54. Tek index.html ZIP, 50.045.731 bayt, SHA-256 85955dbac52ffe683ef83b60125d02477148b782830c1430fdd8e95474105280; CRC geçti. Replica erişilebilir araç olarak bulunmadı; yerel Chromium ve gerçek görsel önce/sonra kullanıldı. Fiziksel Android veya canlı yok.
 
 - Özel tam ZIP, QA ve karşılaştırma yeniden indirilip doğrulandı. QA SHA-256 `19fb1b5ae112d23c8e0448d794f62d61b8f0a46056540c4b248ae1c6d5388c6e`. Sırada Taş Nöbetçi.
+
+## FBX15-Q01 · Taş Nöbetçi
+Kung Fu Saga ana referans. Özgün füme taş levhalar, amber mühürlü sivri kalkan, asimetrik taş topuz ve katmanlı miğfer; Mühür Kolosu ile ayrı ölçek ve rol. 2.118 üçgen ve Khronos 0 hata/0 uyarı.
+- 144 alfa kare, 8 yön, 5 hareket, kesilme yok. 320/393 Chromium'da gerçek Kırık Tapınak çizimi, 144 kare her genişlikte. Denetimli önce/sonra sent1 ve sent2 dahil dört mevcut nöbetçinin kimliği, canı ve konumu aynı. Demir Teras kılıççısı ve asker boss farklı çizicide kaldı; atlas kullanılamazken eski nöbetçi çizildi.
+- 24 diğer sanat girdisi aynen korundu; yalnız yeni atlas ve sprite kimliği seçimi değişti. Temiz kayıtla doğal Q01 üç av, 63 → 133 altın, tek makbuz, yeniden giriş ve iki yinelenen teslim reddi geçti. İkinci görev veya fiziksel Android kabulü değildir.
+- HTML 65832a4770ce2f5f3c8c4f755a81bab56c60ce24cd6133444ef68b3d97c02cb1. Tek index.html ZIP SHA-256 24a6feb179461442aa9df46c3e5f4de59c42f90e2a00178f582ddb2b218ab3b9, 50.270.192 bayt, CRC sağlam. Ana dal, canlı ve Play Store yok.
+
+- Özel tam aday ZIP, QA ve görsel tekrar indirildi ve hash doğrulandı. QA SHA-256 `96d19c58e95bab8171466c64b0d7cc2844d2ca1abd679ead3a25ffdbb739ed3c`. Sırada Kül Kıvılcımı.
