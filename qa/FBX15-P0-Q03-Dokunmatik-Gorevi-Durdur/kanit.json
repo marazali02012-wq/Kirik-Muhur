@@ -1,0 +1,212 @@
+{
+  "tracked": {
+    "zone": "forest",
+    "xy": [
+      273,
+      450
+    ],
+    "side": "moss",
+    "moss": {
+      "st": "active",
+      "n": 1
+    },
+    "gold": 4509,
+    "m": 16,
+    "manual": false,
+    "path": false,
+    "battle": false,
+    "held": false,
+    "shown": false,
+    "action": "pause",
+    "label": "Ⅱ DURDUR",
+    "route": {
+      "zone": "forest",
+      "x": 980,
+      "y": 560
+    },
+    "target": {
+      "x": 980,
+      "y": 560
+    }
+  },
+  "touchStart": {
+    "zone": "forest",
+    "xy": [
+      281,
+      451
+    ],
+    "side": "moss",
+    "moss": {
+      "st": "active",
+      "n": 1
+    },
+    "gold": 4509,
+    "m": 16,
+    "manual": true,
+    "path": false,
+    "battle": false,
+    "held": true,
+    "shown": true,
+    "action": "resume",
+    "label": "▶ DEVAM ET",
+    "route": null,
+    "target": null
+  },
+  "touchMove": {
+    "zone": "forest",
+    "xy": [
+      353,
+      381
+    ],
+    "side": "moss",
+    "moss": {
+      "st": "active",
+      "n": 1
+    },
+    "gold": 4509,
+    "m": 16,
+    "manual": true,
+    "path": false,
+    "battle": false,
+    "held": true,
+    "shown": true,
+    "action": "resume",
+    "label": "▶ DEVAM ET",
+    "route": null,
+    "target": null
+  },
+  "released": {
+    "zone": "forest",
+    "xy": [
+      356,
+      378
+    ],
+    "side": "moss",
+    "moss": {
+      "st": "active",
+      "n": 1
+    },
+    "gold": 4509,
+    "m": 16,
+    "manual": true,
+    "path": false,
+    "battle": false,
+    "held": false,
+    "shown": false,
+    "action": "resume",
+    "label": "▶ DEVAM ET",
+    "route": null,
+    "target": null
+  },
+  "stationary": {
+    "zone": "forest",
+    "xy": [
+      356,
+      378
+    ],
+    "side": "moss",
+    "moss": {
+      "st": "active",
+      "n": 1
+    },
+    "gold": 4509,
+    "m": 16,
+    "manual": true,
+    "path": false,
+    "battle": false,
+    "held": false,
+    "shown": false,
+    "action": "resume",
+    "label": "▶ DEVAM ET",
+    "route": null,
+    "target": null
+  },
+  "reopened": {
+    "zone": "forest",
+    "xy": [
+      281,
+      451
+    ],
+    "side": "moss",
+    "moss": {
+      "st": "active",
+      "n": 1
+    },
+    "gold": 4509,
+    "m": 16,
+    "manual": true,
+    "path": false,
+    "battle": false,
+    "held": false,
+    "shown": false,
+    "action": "resume",
+    "label": "▶ DEVAM ET",
+    "route": null,
+    "target": null
+  },
+  "resumed": {
+    "zone": "forest",
+    "xy": [
+      309,
+      456
+    ],
+    "side": "moss",
+    "moss": {
+      "st": "active",
+      "n": 1
+    },
+    "gold": 4509,
+    "m": 16,
+    "manual": false,
+    "path": false,
+    "battle": false,
+    "held": false,
+    "shown": false,
+    "action": "pause",
+    "label": "Ⅱ DURDUR",
+    "route": {
+      "zone": "forest",
+      "x": 980,
+      "y": 560
+    },
+    "target": {
+      "x": 980,
+      "y": 560
+    }
+  },
+  "secondTarget": {
+    "zone": "forest",
+    "xy": [
+      944,
+      560
+    ],
+    "side": "moss",
+    "moss": {
+      "st": "active",
+      "n": 2
+    },
+    "gold": 4509,
+    "m": 16,
+    "manual": false,
+    "path": false,
+    "battle": false,
+    "held": false,
+    "shown": false,
+    "action": "pause",
+    "label": "Ⅱ DURDUR",
+    "route": {
+      "zone": "forest",
+      "x": 980,
+      "y": 560
+    },
+    "target": {
+      "x": 980,
+      "y": 560
+    }
+  },
+  "expectedPoint": {
+    "x": 980,
+    "y": 560
+  },
+  "errors": []
+}
