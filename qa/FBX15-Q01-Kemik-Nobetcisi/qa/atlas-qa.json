@@ -1,0 +1,14 @@
+{
+  "source": "d3327e200c3bb4a98968e728d7c1a91cfceb022a914c6c376de9ed60ff155dc0",
+  "candidate": "1c204f9c38a47ba2454aa41dcd87f3f6baa27e15fe49eb297a89bba2373c047f",
+  "unchangedModelCount": 30,
+  "frames": 144,
+  "edge_clip_count": 0,
+  "assets": [
+    "kemik-nobetcisi-attack.webp",
+    "kemik-nobetcisi-death.webp",
+    "kemik-nobetcisi-hit.webp",
+    "kemik-nobetcisi-idle.webp",
+    "kemik-nobetcisi-walk.webp"
+  ]
+}
