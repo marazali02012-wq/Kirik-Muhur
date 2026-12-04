@@ -8,7 +8,7 @@ Bu liste ana P0 görev sırasının yerine geçmez. Yalnız sanat ve mevcut oyun
 - [x] Birinci Orman Gölgesi (shade1): yeni model gerçek Q01 ile doğrulandı.
 - [x] İkinci ve Üçüncü Orman Gölgesi: ayrı 3D görünümler ve gerçek Q01 doğrulaması.
 - [x] Taş Nöbetçi: özgün model, Kırık Tapınak ve Q01 denetimi.
-- [ ] Kül Kıvılcımı.
+- [x] Kül Kıvılcımı: özgün uçan köz modeli, Kül Geçidi ve Q01 denetimi.
 - [ ] Yankı, Kristal ve Demir Teras yaratıkları.
 - [ ] Kule/mahzen boss aileleri.
 - [ ] Ay Işığı Geyiği V4: model prototipi hazır (`1666b28`); gerçek altı karakterin kaynakları/ekipmanı ve eyer sekiz yön doğrulaması açık, mevcut binek korunuyor.
@@ -60,3 +60,9 @@ Kung Fu Saga ana referans. Özgün füme taş levhalar, amber mühürlü sivri k
 - HTML 65832a4770ce2f5f3c8c4f755a81bab56c60ce24cd6133444ef68b3d97c02cb1. Tek index.html ZIP SHA-256 24a6feb179461442aa9df46c3e5f4de59c42f90e2a00178f582ddb2b218ab3b9, 50.270.192 bayt, CRC sağlam. Ana dal, canlı ve Play Store yok.
 
 - Özel tam aday ZIP, QA ve görsel tekrar indirildi ve hash doğrulandı. QA SHA-256 `96d19c58e95bab8171466c64b0d7cc2844d2ca1abd679ead3a25ffdbb739ed3c`. Sırada Kül Kıvılcımı.
+
+## FBX15-Q01 · Kül Kıvılcımı
+- Özgün çatallı alev kanatları, yanan merkez ve ayrı kıvılcım kuyruğu. 808 üçgen, Khronos 0/0; 8 yön, 5 hareket, 144 alfa kare. Kırpma yok.
+- 320/393 Chromium'da gerçek Kül Geçidi ve tüm 144 kare. Yedi Kül Kıvılcımı kimlik/can/konum/saldırı/savunma/hız eşit. Görünür üçü yeni atlasta; eski görsel geri dönüş ve yabancı bölge/tür izolasyonu geçti. Diğer 25 atlas ve bu seçici dışındaki oyun kodu aynı. Doğal Q01 63→133, tek ödül, yeniden giriş, yinelenen teslim reddi.
+- HTML `75958d01093324d5832d8996f11eba85b13c251b36e2ad1076fb19b515e8cf14`. 50.488.034 bayt tek index.html ZIP SHA-256 `433215914732e88886f0557a056e6dae41b600b05a5f59bc6e3d137a3967d08f`, CRC sağlam. Özel Drive'dan yeniden indirildi. [Test ve yapım kaynakları](../qa/FBX15-Q01-Kul-Kivilcimi/RAPOR.md). Yeni fiziksel Android/Play Store/canlı yok.
+- Sırada Yankı Muhafızı (Kristal Harabeleri), ardından Kristal Bekçisi ve Demir Teras.

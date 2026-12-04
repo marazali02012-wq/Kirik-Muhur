@@ -1,0 +1,257 @@
+[
+  {
+    "stage": "base",
+    "w": 393,
+    "zone": "ashpass",
+    "wisps": [
+      {
+        "id": "wisp1",
+        "hp": 278,
+        "x": 620,
+        "y": 420,
+        "attack": 25,
+        "def": 12,
+        "speed": 70
+      },
+      {
+        "id": "wisp2",
+        "hp": 284,
+        "x": 690,
+        "y": 470,
+        "attack": 25,
+        "def": 12,
+        "speed": 72
+      },
+      {
+        "id": "wisp3",
+        "hp": 290,
+        "x": 1040,
+        "y": 440,
+        "attack": 26,
+        "def": 13,
+        "speed": 72
+      },
+      {
+        "id": "wisp4",
+        "hp": 286,
+        "x": 1110,
+        "y": 490,
+        "attack": 25,
+        "def": 12,
+        "speed": 70
+      },
+      {
+        "id": "wisp5",
+        "hp": 286,
+        "x": 1060,
+        "y": 525,
+        "attack": 25,
+        "def": 12,
+        "speed": 70
+      },
+      {
+        "id": "km366wisp6",
+        "hp": 278,
+        "x": 410,
+        "y": 440,
+        "attack": 25,
+        "def": 12,
+        "speed": 70
+      },
+      {
+        "id": "km366wisp7",
+        "hp": 290,
+        "x": 1060,
+        "y": 690,
+        "attack": 26,
+        "def": 13,
+        "speed": 72
+      }
+    ],
+    "fireBoss": {
+      "id": "ashlord1",
+      "x": 1000,
+      "y": 820,
+      "hp": 1265
+    },
+    "frames": 0,
+    "inWorld": 0,
+    "bound": 0,
+    "unrelated": 0,
+    "fallback": 0,
+    "death": 0,
+    "minAlphaPixels": null,
+    "scroll": 393,
+    "errors": []
+  },
+  {
+    "stage": "release",
+    "w": 393,
+    "zone": "ashpass",
+    "wisps": [
+      {
+        "id": "wisp1",
+        "hp": 278,
+        "x": 620,
+        "y": 420,
+        "attack": 25,
+        "def": 12,
+        "speed": 70
+      },
+      {
+        "id": "wisp2",
+        "hp": 284,
+        "x": 690,
+        "y": 470,
+        "attack": 25,
+        "def": 12,
+        "speed": 72
+      },
+      {
+        "id": "wisp3",
+        "hp": 290,
+        "x": 1040,
+        "y": 440,
+        "attack": 26,
+        "def": 13,
+        "speed": 72
+      },
+      {
+        "id": "wisp4",
+        "hp": 286,
+        "x": 1110,
+        "y": 490,
+        "attack": 25,
+        "def": 12,
+        "speed": 70
+      },
+      {
+        "id": "wisp5",
+        "hp": 286,
+        "x": 1060,
+        "y": 525,
+        "attack": 25,
+        "def": 12,
+        "speed": 70
+      },
+      {
+        "id": "km366wisp6",
+        "hp": 278,
+        "x": 410,
+        "y": 440,
+        "attack": 25,
+        "def": 12,
+        "speed": 70
+      },
+      {
+        "id": "km366wisp7",
+        "hp": 290,
+        "x": 1060,
+        "y": 690,
+        "attack": 26,
+        "def": 13,
+        "speed": 72
+      }
+    ],
+    "fireBoss": {
+      "id": "ashlord1",
+      "x": 1000,
+      "y": 820,
+      "hp": 1265
+    },
+    "frames": 144,
+    "inWorld": 3,
+    "bound": 7,
+    "unrelated": 0,
+    "fallback": 1,
+    "death": 1,
+    "minAlphaPixels": 251,
+    "scroll": 393,
+    "errors": []
+  },
+  {
+    "stage": "release",
+    "w": 320,
+    "zone": "ashpass",
+    "wisps": [
+      {
+        "id": "wisp1",
+        "hp": 278,
+        "x": 620,
+        "y": 420,
+        "attack": 25,
+        "def": 12,
+        "speed": 70
+      },
+      {
+        "id": "wisp2",
+        "hp": 284,
+        "x": 690,
+        "y": 470,
+        "attack": 25,
+        "def": 12,
+        "speed": 72
+      },
+      {
+        "id": "wisp3",
+        "hp": 290,
+        "x": 1040,
+        "y": 440,
+        "attack": 26,
+        "def": 13,
+        "speed": 72
+      },
+      {
+        "id": "wisp4",
+        "hp": 286,
+        "x": 1110,
+        "y": 490,
+        "attack": 25,
+        "def": 12,
+        "speed": 70
+      },
+      {
+        "id": "wisp5",
+        "hp": 286,
+        "x": 1060,
+        "y": 525,
+        "attack": 25,
+        "def": 12,
+        "speed": 70
+      },
+      {
+        "id": "km366wisp6",
+        "hp": 278,
+        "x": 410,
+        "y": 440,
+        "attack": 25,
+        "def": 12,
+        "speed": 70
+      },
+      {
+        "id": "km366wisp7",
+        "hp": 290,
+        "x": 1060,
+        "y": 690,
+        "attack": 26,
+        "def": 13,
+        "speed": 72
+      }
+    ],
+    "fireBoss": {
+      "id": "ashlord1",
+      "x": 1000,
+      "y": 820,
+      "hp": 1265
+    },
+    "frames": 144,
+    "inWorld": 3,
+    "bound": 7,
+    "unrelated": 0,
+    "fallback": 1,
+    "death": 1,
+    "minAlphaPixels": 251,
+    "scroll": 320,
+    "errors": []
+  }
+]
