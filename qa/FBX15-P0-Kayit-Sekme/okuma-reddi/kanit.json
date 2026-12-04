@@ -1,0 +1,446 @@
+{
+  "read360-local": {
+    "width": 360,
+    "method": "local",
+    "errors": [],
+    "blocked": {
+      "mode": "select",
+      "unsafe": true,
+      "blocked": true,
+      "msg": "Yerel kayıt alanına erişilemedi. Eski ilerleme üzerine yazılmayacak.",
+      "disabled": true,
+      "gold": 45,
+      "mission": 0,
+      "manual": false,
+      "receipt": 0,
+      "counters": {
+        "local": 1,
+        "idb": 0,
+        "writes": 0,
+        "deletes": 0
+      }
+    },
+    "before": {
+      "local": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      }
+    },
+    "retryStillDenied": {
+      "mode": "select",
+      "unsafe": true,
+      "blocked": true,
+      "msg": "Yerel kayıt alanına erişilemedi. Eski ilerleme üzerine yazılmayacak.",
+      "disabled": true,
+      "gold": 45,
+      "mission": 0,
+      "manual": false,
+      "receipt": 0,
+      "counters": {
+        "local": 1,
+        "idb": 0,
+        "writes": 0,
+        "deletes": 0
+      }
+    },
+    "recovered": {
+      "mode": "game",
+      "unsafe": false,
+      "blocked": false,
+      "msg": "",
+      "disabled": false,
+      "gold": 691,
+      "mission": 5,
+      "manual": true,
+      "receipt": 1,
+      "counters": {
+        "local": 0,
+        "idb": 0,
+        "writes": 4,
+        "deletes": 0
+      }
+    },
+    "active": {
+      "mode": "game",
+      "unsafe": false,
+      "blocked": false,
+      "msg": "",
+      "disabled": false,
+      "gold": 691,
+      "mission": 5,
+      "manual": true,
+      "receipt": 1,
+      "counters": {
+        "local": 0,
+        "idb": 0,
+        "writes": 6,
+        "deletes": 0
+      }
+    },
+    "final": {
+      "local": {
+        "bytes": 2243,
+        "sha": "31e3854bf886477a5b81da285c88bbdce56d94da2518b0681a714e63e3cfaf39",
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "31e3854bf886477a5b81da285c88bbdce56d94da2518b0681a714e63e3cfaf39",
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      }
+    },
+    "duplicatesRejected": 2,
+    "pass": true
+  },
+  "read360-idb": {
+    "width": 360,
+    "method": "idb",
+    "errors": [],
+    "blocked": {
+      "mode": "select",
+      "unsafe": true,
+      "blocked": true,
+      "msg": "Güvenli kayıt okunamadı. Kayıt yok sayılmadı; tekrar kontrol et.",
+      "disabled": true,
+      "gold": 45,
+      "mission": 0,
+      "manual": false,
+      "receipt": 0,
+      "counters": {
+        "local": 0,
+        "idb": 1,
+        "writes": 0,
+        "deletes": 0
+      }
+    },
+    "before": {
+      "local": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      }
+    },
+    "retryStillDenied": {
+      "mode": "select",
+      "unsafe": true,
+      "blocked": true,
+      "msg": "Güvenli kayıt okunamadı. Kayıt yok sayılmadı; tekrar kontrol et.",
+      "disabled": true,
+      "gold": 45,
+      "mission": 0,
+      "manual": false,
+      "receipt": 0,
+      "counters": {
+        "local": 0,
+        "idb": 1,
+        "writes": 0,
+        "deletes": 0
+      }
+    },
+    "recovered": {
+      "mode": "game",
+      "unsafe": false,
+      "blocked": false,
+      "msg": "",
+      "disabled": false,
+      "gold": 691,
+      "mission": 5,
+      "manual": true,
+      "receipt": 1,
+      "counters": {
+        "local": 0,
+        "idb": 0,
+        "writes": 3,
+        "deletes": 0
+      }
+    },
+    "active": {
+      "mode": "game",
+      "unsafe": false,
+      "blocked": false,
+      "msg": "",
+      "disabled": false,
+      "gold": 691,
+      "mission": 5,
+      "manual": true,
+      "receipt": 1,
+      "counters": {
+        "local": 0,
+        "idb": 0,
+        "writes": 5,
+        "deletes": 0
+      }
+    },
+    "final": {
+      "local": {
+        "bytes": 2243,
+        "sha": "095e4f27518723f807c7810b032ef3f4297e8355dcabd301d84015cc0918106c",
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "095e4f27518723f807c7810b032ef3f4297e8355dcabd301d84015cc0918106c",
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      }
+    },
+    "duplicatesRejected": 2,
+    "pass": true
+  },
+  "read393-local": {
+    "width": 393,
+    "method": "local",
+    "errors": [],
+    "blocked": {
+      "mode": "select",
+      "unsafe": true,
+      "blocked": true,
+      "msg": "Yerel kayıt alanına erişilemedi. Eski ilerleme üzerine yazılmayacak.",
+      "disabled": true,
+      "gold": 45,
+      "mission": 0,
+      "manual": false,
+      "receipt": 0,
+      "counters": {
+        "local": 1,
+        "idb": 0,
+        "writes": 0,
+        "deletes": 0
+      }
+    },
+    "before": {
+      "local": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      }
+    },
+    "retryStillDenied": {
+      "mode": "select",
+      "unsafe": true,
+      "blocked": true,
+      "msg": "Yerel kayıt alanına erişilemedi. Eski ilerleme üzerine yazılmayacak.",
+      "disabled": true,
+      "gold": 45,
+      "mission": 0,
+      "manual": false,
+      "receipt": 0,
+      "counters": {
+        "local": 1,
+        "idb": 0,
+        "writes": 0,
+        "deletes": 0
+      }
+    },
+    "recovered": {
+      "mode": "game",
+      "unsafe": false,
+      "blocked": false,
+      "msg": "",
+      "disabled": false,
+      "gold": 691,
+      "mission": 5,
+      "manual": true,
+      "receipt": 1,
+      "counters": {
+        "local": 0,
+        "idb": 0,
+        "writes": 3,
+        "deletes": 0
+      }
+    },
+    "active": {
+      "mode": "game",
+      "unsafe": false,
+      "blocked": false,
+      "msg": "",
+      "disabled": false,
+      "gold": 691,
+      "mission": 5,
+      "manual": true,
+      "receipt": 1,
+      "counters": {
+        "local": 0,
+        "idb": 0,
+        "writes": 6,
+        "deletes": 0
+      }
+    },
+    "final": {
+      "local": {
+        "bytes": 2243,
+        "sha": "0d4424359e2f1e9e261b863e7de062622b87b79edc4a8553f25f41d43725a47c",
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "0d4424359e2f1e9e261b863e7de062622b87b79edc4a8553f25f41d43725a47c",
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      }
+    },
+    "duplicatesRejected": 2,
+    "pass": true
+  },
+  "read393-idb": {
+    "width": 393,
+    "method": "idb",
+    "errors": [],
+    "blocked": {
+      "mode": "select",
+      "unsafe": true,
+      "blocked": true,
+      "msg": "Güvenli kayıt okunamadı. Kayıt yok sayılmadı; tekrar kontrol et.",
+      "disabled": true,
+      "gold": 45,
+      "mission": 0,
+      "manual": false,
+      "receipt": 0,
+      "counters": {
+        "local": 0,
+        "idb": 1,
+        "writes": 0,
+        "deletes": 0
+      }
+    },
+    "before": {
+      "local": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      }
+    },
+    "retryStillDenied": {
+      "mode": "select",
+      "unsafe": true,
+      "blocked": true,
+      "msg": "Güvenli kayıt okunamadı. Kayıt yok sayılmadı; tekrar kontrol et.",
+      "disabled": true,
+      "gold": 45,
+      "mission": 0,
+      "manual": false,
+      "receipt": 0,
+      "counters": {
+        "local": 0,
+        "idb": 1,
+        "writes": 0,
+        "deletes": 0
+      }
+    },
+    "recovered": {
+      "mode": "game",
+      "unsafe": false,
+      "blocked": false,
+      "msg": "",
+      "disabled": false,
+      "gold": 691,
+      "mission": 5,
+      "manual": true,
+      "receipt": 1,
+      "counters": {
+        "local": 0,
+        "idb": 0,
+        "writes": 4,
+        "deletes": 0
+      }
+    },
+    "active": {
+      "mode": "game",
+      "unsafe": false,
+      "blocked": false,
+      "msg": "",
+      "disabled": false,
+      "gold": 691,
+      "mission": 5,
+      "manual": true,
+      "receipt": 1,
+      "counters": {
+        "local": 0,
+        "idb": 0,
+        "writes": 6,
+        "deletes": 0
+      }
+    },
+    "final": {
+      "local": {
+        "bytes": 2243,
+        "sha": "582fc0c01ac304c6e2c783b45ae2658b7f3ffac0b9c17e37ad9c7b9d5b77557e",
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "582fc0c01ac304c6e2c783b45ae2658b7f3ffac0b9c17e37ad9c7b9d5b77557e",
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      }
+    },
+    "duplicatesRejected": 2,
+    "pass": true
+  }
+}
