@@ -31,3 +31,6 @@ HTML `0230affc6bff015471602542ebd91165bce6044bc41758f5fdb2ae966c0cbd72`; Drive t
 
 ## 04.12.2026 — Karakter netliği test adayı
 Aday HTML `4487029234b7ac0de402b99d6411daa6e5358c6af7d8c9b490bfc147113ab2dd`; özel Drive tam ZIP `e005a2d63061fc98aad141ad17bbab7be18e6797d6c6cb362dd4fa180e5652a2`. 123/123 regresyon ve altı oyuncu görünümünde çizim testleri. [Rapor](qa/3.231-FBX15-Karakter-Netlik/RAPOR.md). Canlı ve fiziksel Android yok.
+
+## 04.12.2026 — FBX15 Sahne Sanatı test adayı
+HTML `0b6478a2c353ffb70ff7785e3f525badc97ff4e68a40bc950785e67320ca382a`; tek index.html özel Drive ZIP `3e9fe7abf542df96fd1720c3a0834fd383265b17565a4432c8ee264773770d4b`. Üç özgün 3D dekor 2.5D oyuna bağlandı; çarpışmalar değişmedi. [Rapor](qa/3.231-FBX15-Sahne-Sanat/RAPOR.md). Fiziksel Android ve dört ileri dış bölge açık.
