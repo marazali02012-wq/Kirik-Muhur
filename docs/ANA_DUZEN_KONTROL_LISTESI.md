@@ -1371,3 +1371,8 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ## 04.12.2026 · Q02: yerel kayıt reddi, yan görev + seviye ödülü
 - [x] Kontrollü gerçek Chromium Fener Yağı 9→10. Tek kayıt yazma reddinde önceki kayıt, altın, XP, eşya, görev makbuzu ve sıra aynı kaldı. Tekrar denemede +50 ve +300 ayrı panelde, +1 eşya, 2.500→2.850, yeniden giriş ve iki çift teslim reddi. [Önce/sonra ve test](../qa/FBX15-P0-Q02-Kayit-Reddi/RAPOR.md). Oyun/ZIP değişmedi.
 - [ ] Q02 kalan ana görev + seviye + gelişim açılışı çakışmaları, kesintide bildirim sırası ve Q03 fiziksel Android ayrı. P0 genel kabulü açık, P1 başlamadı.
+
+## 04.12.2026 · Q02 düzeltme: binek açılışı ödülü bekletmiyor
+- [x] 8. görevde Ay Işığı Geyiği ekranı ana ödülü 8,024 sn geciktiriyordu. İki dar kod değişikliği: ana ödül → aynı işlemdeyse seviye ödülü → geyik sunumu. 393/360 Chromium ilk ana panel 0,129/0,102 sn, kayıt reddi, Ruh Tilkisi/yan ödül regresyonu, doğal 16/12 test kaydının yeni sürümde geri yüklenmesi, 31 JS kontrolü ve görsel karşılaştırma geçti. [Gerçek ekranlar, yama ve test](../qa/FBX15-P0-Q02-Binek-Odul-Sirasi/RAPOR.md).
+- [x] [Özel tam TEST ZIP’i](https://drive.google.com/file/d/1PXG5AT4PPpnsS22XcHlxuVFUR_o2hL7L/view) 52426101 bayt, geri indirme/CRC/SHA doğrulandı. ZIP `6abc4ccc495c1d11538914c10d38856ba2c1637ae9fa476ac2f38ec7bcfaeb09`; HTML `4c6e5bd0cbd73dd78e41dd2fc0e98fd674047d88cf7e295c49709710fcaf8084`.
+- [ ] Sırada Q02 kesinti ve diğer açılış/ödül çakışmaları; Q03, fiziksel Android ve P0 genel kabulü açık. P1/Kule Kat 4 bekliyor.
