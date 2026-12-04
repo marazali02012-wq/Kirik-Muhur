@@ -1,0 +1,196 @@
+{
+  "triangles": 1558,
+  "meshCount": 46,
+  "nodes": 64,
+  "animations": [
+    {
+      "name": "Rün Askeri kök mafsalı",
+      "channels": 2
+    },
+    {
+      "name": "Çift etekli bel dönüşü",
+      "channels": 1
+    },
+    {
+      "name": "Hikâye nöbeti uyluğu -1",
+      "channels": 1
+    },
+    {
+      "name": "İncik ve bot mafsalı -1",
+      "channels": 1
+    },
+    {
+      "name": "Hikâye nöbeti uyluğu 1",
+      "channels": 1
+    },
+    {
+      "name": "İncik ve bot mafsalı 1",
+      "channels": 1
+    },
+    {
+      "name": "Kırmızı levhalı gövde",
+      "channels": 1
+    },
+    {
+      "name": "Çan alınlığı",
+      "channels": 1
+    },
+    {
+      "name": "Çan omuz fosforu -1",
+      "channels": 1
+    },
+    {
+      "name": "Yazıt kumanda eli -1",
+      "channels": 1
+    },
+    {
+      "name": "Çan omuz fosforu 1",
+      "channels": 1
+    },
+    {
+      "name": "Yazıt kumanda eli 1",
+      "channels": 1
+    },
+    {
+      "name": "Askıda mühür kitabı",
+      "channels": 1
+    },
+    {
+      "name": "Ayrık rün kıvılcımı",
+      "channels": 2
+    },
+    {
+      "name": "Mühür kitabı kanadı 1",
+      "channels": 1
+    },
+    {
+      "name": "Mühür kitabı kanadı 2",
+      "channels": 1
+    },
+    {
+      "name": "Yan açılır etek parçası -1",
+      "channels": 1
+    },
+    {
+      "name": "Yan açılır etek parçası 1",
+      "channels": 1
+    }
+  ],
+  "issues": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 18,
+    "numHints": 0,
+    "messages": [
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/0/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/3/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/12/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/13/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/14/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/18/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/19/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/23/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/27/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/28/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/29/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/30/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/31/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/33/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/34/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/35/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/42/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/45/primitives/0/attributes/TEXCOORD_0"
+      }
+    ],
+    "truncated": false
+  }
+}

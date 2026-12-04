@@ -1,0 +1,18 @@
+{
+  "mission": 1,
+  "phase": "travel",
+  "zone": "village",
+  "kills": 0,
+  "coins": 133,
+  "receipts": [
+    "mission-0"
+  ],
+  "shown": [],
+  "auto": true,
+  "intro": false,
+  "manual": false,
+  "paused": false,
+  "hp": 199,
+  "bosses": [],
+  "reward": null
+}
