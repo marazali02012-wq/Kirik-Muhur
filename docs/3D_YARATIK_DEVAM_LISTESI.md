@@ -9,7 +9,8 @@ Bu liste ana P0 görev sırasının yerine geçmez. Yalnız sanat ve mevcut oyun
 - [x] İkinci ve Üçüncü Orman Gölgesi: ayrı 3D görünümler ve gerçek Q01 doğrulaması.
 - [x] Taş Nöbetçi: özgün model, Kırık Tapınak ve Q01 denetimi.
 - [x] Kül Kıvılcımı: özgün uçan köz modeli, Kül Geçidi ve Q01 denetimi.
-- [ ] Yankı, Kristal ve Demir Teras yaratıkları.
+- [x] Yankı Muhafızı: özgün rezonans halkalı model Kristal Harabeleri’nde doğrulandı.
+- [ ] Kristal Bekçisi ve Demir Teras yaratıkları.
 - [ ] Kule/mahzen boss aileleri.
 - [ ] Ay Işığı Geyiği V4: model prototipi hazır (`1666b28`); gerçek altı karakterin kaynakları/ekipmanı ve eyer sekiz yön doğrulaması açık, mevcut binek korunuyor.
 
@@ -66,3 +67,8 @@ Kung Fu Saga ana referans. Özgün füme taş levhalar, amber mühürlü sivri k
 - 320/393 Chromium'da gerçek Kül Geçidi ve tüm 144 kare. Yedi Kül Kıvılcımı kimlik/can/konum/saldırı/savunma/hız eşit. Görünür üçü yeni atlasta; eski görsel geri dönüş ve yabancı bölge/tür izolasyonu geçti. Diğer 25 atlas ve bu seçici dışındaki oyun kodu aynı. Doğal Q01 63→133, tek ödül, yeniden giriş, yinelenen teslim reddi.
 - HTML `75958d01093324d5832d8996f11eba85b13c251b36e2ad1076fb19b515e8cf14`. 50.488.034 bayt tek index.html ZIP SHA-256 `433215914732e88886f0557a056e6dae41b600b05a5f59bc6e3d137a3967d08f`, CRC sağlam. Özel Drive'dan yeniden indirildi. [Test ve yapım kaynakları](../qa/FBX15-Q01-Kul-Kivilcimi/RAPOR.md). Yeni fiziksel Android/Play Store/canlı yok.
 - Sırada Yankı Muhafızı (Kristal Harabeleri), ardından Kristal Bekçisi ve Demir Teras.
+
+## FBX15-Q01 · Yankı Muhafızı
+- Özgün taş maske, açık bronz rezonans halkası ve iki uçuş perdesi. 1.420 üçgen, 8 yön, 5 hareket, 144 alfa kare, Khronos 0/0; kenar kesilmesi yok.
+- 320/393 gerçek oyun Chromium'u; dört Yankı Muhafızının kimliği, canı, konumu ve savaş değerleri aynı. 33. görev eşiği altında yok, 34'te dört; Kristal Bekçileri ve diğer bölgeler değişmedi. Eski echo154 geri dönüşü, ölüm çizimi ve 26 diğer atlas eşitliği. Q01 taze kayıt 63→133 ve tek ödül, yeniden giriş, tekrar reddi.
+- HTML `f4af863d2684b9322c027372fe9fe1973f9ef5e42ae5ee3ddde752fbcd553085`; 50.730.154 bayt tek index.html ZIP SHA-256 `8e7a6f9fa8708fe895f22d076f174f373941c6dae7ae60a1d7cc75263a605425`. Üç özel Drive dosyası geri indirildi. [Testler ve kaynaklar](../qa/FBX15-Q01-Yanki-Muhafizi/RAPOR.md). Fiziksel Android, canlı, ana dal ve Play Store yok. Sırada Kristal Bekçisi.
