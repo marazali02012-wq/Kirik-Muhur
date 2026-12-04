@@ -5,7 +5,8 @@ Bu liste ana P0 görev sırasının yerine geçmez. Yalnız sanat ve mevcut oyun
 - [x] Kül Lordu: ayrıntılı yeni 3D model Q01 test adayına bağlandı; aşağıdaki doğrulama.
 - [x] Kadim Kolos: dört ayaklı yeni 3D dünya bossu test adayına bağlandı; ikinci doğrulama aşağıda.
 - [x] Diken Kurdu: beş animasyonla test adayına bağlandı; aşağıdaki doğrulama.
-- [ ] Gölge, Taş Nöbetçi, Kül Kıvılcımı.
+- [x] Birinci Orman Gölgesi (shade1): yeni model gerçek Q01 ile doğrulandı.
+- [ ] İkinci ve Üçüncü Orman Gölgesi (shade2/3), ardından Taş Nöbetçi ve Kül Kıvılcımı.
 - [ ] Yankı, Kristal ve Demir Teras yaratıkları.
 - [ ] Kule/mahzen boss aileleri.
 - [ ] Ay Işığı Geyiği V4: model prototipi hazır (`1666b28`); gerçek altı karakterin kaynakları/ekipmanı ve eyer sekiz yön doğrulaması açık, mevcut binek korunuyor.
@@ -33,3 +34,10 @@ Oyunun ve 3D kanıtın özel Drive kopyaları yeniden indirilip doğrulandı. QA
 - 144 kare, 8 yön, 5 hareket, alfa kesilmesi yok. 320/393 Chromium'da tüm kareler çizildi, konsol sayfa hatası ve yatay taşma yok. Orman oyun çizicisinde beş kurt çizildi ve kimlikleri, canları, konumları önce/sonra aynı. Yalnız `diken-kurdu` sanat girdisi farklı, diğer 20 varlık ve tablo dışı kod baytları aynı.
 - HTML: `73b9f5901229ade906daec9ef65c7873f6f793840d53ac980088b42c6b7a4144`. Tek index.html ZIP SHA-256 `4a12a4f9ecb7acecb3c13e4d2f36cfb947ffd7e2917023abf25c9955cc3ae9d9`, CRC sağlam. GLB/Blender/QA paketi SHA-256 `31c25488e1b52b258f23cbc0218dc7f9e2defcb85424febbe126111ef5bac1c6`. Özel Drive arşivi ve görsel yeniden indirilip hash eşleşti.
 - Sırada Gölge. Fiziksel Android testi, canlı ve Play Store yok.
+
+## FBX15-Q01 · Birinci Orman Gölgesi
+- [Kung Fu Saga](https://play.google.com/store/apps/details?hl=tr&id=com.rxsjus.an.watt) ana referans. Özgün parçalı tül, seramik maske ve pençe hareketleri. 1494 üçgen, Khronos 0 hata/0 uyarı, 8 yönde 5 hareket, 144 alfa kare, kırpma yok.
+- Yalnız `shade1` çizimi ve yeni atlas. Diğer 21 atlas ve kanca dışındaki tüm kod baytları aynı. 320/393 gerçek Chromium: `shade1` yeni atlasla, `shade2` ve `shade3` eski rolleriyle çiziliyor; beş orman/Yankı varyantı bu atlasa düşmüyor, eski çizim yeni atlas gelmeden de korunuyor. Konum, can ve kimlik aynı.
+- Taze kayıt ve normal arayüzle Q01: üç av ve Bilge’ye dönüş; 63 → 133 altın, tek `mission-0` makbuzu, yeniden girişte aynı, iki çift teslim çağrısı reddedildi.
+- HTML `285bc1f1f7ed168598a7394e5e0bb6585a24fab0b56fe07b67de96f7917199f4`. Tek index.html ZIP SHA-256 `334b0feeed4d5155ff8600b9636e2e9c0060164075329b4335271015f6dcc737`, CRC sağlam. Kaynak/GLB/QA SHA-256 `2bb6db85f6ad2aa2aa0e8d42ef8a51d9bcce1bc94c5a603259e6e8e3394492bd`. Özel Drive'daki üç dosya yeniden indirilip doğrulandı.
+- Sırada Gölge II (`shade2`, hızlı düellocu) ve Gölge III (`shade3`, büyücü); ayrı 3D biçimler. Sonra Taş Nöbetçi. Fiziksel Android, ana dal, canlı ve Play Store yok.
