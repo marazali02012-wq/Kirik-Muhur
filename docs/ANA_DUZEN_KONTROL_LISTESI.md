@@ -1351,3 +1351,7 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ## 04.12.2026 · P0/Q01: Diken Sürüsü
 - [x] Doğal NPC yan görevler 9/12; 3 hedef, +110 altın/+140 XP, tek makbuz, yeniden giriş ve yinelenen teslim reddi. [Oyun kanıtı](../qa/FBX15-Q01-Diken-Surusu/RAPOR.md). İlk 16 ana görev korundu; oyun/ZIP aynı.
 - [ ] Sırada Koyun Erzaklari. Fiziksel Android ve P0 genel kabulü açık.
+
+## 04.12.2026 · P0/Q01: Köyün Erzakları
+- [x] Doğal NPC yan görevler 10/12; 2 hedef, +70 altın/+120 XP, tek makbuz, yeniden giriş ve yinelenen teslim reddi. [Oyun kanıtı](../qa/FBX15-Q01-Koyun-Erzaklari/RAPOR.md). İlk 16 ana görev korundu; oyun/ZIP aynı.
+- [ ] Sırada Gece Otu. Fiziksel Android ve P0 genel kabulü açık.
