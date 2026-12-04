@@ -1476,3 +1476,7 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
 ### FBX15 P0 — Açılışta kayıt okuma hatası
 - 360/393 Chromium 4/4: yerel veya yedek okuma reddinde ilk açılış ve Tekrar Kontrol Et güvenle engellendi; sıfır yazma/silme ve ham kayıt baytları aynı. Okuma dönünce 691, tek makbuz ve duraklatma korundu. [Ekran ve test](../qa/FBX15-P0-Kayit-Sekme/okuma-reddi/RAPOR.md).
 - Kod/ZIP aynı. Sırada tek bozuk kopyanın ham yedeği ve geçerli kayıt güvenliği; fiziksel Android ve genel P0 açık.
+
+### FBX15 P0 — Tek bozuk kayıt kopyası
+- 360/393 Chromium 8/8: yerel/IndexedDB bozuk kopya ham yedeğe alındı; yedek yazılamazken iki asıl alan aynı ve oyun kapalı. Kurtarma sonrası 691 altın, tek makbuz ve duraklama. [Test, ekran ve aynı ZIP](../qa/FBX15-P0-Kayit-Sekme/bozuk-kopya/RAPOR.md).
+- Oyun kodu değişmedi. Sırada iki bozuk kopya ve eksik makbuz; fiziksel Android/P0 ve ileri kapılar açık.

@@ -1,0 +1,986 @@
+{
+  "corp360-idb-allow": {
+    "width": 360,
+    "side": "idb",
+    "denyQuarantine": false,
+    "errors": [],
+    "before": {
+      "local": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": null,
+      "idbBak": null
+    },
+    "injected": {
+      "local": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 36,
+        "sha": "9d19ce158d317d2bb340928f8e8d5a48fa5f80341aac2511cbeaec27c137a6ae",
+        "isInjectedBytes": true
+      },
+      "localBak": null,
+      "idbBak": null
+    },
+    "afterBoot": {
+      "mode": "game",
+      "unsafe": false,
+      "blocked": false,
+      "msg": "",
+      "disabled": false,
+      "gold": 691,
+      "mission": 5,
+      "manual": true,
+      "receipt": 1,
+      "quarantineFails": 0
+    },
+    "active": {
+      "mode": "game",
+      "unsafe": false,
+      "blocked": false,
+      "msg": "",
+      "disabled": false,
+      "gold": 691,
+      "mission": 5,
+      "manual": true,
+      "receipt": 1,
+      "quarantineFails": 0
+    },
+    "restored": {
+      "local": {
+        "bytes": 2243,
+        "sha": "48827bf73b57a19697382ef3992218889b6c7e5dc2127ec9acf157b3304b4241",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "48827bf73b57a19697382ef3992218889b6c7e5dc2127ec9acf157b3304b4241",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": null,
+      "idbBak": {
+        "bytes": 36,
+        "sha": "9d19ce158d317d2bb340928f8e8d5a48fa5f80341aac2511cbeaec27c137a6ae",
+        "isInjectedBytes": true
+      }
+    },
+    "reopen": {
+      "local": {
+        "bytes": 2243,
+        "sha": "172a51cedc3671f7f0c2c93d2c3f362335905b0ae958a81e30b45a5d1ee8a095",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "172a51cedc3671f7f0c2c93d2c3f362335905b0ae958a81e30b45a5d1ee8a095",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": null,
+      "idbBak": {
+        "bytes": 36,
+        "sha": "9d19ce158d317d2bb340928f8e8d5a48fa5f80341aac2511cbeaec27c137a6ae",
+        "isInjectedBytes": true
+      }
+    },
+    "pass": true
+  },
+  "corp360-idb-deny": {
+    "width": 360,
+    "side": "idb",
+    "denyQuarantine": true,
+    "errors": [],
+    "before": {
+      "local": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": null,
+      "idbBak": null
+    },
+    "injected": {
+      "local": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 36,
+        "sha": "9d19ce158d317d2bb340928f8e8d5a48fa5f80341aac2511cbeaec27c137a6ae",
+        "isInjectedBytes": true
+      },
+      "localBak": null,
+      "idbBak": null
+    },
+    "afterBoot": {
+      "mode": "select",
+      "unsafe": true,
+      "blocked": true,
+      "msg": "Güvenli kopya geçersiz ve yedeklenemedi. Kayıt korunuyor.",
+      "disabled": true,
+      "gold": 45,
+      "mission": 0,
+      "manual": false,
+      "receipt": 0,
+      "quarantineFails": 1
+    },
+    "active": {
+      "mode": "game",
+      "unsafe": false,
+      "blocked": false,
+      "msg": "",
+      "disabled": false,
+      "gold": 691,
+      "mission": 5,
+      "manual": true,
+      "receipt": 1,
+      "quarantineFails": 0
+    },
+    "restored": {
+      "local": {
+        "bytes": 2243,
+        "sha": "d3d12c78dd98d7caa9b8eeba3173409544760b0b30e543c00308eafc5d454b21",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "d3d12c78dd98d7caa9b8eeba3173409544760b0b30e543c00308eafc5d454b21",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": null,
+      "idbBak": {
+        "bytes": 36,
+        "sha": "9d19ce158d317d2bb340928f8e8d5a48fa5f80341aac2511cbeaec27c137a6ae",
+        "isInjectedBytes": true
+      }
+    },
+    "reopen": {
+      "local": {
+        "bytes": 2243,
+        "sha": "6cd3b6ed787f31808766cd3a607119e929a43367b26a3cc98618aaff5109bcb4",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "6cd3b6ed787f31808766cd3a607119e929a43367b26a3cc98618aaff5109bcb4",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": null,
+      "idbBak": {
+        "bytes": 36,
+        "sha": "9d19ce158d317d2bb340928f8e8d5a48fa5f80341aac2511cbeaec27c137a6ae",
+        "isInjectedBytes": true
+      }
+    },
+    "pass": true
+  },
+  "corp360-local-allow": {
+    "width": 360,
+    "side": "local",
+    "denyQuarantine": false,
+    "errors": [],
+    "before": {
+      "local": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": null,
+      "idbBak": null
+    },
+    "injected": {
+      "local": {
+        "bytes": 36,
+        "sha": "9d19ce158d317d2bb340928f8e8d5a48fa5f80341aac2511cbeaec27c137a6ae",
+        "isInjectedBytes": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": null,
+      "idbBak": null
+    },
+    "afterBoot": {
+      "mode": "game",
+      "unsafe": false,
+      "blocked": false,
+      "msg": "",
+      "disabled": false,
+      "gold": 691,
+      "mission": 5,
+      "manual": true,
+      "receipt": 1,
+      "quarantineFails": 0
+    },
+    "active": {
+      "mode": "game",
+      "unsafe": false,
+      "blocked": false,
+      "msg": "",
+      "disabled": false,
+      "gold": 691,
+      "mission": 5,
+      "manual": true,
+      "receipt": 1,
+      "quarantineFails": 0
+    },
+    "restored": {
+      "local": {
+        "bytes": 2243,
+        "sha": "f14fc7763b3aee44e0259dbb8b2eb41d3493add33c702b8c4354966e7c43814f",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "f14fc7763b3aee44e0259dbb8b2eb41d3493add33c702b8c4354966e7c43814f",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": {
+        "bytes": 36,
+        "sha": "9d19ce158d317d2bb340928f8e8d5a48fa5f80341aac2511cbeaec27c137a6ae",
+        "isInjectedBytes": true
+      },
+      "idbBak": null
+    },
+    "reopen": {
+      "local": {
+        "bytes": 2243,
+        "sha": "566805a7905bcc0c6b338cb11b31212b685990d19823875b9dbac01f1c4d69c5",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "566805a7905bcc0c6b338cb11b31212b685990d19823875b9dbac01f1c4d69c5",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": {
+        "bytes": 36,
+        "sha": "9d19ce158d317d2bb340928f8e8d5a48fa5f80341aac2511cbeaec27c137a6ae",
+        "isInjectedBytes": true
+      },
+      "idbBak": null
+    },
+    "pass": true
+  },
+  "corp360-local-deny": {
+    "width": 360,
+    "side": "local",
+    "denyQuarantine": true,
+    "errors": [],
+    "before": {
+      "local": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": null,
+      "idbBak": null
+    },
+    "injected": {
+      "local": {
+        "bytes": 36,
+        "sha": "9d19ce158d317d2bb340928f8e8d5a48fa5f80341aac2511cbeaec27c137a6ae",
+        "isInjectedBytes": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": null,
+      "idbBak": null
+    },
+    "afterBoot": {
+      "mode": "select",
+      "unsafe": true,
+      "blocked": true,
+      "msg": "Kayıt korunuyor. Güvenlik kopyası yazılamadığı için otomatik kurtarma durduruldu.",
+      "disabled": true,
+      "gold": 45,
+      "mission": 0,
+      "manual": false,
+      "receipt": 0,
+      "quarantineFails": 1
+    },
+    "active": {
+      "mode": "game",
+      "unsafe": false,
+      "blocked": false,
+      "msg": "",
+      "disabled": false,
+      "gold": 691,
+      "mission": 5,
+      "manual": true,
+      "receipt": 1,
+      "quarantineFails": 0
+    },
+    "restored": {
+      "local": {
+        "bytes": 2243,
+        "sha": "c9c4ed44f73f5a779af1ecc7d9f1883d909dc9c65c78797ebdc36f5241525869",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "c9c4ed44f73f5a779af1ecc7d9f1883d909dc9c65c78797ebdc36f5241525869",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": {
+        "bytes": 36,
+        "sha": "9d19ce158d317d2bb340928f8e8d5a48fa5f80341aac2511cbeaec27c137a6ae",
+        "isInjectedBytes": true
+      },
+      "idbBak": null
+    },
+    "reopen": {
+      "local": {
+        "bytes": 2243,
+        "sha": "d6978c681914596051a1b1484cf8636b4188e72797c82e8dfbaa05f19155cbe7",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "d6978c681914596051a1b1484cf8636b4188e72797c82e8dfbaa05f19155cbe7",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": {
+        "bytes": 36,
+        "sha": "9d19ce158d317d2bb340928f8e8d5a48fa5f80341aac2511cbeaec27c137a6ae",
+        "isInjectedBytes": true
+      },
+      "idbBak": null
+    },
+    "pass": true
+  },
+  "corp393-idb-allow": {
+    "width": 393,
+    "side": "idb",
+    "denyQuarantine": false,
+    "errors": [],
+    "before": {
+      "local": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": null,
+      "idbBak": null
+    },
+    "injected": {
+      "local": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 36,
+        "sha": "9d19ce158d317d2bb340928f8e8d5a48fa5f80341aac2511cbeaec27c137a6ae",
+        "isInjectedBytes": true
+      },
+      "localBak": null,
+      "idbBak": null
+    },
+    "afterBoot": {
+      "mode": "game",
+      "unsafe": false,
+      "blocked": false,
+      "msg": "",
+      "disabled": false,
+      "gold": 691,
+      "mission": 5,
+      "manual": true,
+      "receipt": 1,
+      "quarantineFails": 0
+    },
+    "active": {
+      "mode": "game",
+      "unsafe": false,
+      "blocked": false,
+      "msg": "",
+      "disabled": false,
+      "gold": 691,
+      "mission": 5,
+      "manual": true,
+      "receipt": 1,
+      "quarantineFails": 0
+    },
+    "restored": {
+      "local": {
+        "bytes": 2243,
+        "sha": "880c343de3e360a2d947a43b1cd2d2ed5c3141d6ba59bec94506e80e7a751aa4",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "880c343de3e360a2d947a43b1cd2d2ed5c3141d6ba59bec94506e80e7a751aa4",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": null,
+      "idbBak": {
+        "bytes": 36,
+        "sha": "9d19ce158d317d2bb340928f8e8d5a48fa5f80341aac2511cbeaec27c137a6ae",
+        "isInjectedBytes": true
+      }
+    },
+    "reopen": {
+      "local": {
+        "bytes": 2243,
+        "sha": "efeb149495c7a9be322087ac81c4e5edf7183fbde7e929198771c105303d7c00",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "efeb149495c7a9be322087ac81c4e5edf7183fbde7e929198771c105303d7c00",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": null,
+      "idbBak": {
+        "bytes": 36,
+        "sha": "9d19ce158d317d2bb340928f8e8d5a48fa5f80341aac2511cbeaec27c137a6ae",
+        "isInjectedBytes": true
+      }
+    },
+    "pass": true
+  },
+  "corp393-idb-deny": {
+    "width": 393,
+    "side": "idb",
+    "denyQuarantine": true,
+    "errors": [],
+    "before": {
+      "local": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": null,
+      "idbBak": null
+    },
+    "injected": {
+      "local": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 36,
+        "sha": "9d19ce158d317d2bb340928f8e8d5a48fa5f80341aac2511cbeaec27c137a6ae",
+        "isInjectedBytes": true
+      },
+      "localBak": null,
+      "idbBak": null
+    },
+    "afterBoot": {
+      "mode": "select",
+      "unsafe": true,
+      "blocked": true,
+      "msg": "Güvenli kopya geçersiz ve yedeklenemedi. Kayıt korunuyor.",
+      "disabled": true,
+      "gold": 45,
+      "mission": 0,
+      "manual": false,
+      "receipt": 0,
+      "quarantineFails": 1
+    },
+    "active": {
+      "mode": "game",
+      "unsafe": false,
+      "blocked": false,
+      "msg": "",
+      "disabled": false,
+      "gold": 691,
+      "mission": 5,
+      "manual": true,
+      "receipt": 1,
+      "quarantineFails": 0
+    },
+    "restored": {
+      "local": {
+        "bytes": 2243,
+        "sha": "f2b910a793e2070a9a25724b41f358aa7482e3317c52e4f47f85bb729df53593",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "f2b910a793e2070a9a25724b41f358aa7482e3317c52e4f47f85bb729df53593",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": null,
+      "idbBak": {
+        "bytes": 36,
+        "sha": "9d19ce158d317d2bb340928f8e8d5a48fa5f80341aac2511cbeaec27c137a6ae",
+        "isInjectedBytes": true
+      }
+    },
+    "reopen": {
+      "local": {
+        "bytes": 2243,
+        "sha": "0dd87d81637ae2d29a8ee0d56eeb52b19a02b5895c4fd2025576843f072190fb",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "0dd87d81637ae2d29a8ee0d56eeb52b19a02b5895c4fd2025576843f072190fb",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": null,
+      "idbBak": {
+        "bytes": 36,
+        "sha": "9d19ce158d317d2bb340928f8e8d5a48fa5f80341aac2511cbeaec27c137a6ae",
+        "isInjectedBytes": true
+      }
+    },
+    "pass": true
+  },
+  "corp393-local-allow": {
+    "width": 393,
+    "side": "local",
+    "denyQuarantine": false,
+    "errors": [],
+    "before": {
+      "local": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": null,
+      "idbBak": null
+    },
+    "injected": {
+      "local": {
+        "bytes": 36,
+        "sha": "9d19ce158d317d2bb340928f8e8d5a48fa5f80341aac2511cbeaec27c137a6ae",
+        "isInjectedBytes": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": null,
+      "idbBak": null
+    },
+    "afterBoot": {
+      "mode": "game",
+      "unsafe": false,
+      "blocked": false,
+      "msg": "",
+      "disabled": false,
+      "gold": 691,
+      "mission": 5,
+      "manual": true,
+      "receipt": 1,
+      "quarantineFails": 0
+    },
+    "active": {
+      "mode": "game",
+      "unsafe": false,
+      "blocked": false,
+      "msg": "",
+      "disabled": false,
+      "gold": 691,
+      "mission": 5,
+      "manual": true,
+      "receipt": 1,
+      "quarantineFails": 0
+    },
+    "restored": {
+      "local": {
+        "bytes": 2243,
+        "sha": "26d442e1fd9877d9759da478443bf7528c53ba818b071864161e42a793323e57",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "26d442e1fd9877d9759da478443bf7528c53ba818b071864161e42a793323e57",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": {
+        "bytes": 36,
+        "sha": "9d19ce158d317d2bb340928f8e8d5a48fa5f80341aac2511cbeaec27c137a6ae",
+        "isInjectedBytes": true
+      },
+      "idbBak": null
+    },
+    "reopen": {
+      "local": {
+        "bytes": 2243,
+        "sha": "e95e7367ecd7c57fcfbb39282d424508eb49b06f4ad40dfcfa09cf2f8e10d7d8",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "e95e7367ecd7c57fcfbb39282d424508eb49b06f4ad40dfcfa09cf2f8e10d7d8",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": {
+        "bytes": 36,
+        "sha": "9d19ce158d317d2bb340928f8e8d5a48fa5f80341aac2511cbeaec27c137a6ae",
+        "isInjectedBytes": true
+      },
+      "idbBak": null
+    },
+    "pass": true
+  },
+  "corp393-local-deny": {
+    "width": 393,
+    "side": "local",
+    "denyQuarantine": true,
+    "errors": [],
+    "before": {
+      "local": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": null,
+      "idbBak": null
+    },
+    "injected": {
+      "local": {
+        "bytes": 36,
+        "sha": "9d19ce158d317d2bb340928f8e8d5a48fa5f80341aac2511cbeaec27c137a6ae",
+        "isInjectedBytes": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "39590ea8dc8f1227df3c2d0a5390b5cc154db772471845c645d5978e500f7fd3",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": null,
+      "idbBak": null
+    },
+    "afterBoot": {
+      "mode": "select",
+      "unsafe": true,
+      "blocked": true,
+      "msg": "Kayıt korunuyor. Güvenlik kopyası yazılamadığı için otomatik kurtarma durduruldu.",
+      "disabled": true,
+      "gold": 45,
+      "mission": 0,
+      "manual": false,
+      "receipt": 0,
+      "quarantineFails": 1
+    },
+    "active": {
+      "mode": "game",
+      "unsafe": false,
+      "blocked": false,
+      "msg": "",
+      "disabled": false,
+      "gold": 691,
+      "mission": 5,
+      "manual": true,
+      "receipt": 1,
+      "quarantineFails": 0
+    },
+    "restored": {
+      "local": {
+        "bytes": 2243,
+        "sha": "83fd359c9449081e468a197194d1413700b5fa2517898796a62e9e17be15d7b0",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "83fd359c9449081e468a197194d1413700b5fa2517898796a62e9e17be15d7b0",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": {
+        "bytes": 36,
+        "sha": "9d19ce158d317d2bb340928f8e8d5a48fa5f80341aac2511cbeaec27c137a6ae",
+        "isInjectedBytes": true
+      },
+      "idbBak": null
+    },
+    "reopen": {
+      "local": {
+        "bytes": 2243,
+        "sha": "44ee8ccf7c8620f74359fee8243d0e5298c4357854bfdcdd0f8337f2f6aec976",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "idb": {
+        "bytes": 2243,
+        "sha": "44ee8ccf7c8620f74359fee8243d0e5298c4357854bfdcdd0f8337f2f6aec976",
+        "isInjectedBytes": false,
+        "mission": 5,
+        "gold": 691,
+        "receipt": 1,
+        "manual": true
+      },
+      "localBak": {
+        "bytes": 36,
+        "sha": "9d19ce158d317d2bb340928f8e8d5a48fa5f80341aac2511cbeaec27c137a6ae",
+        "isInjectedBytes": true
+      },
+      "idbBak": null
+    },
+    "pass": true
+  }
+}
