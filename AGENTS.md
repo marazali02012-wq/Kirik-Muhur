@@ -28,3 +28,6 @@ Tam FBX15 hash zincirinden oluşturulan ayrı aday. Oyun ZIP SHA-256 `d3292d8f2a
 
 ## 04.12.2026 — FBX15 G01 Görsel-3D test adayı
 HTML `0230affc6bff015471602542ebd91165bce6044bc41758f5fdb2ae966c0cbd72`; Drive tam ZIP `ab5770b0951da5ba50d1576d14508d2ff8248399de3a1e652926999583baa409`. 58 G01 görseli, kadın tılsımında gerçek 3D model önizlemesi. [Tam sonuç](qa/3.231-FBX15-G01-Gorsel-3D/RAPOR.md). Canlı, ana dal ve fiziksel Android değişmedi.
+
+## 04.12.2026 — Karakter netliği test adayı
+Aday HTML `4487029234b7ac0de402b99d6411daa6e5358c6af7d8c9b490bfc147113ab2dd`; özel Drive tam ZIP `e005a2d63061fc98aad141ad17bbab7be18e6797d6c6cb362dd4fa180e5652a2`. 123/123 regresyon ve altı oyuncu görünümünde çizim testleri. [Rapor](qa/3.231-FBX15-Karakter-Netlik/RAPOR.md). Canlı ve fiziksel Android yok.
