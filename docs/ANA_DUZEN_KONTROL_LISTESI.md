@@ -1307,3 +1307,7 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ## 04.12.2026 · P0/Q01: Kül Tepesi ve Yıkık Köprü
 - [x] 13. görev doğal Chromium: iki ayrı keşif 0→1→2, Münzevi Sela teslimi +170 (1.891→2.061), bir makbuz, yeniden giriş, iki çift teslim reddi. [Kanıt](../qa/FBX15-Q01-Kul-Tepesi-Kopru/RAPOR.md). FBX15-P0 V2 oyun/ZIP aynı.
 - [ ] 14. doğal Dikenli Tehdit. Q01/08.1, fiziksel Android ve P1 kapısı açık.
+
+## 04.12.2026 · P0/Q01: Kıvılcım Özü yan görevi
+- [x] 14. ana görev kilitliyken gerçek Kıvılcım Özü: dört av, Münzevi Sela, +170 XP, +130 altın, ayrıca ayrı seviye 10 +300; av +36 dahil 2.061→2.527. İki ayrı tek makbuz, kalıcı kayıt ve yan ödülde çift teslim reddi. [Kanıt](../qa/FBX15-Q01-Kivilcim-Ozu/RAPOR.md). V2 oyun/ZIP aynı.
+- [ ] 14. Dikenli Tehdit: seviye 11/güç 300. Doğal yan görev ve ekipman; Q01/08.1 ve P1 kilitleri sürüyor.
