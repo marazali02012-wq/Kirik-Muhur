@@ -1331,3 +1331,7 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ## 04.12.2026 · P0/Q01: Uyanan Nöbetçiler
 - [x] 15. ana görev, doğal 393 Chromium. Ruh Ormanı→Kırık Tapınak, iki Taş Nöbetçi, +20 av, Yazman Tara +185, 3.324→3.529. Tek makbuz, yeniden giriş ve iki çift teslim reddi. [Kanıt](../qa/FBX15-Q01-Uyanan-Nobetciler/RAPOR.md). Oyun/ZIP aynı.
 - [ ] 16. Kül Lordu, aynı anda tek canlı hedef ve tek teslim. 12 NPC yan görevlerin genel kabulü, Android, Q01/08.1 ve P1 kapısı açık.
+
+## 04.12.2026 · P0/Q01: Kül Lordu (ilk 16 ana görev doğrulandı)
+- [x] 16. ana görev doğal 393 Chromium: 38 örneklenmiş durum, tek `ashlord1`, en çok bir canlı boss, can 1.265→0 ve tek görev ilerlemesi. +60 ganimet, Varan +260 görev; 3.529→3.849, tek makbuz, yeniden giriş, iki çift teslim reddi ve sayfa hatası 0. [Kanıt](../qa/FBX15-Q01-Kul-Lordu-Tek-Boss/RAPOR.md). Yan Göreve Devam TEST oyun/ZIP aynı.
+- [ ] Q01 doğal NPC yan görevler 5/12: Kayıp Sayfalar, Kıvılcım Özü, Kül Nöbeti, Taş Nöbeti ve Dikenli Sınır geçti. Kalan Fener Yağı, Şifalı Yosun, Nöbetçi Çekirdeği, Diken Sürüsü, Köyün Erzakları, Gece Otu, Unutulan Kayıtlar. Q01'in tümü açık; Q02–Q04, 08.1/fiziksel Android ve P1 kapısı korunur.
