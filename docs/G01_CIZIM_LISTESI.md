@@ -31,3 +31,10 @@ Sanat yönü: mevcut KayKit 2.5D/piksel dünyasıyla uyumlu özgün doğu-fantas
 - `assets/ui/g01/A01_ana_panel.png` — 1597904 bayt, SHA256 `056984ac3525b6ed0c529bff12b3594ecfdc568eea48fd38844d2995688bc6d8`
 - `assets/ui/g01/A02_kucuk_bilgi_paneli.png` — 1437384 bayt, SHA256 `001a38c287447224cf4b4155f86f7750c963a59af749e20e4a86b2d5e44782b8`
 ZIP: `Kirik_Muhur_G01_A01_A02.zip`, 2878789 bayt, SHA256 `9d0b30ed436c0645fd6e7b5a035f0bc6ee35483e8715c116808775f0abac3e86`. CRC ve orijinal dosya baytları doğrulandı. A01/A02 yüklemeleri doğrulandı; sıradaki çizim A03. PNG/ZIP doğrudan aktarılamazsa aynı Base64 yöntemini kullan: yerelde 4096 karakterlik satırlar halinde kodla, dosyayı bağlayıcı üzerinden eksiksiz oku, Git blob oluştur, ağaca ekle ve dalı güncelle; SHA ve boyutu doğrula. HTML entegrasyonu ayrı aşamadır.
+
+## 04.12.2026 — G01 KayKit görsel paketi
+- A01–A04 mevcut kaynaklardan doğrulandı; A05 önceki WebP kaynağından geri alındı. A06 ile B–F (55 yeni varlık, beş E renk varyantı dahil) üretildi. Toplam 60 ayrı WebP: 6 panel, 7 buton, 18 sistem ikonu, 14 durum/kaynak ikonu, 5 nadirlik çerçevesi, 10 ekipman yuvası.
+- Nadirlikler doğrulanmış FBX10 HTML içindeki KM332_RAR: Sıradan, Nadir, Destansı, Efsanevi, Kadim. Yeni oyun nadirliği eklenmedi.
+- Dört Chromium telefon görünümünde 60/60 açıldı, yatay taşma yok, uyarı açma/kapatma geçti. Görsel taramada 36–44 CSS px ikonlar kontrol edildi; bu bağımsız bileşen testi, gerçek oyun veya fiziksel Android testi değil.
+- Özel Drive paketinin ZIP CRC'si ve yeniden indirme SHA-256 değeri doğrulandı: `7df728096a086fde45ad54bd6559ceb8b50c5f199ca940f0c41e0c35765a98c2`. Özel paylaşım bağlantısı bu herkese açık depoya yazılmadı. Dosya manifesti ve QA sonucu burada.
+- G (gerçek oyun entegrasyonu ve Rol pilotu), fiziksel Android ve sanat kabulü açık. Ana index, kayıt ve mekanikler değişmedi.
