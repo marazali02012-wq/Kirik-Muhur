@@ -1261,3 +1261,8 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 
 - [x] Kemik Nöbetçisi sürümünde iki temiz profilden ikinci hikâye görevi: gerçek köy → orman → tapınak, tek muhafızla savaş, köyde 208 → 348 altın, tek ödül ve yeniden giriş. [Test, ekranlar ve tekrar çalıştırma](../qa/FBX15-Q01-Muhafiz/RAPOR.md).
 - [ ] Köydeki Kayıp İz, sonraki doğal şartlar, kalan Q01 ve fiziksel Android açık. 08.1 genel kabulü açık.
+
+## FBX15-Q01 · Köydeki Kayıp İz
+
+- [x] İkinci görevin gerçek kaydından üçüncü görev: iz inceleme, Bilge’ye otomatik teslim, 348 → 426 altın, yeniden giriş ve yinelenen teslim reddi. [Kanıtlar](../qa/FBX15-Q01-Kayip-Iz/RAPOR.md).
+- [ ] Dördüncü görevin seviye şartı ve sonraki doğal rota açık. Önceki boss kabulü c3dcf6237f4ef2cc8667105c04af985f6c334464.
