@@ -1463,3 +1463,9 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
 - [x] Tam HTML, CRC/SHA-256 ve TEST ZIP kaydı. ZIP iki isteğe bağlı parça halinde de hazırlanmıştır. [Dosyalar ve boyutlar](../releases/FBX15-P0-Savas-Duraklatma/BIRLESTIRME.md).
 - [ ] P0 ve Q03 genel kabulü, fiziksel Android, ölüm/dirilme/aynı göreve dönüş ve ileri görevler açık. Arşiv VM'de iki sürümde de aynı 39/50 test `kmHasOwn` bağlamı eksikliğinden başarısız. 08.1 ve P1/ileri aşamalar bekliyor.
 - [ ] Q03 görsel kenar durumu. Ruh Ormanı geçit etiketi kamera kenarındayken sol taraftan kırpılıyor. Eski ve yeni savaş karelerinde görüldü. [Gerçek ekran](../qa/FBX15-P0-Savas-Duraklatma/gorsel/jump-once-sonra.jpg).
+
+### 04.12.2026 · FBX15-P0-Dirilme-Rotası
+
+- [x] P0 / Q03 / M23 alt düzeltmesi. Açık dünya ölümünde kayıtlı görev duraklatılır. Dirildikten veya kaydı açtıktan sonra Devam Et aynı avı sürdürür. 360×800 ve 393×852 koşularında gerçek ölüm/dirilme, 1/3 koruma, rota ve tek NPC ödülü doğrulandı. Önceki savaş durdurma regresyonu 6/6. [Kaynak, test ve önce/sonra](../qa/FBX15-P0-Dirilme-Rotasi/RAPOR.md).
+- [x] Tam HTML ve iki parçalı ZIP kaydı. [CRC, boyut ve SHA-256](../releases/FBX15-P0-Dirilme-Rotasi/BIRLESTIRME.md).
+- [ ] Sıradaki P0 kabulü fiziksel Android, zindan ölümü ve ileri görevlerin kayıt/rota/ödül zinciri. 08.1 ve P1/ileri aşamalar bekliyor.
