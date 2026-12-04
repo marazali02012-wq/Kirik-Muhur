@@ -1,0 +1,47 @@
+[
+  {
+    "width": 360,
+    "restored": {
+      "hero": "",
+      "coins": 45,
+      "receipts": [],
+      "pos": [
+        504,
+        568
+      ],
+      "index": 0
+    },
+    "quest": "travel",
+    "errors": []
+  },
+  {
+    "width": 393,
+    "restored": {
+      "hero": "",
+      "coins": 45,
+      "receipts": [],
+      "pos": [
+        506,
+        567
+      ],
+      "index": 0
+    },
+    "quest": "travel",
+    "errors": []
+  },
+  {
+    "width": 412,
+    "restored": {
+      "hero": "",
+      "coins": 45,
+      "receipts": [],
+      "pos": [
+        502,
+        569
+      ],
+      "index": 0
+    },
+    "quest": "travel",
+    "errors": []
+  }
+]

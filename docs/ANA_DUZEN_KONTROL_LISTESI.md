@@ -1245,3 +1245,9 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 
 ## 3.231-P0.9-Mail TEST — 08.1 posta kimliği (01.12.2026)
 - [ ] P0.7 ve FBX10 temellerinde çift posta kimliği ve kuşanılmış kimlik aktarımı engellendi. Her temel 13/16 → 16/16, toplam 32/32 kontrollü Node; 60 JS ayrıştırma. Sadece 42 baytlık koruma değişikliği, diğer tüm baytlar aynı. Gerçek tarayıcı/Android, görsel kabul ve doğal görev/ganimet açık. Ana index/main korunur. [Kaynak ve rapor](../qa/3.231-P0.9-Mail/RAPOR.md). Sırada görev durdurma/devam ve kayıt güvenliği; 08.1 açık, 09'a geçilmedi.
+
+## 04.12.2026 · FBX15-P0-Kayit · görev durdurma ve yeniden giriş
+
+- [x] Durdurulan ilk görevi kaydet, oyunu yeniden aç, konumu ve görev durumunu koru, HUD üzerinden devam et ve Bilge’den görevi al. Üç dikey Chromium ekranında doğal akış geçti. İlk sürümde kayıt kontrolü üçünde de takıldı.
+- [ ] 08.1 ve Q01 açık. Doğal ilk savaş, NPC teslimi, tek ödül, tekrar giriş ve fiziksel Android doğrulaması sırada.
+- [Testler, ekran görüntüleri, sürüm ve tam ZIP bilgisi](../qa/FBX15-P0-Kayit/RAPOR.md)
