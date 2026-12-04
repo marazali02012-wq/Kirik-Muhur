@@ -1,0 +1,314 @@
+{
+  "before": {
+    "maxHp": 410,
+    "mode": "game",
+    "mp": 78,
+    "maxMp": 134,
+    "m": 16,
+    "phase": "ready",
+    "zone": "forest",
+    "hp": 176,
+    "gold": 4389,
+    "lv": 12,
+    "xp": 587,
+    "power": 341,
+    "gate": {
+      "kind": "growth",
+      "lv": 14,
+      "power": 0
+    },
+    "av": {
+      "day": 20791,
+      "lastAt": 1796390930410,
+      "budget": 95,
+      "used": 95
+    },
+    "side": null,
+    "step": null,
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "side327-pages",
+      "mission-10",
+      "mission-11",
+      "mission-12",
+      "side327-ember",
+      "lv335-10",
+      "side327-ashPatrol",
+      "side327-stonePatrol",
+      "side327-thornPatrol",
+      "mission-13",
+      "mission-14",
+      "mission-15",
+      "side327-lamp",
+      "side327-moss",
+      "side327-core",
+      "side327-pack",
+      "side327-villageSupply",
+      "side327-forestHerbs"
+    ],
+    "rendered": null,
+    "open": false,
+    "pos": [
+      358,
+      357
+    ],
+    "auto": false,
+    "autoMain": false,
+    "manual": false,
+    "label": "GELİŞİM ŞARTLARI ›",
+    "aria": null,
+    "action": null
+  },
+  "definition": {
+    "id": "templeRecords",
+    "npc": "scribe",
+    "zone": "arena",
+    "title": "Unutulan Kayıtlar",
+    "detail": "Tapınakta iki eski kaydı bul",
+    "kind": "collect",
+    "target": "arena",
+    "points": [
+      {
+        "x": 300,
+        "y": 450,
+        "label": "Eski kayıt"
+      },
+      {
+        "x": 1150,
+        "y": 420,
+        "label": "Eski kayıt"
+      }
+    ],
+    "from": 7,
+    "coin": 120,
+    "xp": 220,
+    "mat": 3,
+    "status": "available",
+    "need": 2
+  },
+  "completion": {
+    "maxHp": 410,
+    "mode": "game",
+    "mp": 100,
+    "maxMp": 134,
+    "m": 16,
+    "phase": "ready",
+    "zone": "arena",
+    "hp": 129,
+    "gold": 4509,
+    "lv": 12,
+    "xp": 807,
+    "power": 341,
+    "gate": {
+      "kind": "growth",
+      "lv": 14,
+      "power": 0
+    },
+    "av": {
+      "day": 20791,
+      "lastAt": 1796390945346,
+      "budget": 95,
+      "used": 95
+    },
+    "side": null,
+    "step": {
+      "st": "done",
+      "n": 2
+    },
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "side327-pages",
+      "mission-10",
+      "mission-11",
+      "mission-12",
+      "side327-ember",
+      "lv335-10",
+      "side327-ashPatrol",
+      "side327-stonePatrol",
+      "side327-thornPatrol",
+      "mission-13",
+      "mission-14",
+      "mission-15",
+      "side327-lamp",
+      "side327-moss",
+      "side327-core",
+      "side327-pack",
+      "side327-villageSupply",
+      "side327-forestHerbs",
+      "side327-templeRecords"
+    ],
+    "rendered": "side327-templeRecords",
+    "open": true,
+    "pos": [
+      441,
+      718
+    ],
+    "auto": false,
+    "autoMain": false,
+    "manual": false,
+    "label": "GELİŞİM ŞARTLARI ›",
+    "aria": null,
+    "action": null
+  },
+  "reward": {
+    "id": "side327-templeRecords",
+    "title": "Unutulan Kayıtlar",
+    "npc": "Yazman Tara",
+    "coin": 120,
+    "xp": 220,
+    "mat": 3
+  },
+  "reload": {
+    "maxHp": 410,
+    "mode": "game",
+    "mp": 100,
+    "maxMp": 134,
+    "m": 16,
+    "phase": "ready",
+    "zone": "arena",
+    "hp": 129,
+    "gold": 4509,
+    "lv": 12,
+    "xp": 807,
+    "power": 341,
+    "gate": {
+      "kind": "growth",
+      "lv": 14,
+      "power": 0
+    },
+    "av": {
+      "day": 20791,
+      "lastAt": 1796390948748,
+      "budget": 95,
+      "used": 95
+    },
+    "side": null,
+    "step": {
+      "st": "done",
+      "n": 2
+    },
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "side327-pages",
+      "mission-10",
+      "mission-11",
+      "mission-12",
+      "side327-ember",
+      "lv335-10",
+      "side327-ashPatrol",
+      "side327-stonePatrol",
+      "side327-thornPatrol",
+      "mission-13",
+      "mission-14",
+      "mission-15",
+      "side327-lamp",
+      "side327-moss",
+      "side327-core",
+      "side327-pack",
+      "side327-villageSupply",
+      "side327-forestHerbs",
+      "side327-templeRecords"
+    ],
+    "rendered": null,
+    "open": false,
+    "pos": [
+      441,
+      718
+    ],
+    "auto": false,
+    "autoMain": false,
+    "manual": false,
+    "label": "GELİŞİM ŞARTLARI ›",
+    "aria": null,
+    "action": null
+  },
+  "blockedDuplicate": 1,
+  "deaths": [],
+  "pageErrors": [],
+  "zoneAndProgressTransitions": [
+    [
+      [
+        "forest",
+        null,
+        null
+      ],
+      0.0
+    ],
+    [
+      [
+        "arena",
+        null,
+        null
+      ],
+      5.34
+    ],
+    [
+      [
+        "arena",
+        0,
+        "active"
+      ],
+      6.38
+    ],
+    [
+      [
+        "arena",
+        1,
+        "active"
+      ],
+      7.4
+    ],
+    [
+      [
+        "arena",
+        2,
+        "active"
+      ],
+      10.87
+    ],
+    [
+      [
+        "arena",
+        2,
+        "done"
+      ],
+      14.74
+    ]
+  ]
+}
