@@ -1367,3 +1367,7 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ## 04.12.2026 · Q01 doğal test bölümünün kapanışı
 - [x] 16/16 ana ve 12/12 NPC yan görevi. [Tek sayfalık test dizini](../qa/FBX15-P0-Q01-Kabul/RAPOR.md).
 - [ ] Q02 ödül/kayıt ve panel sırası. Q03 fiziksel Android, Q04 ve P1 ayrı.
+
+## 04.12.2026 · Q02: yerel kayıt reddi, yan görev + seviye ödülü
+- [x] Kontrollü gerçek Chromium Fener Yağı 9→10. Tek kayıt yazma reddinde önceki kayıt, altın, XP, eşya, görev makbuzu ve sıra aynı kaldı. Tekrar denemede +50 ve +300 ayrı panelde, +1 eşya, 2.500→2.850, yeniden giriş ve iki çift teslim reddi. [Önce/sonra ve test](../qa/FBX15-P0-Q02-Kayit-Reddi/RAPOR.md). Oyun/ZIP değişmedi.
+- [ ] Q02 kalan ana görev + seviye + gelişim açılışı çakışmaları, kesintide bildirim sırası ve Q03 fiziksel Android ayrı. P0 genel kabulü açık, P1 başlamadı.
