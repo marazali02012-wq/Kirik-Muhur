@@ -1,0 +1,12 @@
+{
+  "360": {
+    "variants": 100,
+    "checks": "all R1–R10 and two model tags, stars 1–5",
+    "css_only": true
+  },
+  "393": {
+    "variants": 100,
+    "checks": "all R1–R10 and two model tags, stars 1–5",
+    "css_only": true
+  }
+}
