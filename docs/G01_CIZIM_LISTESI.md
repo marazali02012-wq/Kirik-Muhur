@@ -38,3 +38,6 @@ ZIP: `Kirik_Muhur_G01_A01_A02.zip`, 2878789 bayt, SHA256 `9d0b30ed436c0645fd6e7b
 - Dört Chromium telefon görünümünde 60/60 açıldı, yatay taşma yok, uyarı açma/kapatma geçti. Görsel taramada 36–44 CSS px ikonlar kontrol edildi; bu bağımsız bileşen testi, gerçek oyun veya fiziksel Android testi değil.
 - Özel Drive paketinin ZIP CRC'si ve yeniden indirme SHA-256 değeri doğrulandı: `7df728096a086fde45ad54bd6559ceb8b50c5f199ca940f0c41e0c35765a98c2`. Özel paylaşım bağlantısı bu herkese açık depoya yazılmadı. Dosya manifesti ve QA sonucu burada.
 - G (gerçek oyun entegrasyonu ve Rol pilotu), fiziksel Android ve sanat kabulü açık. Ana index, kayıt ve mekanikler değişmedi.
+
+## 04.12.2026 — R1–R10 çizim eki
+24 temel KayKit uyumlu çizim, 12 eşya ailesi × 10 kademe = 120 WebP. Önceki 60 WebP korunarak toplu pakete eklendi. Kademe renkleri nadirlikten ayrı; ilk 10 gerçek ad aynen korundu. 4 sanal telefon boyutunda 120/120 açıldı, 40 kademe filtresi geçti. Özel Drive ZIP SHA-256: `1dc70a7d47a4882865910a568954f7321ca463150cc8cc4db428811817196916`. Oyun entegrasyonu ve fiziksel Android açık.
