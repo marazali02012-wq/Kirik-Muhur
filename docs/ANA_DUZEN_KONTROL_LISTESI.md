@@ -1315,3 +1315,7 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ## 04.12.2026 · P0/Q01: Kül Nöbeti yan görevi
 - [x] Altı Kül Kıvılcımı, Varan teslimi tek +180 altın/+350 XP; av +54, 2.527→2.761, Sv10/442 XP. Normal av XP 95/95, ana görev ve şartı değişmedi. Yeniden giriş ve çift teslim reddi. [Kanıt](../qa/FBX15-Q01-Kul-Nobeti/RAPOR.md).
 - [ ] 14. Dikenli Tehdit öncesi kalan yan görev, Lv11/güç300. P1 kapısı ve fiziksel Android açık.
+
+## 04.12.2026 · P0 düzeltme: yan göreve doğru geri dön
+- [x] Taş Nöbeti doğal 1/4 durdurma ve yeniden girişte ana görev kilidi yan görevin düğmesini “Gelişim Şartları” diye yanlış etiketliyordu. Mevcut devam eylemi korunup görünür/erişilebilir “Devam Et” yapıldı. Gerçek 393×852 ve 360×800 Chromium, konum/ilerleme, reload→devam→4/4, tek +140 altın/+250 XP ve çift teslim reddi. Ana görev 1–6, Sv4 şartı, 5. görev durdurma ve 31 JS parçası geçti. [Yama ve görsel](../qa/FBX15-P0-Yan-Goreve-Devam/RAPOR.md). [Yeni doğrulanmış TEST ZIP’i](https://drive.google.com/file/d/11w6VWBC93t6HzKB0jWku8Rp2NHfyyY9e/view) e93db20865942e956bcfc95cc97efeb7e82579d0a70d8257dc4c2229c3a39704, HTML 2002f2f1b7e13ef18d8c76bbb9937904f0f7e4e9e2d9adfe222d8f8b0440a507.
+- [ ] 14. ana görev Sv11/güç300: Dikenli Sınır yan görevinin doğal XP'si. Q01/08.1, Android ve P1 kapısı açık.
