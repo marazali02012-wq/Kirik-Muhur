@@ -1456,3 +1456,7 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ### FBX15 P0 — Eski sekme beşinci görev ödülünü geri alıyor
 
 FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. İlk dört görev normal oyunla tamamlandı. İkinci sekmede Ormandaki Ruh Parçaları teslimi 595 → 691 altın ve tek makbuz verdi. Eski sekmeden çıkınca üçüncü sekmede 595 altın görüldü, görev yeniden açıldı. 393×852 Chromium koşusunda hata yeniden üretildi. Sonraki iş iki sekmenin aynı kayda yazmasını engellemek ve yeniden açılışı doğrulamak. [Başlangıç, teslim, çıkış ve yeniden açılış ölçümleri](../qa/FBX15-P0-Kayit-Sekme/once/sonuc.json) · [Ödül ekranı](../qa/FBX15-P0-Kayit-Sekme/once/teslim.jpg) · [Yeniden açılış](../qa/FBX15-P0-Kayit-Sekme/once/yeniden-acilis.jpg).
+
+### FBX15 P0 — Beşinci görevde eski sekme kayıp regresyonu ayrı adayda geçti
+- 360/393 Chromium: aynı doğal ilk dört görev, 595→691→691; eski sekme yazamadı, iki kayıt ve bir makbuz korundu. [Kanıt, kaynak ve doğrulanan GitHub test ZIP'i](../qa/FBX15-P0-Kayit-Sekme/dogrulama/RAPOR.md).
+- Bağımsız QA kaydı; oyun kodu birleştirilmedi. Fiziksel Android ve genel P0 kabulü açık, P1 bekliyor.

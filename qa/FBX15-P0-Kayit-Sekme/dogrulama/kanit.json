@@ -1,0 +1,278 @@
+[
+  {
+    "viewport": [
+      360,
+      800
+    ],
+    "result": "passed",
+    "pageErrors": [],
+    "staleWrites": {
+      "write": false,
+      "reset": false,
+      "recover": false,
+      "queued": false
+    },
+    "oldCanPlay": false,
+    "duplicateRejectedTwice": true,
+    "old": {
+      "mission": 4,
+      "coins": 595,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3"
+      ]
+    },
+    "delivery": {
+      "mission": 5,
+      "coins": 691,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4"
+      ]
+    },
+    "reopened": {
+      "mission": 5,
+      "coins": 691,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4"
+      ]
+    },
+    "deliveredToDisk": {
+      "local": {
+        "mission": 5,
+        "coins": 691,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4"
+        ]
+      },
+      "backup": {
+        "mission": 5,
+        "coins": 691,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4"
+        ]
+      }
+    },
+    "afterOldExit": {
+      "local": {
+        "mission": 5,
+        "coins": 691,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4"
+        ]
+      },
+      "backup": {
+        "mission": 5,
+        "coins": 691,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4"
+        ]
+      }
+    },
+    "reopenedDisk": {
+      "local": {
+        "mission": 5,
+        "coins": 691,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4"
+        ]
+      },
+      "backup": {
+        "mission": 5,
+        "coins": 691,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4"
+        ]
+      }
+    }
+  },
+  {
+    "viewport": [
+      393,
+      852
+    ],
+    "result": "passed",
+    "pageErrors": [],
+    "staleWrites": {
+      "write": false,
+      "reset": false,
+      "recover": false,
+      "queued": false
+    },
+    "oldCanPlay": false,
+    "duplicateRejectedTwice": true,
+    "old": {
+      "mission": 4,
+      "coins": 595,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3"
+      ]
+    },
+    "delivery": {
+      "mission": 5,
+      "coins": 691,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4"
+      ]
+    },
+    "reopened": {
+      "mission": 5,
+      "coins": 691,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4"
+      ]
+    },
+    "deliveredToDisk": {
+      "local": {
+        "mission": 5,
+        "coins": 691,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4"
+        ]
+      },
+      "backup": {
+        "mission": 5,
+        "coins": 691,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4"
+        ]
+      }
+    },
+    "afterOldExit": {
+      "local": {
+        "mission": 5,
+        "coins": 691,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4"
+        ]
+      },
+      "backup": {
+        "mission": 5,
+        "coins": 691,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4"
+        ]
+      }
+    },
+    "reopenedDisk": {
+      "local": {
+        "mission": 5,
+        "coins": 691,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4"
+        ]
+      },
+      "backup": {
+        "mission": 5,
+        "coins": 691,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4"
+        ]
+      }
+    }
+  }
+]
