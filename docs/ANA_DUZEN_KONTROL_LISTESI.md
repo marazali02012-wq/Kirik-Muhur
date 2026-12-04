@@ -1391,3 +1391,8 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 
 ## 04.12.2026 · Q03 görsel denetimde bulunan açık sorun
 - [ ] Ruh Ormanı köy geçidinde dünya üzerindeki **FENER KÖYÜ** etiketi, sabit şeffaf yan görev panelinin arkasından görev adı ve sayacına taşarak okunurluğu düşürüyor. Doğal konum [257,447], 393×852 Chromium; arena ve zindan dönüşlerinde iki ayrı karede görüldü. [Oyun kaydı](../qa/FBX15-P0-Q03-Arena-Zindan-Goreve-Donus/donus-kaniti.jpg). Rota ve ödülde kayıp yok. Sonraki test: aynı çakışmayı kaydet, yalnız çakışan dünya etiketini uygun şekilde göster; görev panelinin konumunu/şeffaflığını, geçidin etkileşimini ve hedef işaretlerini koru. 360/393/412 önce-sonra doğrula. Bu bulgu henüz düzeltilmedi.
+
+## 04.12.2026 · Q03 düzeltme: geçit etiketi / görev paneli çakışması
+- [x] Ruh Ormanı “Fener Köyü” etiketi artık görev panelini örtmüyor. Gerçek Chromium 360×800, 393×852, 412×915: eski 3/3 çakışma, yeni 0/3; panel konumu/şeffaflığı aynı. Çakışmayan 3/3 doğal yazı çıpası aynı; katla/aç ve 393 dokunmatik gerçek geçiş çalıştı; Şifalı Yosun 1/3 aynı. [Önce/sonra, yama ve ölçüm](../qa/FBX15-P0-Q03-Gecit-Etiketi/RAPOR.md).
+- [x] [Doğrulanmış tek index.html TEST ZIP’i](https://drive.google.com/file/d/1RgD02jsBc6eLIefjVBDy6ILeUYVzzkgt/view) 52426618 bayt; Drive yeniden indirme/CRC/SHA. ZIP `9c4575064c97b3e4cd48adbb499817a62f1aacb5aec9370a0d0df7895fe8050f`; HTML `aa99807c02dfd72bd02ca246d8d66d9c951f364c51b458c637e330e66cfdc0e1`.
+- [ ] Q03 sonraki aktif otomatik rota dokunuşla durdurma, kayıt/yeniden giriş ve tekrar sürdürme. Fiziksel Android/P0 geneli açık, P1 ve Kule Kat 4 bekliyor.
