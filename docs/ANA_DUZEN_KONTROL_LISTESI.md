@@ -1456,3 +1456,10 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ### FBX15 P0 — Eski sekme beşinci görev ödülünü geri alıyor
 
 FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. İlk dört görev normal oyunla tamamlandı. İkinci sekmede Ormandaki Ruh Parçaları teslimi 595 → 691 altın ve tek makbuz verdi. Eski sekmeden çıkınca üçüncü sekmede 595 altın görüldü, görev yeniden açıldı. 393×852 Chromium koşusunda hata yeniden üretildi. Sonraki iş iki sekmenin aynı kayda yazmasını engellemek ve yeniden açılışı doğrulamak. [Başlangıç, teslim, çıkış ve yeniden açılış ölçümleri](../qa/FBX15-P0-Kayit-Sekme/once/sonuc.json) · [Ödül ekranı](../qa/FBX15-P0-Kayit-Sekme/once/teslim.jpg) · [Yeniden açılış](../qa/FBX15-P0-Kayit-Sekme/once/yeniden-acilis.jpg).
+
+### 04.12.2026 · FBX15-P0-Savaş-Duraklatma
+
+- [x] P0 / M04–M10 / Q03 alt düzeltmesi. Bekleyen kılıç/mühür darbeleri ve büyü mermisi duraklamada iptal ediliyor. Yoldaşın otomatik hasarı Devam Et'e kadar duruyor. Altı Chromium koşulu, kalıcı kayıt, tek NPC ödülü ve eski sekme kapanışı doğrulandı. [Kaynak, test, önce/sonra ve açıklar](../qa/FBX15-P0-Savas-Duraklatma/RAPOR.md).
+- [x] Tam HTML, CRC/SHA-256 ve TEST ZIP kaydı. ZIP iki isteğe bağlı parça halinde de hazırlanmıştır. [Dosyalar ve boyutlar](../releases/FBX15-P0-Savas-Duraklatma/BIRLESTIRME.md).
+- [ ] P0 ve Q03 genel kabulü, fiziksel Android, ölüm/dirilme/aynı göreve dönüş ve ileri görevler açık. Arşiv VM'de iki sürümde de aynı 39/50 test `kmHasOwn` bağlamı eksikliğinden başarısız. 08.1 ve P1/ileri aşamalar bekliyor.
+- [ ] Q03 görsel kenar durumu. Ruh Ormanı geçit etiketi kamera kenarındayken sol taraftan kırpılıyor. Eski ve yeni savaş karelerinde görüldü. [Gerçek ekran](../qa/FBX15-P0-Savas-Duraklatma/gorsel/jump-once-sonra.jpg).

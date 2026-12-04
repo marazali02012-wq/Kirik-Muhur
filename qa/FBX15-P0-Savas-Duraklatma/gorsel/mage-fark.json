@@ -1,0 +1,49 @@
+{
+  "mode": "layout",
+  "original": {
+    "width": 393,
+    "height": 852
+  },
+  "clone": {
+    "width": 393,
+    "height": 852
+  },
+  "compared_at": {
+    "width": 393,
+    "height": 852
+  },
+  "height_delta_pct": 0.0,
+  "score": 92.9,
+  "verdict": "matches",
+  "regions": [
+    {
+      "x": 256,
+      "y": 320,
+      "w": 96,
+      "h": 128,
+      "cells": 7,
+      "where": "middle right"
+    },
+    {
+      "x": 128,
+      "y": 96,
+      "w": 96,
+      "h": 64,
+      "cells": 5,
+      "where": "top centre"
+    },
+    {
+      "x": 256,
+      "y": 256,
+      "w": 96,
+      "h": 32,
+      "cells": 3,
+      "where": "top right"
+    }
+  ],
+  "files": {
+    "original": "/workspace/scratch/km/baseline-final/mage-paused.png",
+    "clone": "/workspace/scratch/km/final-proof/mage-paused.png"
+  },
+  "diff_image": "qa/FBX15-P0-Savas-Duraklatma/gorsel/mage-fark.png"
+}

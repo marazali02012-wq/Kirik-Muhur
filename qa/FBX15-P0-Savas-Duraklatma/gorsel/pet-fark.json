@@ -1,0 +1,49 @@
+{
+  "mode": "layout",
+  "original": {
+    "width": 412,
+    "height": 915
+  },
+  "clone": {
+    "width": 412,
+    "height": 915
+  },
+  "compared_at": {
+    "width": 412,
+    "height": 915
+  },
+  "height_delta_pct": 0.0,
+  "score": 92.7,
+  "verdict": "matches",
+  "regions": [
+    {
+      "x": 170,
+      "y": 680,
+      "w": 34,
+      "h": 68,
+      "cells": 2,
+      "where": "bottom centre"
+    },
+    {
+      "x": 34,
+      "y": 408,
+      "w": 34,
+      "h": 34,
+      "cells": 1,
+      "where": "middle left"
+    },
+    {
+      "x": 204,
+      "y": 442,
+      "w": 34,
+      "h": 34,
+      "cells": 1,
+      "where": "middle centre"
+    }
+  ],
+  "files": {
+    "original": "/workspace/scratch/km/baseline-final/pet-paused.png",
+    "clone": "/workspace/scratch/km/final-proof/pet-paused.png"
+  },
+  "diff_image": "qa/FBX15-P0-Savas-Duraklatma/gorsel/pet-fark.png"
+}
