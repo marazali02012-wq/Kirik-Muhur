@@ -1287,3 +1287,7 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ## 04.12.2026 · P0/Q01: Yolculuğa Hazırlık
 - [x] 8. görev seviye kapısı: doğal Sv5/173 XP, av 95/95; bir yerel PvE XP Arena ve iki üç dalgalı XP Zindanı +213/+380/+456 ile Sv7. Ana görev/bakiye dönerken değişmedi. Ahır→Seyis Tolga, tek +94 altın ve Ay Işığı Geyiği; 1.089→1.183, yeniden girişte binek ve tek makbuz, çift teslim reddi. [Test ve oyun ekranı](../qa/FBX15-Q01-Yolculuga-Hazirlik/RAPOR.md). FBX15-P0 V2 HTML/ZIP aynı; 393 Chromium, fiziksel Android ve binek oturuşu ayrı.
 - [ ] **Sıradaki doğal 9. görev.** P0/Q01/08.1 genel kabulü açık; çekirdek tamamlanmadan Kat 4/P1 ve ileri içerik yok.
+
+## 04.12.2026 · P0/Q01: Gözcünün Son Nöbeti
+- [x] 9. görev doğal 393 Chromium: köy→orman, bir gölge, Gözcü Nera, 1.183→1.189→1.294, bir +105 görev ödülü; tek makbuz, reload ve iki yinelenen teslim reddi. [Kanıt ve ekran](../qa/FBX15-Q01-Gozcunun-Son-Nobeti/RAPOR.md). V2 oyun/ZIP aynı.
+- [ ] Sırada 10. görev Mührün Kaynağı. Q01/08.1 ve fiziksel Android açık; sonraki P1 kapısı henüz açılmadı.
