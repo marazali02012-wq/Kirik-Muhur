@@ -1440,3 +1440,7 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ### FBX15 P0 / Q03: Geçit sonrası kayıt ve yeniden açılış
 - 4/4 (360/393 çevrimdışı Chromium, aktif/elle duraklatılmış): gerçek Fener Köyü → Ruh Ormanı geçişi yeni bölgeyi kaydetti. Yeniden açılınca 1/3 ve orman korundu; duraklatılmış durumda otomatik savaş başlamadı; DEVAM ET doğru canlı kurdu seçti. [Rapor ve gerçek oyun kareleri](../qa/fbx15-p0-q03-gecit-sonrasi-acilis/RAPOR.md).
 - HTML ve ZIP değişmedi. Q03/P0 genel kabul yok; fiziksel Android açık. Sırada NPC teslimi yaklaşırken kayıt başarısızlığı ve doğru tek ödül regresyonu.
+
+### FBX15 P0 / Q03: NPC'ye yürüyüşte kayıt reddi ve tek ödül
+- 360/393 gerçek Chromium: Diken Sürüsü 3/3'te Nera'ya gerçek otomatik dönüş; tek başarısız kayıtta rota ve 3/3 kaldı, altın/XP artmadı. Sonraki otomatik teslim tek +110/+140, yeniden açılış ve iki çift teslim reddi. [Üç gerçek ekran ve ölçüm](../qa/fbx15-p0-q03-npc-teslim-kayit-reddi/RAPOR.md).
+- Aynı HTML ve test ZIP. Sırada sürekli yazma reddi ve kurtarma; fiziksel Android/genel Q03/P0/P1 kilitleri açık.
