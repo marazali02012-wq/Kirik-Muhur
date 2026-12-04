@@ -1405,3 +1405,7 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 - [x] Kilitli ana hikâye ve canlı hedefi kalmayan av harita işareti artık çizilmez. Açık avda doğru türde seçilen canlı rakip veya en yakın uygun canlı rakip; yan görevin kendi hedefi öncelikli. 360/393 gerçek Chromium, doğru canlı hedef, ana/yan toplama, teslim NPC ve yeniden giriş, 412 geçit regresyonu ve doğal 16/12 test kaydı geçti. [Önce/sonra ve kod](../qa/FBX15-P0-Q03-Gorev-Isareti/RAPOR.md).
 - [x] [Özel tek index.html TEST ZIP’i](https://drive.google.com/file/d/1Ai6zz1jtw24dJff9cb-fiN5mwr2iFsn1/view): 52427529 bayt; geri indirme ve CRC. ZIP `a6a4eb6bbc16ecad7e93c4dd223679cf1651321423d4b54cc85bc5149132e832`, HTML `e3f2d4137424221be1f775296cf30519788404b13455eccc05d85f5d6875c7a0`.
 - [ ] Sonraki Q03 bölge haritası hedeflerinin aynı gerçek kaynağı alması ve fiziksel Android. P0 genel kabulü ve P1/Kule Kat 4 bekliyor.
+
+## 04.12.2026 · Eski ve yeni görevler için Kung Fu Saga web denetimi
+- [x] Kullanıcı talimatı: eski görevler de yeni görevler gibi her görev denetiminde Kung Fu Saga web/oynanış kaydıyla karşılaştırılır. [Kaynaklar, kanıt sınırı ve kontrol listesi](KIRIK_MUHUR_KUNG_FU_SAGA_GOREV_KARSILASTIRMASI.md). Oyun/ZIP değişmedi; mekanik referans, varlık veya ekonomi kopyası değil.
+- [ ] Q03 sıradaki büyük harita gerçek hedef konumu; fiziksel Android ve diğer aşama kapıları açık.
