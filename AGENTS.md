@@ -25,3 +25,6 @@ Tam tek ZIP: https://drive.google.com/file/d/1uwifG_shnecLCSZOpTBWnb8wUokXZ7x7/v
 
 ## 04.12.2026 — FBX15-G01 ekipman test adayı
 Tam FBX15 hash zincirinden oluşturulan ayrı aday. Oyun ZIP SHA-256 `d3292d8f2af156538de12f3eb455197dd9d36f8d8b8fdbd1ed4e7dd569683bbb`, HTML SHA-256 `8f0eb4fefbfd4d918665c0a1be0a0f3a6c1eda13d72de22da6c2135f0d5a68a6`. 123/123 yerel regresyon; ayrı gerçek oyun çanta ve kuşanma QA. [Rapor](qa/3.231-FBX15-G01-Ekipman/RAPOR.md). Fiziksel Android ve canlı yayın yapılmadı. Tam tek index.html ZIP'i özel Drive yedeğinde doğrulandı.
+
+## 04.12.2026 — FBX15 G01 Görsel-3D test adayı
+HTML `0230affc6bff015471602542ebd91165bce6044bc41758f5fdb2ae966c0cbd72`; Drive tam ZIP `ab5770b0951da5ba50d1576d14508d2ff8248399de3a1e652926999583baa409`. 58 G01 görseli, kadın tılsımında gerçek 3D model önizlemesi. [Tam sonuç](qa/3.231-FBX15-G01-Gorsel-3D/RAPOR.md). Canlı, ana dal ve fiziksel Android değişmedi.

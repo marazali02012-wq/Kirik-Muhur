@@ -1,0 +1,33 @@
+/* Scaled original WebP art; keep text, control position and hit geometry. */
+.km-g01-icon{width:1em;height:1em;object-fit:contain;vertical-align:-.13em;display:inline-block;margin-right:.3em;pointer-events:none}
+#modalBody button[data-kmg01]>.km-g01-icon{width:16px;height:16px;max-width:40%;margin-right:3px}
+#modalBody .km364nav button[data-kmg01]>.km-g01-icon{display:block;margin:0 auto 2px;min-width:14px}
+#modalBody .km364tabs button[data-kmg01]>.km-g01-icon{margin-right:3px}
+#modalBody .km200locked[data-kmg01] .km-g01-icon{width:13px;height:13px;margin:0}
+#modalBody .km200locked[data-kmg01] span{display:none}
+#modalBody .km364power>.km-g01-icon{width:15px;height:15px}
+#modalBody.km231inventory{border-image:var(--g-A01) 11% 6% stretch!important}
+#modal #modalBody.km231inventory .km364head{background:linear-gradient(90deg,#26192335,#171a2650),var(--g-A02) center/100% 100% no-repeat!important}
+#modal #modalBody .km364tabs{background-image:var(--g-A03)!important;background-size:100% 100%!important;background-repeat:no-repeat!important}
+#modal #modalBody .km364detail{background:linear-gradient(#1b2424e6,#111919f3),var(--g-A04) center/100% 100% no-repeat!important;border-image:var(--g-A04) 11% stretch!important}
+#modal #modalBody.rewardPanel{background:linear-gradient(#171a2129,#171a21d9),var(--g-A05) center/100% 100% no-repeat!important}
+#toast[data-kmg01]{padding-inline-start:34px;background-image:var(--km-g01-mini),var(--g-A06)!important;background-position:10px center,center!important;background-size:16px 16px,100% 100%!important;background-repeat:no-repeat!important}
+#resGold[data-kmg01]::before,#resDust[data-kmg01]::before,#hpText[data-kmg01]::before{content:'';display:inline-block;width:12px;height:12px;background:var(--km-g01-mini) center/contain no-repeat;vertical-align:-.12em;margin-right:3px}
+#modal #modalBody :is(#km364Equip,#km364UpOne,#km3162Do,#km325RewardOk){background:linear-gradient(#c48e5210,#641f0e54),var(--g-B01) center/100% 100% no-repeat!important;color:#210f07!important}
+#modal #modalBody :is(#km364Sort,#km364Store,#km364Take,#km364DetailClose){background:var(--g-B02) center/100% 100% no-repeat!important;color:#fff4d6!important}
+#modal #modalBody :is(#km364Equip,#km364UpOne,#km3162Do):disabled{background:var(--g-B03) center/100% 100% no-repeat!important;color:#f1e5d1!important}
+#modal #modalBody :is(.km364tabs,.km364nav) button.on{background:var(--g-B04) center/100% 100% no-repeat!important;color:#fff4d6!important}
+#modal #modalBody :is(.km364tabs,.km364nav) button:not(.on):not(#km364Back){background:var(--g-B05) center/100% 100% no-repeat!important;color:#fff4d6!important}
+#modal #modalBody :is(.km364x,#km3106Close){background:var(--g-B06) center/80% 80% no-repeat!important;color:transparent!important}
+#modal #modalBody #km364Back{background:var(--g-B07) center left/24px 24px no-repeat!important;padding-left:26px;color:#fff4d6!important;min-width:49px}
+#modal #modalBody .km364slot .km364ghost img{width:27px;height:27px;margin:0 auto;display:block;object-fit:contain}
+#modal #modalBody .km364cell[data-km-g01-rarity]:not([data-km-s]){background-image:var(--km-g01-rare),radial-gradient(ellipse at 50% 20%,#677e92,#263547)!important;background-size:100% 100%!important;background-repeat:no-repeat!important}
+#modal #modalBody .km-g01-3d{margin:10px 0;display:grid;grid-template-columns:minmax(50px,84px) 1fr;gap:6px;align-items:center}
+#modal #modalBody .km-g01-3d img{width:100%;aspect-ratio:1/1;object-fit:contain}
+#modal #modalBody .km-g01-3d nav{display:flex;flex-wrap:wrap;gap:2px}
+#modal #modalBody .km-g01-3d button{font-size:11px;min-height:36px;padding:2px 5px}
+#modal #modalBody .km364tabs{background-size:100% 7px!important;background-position:center bottom!important;padding-bottom:7px}
+#modal #modalBody :is(.km364nav,.km364tabs) button[data-kmg01]::before{display:none!important;content:none!important}
+#modal #modalBody .km364nav button[data-kmg01]>.km-g01-icon{width:17px;height:17px;margin:0 auto 1px}
+#modal #modalBody .km-g01-3d button{min-height:44px;min-width:42px}
+#modal #modalBody :is(.km364nav,.km364tabs) button[data-kmg01] .km231glyph{display:none!important}

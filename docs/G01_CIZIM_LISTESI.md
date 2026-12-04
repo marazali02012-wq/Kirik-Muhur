@@ -17,3 +17,6 @@
 A03: assets/g01/A03_sekme_paneli.webp; qa/G01/A03/asset-test.html; qa/G01/A03/RAPOR.md.
 G01 ortak temel tamamlanmadan tüm ekranlara yayılma. 3.243 tam HTML, A01 ve A02 kaynakları ve görsel kalite listesi kurtarılmalı.
 A04: assets/g01/A04_acilir_pencere.webp; qa/G01/A04/asset-test.html; qa/G01/A04/RAPOR.md.
+
+## 04.12.2026 — Durum güncellemesi
+Eski tablonun yerine: A01–A06, B01–B07, C01–C18, D01–D04 ve D07–D14, E01'in beş çerçevesi, F01–F10 mevcut ekranlara bağlandı. D05/D06 hazır ancak oyunda doğrulanmış gösterge olmadığından pasif. G: gerçek çanta/depo/posta, ekipman ve zindan/beceri örnekleri doğrulandı; tüm oyun ekranı, fiziksel Android ve giyilebilir yeni 3D set açık. Yeşim Mühür kadın tılsımı detayında 4 gerçek 3D açı ve GLB sunar. Aday paketi için [rapor](../qa/3.231-FBX15-G01-Gorsel-3D/RAPOR.md).

@@ -1,0 +1,11 @@
+{
+  "scripts": 31,
+  "retainedImageURIs": 266,
+  "artCount": 58,
+  "unused": [
+    "D05_kacinma.webp",
+    "D06_isabet.webp"
+  ],
+  "baseSHA": "8f0eb4fefbfd4d918665c0a1be0a0f3a6c1eda13d72de22da6c2135f0d5a68a6",
+  "resultSHA": "0230affc6bff015471602542ebd91165bce6044bc41758f5fdb2ae966c0cbd72"
+}
