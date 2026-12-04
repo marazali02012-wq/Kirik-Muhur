@@ -1,0 +1,76 @@
+{
+  "triangles": 1176,
+  "meshCount": 35,
+  "nodes": 44,
+  "animations": [
+    {
+      "name": "Kristal Bekçisi · üç ayak kökü",
+      "channels": 2
+    },
+    {
+      "name": "Mineral mafsal 1",
+      "channels": 1
+    },
+    {
+      "name": "Eklemli üç pençeli ayak 1",
+      "channels": 1
+    },
+    {
+      "name": "Mineral mafsal 2",
+      "channels": 1
+    },
+    {
+      "name": "Eklemli üç pençeli ayak 2",
+      "channels": 1
+    },
+    {
+      "name": "Mineral mafsal 3",
+      "channels": 1
+    },
+    {
+      "name": "Eklemli üç pençeli ayak 3",
+      "channels": 1
+    },
+    {
+      "name": "Mineral taç esnemesi",
+      "channels": 1
+    },
+    {
+      "name": "Boşluk içinde parlayan prizma",
+      "channels": 1
+    }
+  ],
+  "issues": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 4,
+    "numHints": 0,
+    "messages": [
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/31/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/32/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/33/primitives/0/attributes/TEXCOORD_0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/meshes/34/primitives/0/attributes/TEXCOORD_0"
+      }
+    ],
+    "truncated": false
+  }
+}

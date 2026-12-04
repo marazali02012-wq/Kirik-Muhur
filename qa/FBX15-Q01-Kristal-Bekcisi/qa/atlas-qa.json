@@ -1,0 +1,14 @@
+{
+  "source": "f4af863d2684b9322c027372fe9fe1973f9ef5e42ae5ee3ddde752fbcd553085",
+  "candidate": "8d1ef3c8cb34524e071670688be440891c21222e490c43356006272d7790cc5d",
+  "unchangedModelCount": 27,
+  "frames": 144,
+  "edge_clip_count": 0,
+  "assets": [
+    "kristal-bekcisi-attack.webp",
+    "kristal-bekcisi-death.webp",
+    "kristal-bekcisi-hit.webp",
+    "kristal-bekcisi-idle.webp",
+    "kristal-bekcisi-walk.webp"
+  ]
+}
