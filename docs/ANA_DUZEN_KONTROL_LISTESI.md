@@ -1291,3 +1291,7 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ## 04.12.2026 · P0/Q01: Gözcünün Son Nöbeti
 - [x] 9. görev doğal 393 Chromium: köy→orman, bir gölge, Gözcü Nera, 1.183→1.189→1.294, bir +105 görev ödülü; tek makbuz, reload ve iki yinelenen teslim reddi. [Kanıt ve ekran](../qa/FBX15-Q01-Gozcunun-Son-Nobeti/RAPOR.md). V2 oyun/ZIP aynı.
 - [ ] Sırada 10. görev Mührün Kaynağı. Q01/08.1 ve fiziksel Android açık; sonraki P1 kapısı henüz açılmadı.
+
+## 04.12.2026 · P0/Q01: Mührün Kaynağı
+- [x] Doğal 10. görev, 393 Chromium: orman→tapınak, Kadim Sunak, Yazman Tara, tek +165 (1.294→1.459), yeniden giriş ve iki çift teslim reddi. [Kanıt](../qa/FBX15-Q01-Muhrun-Kaynagi/RAPOR.md). V2 oyun ve test ZIP'i aynı.
+- [ ] Sırada 11. görev Kül Geçidi'ne Çağrı; Lv9/güç 220, gerçek rota ve NPC. Q01/08.1 ve fiziksel Android açık.
