@@ -41,4 +41,10 @@ Gerçek önce/sonra karelerinde ölüm modalı, dirildikten sonra HUD ve görev 
 
 ## Açık kabul
 
-Fiziksel Android FPS/ısınma ve gerçek yaşam döngüsü açık. Ölüm regresyonu açık dünya ilk göreviyle sınırlı. Zindan ölümü, ileri ana/yan görev ve gerçek Android kabulü bekliyor. P0/Q03 genel kabulü açık, 08.1 ve P1/ileri aşamalar kilitli.
+Fiziksel Android FPS/ısınma ve gerçek yaşam döngüsü açık. Ölüm regresyonu açık dünya ilk göreviyle sınırlı. İleri ana/yan görev ve gerçek Android kabulü bekliyor. XP Arena/Zindan yenilgi kapsamı aşağıda. P0/Q03 genel kabulü açık, 08.1 ve P1/ileri aşamalar kilitli.
+
+## Ek regresyon — XP Zindanı ve XP Arena yenilgisi
+
+360×800 ve 393×852 Chromium'da iki mevcut içerik, kontrollü Sv4 profili ve gerçek menü/giriş düğmeleriyle açıldı. Can 0'a gerçek düşman vuruşu indirdi. İki karşılaşma da YENİLGİ sonucu verdi ve XP/altın ödülü üretmedi. Tek günlük hak düşüldü. Ana dünya konumu, can, duraklama ve üç görev makbuzu dönüşte korundu. Yeni açılışta kayıt koordinatlarının mevcut tam sayı yuvarlama kuralıyla dönüş değeri doğrulandı. İlk test koşusunun ondalık koordinat bekleyen iki başarısız doğrulaması saklandı. Test düzeltmesinin ardından 2/2 geçti. Test edilen HTML ve ZIP, `b1cbdba2ff3690ed4c8d94b52d282ed6258415b7` commit'indeki dosyalardır. Boss çeşitleri ve fiziksel Android bu ek testin dışında kaldı. Yenilgi modalının arkasındaki karartılmış XP HUD son çizilen tam canı gösteriyor. Testte gerçek can 0, sonuç doğru. HUD güncellemesi ayrı görsel açık olarak kaydedildi.
+
+[İlk koşu](pve-ilk-kosu.json), [sonuçlar](pve-sonuc.json), [test](test_instance_loss.cjs), [gerçek oyun ekranları](gorsel/pve-yenilgi-ve-donus.jpg).

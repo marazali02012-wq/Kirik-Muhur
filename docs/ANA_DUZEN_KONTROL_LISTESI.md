@@ -1469,3 +1469,5 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
 - [x] P0 / Q03 / M23 alt düzeltmesi. Açık dünya ölümünde kayıtlı görev duraklatılır. Dirildikten veya kaydı açtıktan sonra Devam Et aynı avı sürdürür. 360×800 ve 393×852 koşularında gerçek ölüm/dirilme, 1/3 koruma, rota ve tek NPC ödülü doğrulandı. Önceki savaş durdurma regresyonu 6/6. [Kaynak, test ve önce/sonra](../qa/FBX15-P0-Dirilme-Rotasi/RAPOR.md).
 - [x] Tam HTML ve iki parçalı ZIP kaydı. [CRC, boyut ve SHA-256](../releases/FBX15-P0-Dirilme-Rotasi/BIRLESTIRME.md).
 - [ ] Sıradaki P0 kabulü fiziksel Android, zindan ölümü ve ileri görevlerin kayıt/rota/ödül zinciri. 08.1 ve P1/ileri aşamalar bekliyor.
+- [x] XP Zindanı ve XP Arena yenilgi regresyonu 2/2. Yenilgi ödülü yok, tek hak düşüyor, duraklatılmış ana dünya kaydı korunuyor. Oyun ve ZIP aynı. [Sonuç ve ilk başarısız doğrulama](../qa/FBX15-P0-Dirilme-Rotasi/RAPOR.md#ek-regresyon--xp-zindanı-ve-xp-arena-yenilgisi).
+- [ ] XP PvE sonuç HUD'ı. Yenilgi modalının altında önceki tam HP çizimi kalıyor. Gerçek can 0 ve yenilgi/ödül sonucu doğru. [Ekran kanıtı](../qa/FBX15-P0-Dirilme-Rotasi/gorsel/pve-yenilgi-ve-donus.jpg).

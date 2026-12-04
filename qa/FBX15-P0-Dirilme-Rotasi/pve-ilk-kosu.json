@@ -1,0 +1,8 @@
+[
+  {
+    "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n... Skipped lines\n\n  {\n    gold: 45,\n    hp: 237,\n    level: 4,\n    manual: true,\n...\n    remaining: 1,\n+   x: 492,\n-   x: 491.87931222692526,\n    xp: 0,\n+   y: 573,\n-   y: 573.1795802338877,\n    zone: 'village'\n  }\n"
+  },
+  {
+    "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n... Skipped lines\n\n  {\n    gold: 45,\n    hp: 237,\n    level: 4,\n    manual: true,\n...\n    remaining: 2,\n+   x: 492,\n-   x: 491.8793122269252,\n    xp: 0,\n+   y: 573,\n-   y: 573.1795802338878,\n    zone: 'village'\n  }\n"
+  }
+]
