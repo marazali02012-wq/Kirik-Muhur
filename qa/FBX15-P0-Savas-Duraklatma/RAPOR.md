@@ -7,7 +7,7 @@
 | Oyun temeli | FBX15-P0-Sekme. Drive'dan alınan 52.473.600 baytlık ZIP için CRC ve SHA-256 `abeea2d136f4913df90a783f297a22457ebd2a265020b044e339d8667e741cc9`. İç HTML `42e32c9d4c6df006869456e53961c6d932020ba595928d535d77f05afc5b6f76`. |
 | Tamamlanan düzeltme | P0 / M04–M10 / Q03. Görev duraklatıldığında bekleyen saldırılar ve yoldaşın otomatik hasarı duruyor. |
 | Ana dosyalar | [Tam oyun](../../releases/FBX15-P0-Savas-Duraklatma/index.html), [hash kontrollü kaynak yaması](patch_combat_pause.py), [uçtan uca test](test_combat_pause.cjs), [ana liste](../../docs/ANA_DUZEN_KONTROL_LISTESI.md) |
-| Kalıcı paket | [GitHub TEST sürümü, tek ZIP ve iki parça](https://github.com/marazali02012-wq/Kirik-Muhur/releases/tag/fbx15-p0-savas-duraklatma) |
+| Kalıcı paket | [GitHub TEST ZIP parçaları ve birleştirme kaydı](../../releases/FBX15-P0-Savas-Duraklatma/BIRLESTIRME.md) |
 
 ## Kök neden ve ALT3
 

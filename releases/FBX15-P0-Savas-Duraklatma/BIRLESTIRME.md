@@ -1,6 +1,6 @@
 # FBX15-P0-Savaş-Duraklatma TEST paketi
 
-ZIP içeriği tek `index.html` dosyasıdır. Arşiv CRC ve çıkarılan HTML SHA-256 doğrulandı. Tam ZIP ve 30 MB altındaki iki parça [GitHub TEST sürümünde](https://github.com/marazali02012-wq/Kirik-Muhur/releases/tag/fbx15-p0-savas-duraklatma).
+ZIP içeriği tek `index.html` dosyasıdır. Arşiv CRC ve çıkarılan HTML SHA-256 doğrulandı. GitHub Releases yükleme alanı HTTP 401 döndürdü. 30 MB altındaki iki parça geliştirme dalına işlendi. [Parça 00](Kirik_Muhur_FBX15_P0_Savas_Duraklatma_TEST.zip.part00), [parça 01](Kirik_Muhur_FBX15_P0_Savas_Duraklatma_TEST.zip.part01).
 
 | Dosya | Bayt | SHA-256 |
 |---|---:|---|
