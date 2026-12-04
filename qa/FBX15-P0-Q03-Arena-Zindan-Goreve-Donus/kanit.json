@@ -1,0 +1,710 @@
+{
+  "before": {
+    "m": 16,
+    "phase": "ready",
+    "zone": "arena",
+    "gold": 4509,
+    "lv": 12,
+    "xp": 807,
+    "side": null,
+    "moss": null,
+    "manual": false,
+    "auto": false,
+    "fight": false,
+    "xy": [
+      441,
+      718
+    ],
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "side327-pages",
+      "mission-10",
+      "mission-11",
+      "mission-12",
+      "side327-ember",
+      "lv335-10",
+      "side327-ashPatrol",
+      "side327-stonePatrol",
+      "side327-thornPatrol",
+      "mission-13",
+      "mission-14",
+      "mission-15",
+      "side327-lamp",
+      "side327-core",
+      "side327-pack",
+      "side327-villageSupply",
+      "side327-forestHerbs",
+      "side327-templeRecords"
+    ],
+    "label": "GELİŞİM ŞARTLARI ›",
+    "hint": "Sv 12/14",
+    "action": null,
+    "map": null,
+    "target": null,
+    "arena": 3,
+    "dungeon": 2
+  },
+  "paused": {
+    "m": 16,
+    "phase": "ready",
+    "zone": "forest",
+    "gold": 4509,
+    "lv": 12,
+    "xp": 807,
+    "side": "moss",
+    "moss": {
+      "st": "active",
+      "n": 1
+    },
+    "manual": true,
+    "auto": false,
+    "fight": false,
+    "xy": [
+      257,
+      447
+    ],
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "side327-pages",
+      "mission-10",
+      "mission-11",
+      "mission-12",
+      "side327-ember",
+      "lv335-10",
+      "side327-ashPatrol",
+      "side327-stonePatrol",
+      "side327-thornPatrol",
+      "mission-13",
+      "mission-14",
+      "mission-15",
+      "side327-lamp",
+      "side327-core",
+      "side327-pack",
+      "side327-villageSupply",
+      "side327-forestHerbs",
+      "side327-templeRecords"
+    ],
+    "label": "▶ DEVAM ET",
+    "hint": "Ormandan üç yosun demeti topla · 1/3",
+    "action": "resume",
+    "map": null,
+    "target": null,
+    "arena": 3,
+    "dungeon": 2
+  },
+  "battles": [
+    {
+      "before": {
+        "m": 16,
+        "phase": "ready",
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 12,
+        "xp": 807,
+        "side": "moss",
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "auto": false,
+        "fight": false,
+        "xy": [
+          257,
+          447
+        ],
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4",
+          "mission-5",
+          "lv335-5",
+          "mission-6",
+          "mission-7",
+          "mission-8",
+          "mission-9",
+          "side327-pages",
+          "mission-10",
+          "mission-11",
+          "mission-12",
+          "side327-ember",
+          "lv335-10",
+          "side327-ashPatrol",
+          "side327-stonePatrol",
+          "side327-thornPatrol",
+          "mission-13",
+          "mission-14",
+          "mission-15",
+          "side327-lamp",
+          "side327-core",
+          "side327-pack",
+          "side327-villageSupply",
+          "side327-forestHerbs",
+          "side327-templeRecords"
+        ],
+        "label": "▶ DEVAM ET",
+        "hint": "Ormandan üç yosun demeti topla · 1/3",
+        "action": "resume",
+        "map": null,
+        "target": null,
+        "arena": 3,
+        "dungeon": 2
+      },
+      "entered": {
+        "kind": "xparena",
+        "status": "active",
+        "waves": 1
+      },
+      "finished": {
+        "status": "won",
+        "wave": 1,
+        "reward": 513,
+        "expected": 513
+      },
+      "after": {
+        "m": 16,
+        "phase": "ready",
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 13,
+        "xp": 180,
+        "side": "moss",
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "auto": false,
+        "fight": false,
+        "xy": [
+          257,
+          447
+        ],
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4",
+          "mission-5",
+          "lv335-5",
+          "mission-6",
+          "mission-7",
+          "mission-8",
+          "mission-9",
+          "side327-pages",
+          "mission-10",
+          "mission-11",
+          "mission-12",
+          "side327-ember",
+          "lv335-10",
+          "side327-ashPatrol",
+          "side327-stonePatrol",
+          "side327-thornPatrol",
+          "mission-13",
+          "mission-14",
+          "mission-15",
+          "side327-lamp",
+          "side327-core",
+          "side327-pack",
+          "side327-villageSupply",
+          "side327-forestHerbs",
+          "side327-templeRecords"
+        ],
+        "label": "▶ DEVAM ET",
+        "hint": "Ormandan üç yosun demeti topla · 1/3",
+        "action": "resume",
+        "map": null,
+        "target": null,
+        "arena": 2,
+        "dungeon": 2
+      }
+    },
+    {
+      "before": {
+        "m": 16,
+        "phase": "ready",
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 13,
+        "xp": 180,
+        "side": "moss",
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "auto": false,
+        "fight": false,
+        "xy": [
+          257,
+          447
+        ],
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4",
+          "mission-5",
+          "lv335-5",
+          "mission-6",
+          "mission-7",
+          "mission-8",
+          "mission-9",
+          "side327-pages",
+          "mission-10",
+          "mission-11",
+          "mission-12",
+          "side327-ember",
+          "lv335-10",
+          "side327-ashPatrol",
+          "side327-stonePatrol",
+          "side327-thornPatrol",
+          "mission-13",
+          "mission-14",
+          "mission-15",
+          "side327-lamp",
+          "side327-core",
+          "side327-pack",
+          "side327-villageSupply",
+          "side327-forestHerbs",
+          "side327-templeRecords"
+        ],
+        "label": "▶ DEVAM ET",
+        "hint": "Ormandan üç yosun demeti topla · 1/3",
+        "action": "resume",
+        "map": null,
+        "target": null,
+        "arena": 2,
+        "dungeon": 2
+      },
+      "entered": {
+        "kind": "xpdungeon",
+        "status": "active",
+        "waves": 3
+      },
+      "finished": {
+        "status": "won",
+        "wave": 3,
+        "reward": 988,
+        "expected": 988
+      },
+      "after": {
+        "m": 16,
+        "phase": "ready",
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 13,
+        "xp": 1168,
+        "side": "moss",
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "auto": false,
+        "fight": false,
+        "xy": [
+          257,
+          447
+        ],
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4",
+          "mission-5",
+          "lv335-5",
+          "mission-6",
+          "mission-7",
+          "mission-8",
+          "mission-9",
+          "side327-pages",
+          "mission-10",
+          "mission-11",
+          "mission-12",
+          "side327-ember",
+          "lv335-10",
+          "side327-ashPatrol",
+          "side327-stonePatrol",
+          "side327-thornPatrol",
+          "mission-13",
+          "mission-14",
+          "mission-15",
+          "side327-lamp",
+          "side327-core",
+          "side327-pack",
+          "side327-villageSupply",
+          "side327-forestHerbs",
+          "side327-templeRecords"
+        ],
+        "label": "▶ DEVAM ET",
+        "hint": "Ormandan üç yosun demeti topla · 1/3",
+        "action": "resume",
+        "map": null,
+        "target": null,
+        "arena": 2,
+        "dungeon": 1
+      }
+    }
+  ],
+  "resumed": [
+    {
+      "zone": "forest",
+      "xy": [
+        265,
+        449
+      ],
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "manual": false,
+      "label": "Ⅱ DURDUR",
+      "map": {
+        "zone": "forest",
+        "x": 980,
+        "y": 560
+      },
+      "target": {
+        "x": 980,
+        "y": 560
+      }
+    },
+    {
+      "zone": "forest",
+      "xy": [
+        290,
+        453
+      ],
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "manual": false,
+      "label": "Ⅱ DURDUR",
+      "map": {
+        "zone": "forest",
+        "x": 980,
+        "y": 560
+      },
+      "target": {
+        "x": 980,
+        "y": 560
+      }
+    },
+    {
+      "zone": "forest",
+      "xy": [
+        316,
+        457
+      ],
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "manual": false,
+      "label": "Ⅱ DURDUR",
+      "map": {
+        "zone": "forest",
+        "x": 980,
+        "y": 560
+      },
+      "target": {
+        "x": 980,
+        "y": 560
+      }
+    },
+    {
+      "zone": "forest",
+      "xy": [
+        339,
+        461
+      ],
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "manual": false,
+      "label": "Ⅱ DURDUR",
+      "map": {
+        "zone": "forest",
+        "x": 980,
+        "y": 560
+      },
+      "target": {
+        "x": 980,
+        "y": 560
+      }
+    }
+  ],
+  "advance": [
+    {
+      "zone": "forest",
+      "xy": [
+        265,
+        449
+      ],
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "manual": false,
+      "label": "Ⅱ DURDUR",
+      "map": {
+        "zone": "forest",
+        "x": 980,
+        "y": 560
+      },
+      "target": {
+        "x": 980,
+        "y": 560
+      }
+    },
+    {
+      "zone": "forest",
+      "xy": [
+        940,
+        559
+      ],
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 2
+      },
+      "manual": false,
+      "label": "Ⅱ DURDUR",
+      "map": {
+        "zone": "forest",
+        "x": 980,
+        "y": 560
+      },
+      "target": {
+        "x": 980,
+        "y": 560
+      }
+    },
+    {
+      "zone": "forest",
+      "xy": [
+        531,
+        359
+      ],
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 3
+      },
+      "manual": false,
+      "label": "Ⅱ DURDUR",
+      "map": {
+        "zone": "forest",
+        "x": 300,
+        "y": 340
+      },
+      "target": {
+        "x": 300,
+        "y": 340
+      }
+    },
+    {
+      "zone": "forest",
+      "xy": [
+        358,
+        357
+      ],
+      "side": null,
+      "moss": {
+        "st": "done",
+        "n": 3
+      },
+      "manual": false,
+      "label": "▶ GÖREVE BAŞLA",
+      "map": null,
+      "target": null
+    }
+  ],
+  "secondTarget": {
+    "x": 980,
+    "y": 560,
+    "label": "Yosun"
+  },
+  "end": {
+    "m": 16,
+    "phase": "ready",
+    "zone": "forest",
+    "gold": 4579,
+    "lv": 14,
+    "xp": 23,
+    "side": null,
+    "moss": {
+      "st": "done",
+      "n": 3
+    },
+    "manual": false,
+    "auto": false,
+    "fight": false,
+    "xy": [
+      358,
+      357
+    ],
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "side327-pages",
+      "mission-10",
+      "mission-11",
+      "mission-12",
+      "side327-ember",
+      "lv335-10",
+      "side327-ashPatrol",
+      "side327-stonePatrol",
+      "side327-thornPatrol",
+      "mission-13",
+      "mission-14",
+      "mission-15",
+      "side327-lamp",
+      "side327-core",
+      "side327-pack",
+      "side327-villageSupply",
+      "side327-forestHerbs",
+      "side327-templeRecords",
+      "side327-moss"
+    ],
+    "label": "▶ GÖREVE BAŞLA",
+    "hint": "Göreve başlamak için dokun",
+    "action": null,
+    "map": null,
+    "target": null,
+    "arena": 2,
+    "dungeon": 1
+  },
+  "reopened": {
+    "m": 16,
+    "phase": "travel",
+    "zone": "forest",
+    "gold": 4579,
+    "lv": 14,
+    "xp": 23,
+    "side": null,
+    "moss": {
+      "st": "done",
+      "n": 3
+    },
+    "manual": false,
+    "auto": true,
+    "fight": false,
+    "xy": [
+      340,
+      379
+    ],
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "side327-pages",
+      "mission-10",
+      "mission-11",
+      "mission-12",
+      "side327-ember",
+      "lv335-10",
+      "side327-ashPatrol",
+      "side327-stonePatrol",
+      "side327-thornPatrol",
+      "mission-13",
+      "mission-14",
+      "mission-15",
+      "side327-lamp",
+      "side327-core",
+      "side327-pack",
+      "side327-villageSupply",
+      "side327-forestHerbs",
+      "side327-templeRecords",
+      "side327-moss"
+    ],
+    "label": "Ⅱ DURDUR",
+    "hint": "Yolculuk: Fener Köyü",
+    "action": "pause",
+    "map": null,
+    "target": {
+      "x": 145,
+      "y": 620
+    },
+    "arena": 2,
+    "dungeon": 1
+  },
+  "pageErrors": [],
+  "secondTargetObservedInsideCollectionRadius": {
+    "distance": 40.012,
+    "observed": [
+      940,
+      559
+    ],
+    "target": [
+      980,
+      560
+    ]
+  }
+}

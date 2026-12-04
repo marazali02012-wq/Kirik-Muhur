@@ -1384,3 +1384,7 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ## 04.12.2026 · Q02: dolu çantada ödül postası
 - [x] 54/54 dolu çanta, oyuncu seviyesi 9→10; ekipman postaya tek geçti. Dolu çantada alım reddedildi. Bir yer açıldı; kayıt hatası eşyayı postada bıraktı, daha sonra gerçek arayüzden bir kez alındı. Yeniden giriş, ikinci alım reddi ve sayfa hatası 0. [Kanıt](../qa/FBX15-P0-Q02-Dolu-Canta-Odul-Postasi/RAPOR.md). Oyun/ZIP aynı.
 - [ ] P0 altında Q03 hedef/işaret, arena ve zindan dönüşü, joystick ve fiziksel Android. Genel kabul, 08.1 ve P1 kilitleri korunur.
+
+## 04.12.2026 · Q03: XP Arena ve XP Zindanı sonrası takip
+- [x] İzole gerçek Chromium: Şifalı Yosun 1/3 durduruldu. Bir XP Arena dalgası +513, üç XP Zindanı dalgası +988; iki dönüşte 1/3, konum/altın ve duraklama aynı. Devam Et ile sıra doğru yosun hedefleri, Otacı Lin +70 tek makbuz, yeniden giriş. [Test ve gerçek oyun](../qa/FBX15-P0-Q03-Arena-Zindan-Goreve-Donus/RAPOR.md). Oyun/ZIP değişmedi; kontrollü giriş hakları kaydı doğal 16/12 test profiline aktarılmadı.
+- [ ] Q03 kalan hedef işaretleri, elle hareket/joystick, fiziksel Android; P0 genel kabulü ve P1 kapısı açık.
