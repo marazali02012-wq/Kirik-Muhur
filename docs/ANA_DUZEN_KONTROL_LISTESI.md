@@ -1271,3 +1271,11 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 
 - [x] Seviye şartı: köyden gelişim avını durdur, yeniden gir, sürdür; normal av ve Gölge Avcısı ödülüyle seviye 4. İki görev düşmanı → Gözcü Nera → tek +90 altın → kayıt. [Doğal akış ve kanıtlar](../qa/FBX15-Q01-Gozcu/RAPOR.md).
 - [ ] Ormandaki Ruh Parçaları (5. görev), kalan Q01 ve fiziksel Android açık.
+
+## 04.12.2026 · Aktif durum: uzak dal denetimi ve P0/Q01–Q02 ödül sunumu
+
+- 18 uzak dalın başı ve ağaçları incelendi. [Uzak dal ve çalışma sırası](KIRIK_MUHUR_UZAK_DAL_P0_DENETIMI_2026-12-04.md). G01 yıldız rengi iki gerçek tarayıcı genişliğinde 200 izole varyantta doğrulandı; bu aşamada oyuna birleştirilmedi. Ana dal ve önceki açık işaretler korunur.
+- [x] Gözcü Nera ana görev paneli, Ruh Tilkisi bilgilendirmesinin arkasında yaklaşık 8 saniye bekliyordu. V2 yalnız Tilki sunumunu görev panelinden sonraya aldı; ödül/kayıt ve ayrı binek ekranı sırası aynı. 360/393 gerçek Chromium; kayıt reddinde ödeme/pet gösterimi sızmadı. [Testler ve görüntü](../qa/FBX15-P0-Odul-Sirasi/RAPOR.md).
+- [x] Son HTML'de ilk 6 ana görev doğal Chromium profillerinde doğrulandı. İlk üç taze 393; 4–6 iki genişlikte doğal önceki kayıt. Ruh parçaları 1/3'te durdur–yeniden giriş–sürdür; Tapınağın Yitik Yazıtı +118 görev ve ayrı +150 seviye ödülü, tekil makbuz; son 959 altın.
+- [ ] **Sırada 7. görev Kırık Mühür Taşları.** Q01/08.1 ve kalan ana/yan görevler, Q02–Q04 ve fiziksel Android açık. Kule Kat 4 ve ileri P1–P6 işleri P0 kapısı arkasında. Önceki “sıradaki” satırları tarihsel kanıttır.
+- Tam özel tek HTML ZIP 52427104 bayt SHA-256 `7d5275374b7fcbc62f4aaddfc3fbf68cb81908ecca8da01a8e19d3369fe9f736`, HTML `149c3fba207251d58e12077b9011b2cdac6f43707e4cf9737a3df8cb8146d6bb`; CRC ve özel Drive okuması. ZIP bağlantısı Activity'de; fiziksel Android ve canlı/Play yapılmadı.

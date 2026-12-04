@@ -1,0 +1,28 @@
+[
+  {
+    "build": "before",
+    "paid": true,
+    "title": "Ay Işığı Geyiği",
+    "open": false,
+    "mount": true,
+    "gold": 594,
+    "next": 8,
+    "receipt": 1,
+    "duplicate": false,
+    "afterTitle": "mission-7",
+    "pageErrors": []
+  },
+  {
+    "build": "after",
+    "paid": true,
+    "title": "Ay Işığı Geyiği",
+    "open": false,
+    "mount": true,
+    "gold": 594,
+    "next": 8,
+    "receipt": 1,
+    "duplicate": false,
+    "afterTitle": "mission-7",
+    "pageErrors": []
+  }
+]

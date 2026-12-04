@@ -1,0 +1,35 @@
+{
+  "baselineDelay": 7.93,
+  "candidateDelay360": 0.0,
+  "candidateDelay393": 0.0,
+  "sha256": "149c3fba207251d58e12077b9011b2cdac6f43707e4cf9737a3df8cb8146d6bb",
+  "zip": "7d5275374b7fcbc62f4aaddfc3fbf68cb81908ecca8da01a8e19d3369fe9f736",
+  "sixNaturalReceiptGold": [
+    133,
+    348,
+    426,
+    595,
+    691,
+    959
+  ],
+  "firstThreeFresh393": true,
+  "laterThree360And393": true,
+  "mountOrderUnchangedFixture": true,
+  "failedSaveDidNotGrant": true,
+  "atlasIntegrity": {
+    "before": {
+      "html": "748a03696359ecf985c4d2b018a3f4ad091783ee29bd6c1b10a3794416fce443",
+      "atlases": 33,
+      "atlasBytesSHA256": "9f415eb1398ae62e2d3deb41fb1357e1a4da12be2130aaeb9d8028a88b922e96",
+      "inlineImageURIs": 458,
+      "bytes": 69969588
+    },
+    "after": {
+      "html": "149c3fba207251d58e12077b9011b2cdac6f43707e4cf9737a3df8cb8146d6bb",
+      "atlases": 33,
+      "atlasBytesSHA256": "9f415eb1398ae62e2d3deb41fb1357e1a4da12be2130aaeb9d8028a88b922e96",
+      "inlineImageURIs": 458,
+      "bytes": 69970247
+    }
+  }
+}

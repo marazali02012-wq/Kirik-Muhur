@@ -1,0 +1,39 @@
+{
+  "before": {
+    "mission": 3,
+    "gold": 505,
+    "pet": false,
+    "receipts": [
+      "mission-0",
+      "mission-1",
+      "mission-2"
+    ],
+    "queue": [],
+    "after": 0,
+    "reveal": false,
+    "phase": "return"
+  },
+  "failed": {
+    "mission": 3,
+    "gold": 505,
+    "pet": false,
+    "receipts": [
+      "mission-0",
+      "mission-1",
+      "mission-2"
+    ],
+    "queue": [],
+    "after": 0,
+    "reveal": false,
+    "phase": "return"
+  },
+  "rejected": false,
+  "attempts": 1,
+  "retry": {
+    "gold": 595,
+    "pet": true,
+    "receipt": 1,
+    "repeat": false
+  },
+  "pageErrors": []
+}

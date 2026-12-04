@@ -1,0 +1,33 @@
+{
+  "mode": "layout",
+  "original": {
+    "width": 393,
+    "height": 852
+  },
+  "clone": {
+    "width": 393,
+    "height": 852
+  },
+  "compared_at": {
+    "width": 393,
+    "height": 852
+  },
+  "height_delta_pct": 0.0,
+  "score": 96.8,
+  "verdict": "matches",
+  "regions": [
+    {
+      "x": 64,
+      "y": 224,
+      "w": 64,
+      "h": 96,
+      "cells": 6,
+      "where": "top left"
+    }
+  ],
+  "files": {
+    "original": "qa/visual/before-reward.png",
+    "clone": "qa/visual/after-reward.png"
+  },
+  "diff_image": "qa/visual/replica-layout-overlay.png"
+}
