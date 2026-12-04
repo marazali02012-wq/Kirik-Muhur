@@ -1409,3 +1409,8 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ## 04.12.2026 · Eski ve yeni görevler için Kung Fu Saga web denetimi
 - [x] Kullanıcı talimatı: eski görevler de yeni görevler gibi her görev denetiminde Kung Fu Saga web/oynanış kaydıyla karşılaştırılır. [Kaynaklar, kanıt sınırı ve kontrol listesi](KIRIK_MUHUR_KUNG_FU_SAGA_GOREV_KARSILASTIRMASI.md). Oyun/ZIP değişmedi; mekanik referans, varlık veya ekonomi kopyası değil.
 - [ ] Q03 sıradaki büyük harita gerçek hedef konumu; fiziksel Android ve diğer aşama kapıları açık.
+
+### FBX15 P0 / Q03: Kilitli rota reddinde görev odağı korunuyor
+- Eski oyunda tekrarlanan hata giderildi; 393×852 ve 360×800 Chromium testlerinde Şifalı Yosun 1/3 ve harita işareti yenilemeden sonra da kaldı, açık Arena Geçidi rotası çalıştı. [Rapor, kaynak yaması ve görsel kanıt](../qa/fbx15-p0-q03-kilitli-dunya-rotasi/RAPOR.md).
+- [Kung Fu Saga oynanış rehberi](https://www.youtube.com/watch?v=sx9Jm2SDStg) seçili 00:16 ve 00:49 karelerinde süreli karşılaşma ile görev satırı kontrol edildi. İlgili eski ve yeni görevlerde web/video karşılaştırması sürer; yalnızca gerçekten görülen kareler kanıt sayılır.
+- Q03 açık: birleşik durdur/devam/teslim ve fiziksel Android testleri sırada. Ana dal ve yayın yok.

@@ -1,0 +1,40 @@
+{
+  "mode": "layout",
+  "original": {
+    "width": 393,
+    "height": 852
+  },
+  "clone": {
+    "width": 393,
+    "height": 852
+  },
+  "compared_at": {
+    "width": 393,
+    "height": 852
+  },
+  "height_delta_pct": 0.0,
+  "score": 99.0,
+  "verdict": "matches",
+  "regions": [
+    {
+      "x": 224,
+      "y": 416,
+      "w": 32,
+      "h": 32,
+      "cells": 1,
+      "where": "middle centre"
+    },
+    {
+      "x": 256,
+      "y": 448,
+      "w": 32,
+      "h": 32,
+      "cells": 1,
+      "where": "middle right"
+    }
+  ],
+  "files": {
+    "original": "km-p0/qa/q03-world-proof/red.png",
+    "clone": "km-p0/qa/q03-world-proof/green.png"
+  }
+}
