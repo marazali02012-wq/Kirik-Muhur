@@ -41,3 +41,6 @@ ZIP: `Kirik_Muhur_G01_A01_A02.zip`, 2878789 bayt, SHA256 `9d0b30ed436c0645fd6e7b
 
 ## 04.12.2026 — R1–R10 çizim eki
 24 temel KayKit uyumlu çizim, 12 eşya ailesi × 10 kademe = 120 WebP. Önceki 60 WebP korunarak toplu pakete eklendi. Kademe renkleri nadirlikten ayrı; ilk 10 gerçek ad aynen korundu. 4 sanal telefon boyutunda 120/120 açıldı, 40 kademe filtresi geçti. Özel Drive ZIP SHA-256: `1dc70a7d47a4882865910a568954f7321ca463150cc8cc4db428811817196916`. Oyun entegrasyonu ve fiziksel Android açık.
+
+## 04.12.2026 — Yıldız rengi kararı (önceki R paletinin yerine)
+R kademesi renk seçmez. 1 yıldız beyaz, 2 turuncu, 3 kırmızı, 4 yeşil, 5 çok renkli. Örneğin R1 ve R10 için üç yıldız aynı kırmızıdır. 24 şeffaf eşya çizimi ve ortak CSS tüm 600 ekipman × kademe × yıldız kombinasyonunu üretir. Önceki 60 G01 varlığı korunur. Dört Chromium telefon boyutunda 600/600 kombinasyon; eşleşme, filtre ve yatay taşma testi geçti. Bu test oyunda entegrasyon veya fiziksel Android testi değildir. Oyun kodu, yıldız ekonomisi ve nadirlik sistemi değiştirilmedi. Drive ZIP yeniden indirme SHA-256: `5b2552a932b783f93d2dd1819f7568ae7e4dab47540420182fa702fb9de3f6d5`.
