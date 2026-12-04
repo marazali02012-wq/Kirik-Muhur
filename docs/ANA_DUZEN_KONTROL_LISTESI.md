@@ -1388,3 +1388,6 @@ Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması v
 ## 04.12.2026 · Q03: XP Arena ve XP Zindanı sonrası takip
 - [x] İzole gerçek Chromium: Şifalı Yosun 1/3 durduruldu. Bir XP Arena dalgası +513, üç XP Zindanı dalgası +988; iki dönüşte 1/3, konum/altın ve duraklama aynı. Devam Et ile sıra doğru yosun hedefleri, Otacı Lin +70 tek makbuz, yeniden giriş. [Test ve gerçek oyun](../qa/FBX15-P0-Q03-Arena-Zindan-Goreve-Donus/RAPOR.md). Oyun/ZIP değişmedi; kontrollü giriş hakları kaydı doğal 16/12 test profiline aktarılmadı.
 - [ ] Q03 kalan hedef işaretleri, elle hareket/joystick, fiziksel Android; P0 genel kabulü ve P1 kapısı açık.
+
+## 04.12.2026 · Q03 görsel denetimde bulunan açık sorun
+- [ ] Ruh Ormanı köy geçidinde dünya üzerindeki **FENER KÖYÜ** etiketi, sabit şeffaf yan görev panelinin arkasından görev adı ve sayacına taşarak okunurluğu düşürüyor. Doğal konum [257,447], 393×852 Chromium; arena ve zindan dönüşlerinde iki ayrı karede görüldü. [Oyun kaydı](../qa/FBX15-P0-Q03-Arena-Zindan-Goreve-Donus/donus-kaniti.jpg). Rota ve ödülde kayıp yok. Sonraki test: aynı çakışmayı kaydet, yalnız çakışan dünya etiketini uygun şekilde göster; görev panelinin konumunu/şeffaflığını, geçidin etkileşimini ve hedef işaretlerini koru. 360/393/412 önce-sonra doğrula. Bu bulgu henüz düzeltilmedi.
