@@ -1,0 +1,101 @@
+{
+ "width": 393,
+ "errors": [],
+ "bounds": {
+  "none": {
+   "damage": 65,
+   "crit": false
+  },
+  "critHit": {
+   "damage": 98,
+   "crit": true
+  },
+  "critMiss": {
+   "damage": 65,
+   "crit": false
+  },
+  "negCrit": {
+   "damage": 65,
+   "crit": false
+  },
+  "nanCrit": {
+   "damage": 65,
+   "crit": false
+  },
+  "capCrit": {
+   "damage": 98,
+   "crit": true
+  },
+  "capCritOver": {
+   "damage": 65,
+   "crit": false
+  },
+  "pierce25": {
+   "damage": 74,
+   "crit": false
+  },
+  "pierceOver": {
+   "damage": 74,
+   "crit": false
+  },
+  "negPierce": {
+   "damage": 65,
+   "crit": false
+  },
+  "negAttack": null,
+  "huge": null,
+  "floor": {
+   "damage": 1,
+   "crit": false
+  }
+ },
+ "equip": {
+  "stars": 3,
+  "before": {
+   "crit": 0,
+   "pierce": 0
+  },
+  "mid": {
+   "crit": 3,
+   "pierce": 0
+  },
+  "end": {
+   "crit": 3,
+   "pierce": 0.5
+  },
+  "combat0": {
+   "crit": 0,
+   "pierce": 0
+  },
+  "combat1": {
+   "crit": 3,
+   "pierce": 0
+  },
+  "combat2": {
+   "crit": 3,
+   "pierce": 0.5
+  },
+  "cmpCrit": 3,
+  "cmpPierce": 0,
+  "equip": true,
+  "gemEquip": true,
+  "gemLv": 1
+ },
+ "shown": "Kritik %3\nZırh kırma %0,5",
+ "expectedShown": [
+  "Kritik %3",
+  "Zırh kırma %0,5"
+ ],
+ "shownOk": true,
+ "realHit": {
+  "critRoll": {
+   "damage": 544,
+   "crit": true
+  },
+  "normal": {
+   "damage": 363,
+   "crit": false
+  }
+ },
+ "passed": true
+}

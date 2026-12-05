@@ -1583,4 +1583,6 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
 - [x] PvE sonuç HUD'ı (V4) ve geçit etiketi kenar kırpması (V5) düzeltildi; V5 TEST ZIP `releases/FBX15-P0-Q03-Gecit-PvE-HUD/`, HTML `82b30d82…`.
 - [x] 08.1 / KFS-E01 Bacaklık 10. yuva: V5'te ganimet, kayıt göçü, tak/çıkar, demirci, mücevher (SAV/HP), füzyon, yeniden açılış ve ekranlar 360/393 Chromium'da geçti; kod değişikliği gerekmedi. [Rapor](../qa/08.1-E01-Bacaklik/RAPOR.md).
 - [ ] **Kullanıcı kararı bekliyor:** 6'lı set bonusu şu an silah/kask/zırh/eldiven/çizme/tılsım sayıyor; Bacaklık sete dahil değil. Değişiklik mevcut set dengesini etkiler.
-- [ ] Sıradaki 08.1: KFS-E02 mücevher nitelikleri ve kaynağı, KFS-E04 üstün nitelikler, KFS-E06 set taşı kutusu, malzeme kimliği/miktar/kaynak/tüketici tablosu. Fiziksel Android açık.
+- [x] 08.1 / KFS-E04 gösterilen üstün nitelikler (Kritik, Zırh kırma): gerçek vuruş formülü, ekipman farkı ve sınırlar 360/393'te doğrulandı; ondalık gösterimi "%0,5" olarak düzeltildi (V6 `887ed0ec…`). [Rapor](../qa/08.1-E04-Ust-Nitelik/RAPOR.md).
+- [ ] KFS-E04 ek nitelikler (isabet/kaçınma, kritik hasarı/direnci, hasar azaltma) oyunda yok; denge ve kaynak kararı gerekiyor.
+- [ ] Sıradaki 08.1: KFS-E02 mücevher kaynağı/kademesi, KFS-E06 set taşı kutusu, malzeme kimliği/miktar/kaynak/tüketici tablosu. Fiziksel Android açık.
