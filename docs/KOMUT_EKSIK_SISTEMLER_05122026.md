@@ -65,7 +65,7 @@ V19 ZIP SHA-256: `fdab1425135efe664df9b86be00e7944076143f8c9a1ebea914bc7ad911f07
 - [ ] Kişisel boss bileti ve 2 bilet giriş koşulu: mevcut kontrolleri doğrula, günlük kaynağı/ganimeti/hakları birbirinden ayır. Boss merkezi, elit, bireysel, yerel dünya bossları, barış ve ileri katlar; ayrı canlanma, takip, önerilen güç ve gerçek düşüş tablosu. Ortak boss için P7 sunucu gerekir.
 - [ ] 500 katlı Mühür Kulesi ve her 5. katta büyük boss kuralı korunacak. 10 boss türü kullanımı, kat portresi, 1→500 doğal denge, ilk zafer, kat kaydı, kader yuvası, 500 sonu Peri açılışı ve Peri 100 tavanı gerçek akışla test edilsin. V7 kontrollü 500. kat testini doğal tam kule testi diye sunma.
 - [ ] Kader taşları: mevcut tak/çıkar, yükselt, erit, füzyon korunacak; çok nitelikli kader, özel birleştirme taşı ve gerçek kaynak ekonomisi. Kule kazanımı ve ileri düşüş matrisi.
-- [ ] Zindanda kopma/ölüm/yeniden doğma/çıkış, önceki dünya görevi, günlük hak, gerçek sonuç ve ödül; tüm içeriklerde P0 güvenlik standartları.
+- [x] Zindanda kopma/ölüm/yeniden doğma/çıkış, önceki dünya görevi, günlük hak, gerçek sonuç ve ödül; tüm içeriklerde P0 güvenlik standartları. — 06.12.2026 V24: 8 yerel içerik × kapanış-vuruş-öncesi/sonrası, ölüm, savaş ortası çıkış, aynı gün ikinci iade; 4 genişlik 35/35, RED 24/35; oyun kodu değişmedi ([rapor](../qa/P4-Zindan-Kesinti-Guvenligi/RAPOR.md)). Çevrim içi kopma (sunucu) P7'de, fiziksel Android BEKLİYOR.
 
 ## P5 — İleri karakter gelişimi ve son oyun (KFS-E03,E05,E10–E14)
 
