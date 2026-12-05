@@ -1,0 +1,209 @@
+{
+ "width": 360,
+ "steps": {
+  "closed": false,
+  "drops": [
+   1,
+   1
+  ],
+  "offDeny": [
+   {
+    "ok": false,
+    "why": "save"
+   },
+   1
+  ],
+  "off": [
+   {
+    "ok": true,
+    "xp": 500,
+    "levels": 0,
+    "min": 125
+   },
+   3
+  ],
+  "craft0": {
+   "have": "0 Sınav Mührü",
+   "make": "ÜRET",
+   "dis": false,
+   "all": "HEPSİNİ ÜRET (2)",
+   "ov": false
+  },
+  "craftDeny": [
+   {
+    "frag": 21,
+    "tick": 0,
+    "day": 20792,
+    "used": 0,
+    "lastAt": 1796485100544
+   },
+   1962,
+   "Kayıt yazılamadı; kırık ve altın geri verildi."
+  ],
+  "xpd0": {
+   "box": "Sınav Mührü: 2 · Kırık 11/10 · Bugün biletle 0/2  Önce günlük hakları kullan BİLET ÜRET ›",
+   "btn": "Önce günlük hakları kullan",
+   "dis": true,
+   "enter": false,
+   "left": 2
+  },
+  "xpd1": {
+   "box": "Sınav Mührü: 2 · Kırık 11/10 · Bugün biletle 0/2  SINAV MÜHRÜYLE GİR BİLET ÜRET ›",
+   "btn": "SINAV MÜHRÜYLE GİR",
+   "dis": false,
+   "enter": true,
+   "left": 0
+  },
+  "cancel": {
+   "ok": false,
+   "run": false,
+   "j": {
+    "frag": 11,
+    "tick": 2,
+    "day": 20792,
+    "used": 0,
+    "lastAt": 1796485102443
+   },
+   "used": 2
+  },
+  "inRun": {
+   "j": {
+    "frag": 11,
+    "tick": 1,
+    "day": 20792,
+    "used": 1,
+    "lastAt": 1796485107258
+   },
+   "used": 2
+  },
+  "won": {
+   "st": "won",
+   "xp": 2660
+  },
+  "xpd2": {
+   "box": "Sınav Mührü: 5 · Kırık 11/10 · Bugün biletle 2/2  Bugünkü bilet girişi doldu BİLET ÜRET ›",
+   "btn": "Bugünkü bilet girişi doldu",
+   "dis": true,
+   "enter": true,
+   "left": 0
+  },
+  "forced": {
+   "ok": false,
+   "run": false
+  },
+  "reload": [
+   {
+    "frag": 11,
+    "tick": 5,
+    "day": 20792,
+    "used": 2,
+    "lastAt": 1796485112283
+   },
+   {
+    "frag": 11,
+    "tick": 5,
+    "day": 20792,
+    "used": 2,
+    "lastAt": 1796485112283
+   }
+  ],
+  "back": {
+   "frag": [
+    11,
+    11
+   ],
+   "craft": {
+    "ok": false,
+    "why": "clock"
+   },
+   "can": false
+  },
+  "next": {
+   "frag": 30,
+   "tick": 5,
+   "day": 20793,
+   "used": 0,
+   "lastAt": 1796485112283
+  }
+ },
+ "errors": [],
+ "checks": [
+  [
+   "closed before the XP dungeon opens",
+   true
+  ],
+  [
+   "normal kill drops a fragment at 10%, not above",
+   true
+  ],
+  [
+   "offline claim save failure: fragments rolled back",
+   true
+  ],
+  [
+   "offline claim: 1 fragment per full hour",
+   true
+  ],
+  [
+   "craft screen opened from fusion, ÜRET and HEPSİNİ ÜRET (2)",
+   true
+  ],
+  [
+   "craft save failure: fragments, ticket, gold unchanged",
+   true
+  ],
+  [
+   "HEPSİNİ ÜRET: 20 fragments + 400 gold -> 2 tickets",
+   true
+  ],
+  [
+   "1 fragment left: both buttons closed, says not enough",
+   true
+  ],
+  [
+   "ÜRET: exactly 1 ticket from 10 fragments",
+   true
+  ],
+  [
+   "rights left: ticket entry disabled, says use rights first",
+   true
+  ],
+  [
+   "rights used: normal entry closed, ticket entry open",
+   true
+  ],
+  [
+   "cancelled entry: ticket and daily count restored",
+   true
+  ],
+  [
+   "ticket entry: 1 ticket spent, daily right count untouched",
+   true
+  ],
+  [
+   "ticket run is a real XP dungeon win with XP",
+   true
+  ],
+  [
+   "2 ticket entries per day: third disabled and forced entry refused",
+   true
+  ],
+  [
+   "reload keeps fragments, tickets, daily use",
+   true
+  ],
+  [
+   "clock back: no drop, craft refused, no ticket entry",
+   true
+  ],
+  [
+   "next day: ticket use resets, tickets kept",
+   true
+  ],
+  [
+   "no page errors",
+   true
+  ]
+ ],
+ "passed": true
+}

@@ -1604,4 +1604,10 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
 - [ ] 12.2 açık: Akın Bileti, haftalık av, kaynak kurtarma; 46 sonrası bölgeler havuza.
 - [x] 11.1 XP Arenası dört zorluk: XP Zindanı tablosu (Sv, XP, can, saldırı) arenada; arena kendi 3 hakkı, ayrı seçim ve ayrı ilk zafer kaydı (yarı prim 200/750/2000 altın), aynı kayıtta geri alma, kilitli seçim Normal'e düşer (V14 `493397f2…`, 19/19 ×2; regresyon XP zindanı 19, günlük av 22, çevrim dışı 20, ayakkabı 21, kaynak 13, kule 19, malzeme 35, yoldaş 31, VM 50). [Rapor](../qa/11.1-XP-Arena-Zorluk/RAPOR.md).
 - [ ] 11.1 açık: arena denge (ekipmanlı kahraman her zorlukta 1–9 sn), Yeşim Kolye Parçası → bilet tarifi.
-- [ ] Sıradaki: Yeşim Kolye Parçası → bilet tarifi (kullanıcının Kung Fu Saga referans kullanımı sorusunun cevabı bekleniyor).
+- [x] 11.1 Zindan bileti (referans mekaniği, özgün adlar). V15 `dd4224a4…`, 19/19 ×2; regresyon tam, VM 50/50. [Rapor](../qa/11.1-Zindan-Bileti/RAPOR.md).
+  - Mühür Yeşimi Kırığı: yenilen her düşmanda %10, çevrim dışı eğitimde saatte 1.
+  - Tarif: Füzyon › Zindan bileti, 10 kırık + 200 altın = Sınav Mührü.
+  - Kullanım: XP Zindanı hakları bitince biletle ek giriş, günde en çok 2.
+  - Hak ve bilet ayrı; giriş iptalinde bilet iade edilir; saat geri alınırsa kapanır.
+- [ ] 11.1 açık: kişisel boss bileti (girişte 2) → kişisel boss ganimeti; arena denge.
+- [ ] Sıradaki: 12.1 EXP iksiri / Farm Kartı ya da 11.1 kişisel boss bileti (referans mekaniği, özgün adlar).
