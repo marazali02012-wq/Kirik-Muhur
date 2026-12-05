@@ -1527,3 +1527,5 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
 - [ ] **P0 XP Arena doğal süre (izole QA):** 360/393 gerçek motor, 40 ms sıralı kayıt; sayfa kapanışından aynı kare/RNG/tek hak, native yazma sırası/abort/sonuç makbuzu, +171 XP tek. 9 yerel koşu, 1 sentetik görünürlük olayı ve 1 sorgusuz regresyon. Normal oyun/ZIP değişmedi. Doğal 90 sn, yenilgi, XP Zindanı ve Android açık. [Rapor ve özel QA ZIP](../qa/FBX15-P0-XP-Arena-Dogal-Sure/RAPOR.md).
 
 - [ ] **P0 XP Arena doğal terminal (izole QA):** 360/393 gerçek motor 6/6. Süre kare 2.250, iki canlı, +0; doğal düşman darbesiyle 0 HP +0; 4/379→5/170 +171 tek, HP256/MP92. Native terminal commit/abort güvenli. 90 motor saniyesi; yük altında duvar saati, Zindan ve Android açık. Kod/normal ve QA ZIP değişmedi. [Kanıt](../qa/FBX15-P0-XP-Arena-Dogal-Sonuc/RAPOR.md).
+
+- [ ] **P0 XP Zindanı, gerçekten aktifken sekme kapanışı (stok RED):** 360/393 iki doğal ilk dalga, sayaç <149,2 sn; yeniden açılışta aktif savaş yok, kullanılan bir hak korunuyor ve XP artmıyor. Normal HTML ve tam ZIP aynı. [Kanıt ve üç dalgalı izole QA için sonraki adım](../qa/FBX15-P0-XP-Zindan-Aktif-Stok/RAPOR.md).

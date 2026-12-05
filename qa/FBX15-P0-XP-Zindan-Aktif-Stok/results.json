@@ -1,0 +1,108 @@
+[
+  {
+    "width": 360,
+    "active": {
+      "mode": "game",
+      "lv": 4,
+      "xp": 17,
+      "hp": 237,
+      "mp": 66.17490000000001,
+      "run": {
+        "status": "active",
+        "wave": 1,
+        "left": 149.1334999999999,
+        "def": "xp_dungeon",
+        "seed": null,
+        "enemies": [
+          [
+            "km3132-1-0",
+            126,
+            false
+          ],
+          [
+            "km3132-1-1",
+            96,
+            false
+          ]
+        ],
+        "reward": null
+      },
+      "ledger": {
+        "day": 20793,
+        "used": 1,
+        "readyAt": 0,
+        "lastAt": 1796512216236,
+        "wins": 0
+      }
+    },
+    "reopened": {
+      "mode": "game",
+      "lv": 4,
+      "xp": 17,
+      "hp": 180,
+      "mp": 68.075,
+      "run": null,
+      "ledger": {
+        "day": 20793,
+        "used": 1,
+        "readyAt": 0,
+        "lastAt": 1796512216236,
+        "wins": 0
+      }
+    },
+    "errors": []
+  },
+  {
+    "width": 393,
+    "active": {
+      "mode": "game",
+      "lv": 4,
+      "xp": 17,
+      "hp": 237,
+      "mp": 86,
+      "run": {
+        "status": "active",
+        "wave": 1,
+        "left": 149.14989999999997,
+        "def": "xp_dungeon",
+        "seed": null,
+        "enemies": [
+          [
+            "km3132-1-0",
+            126,
+            false
+          ],
+          [
+            "km3132-1-1",
+            126,
+            false
+          ]
+        ],
+        "reward": null
+      },
+      "ledger": {
+        "day": 20793,
+        "used": 1,
+        "readyAt": 0,
+        "lastAt": 1796512239534,
+        "wins": 0
+      }
+    },
+    "reopened": {
+      "mode": "game",
+      "lv": 4,
+      "xp": 17,
+      "hp": 180,
+      "mp": 68.075,
+      "run": null,
+      "ledger": {
+        "day": 20793,
+        "used": 1,
+        "readyAt": 0,
+        "lastAt": 1796512239534,
+        "wins": 0
+      }
+    },
+    "errors": []
+  }
+]
