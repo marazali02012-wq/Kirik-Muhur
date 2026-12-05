@@ -1,0 +1,123 @@
+{
+  "natural_scenarios": [
+    {
+      "width": 360,
+      "case": "abort",
+      "phase": "initial",
+      "frame": 0,
+      "clock": 90,
+      "worldXP": 17,
+      "used": 1,
+      "duration": 7.056,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "case": "hidden",
+      "phase": "progress",
+      "frame": 16,
+      "clock": 89.3599999999999,
+      "worldXP": 17,
+      "used": 1,
+      "duration": 1.906,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "case": "progress",
+      "phase": "progress",
+      "frame": 35,
+      "clock": 88.59999999999978,
+      "worldXP": 17,
+      "used": 1,
+      "duration": 9.952,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "case": "queued",
+      "phase": "initial",
+      "frame": 0,
+      "clock": 90,
+      "worldXP": 17,
+      "used": 1,
+      "duration": 6.099,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "case": "terminal",
+      "phase": "terminal",
+      "frame": 171,
+      "clock": 83.15999999999893,
+      "worldXP": 188,
+      "used": 1,
+      "duration": 7.797,
+      "errors": []
+    },
+    {
+      "width": 393,
+      "case": "abort",
+      "phase": "initial",
+      "frame": 0,
+      "clock": 90,
+      "worldXP": 17,
+      "used": 1,
+      "duration": 7.609,
+      "errors": []
+    },
+    {
+      "width": 393,
+      "case": "progress",
+      "phase": "progress",
+      "frame": 35,
+      "clock": 88.59999999999978,
+      "worldXP": 17,
+      "used": 1,
+      "duration": 10.387,
+      "errors": []
+    },
+    {
+      "width": 393,
+      "case": "queued",
+      "phase": "initial",
+      "frame": 0,
+      "clock": 90,
+      "worldXP": 17,
+      "used": 1,
+      "duration": 6.287,
+      "errors": []
+    },
+    {
+      "width": 393,
+      "case": "terminal-abort",
+      "phase": "progress",
+      "frame": 170,
+      "clock": 83.19999999999894,
+      "worldXP": 17,
+      "used": 1,
+      "duration": 15.364,
+      "errors": []
+    },
+    {
+      "width": 393,
+      "case": "terminal-hold",
+      "phase": "terminal",
+      "frame": 171,
+      "clock": 83.15999999999893,
+      "worldXP": 188,
+      "used": 1,
+      "duration": 12.971,
+      "errors": []
+    }
+  ],
+  "normal_regression": {
+    "width": 393,
+    "mode": "ordinary no-query original route",
+    "reward": 171,
+    "qa_receipt": false,
+    "stock_retry_button": true,
+    "js_errors": []
+  },
+  "hidden_mode": "synthetic visibility event; headless actual tab hiding did not occur"
+}
