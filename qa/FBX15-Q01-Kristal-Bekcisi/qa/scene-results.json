@@ -1,0 +1,254 @@
+[
+  {
+    "stage": "base",
+    "w": 393,
+    "zone": "crystalruins",
+    "echoGuards": [
+      {
+        "id": "echoGuard0",
+        "hp": 433,
+        "x": 460,
+        "y": 425,
+        "attack": 39,
+        "def": 19,
+        "speed": 57
+      },
+      {
+        "id": "echoGuard1",
+        "hp": 433,
+        "x": 680,
+        "y": 540,
+        "attack": 39,
+        "def": 19,
+        "speed": 57
+      },
+      {
+        "id": "echoGuard2",
+        "hp": 433,
+        "x": 970,
+        "y": 440,
+        "attack": 39,
+        "def": 19,
+        "speed": 57
+      },
+      {
+        "id": "echoGuard3",
+        "hp": 433,
+        "x": 1200,
+        "y": 390,
+        "attack": 39,
+        "def": 19,
+        "speed": 57
+      }
+    ],
+    "golems": [
+      {
+        "id": "crystalGolem0",
+        "x": 690,
+        "y": 735,
+        "hp": 483,
+        "attack": 42,
+        "def": 21,
+        "speed": 40
+      },
+      {
+        "id": "crystalGolem1",
+        "x": 1000,
+        "y": 750,
+        "hp": 483,
+        "attack": 42,
+        "def": 21,
+        "speed": 40
+      },
+      {
+        "id": "crystalGolem2",
+        "x": 1210,
+        "y": 585,
+        "hp": 483,
+        "attack": 42,
+        "def": 21,
+        "speed": 40
+      }
+    ],
+    "early": 0,
+    "unlocked": 3,
+    "frames": 0,
+    "inWorld": 0,
+    "bound": 0,
+    "echoUntouched": 0,
+    "unrelated": 0,
+    "fallback": 0,
+    "death": 0,
+    "minAlphaPixels": null,
+    "scroll": 393,
+    "errors": []
+  },
+  {
+    "stage": "release",
+    "w": 393,
+    "zone": "crystalruins",
+    "echoGuards": [
+      {
+        "id": "echoGuard0",
+        "hp": 433,
+        "x": 460,
+        "y": 425,
+        "attack": 39,
+        "def": 19,
+        "speed": 57
+      },
+      {
+        "id": "echoGuard1",
+        "hp": 433,
+        "x": 680,
+        "y": 540,
+        "attack": 39,
+        "def": 19,
+        "speed": 57
+      },
+      {
+        "id": "echoGuard2",
+        "hp": 433,
+        "x": 970,
+        "y": 440,
+        "attack": 39,
+        "def": 19,
+        "speed": 57
+      },
+      {
+        "id": "echoGuard3",
+        "hp": 433,
+        "x": 1200,
+        "y": 390,
+        "attack": 39,
+        "def": 19,
+        "speed": 57
+      }
+    ],
+    "golems": [
+      {
+        "id": "crystalGolem0",
+        "x": 690,
+        "y": 735,
+        "hp": 483,
+        "attack": 42,
+        "def": 21,
+        "speed": 40
+      },
+      {
+        "id": "crystalGolem1",
+        "x": 1000,
+        "y": 750,
+        "hp": 483,
+        "attack": 42,
+        "def": 21,
+        "speed": 40
+      },
+      {
+        "id": "crystalGolem2",
+        "x": 1210,
+        "y": 585,
+        "hp": 483,
+        "attack": 42,
+        "def": 21,
+        "speed": 40
+      }
+    ],
+    "early": 0,
+    "unlocked": 3,
+    "frames": 144,
+    "inWorld": 2,
+    "bound": 3,
+    "echoUntouched": 1,
+    "unrelated": 0,
+    "fallback": 1,
+    "death": 1,
+    "minAlphaPixels": 3016,
+    "scroll": 393,
+    "errors": []
+  },
+  {
+    "stage": "release",
+    "w": 320,
+    "zone": "crystalruins",
+    "echoGuards": [
+      {
+        "id": "echoGuard0",
+        "hp": 433,
+        "x": 460,
+        "y": 425,
+        "attack": 39,
+        "def": 19,
+        "speed": 57
+      },
+      {
+        "id": "echoGuard1",
+        "hp": 433,
+        "x": 680,
+        "y": 540,
+        "attack": 39,
+        "def": 19,
+        "speed": 57
+      },
+      {
+        "id": "echoGuard2",
+        "hp": 433,
+        "x": 970,
+        "y": 440,
+        "attack": 39,
+        "def": 19,
+        "speed": 57
+      },
+      {
+        "id": "echoGuard3",
+        "hp": 433,
+        "x": 1200,
+        "y": 390,
+        "attack": 39,
+        "def": 19,
+        "speed": 57
+      }
+    ],
+    "golems": [
+      {
+        "id": "crystalGolem0",
+        "x": 690,
+        "y": 735,
+        "hp": 483,
+        "attack": 42,
+        "def": 21,
+        "speed": 40
+      },
+      {
+        "id": "crystalGolem1",
+        "x": 1000,
+        "y": 750,
+        "hp": 483,
+        "attack": 42,
+        "def": 21,
+        "speed": 40
+      },
+      {
+        "id": "crystalGolem2",
+        "x": 1210,
+        "y": 585,
+        "hp": 483,
+        "attack": 42,
+        "def": 21,
+        "speed": 40
+      }
+    ],
+    "early": 0,
+    "unlocked": 3,
+    "frames": 144,
+    "inWorld": 2,
+    "bound": 3,
+    "echoUntouched": 1,
+    "unrelated": 0,
+    "fallback": 1,
+    "death": 1,
+    "minAlphaPixels": 3016,
+    "scroll": 320,
+    "errors": []
+  }
+]

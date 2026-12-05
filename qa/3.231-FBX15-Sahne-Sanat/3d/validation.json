@@ -1,0 +1,20 @@
+[
+  {
+    "name": "orman-koprusu",
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 1116
+  },
+  {
+    "name": "fener-diregi",
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 248
+  },
+  {
+    "name": "ruyani",
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 356
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "source": "708b1c8e776efe0cfb378a2977eca3c510c4b66dd65a4f77413dd2868104dd97",
+  "candidate": "7073f7687b3aff5886556f9d0f07d5099a44b3922952e76fd1475f3d5258413a",
+  "unchangedModelCount": 19,
+  "frames": 240,
+  "edge_clip_count": 0,
+  "assets": [
+    "muhur-kolosu-attack.webp",
+    "muhur-kolosu-cast.webp",
+    "muhur-kolosu-death.webp",
+    "muhur-kolosu-hit.webp",
+    "muhur-kolosu-idle.webp",
+    "muhur-kolosu-walk.webp",
+    "ruh-tilkisi-idle.webp",
+    "ruh-tilkisi-walk.webp"
+  ]
+}

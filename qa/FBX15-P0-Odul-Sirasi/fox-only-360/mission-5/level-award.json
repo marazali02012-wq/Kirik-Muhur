@@ -1,0 +1,31 @@
+{
+  "before": 691,
+  "missionReward": {
+    "id": "mission-5",
+    "coins": 118,
+    "title": "TAPINAĞIN YİTİK YAZITI",
+    "npc": "Yazman Tara"
+  },
+  "levelReward": {
+    "id": "lv335-5",
+    "coins": 150,
+    "title": "Seviye 5 ödülü",
+    "npc": "Seviye ödülü"
+  },
+  "after": 959,
+  "receipts": [
+    "mission-0",
+    "side324-regions",
+    "mission-1",
+    "mission-2",
+    "side324-shadows",
+    "mission-3",
+    "mission-4",
+    "mission-5",
+    "lv335-5"
+  ],
+  "shown": [
+    "mission-5",
+    "lv335-5"
+  ]
+}

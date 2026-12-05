@@ -1,0 +1,119 @@
+[
+  {
+    "status": "active",
+    "wave": 1,
+    "left": 90,
+    "hp": 263,
+    "enemy": [
+      [
+        "km3132-1-0",
+        300,
+        false
+      ]
+    ]
+  },
+  {
+    "status": "active",
+    "wave": 1,
+    "left": 90,
+    "hp": 263,
+    "enemy": [
+      [
+        "km3132-1-0",
+        265,
+        false
+      ]
+    ]
+  },
+  {
+    "status": "active",
+    "wave": 1,
+    "left": 89,
+    "hp": 254,
+    "enemy": [
+      [
+        "km3132-1-0",
+        173,
+        false
+      ]
+    ]
+  },
+  {
+    "status": "active",
+    "wave": 1,
+    "left": 88,
+    "hp": 254,
+    "enemy": [
+      [
+        "km3132-1-0",
+        110,
+        false
+      ]
+    ]
+  },
+  {
+    "status": "active",
+    "wave": 1,
+    "left": 87,
+    "hp": 245,
+    "enemy": [
+      [
+        "km3132-1-0",
+        75,
+        false
+      ]
+    ]
+  },
+  {
+    "status": "active",
+    "wave": 1,
+    "left": 87,
+    "hp": 245,
+    "enemy": [
+      [
+        "km3132-1-0",
+        40,
+        false
+      ]
+    ]
+  },
+  {
+    "status": "active",
+    "wave": 1,
+    "left": 86,
+    "hp": 245,
+    "enemy": [
+      [
+        "km3132-1-0",
+        40,
+        false
+      ]
+    ]
+  },
+  {
+    "status": "active",
+    "wave": 1,
+    "left": 86,
+    "hp": 236,
+    "enemy": [
+      [
+        "km3132-1-0",
+        5,
+        false
+      ]
+    ]
+  },
+  {
+    "status": "won",
+    "wave": 1,
+    "left": 85,
+    "hp": 236,
+    "enemy": [
+      [
+        "km3132-1-0",
+        0,
+        true
+      ]
+    ]
+  }
+]

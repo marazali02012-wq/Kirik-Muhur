@@ -1,0 +1,20 @@
+{
+  "mission": 2,
+  "phase": "hunt",
+  "zone": "village",
+  "kills": 0,
+  "coins": 348,
+  "receipts": [
+    "mission-0",
+    "side324-regions",
+    "mission-1"
+  ],
+  "shown": [],
+  "auto": true,
+  "intro": false,
+  "manual": false,
+  "paused": false,
+  "hp": 218,
+  "bosses": [],
+  "reward": null
+}

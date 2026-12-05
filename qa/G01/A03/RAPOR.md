@@ -1,0 +1,6 @@
+# A03 varlık QA — 29.11.2026
+Referans: Kung Fu Saga (Malavida çanta ekranı, BlueStacks başlangıç ve sınıf rehberleri). Özgün altın/yeşim çizimi; A01/A02 gerçek kaynakları bulunamadığından kesin stil eşleşmesi kabul edilmedi.
+WebP: 720x99 RGBA, 12800 bayt, SHA256 4f5fb83eb03562e979d33d307b8cc4560d341baf3bb62f1ffe71cdd9d1ac3144; 18794 tam şeffaf piksel, 52486 alfa >0. Kırpma ve ayrık alfa gürültüsü temizliği yapıldı.
+Playwright Chromium bağımsız bileşen: 320x568, 360x800, 393x852, 412x915. Her birinde yatay taşma yok, 3 örnek sekmede metin kırpılması yok, dokunma ile aria-selected değişti, sayfa hatası yok. Düğme yüksekliği 44px; en düşük genişlik 71.875px. İlk file:// testi yönetici politikası tarafından engellendi; aynı varlık gömülü HTML ile set_content üzerinden tekrar test edildi. İlk görüntüde varsayılan mavi dokunma vurgusu görüldü, kaldırıldı; dört test tekrar geçti. 320 ve 412 nihai görüntüleri incelendi. Bu gerçek oyun ekran görüntüsü değildir.
+3.243 raporu mevcut; dal index.html başlığı 3.10. 3.243 tam HTML bulunmadığından oyun entegrasyonu, gerçek önce/sonra, fiziksel Android, performans, mekanik ve kayıt regresyonu yapılmadı. Replica çalıştırılmadı. Ana index.html değişmedi. Sürüm artırılmadı. G01 kabulü açık.
+A01/A02 ve docs/GORSEL_KALITE_DUZEN_UYGULAMA_LISTESI.md doğrulanamadı. Yeni G01 listesi açık kullanıcı talimatından yeniden kaydedildi.

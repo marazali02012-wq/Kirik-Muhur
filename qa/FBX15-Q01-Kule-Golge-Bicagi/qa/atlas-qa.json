@@ -1,0 +1,14 @@
+{
+  "source": "1c204f9c38a47ba2454aa41dcd87f3f6baa27e15fe49eb297a89bba2373c047f",
+  "candidate": "28f464c7020b5d498b1c967752a34e30c7afd1154d1fe6b1f2c34b62b616609d",
+  "unchangedModelCount": 31,
+  "frames": 144,
+  "edge_clip_count": 0,
+  "assets": [
+    "kule-golge-bicagi-attack.webp",
+    "kule-golge-bicagi-death.webp",
+    "kule-golge-bicagi-hit.webp",
+    "kule-golge-bicagi-idle.webp",
+    "kule-golge-bicagi-walk.webp"
+  ]
+}

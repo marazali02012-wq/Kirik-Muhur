@@ -1,0 +1,14 @@
+{
+  "source": "28f464c7020b5d498b1c967752a34e30c7afd1154d1fe6b1f2c34b62b616609d",
+  "candidate": "748a03696359ecf985c4d2b018a3f4ad091783ee29bd6c1b10a3794416fce443",
+  "unchangedModelCount": 32,
+  "frames": 144,
+  "edge_clip_count": 0,
+  "assets": [
+    "kule-run-askeri-attack.webp",
+    "kule-run-askeri-death.webp",
+    "kule-run-askeri-hit.webp",
+    "kule-run-askeri-idle.webp",
+    "kule-run-askeri-walk.webp"
+  ]
+}

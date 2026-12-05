@@ -1,0 +1,610 @@
+[
+  {
+    "phase": "travel",
+    "kills": 0,
+    "auto": false,
+    "hp": 286,
+    "mp": 45,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 1265,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 286,
+    "mp": 45,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 1265,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 286,
+    "mp": 46,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 1265,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 286,
+    "mp": 47,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 1265,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 286,
+    "mp": 48,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 1265,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 286,
+    "mp": 49,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 1265,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 264,
+    "mp": 49,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 1265,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 264,
+    "mp": 2,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 912,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 264,
+    "mp": 2,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 886,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 264,
+    "mp": 3,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 886,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 264,
+    "mp": 3,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 735,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 264,
+    "mp": 4,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 735,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 242,
+    "mp": 4,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 653,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 242,
+    "mp": 5,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 653,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 242,
+    "mp": 5,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 571,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 242,
+    "mp": 6,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 571,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 242,
+    "mp": 6,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 489,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 220,
+    "mp": 6,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 489,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 220,
+    "mp": 7,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 489,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 220,
+    "mp": 7,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 381,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 220,
+    "mp": 8,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 381,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 220,
+    "mp": 9,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 299,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 198,
+    "mp": 9,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 299,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 198,
+    "mp": 10,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 299,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 198,
+    "mp": 10,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 217,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 198,
+    "mp": 11,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 217,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 198,
+    "mp": 11,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 135,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 176,
+    "mp": 11,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 135,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 176,
+    "mp": 12,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 135,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 176,
+    "mp": 12,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 53,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "hunt",
+    "kills": 0,
+    "auto": true,
+    "hp": 176,
+    "mp": 13,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 27,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  {
+    "phase": "return",
+    "kills": 1,
+    "auto": false,
+    "hp": 176,
+    "mp": 13,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 0,
+        "maxHp": 1265,
+        "dead": true
+      }
+    ]
+  },
+  {
+    "phase": "return",
+    "kills": 1,
+    "auto": false,
+    "hp": 176,
+    "mp": 14,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 0,
+        "maxHp": 1265,
+        "dead": true
+      }
+    ]
+  },
+  {
+    "phase": "return",
+    "kills": 1,
+    "auto": false,
+    "hp": 176,
+    "mp": 15,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 0,
+        "maxHp": 1265,
+        "dead": true
+      }
+    ]
+  },
+  {
+    "phase": "return",
+    "kills": 1,
+    "auto": false,
+    "hp": 176,
+    "mp": 16,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 0,
+        "maxHp": 1265,
+        "dead": true
+      }
+    ]
+  },
+  {
+    "phase": "return",
+    "kills": 1,
+    "auto": false,
+    "hp": 176,
+    "mp": 17,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 0,
+        "maxHp": 1265,
+        "dead": true
+      }
+    ]
+  },
+  {
+    "phase": "return",
+    "kills": 1,
+    "auto": false,
+    "hp": 176,
+    "mp": 18,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 0,
+        "maxHp": 1265,
+        "dead": true
+      }
+    ]
+  },
+  {
+    "phase": "return",
+    "kills": 1,
+    "auto": false,
+    "hp": 176,
+    "mp": 19,
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 0,
+        "maxHp": 1265,
+        "dead": true
+      }
+    ]
+  }
+]

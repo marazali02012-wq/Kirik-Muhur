@@ -1,0 +1,8 @@
+{
+  "scripts": 30,
+  "retainedImageURIs": 230,
+  "newImageURIs": 36,
+  "unchangedFunctions": 12,
+  "baseSHA": "57fc452f2025ec33c9b218eb90455ac66d5576f3a3373359e5d5542a0bcf57df",
+  "resultSHA": "8f0eb4fefbfd4d918665c0a1be0a0f3a6c1eda13d72de22da6c2135f0d5a68a6"
+}

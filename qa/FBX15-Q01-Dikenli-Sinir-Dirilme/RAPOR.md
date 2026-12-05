@@ -1,0 +1,6 @@
+# P0 / Q01: Dikenli Sınır ve doğal yeniden doğma
+- FBX15-P0 Yan Göreve Devam TEST, `kirik-muhur-3-224-superpowers-qa`, taban `ff63b5b568f1dd6b44541025377027c6c024ac00`. HTML `2002f2f1b7e13ef18d8c76bbb9937904f0f7e4e9e2d9adfe222d8f8b0440a507`, oyun kodu ve [doğrulanmış ZIP](https://drive.google.com/file/d/11w6VWBC93t6HzKB0jWku8Rp2NHfyyY9e/view) aynı.
+- Playwright/Chromium 147, 393×852 portre. Doğal 13 ana görev ve yan görevlerden kayıtlı test profili; oyuncu hasarı, can veya saat elle ayarlanmadı. İlk gözlem koşumu gerçek ölümde kaldı, çünkü o koşumda yeniden doğma adımı yoktu. Temiz aynı test profili kopyasında yeniden çalıştırıldı.
+- Ormanda 3/5 ilerlemede düşmanların gerçek hasarıyla HP 0. Otomatik yürüme ve savaş durdu. "Fener Köyü’nde yeniden doğ" düğmesiyle 372/372 HP ve 122/122 MP, altın 2.965 ve 3/5 aynı. Görev köyden devam etti, kalan iki hedef sayıldı.
+- Gözcü Nera teslimi tek +155 altın/+300 XP. Av ve ganimet dahil 2.941→3.142; tek makbuz, yeniden giriş, tekrar teslim reddi, sayfa hatası 0. Seviye 11/42 XP, güç 326; 14. ana görevin gerçek gelişim şartı açıldı.
+- [Ölüm, yeniden doğma ve teslim ekranları](dogal-akis.jpg), [test kaydı](kanit.json), `natural_side.py --respawn` gerçek arayüz testi. Değişenler QA ve ana liste. 14. ana görev henüz teslim edilmedi; Q01 ve fiziksel Android kabulü açık.

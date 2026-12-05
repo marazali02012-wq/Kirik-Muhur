@@ -1,0 +1,2 @@
+# A04 — Açılır pencere
+Önceki oturumda şeffaf A04 çizimi üretildi ve 576×716 WebP optimize edildi. Önceki oturumun bildirilen bağımsız Playwright testleri: 320×568, 360×800, 393×852, 412×915; açma/kapatma ve metin yerleşimi geçti. Bu oturumda test HTML içerisindeki WebP verisi alındı; geçmiş Playwright testi yeniden çalıştırılmadı. Gerçek 3.243 oyun entegrasyonu, fiziksel Android ve oyun regresyonu açık. A01/A02 kaynakları eksik. Ana index değiştirilmedi.

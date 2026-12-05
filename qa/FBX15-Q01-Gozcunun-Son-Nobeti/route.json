@@ -1,0 +1,599 @@
+[
+  {
+    "seconds": 0.0,
+    "state": {
+      "mission": 8,
+      "phase": "travel",
+      "zone": "village",
+      "kills": 0,
+      "coins": 1183,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7"
+      ],
+      "shown": [],
+      "rewardQueue": [],
+      "rewardOpen": false,
+      "modalHidden": true,
+      "modal": "KIRIK MÜHÜR",
+      "reveal": null,
+      "petOpen": true,
+      "suspended": false,
+      "target": {
+        "x": 1215,
+        "y": 640
+      },
+      "pos": [
+        1183,
+        696
+      ],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 294,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 0.26,
+    "state": {
+      "mission": 8,
+      "phase": "travel",
+      "zone": "village",
+      "kills": 0,
+      "coins": 1183,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7"
+      ],
+      "shown": [],
+      "rewardQueue": [],
+      "rewardOpen": false,
+      "modalHidden": true,
+      "modal": "KIRIK MÜHÜR",
+      "reveal": null,
+      "petOpen": true,
+      "suspended": false,
+      "target": null,
+      "pos": [
+        1206,
+        650
+      ],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 294,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 1.44,
+    "state": {
+      "mission": 8,
+      "phase": "travel",
+      "zone": "forest",
+      "kills": 0,
+      "coins": 1183,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7"
+      ],
+      "shown": [],
+      "rewardQueue": [],
+      "rewardOpen": false,
+      "modalHidden": true,
+      "modal": "KIRIK MÜHÜR",
+      "reveal": null,
+      "petOpen": true,
+      "suspended": false,
+      "target": null,
+      "pos": [
+        235,
+        610
+      ],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 294,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 1.7,
+    "state": {
+      "mission": 8,
+      "phase": "hunt",
+      "zone": "forest",
+      "kills": 0,
+      "coins": 1183,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7"
+      ],
+      "shown": [],
+      "rewardQueue": [],
+      "rewardOpen": false,
+      "modalHidden": true,
+      "modal": "KIRIK MÜHÜR",
+      "reveal": null,
+      "petOpen": true,
+      "suspended": false,
+      "target": {
+        "x": 393.5227847533687,
+        "y": 590.1846519058289
+      },
+      "pos": [
+        333,
+        609
+      ],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 294,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 1.95,
+    "state": {
+      "mission": 8,
+      "phase": "hunt",
+      "zone": "forest",
+      "kills": 0,
+      "coins": 1183,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7"
+      ],
+      "shown": [],
+      "rewardQueue": [],
+      "rewardOpen": false,
+      "modalHidden": true,
+      "modal": "KIRIK MÜHÜR",
+      "reveal": null,
+      "petOpen": true,
+      "suspended": false,
+      "target": {
+        "x": 393.5227847533687,
+        "y": 590.1846519058289
+      },
+      "pos": [
+        343,
+        609
+      ],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 294,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 2.21,
+    "state": {
+      "mission": 8,
+      "phase": "hunt",
+      "zone": "forest",
+      "kills": 0,
+      "coins": 1183,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7"
+      ],
+      "shown": [],
+      "rewardQueue": [],
+      "rewardOpen": false,
+      "modalHidden": true,
+      "modal": "KIRIK MÜHÜR",
+      "reveal": null,
+      "petOpen": true,
+      "suspended": false,
+      "target": {
+        "x": 393.5227847533687,
+        "y": 590.1846519058289
+      },
+      "pos": [
+        343,
+        609
+      ],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 286,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 2.52,
+    "state": {
+      "mission": 8,
+      "phase": "hunt",
+      "zone": "forest",
+      "kills": 0,
+      "coins": 1183,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7"
+      ],
+      "shown": [],
+      "rewardQueue": [],
+      "rewardOpen": false,
+      "modalHidden": true,
+      "modal": "KIRIK MÜHÜR",
+      "reveal": null,
+      "petOpen": true,
+      "suspended": false,
+      "target": {
+        "x": 393.5227847533687,
+        "y": 590.1846519058289
+      },
+      "pos": [
+        348,
+        609
+      ],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 286,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 3.31,
+    "state": {
+      "mission": 8,
+      "phase": "return",
+      "zone": "forest",
+      "kills": 1,
+      "coins": 1189,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7"
+      ],
+      "shown": [],
+      "rewardQueue": [],
+      "rewardOpen": false,
+      "modalHidden": true,
+      "modal": "KIRIK MÜHÜR",
+      "reveal": null,
+      "petOpen": true,
+      "suspended": false,
+      "target": {
+        "x": 354,
+        "y": 796
+      },
+      "pos": [
+        348,
+        609
+      ],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 286,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 3.81,
+    "state": {
+      "mission": 8,
+      "phase": "return",
+      "zone": "forest",
+      "kills": 1,
+      "coins": 1189,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7"
+      ],
+      "shown": [],
+      "rewardQueue": [],
+      "rewardOpen": false,
+      "modalHidden": true,
+      "modal": "KIRIK MÜHÜR",
+      "reveal": null,
+      "petOpen": true,
+      "suspended": false,
+      "target": {
+        "x": 354,
+        "y": 796
+      },
+      "pos": [
+        349,
+        612
+      ],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 286,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 4.07,
+    "state": {
+      "mission": 8,
+      "phase": "return",
+      "zone": "forest",
+      "kills": 1,
+      "coins": 1189,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7"
+      ],
+      "shown": [],
+      "rewardQueue": [],
+      "rewardOpen": false,
+      "modalHidden": true,
+      "modal": "KIRIK MÜHÜR",
+      "reveal": null,
+      "petOpen": true,
+      "suspended": false,
+      "target": {
+        "x": 354,
+        "y": 796
+      },
+      "pos": [
+        351,
+        651
+      ],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 286,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 4.32,
+    "state": {
+      "mission": 8,
+      "phase": "return",
+      "zone": "forest",
+      "kills": 1,
+      "coins": 1189,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7"
+      ],
+      "shown": [],
+      "rewardQueue": [],
+      "rewardOpen": false,
+      "modalHidden": true,
+      "modal": "KIRIK MÜHÜR",
+      "reveal": null,
+      "petOpen": true,
+      "suspended": false,
+      "target": {
+        "x": 354,
+        "y": 796
+      },
+      "pos": [
+        353,
+        690
+      ],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 286,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 4.57,
+    "state": {
+      "mission": 8,
+      "phase": "return",
+      "zone": "forest",
+      "kills": 1,
+      "coins": 1189,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7"
+      ],
+      "shown": [],
+      "rewardQueue": [],
+      "rewardOpen": false,
+      "modalHidden": true,
+      "modal": "KIRIK MÜHÜR",
+      "reveal": null,
+      "petOpen": true,
+      "suspended": false,
+      "target": {
+        "x": 354,
+        "y": 796
+      },
+      "pos": [
+        355,
+        731
+      ],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 286,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 4.83,
+    "state": {
+      "mission": 9,
+      "phase": "ready",
+      "zone": "forest",
+      "kills": 0,
+      "coins": 1294,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7",
+        "mission-8"
+      ],
+      "shown": [
+        "mission-8"
+      ],
+      "rewardQueue": [],
+      "rewardOpen": true,
+      "modalHidden": false,
+      "modal": "✦ GÖREV TAMAMLANDI",
+      "reveal": null,
+      "petOpen": true,
+      "suspended": false,
+      "target": null,
+      "pos": [
+        355,
+        737
+      ],
+      "auto": false,
+      "intro": false,
+      "manual": false,
+      "paused": true,
+      "hp": 286,
+      "bosses": [],
+      "reward": {
+        "id": "mission-8",
+        "coins": 105,
+        "title": "GÖZCÜNÜN SON NÖBETİ",
+        "npc": "Gözcü Nera"
+      }
+    }
+  }
+]

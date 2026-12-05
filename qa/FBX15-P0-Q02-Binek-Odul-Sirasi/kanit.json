@@ -1,0 +1,657 @@
+{
+  "previous": {
+    "before": {
+      "gold": 2500,
+      "level": 9,
+      "xp": 830,
+      "phase": "return",
+      "m": 7,
+      "mount": false,
+      "receipt": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6"
+      ],
+      "shown": [],
+      "queue": [],
+      "reveal": null,
+      "tutorial": false,
+      "reward": null
+    },
+    "timeline": [
+      {
+        "seconds": 0.133,
+        "state": {
+          "gold": 2894,
+          "level": 10,
+          "xp": 117,
+          "phase": "ready",
+          "m": 8,
+          "mount": true,
+          "receipt": [
+            "mission-0",
+            "side324-regions",
+            "mission-1",
+            "mission-2",
+            "side324-shadows",
+            "mission-3",
+            "mission-4",
+            "mission-5",
+            "lv335-5",
+            "mission-6",
+            "mission-7",
+            "lv335-10"
+          ],
+          "shown": [],
+          "queue": [
+            "lv335-10",
+            "mission-7"
+          ],
+          "reveal": "Ay Işığı Geyiği",
+          "tutorial": false,
+          "reward": null
+        }
+      },
+      {
+        "seconds": 8.024,
+        "state": {
+          "gold": 2894,
+          "level": 10,
+          "xp": 117,
+          "phase": "ready",
+          "m": 8,
+          "mount": true,
+          "receipt": [
+            "mission-0",
+            "side324-regions",
+            "mission-1",
+            "mission-2",
+            "side324-shadows",
+            "mission-3",
+            "mission-4",
+            "mission-5",
+            "lv335-5",
+            "mission-6",
+            "mission-7",
+            "lv335-10"
+          ],
+          "shown": [
+            "mission-7"
+          ],
+          "queue": [
+            "lv335-10"
+          ],
+          "reveal": null,
+          "tutorial": false,
+          "reward": "mission-7"
+        }
+      },
+      {
+        "seconds": 8.266,
+        "state": {
+          "gold": 2894,
+          "level": 10,
+          "xp": 117,
+          "phase": "ready",
+          "m": 8,
+          "mount": true,
+          "receipt": [
+            "mission-0",
+            "side324-regions",
+            "mission-1",
+            "mission-2",
+            "side324-shadows",
+            "mission-3",
+            "mission-4",
+            "mission-5",
+            "lv335-5",
+            "mission-6",
+            "mission-7",
+            "lv335-10"
+          ],
+          "shown": [
+            "mission-7",
+            "lv335-10"
+          ],
+          "queue": [],
+          "reveal": null,
+          "tutorial": false,
+          "reward": "lv335-10"
+        }
+      }
+    ],
+    "mainDelaySeconds": 8.024,
+    "captured": [
+      "level",
+      "main",
+      "mount"
+    ],
+    "end": {
+      "gold": 2894,
+      "level": 10,
+      "xp": 117,
+      "phase": "ready",
+      "m": 8,
+      "mount": true,
+      "receipt": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7",
+        "lv335-10"
+      ],
+      "shown": [
+        "mission-7",
+        "lv335-10"
+      ],
+      "queue": [],
+      "reveal": null,
+      "tutorial": false,
+      "reward": "lv335-10"
+    },
+    "errors": []
+  },
+  "patchedThreePanels": {
+    "before": {
+      "gold": 2500,
+      "level": 9,
+      "xp": 830,
+      "phase": "return",
+      "m": 7,
+      "mount": false,
+      "receipt": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6"
+      ],
+      "shown": [],
+      "queue": [],
+      "reveal": null,
+      "tutorial": false,
+      "reward": null
+    },
+    "timeline": [
+      {
+        "seconds": 0.001,
+        "state": {
+          "gold": 2894,
+          "level": 10,
+          "xp": 117,
+          "phase": "ready",
+          "m": 8,
+          "mount": true,
+          "receipt": [
+            "mission-0",
+            "side324-regions",
+            "mission-1",
+            "mission-2",
+            "side324-shadows",
+            "mission-3",
+            "mission-4",
+            "mission-5",
+            "lv335-5",
+            "mission-6",
+            "mission-7",
+            "lv335-10"
+          ],
+          "shown": [],
+          "queue": [
+            "lv335-10",
+            "mission-7"
+          ],
+          "reveal": null,
+          "tutorial": false,
+          "reward": null
+        }
+      },
+      {
+        "seconds": 0.129,
+        "state": {
+          "gold": 2894,
+          "level": 10,
+          "xp": 117,
+          "phase": "ready",
+          "m": 8,
+          "mount": true,
+          "receipt": [
+            "mission-0",
+            "side324-regions",
+            "mission-1",
+            "mission-2",
+            "side324-shadows",
+            "mission-3",
+            "mission-4",
+            "mission-5",
+            "lv335-5",
+            "mission-6",
+            "mission-7",
+            "lv335-10"
+          ],
+          "shown": [
+            "mission-7"
+          ],
+          "queue": [
+            "lv335-10"
+          ],
+          "reveal": null,
+          "tutorial": false,
+          "reward": "mission-7"
+        }
+      },
+      {
+        "seconds": 0.351,
+        "state": {
+          "gold": 2894,
+          "level": 10,
+          "xp": 117,
+          "phase": "ready",
+          "m": 8,
+          "mount": true,
+          "receipt": [
+            "mission-0",
+            "side324-regions",
+            "mission-1",
+            "mission-2",
+            "side324-shadows",
+            "mission-3",
+            "mission-4",
+            "mission-5",
+            "lv335-5",
+            "mission-6",
+            "mission-7",
+            "lv335-10"
+          ],
+          "shown": [
+            "mission-7",
+            "lv335-10"
+          ],
+          "queue": [],
+          "reveal": null,
+          "tutorial": false,
+          "reward": "lv335-10"
+        }
+      },
+      {
+        "seconds": 0.52,
+        "state": {
+          "gold": 2894,
+          "level": 10,
+          "xp": 117,
+          "phase": "ready",
+          "m": 8,
+          "mount": true,
+          "receipt": [
+            "mission-0",
+            "side324-regions",
+            "mission-1",
+            "mission-2",
+            "side324-shadows",
+            "mission-3",
+            "mission-4",
+            "mission-5",
+            "lv335-5",
+            "mission-6",
+            "mission-7",
+            "lv335-10"
+          ],
+          "shown": [
+            "mission-7",
+            "lv335-10"
+          ],
+          "queue": [],
+          "reveal": "Ay Işığı Geyiği",
+          "tutorial": false,
+          "reward": null
+        }
+      }
+    ],
+    "mainDelaySeconds": 0.129,
+    "captured": [
+      "level",
+      "main",
+      "mount"
+    ],
+    "end": {
+      "gold": 2894,
+      "level": 10,
+      "xp": 117,
+      "phase": "ready",
+      "m": 8,
+      "mount": true,
+      "receipt": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7",
+        "lv335-10"
+      ],
+      "shown": [
+        "mission-7",
+        "lv335-10"
+      ],
+      "queue": [],
+      "reveal": null,
+      "tutorial": false,
+      "reward": null
+    },
+    "errors": []
+  },
+  "patched360TwoPanels": {
+    "before": {
+      "gold": 2500,
+      "level": 7,
+      "xp": 100,
+      "phase": "return",
+      "m": 7,
+      "mount": false,
+      "receipt": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6"
+      ],
+      "shown": [],
+      "queue": [],
+      "reveal": null,
+      "tutorial": false,
+      "reward": null
+    },
+    "timeline": [
+      {
+        "seconds": 0.102,
+        "state": {
+          "gold": 2594,
+          "level": 7,
+          "xp": 242,
+          "phase": "ready",
+          "m": 8,
+          "mount": true,
+          "receipt": [
+            "mission-0",
+            "side324-regions",
+            "mission-1",
+            "mission-2",
+            "side324-shadows",
+            "mission-3",
+            "mission-4",
+            "mission-5",
+            "lv335-5",
+            "mission-6",
+            "mission-7"
+          ],
+          "shown": [
+            "mission-7"
+          ],
+          "queue": [],
+          "reveal": null,
+          "tutorial": false,
+          "reward": "mission-7"
+        }
+      },
+      {
+        "seconds": 0.319,
+        "state": {
+          "gold": 2594,
+          "level": 7,
+          "xp": 242,
+          "phase": "ready",
+          "m": 8,
+          "mount": true,
+          "receipt": [
+            "mission-0",
+            "side324-regions",
+            "mission-1",
+            "mission-2",
+            "side324-shadows",
+            "mission-3",
+            "mission-4",
+            "mission-5",
+            "lv335-5",
+            "mission-6",
+            "mission-7"
+          ],
+          "shown": [
+            "mission-7"
+          ],
+          "queue": [],
+          "reveal": "Ay Işığı Geyiği",
+          "tutorial": false,
+          "reward": null
+        }
+      }
+    ],
+    "mainDelaySeconds": 0.102,
+    "captured": [
+      "main",
+      "mount"
+    ],
+    "end": {
+      "gold": 2594,
+      "level": 7,
+      "xp": 242,
+      "phase": "ready",
+      "m": 8,
+      "mount": true,
+      "receipt": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7"
+      ],
+      "shown": [
+        "mission-7"
+      ],
+      "queue": [],
+      "reveal": null,
+      "tutorial": false,
+      "reward": null
+    },
+    "errors": []
+  },
+  "deniedBefore": {
+    "before": {
+      "gold": 2500,
+      "level": 9,
+      "xp": 830,
+      "phase": "return",
+      "m": 7,
+      "mount": false,
+      "receipt": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6"
+      ],
+      "shown": [],
+      "queue": [],
+      "reveal": null,
+      "tutorial": false,
+      "reward": null
+    },
+    "rejected": {
+      "ok": false,
+      "attempts": 1,
+      "saveUnchanged": true
+    },
+    "after": {
+      "gold": 2500,
+      "level": 9,
+      "xp": 830,
+      "phase": "return",
+      "m": 7,
+      "mount": false,
+      "receipt": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6"
+      ],
+      "shown": [],
+      "queue": [],
+      "reveal": null,
+      "tutorial": false,
+      "reward": null
+    },
+    "errors": []
+  },
+  "deniedAfter": {
+    "before": {
+      "gold": 2500,
+      "level": 9,
+      "xp": 830,
+      "phase": "return",
+      "m": 7,
+      "mount": false,
+      "receipt": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6"
+      ],
+      "shown": [],
+      "queue": [],
+      "reveal": null,
+      "tutorial": false,
+      "reward": null
+    },
+    "rejected": {
+      "ok": false,
+      "attempts": 1,
+      "saveUnchanged": true
+    },
+    "after": {
+      "gold": 2500,
+      "level": 9,
+      "xp": 830,
+      "phase": "return",
+      "m": 7,
+      "mount": false,
+      "receipt": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6"
+      ],
+      "shown": [],
+      "queue": [],
+      "reveal": null,
+      "tutorial": false,
+      "reward": null
+    },
+    "errors": []
+  },
+  "foxRegression": {
+    "main": {
+      "coins": 595,
+      "n": 4,
+      "pet": true,
+      "reveal": null,
+      "reward": "mission-3",
+      "receipts": [
+        "mission-0",
+        "mission-1",
+        "mission-2",
+        "side324-regions",
+        "mission-3"
+      ]
+    },
+    "fox": {
+      "coins": 595,
+      "n": 4,
+      "pet": true,
+      "reveal": "Ruh Tilkisi",
+      "reward": null,
+      "receipts": [
+        "mission-0",
+        "mission-1",
+        "mission-2",
+        "side324-regions",
+        "mission-3"
+      ]
+    },
+    "delay": 0.07446219700000256,
+    "errors": []
+  },
+  "sideRegression": {
+    "rejected": {
+      "ok": false,
+      "attempts": 1,
+      "saveUnchanged": true
+    },
+    "order": [
+      "side327-lamp",
+      "lv335-10"
+    ],
+    "gold": 2850,
+    "pageErrors": []
+  },
+  "visibleFrameRepeat": {
+    "red": 8.034,
+    "green": 0.131
+  }
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "width": 360,
+    "case": "dual-json",
+    "pass": true,
+    "bootWrites": 0,
+    "blocked": true,
+    "gold": 4509,
+    "mission": 16,
+    "receipt": 1,
+    "errors": []
+  },
+  {
+    "width": 360,
+    "case": "dual-receipt",
+    "pass": true,
+    "bootWrites": 0,
+    "blocked": true,
+    "gold": 4509,
+    "mission": 16,
+    "receipt": 1,
+    "errors": []
+  },
+  {
+    "width": 360,
+    "case": "idb-gap",
+    "pass": true,
+    "bootWrites": 4,
+    "blocked": false,
+    "gold": 4509,
+    "mission": 16,
+    "receipt": 1,
+    "errors": []
+  },
+  {
+    "width": 360,
+    "case": "local-gap",
+    "pass": true,
+    "bootWrites": 5,
+    "blocked": false,
+    "gold": 4509,
+    "mission": 16,
+    "receipt": 1,
+    "errors": []
+  },
+  {
+    "width": 393,
+    "case": "dual-json",
+    "pass": true,
+    "bootWrites": 0,
+    "blocked": true,
+    "gold": 4509,
+    "mission": 16,
+    "receipt": 1,
+    "errors": []
+  },
+  {
+    "width": 393,
+    "case": "dual-receipt",
+    "pass": true,
+    "bootWrites": 0,
+    "blocked": true,
+    "gold": 4509,
+    "mission": 16,
+    "receipt": 1,
+    "errors": []
+  },
+  {
+    "width": 393,
+    "case": "idb-gap",
+    "pass": true,
+    "bootWrites": 4,
+    "blocked": false,
+    "gold": 4509,
+    "mission": 16,
+    "receipt": 1,
+    "errors": []
+  },
+  {
+    "width": 393,
+    "case": "local-gap",
+    "pass": true,
+    "bootWrites": 5,
+    "blocked": false,
+    "gold": 4509,
+    "mission": 16,
+    "receipt": 1,
+    "errors": []
+  }
+]

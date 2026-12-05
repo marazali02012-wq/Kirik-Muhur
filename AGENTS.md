@@ -10,3 +10,33 @@ Kalıcı yedek: https://drive.google.com/file/d/1kN52Y7Zv3j0xN0-oOllq8dDp157FQd-
 
 ## Her geliştirme turunda zorunlu referans ve QA — 01.12.2026
 - Kullanıcı talimatı: Kung Fu Saga resmi mağaza sayfasını ve ilgili web görsellerini her tur yeniden oku/incele; ilgili ekran ve işlevi Replica Recon ile karşılaştır, Replica Test ile önce hatayı yeniden üret, sonra düzelt ve test et. Replica Diff çalıştırılabiliyorsa önce/sonra karşılaştır. Çalıştırılamadıysa sebebi bildir; elle görsel denetim otomatik diff değildir. Referans görsellerini oyuna kopyalama; özgün varlıkları ve gelecek ikon/çerçeve yerlerini koru. Güncel kaynak, testler, tam HTML ZIP yedeği ve rapor zorunlu. Sıra dışı özellik ve harcama yok.
+
+## Tam kaynak kaydı — 01.12.2026
+3.231-P0.6 (HTML SHA256 3fa9ec11617c0eab5d03631a207e3325ef82db7715eb5752d7b9111bd7fda84d) ve 3.231-P0.7 (HTML SHA256 0863bd0997db706c6cf5386a7d26d5510174dd0c908b7365a95490c863bb6540) tam ZIP'leri iki parça olarak releases/ altında saklanır; birleştirme ve hash değerleri BIRLESTIRME.txt ve SHA256SUMS.txt içindedir. Güncel çalışma temeli P0.7. 3.232, 3.241, 3.242 yamaları depoda yok; 3.243 ancak 3.242 HTML'i ile uygulanır.
+
+## Güncel birleşik geliştirme temeli — 01.12.2026
+Kırık Mühür 3.231-P0.8-FBX08, P0.7 ekipman düzeltmelerinin FBX08 üzerine uygulanmış halidir. Bundan sonraki görevler için P0.7 veya FBX08 tek başına değil, bu doğrulanmış birleşik HTML'i kullan. HTML SHA256 2825f2c961c52a5d40e2ad5fd4f7806fedfe1be8735374631431f26b05901ebf; tam ZIP 56240691 bayt SHA256 0045338fd5901019135b11c44c48a06b78d270ee3353f9f0f231d5f166929f54. Drive https://drive.google.com/file/d/1abzLyzcPWBjO4lbNLK2AfxnGOVqg3Dr9/view ; kaynak/test/rapor paketi https://drive.google.com/file/d/1Fs_vmJsNa4-TjDcIyx4V1vfT5kQ8ch14/view . 50/50 kontrollü test başarılı. Mobil kasma, çökme, çift görüntü ve 08.1 doğal akış açık; üçüncü saldırıya geçme. Ana index değiştirilmedi. Rapor qa/3.231-P0.8-FBX08/RAPOR.md.
+
+## Güncel temel 3.231-P0.8-FBX09 — 01.12.2026
+Tam tek ZIP: https://drive.google.com/file/d/1uchGe6a5wnFf7vNgbVE0YhsWSLGTm6Rr/view ; HTML SHA256 130afab19e4ddd907b4f54b3cac47c68b0a20ac018fb459aaab6a4497c4f10d6. QA: qa/3.231-P0.8-FBX09/RAPOR.md. Önce fiziksel Android kasma/çökme/çift görüntü doğrula, üçüncü saldırıya geçme. Kullanıcının açık izni olmadan ZIP bölünmez; büyükse Drive'dan tek tam ZIP verilir.
+
+## FBX10 test temeli — 01.12.2026
+Tam tek ZIP: https://drive.google.com/file/d/1uwifG_shnecLCSZOpTBWnb8wUokXZ7x7/view ; HTML SHA256 f0e659cf7d553b43fd1f1fd68326455f0d958900acfae1e432d10a6864514239. QA qa/3.231-P0.8-FBX10/RAPOR.md. Köy/orman geçişi iyileşti, arena ilk yükleme 99.8 ms ve fiziksel Android doğrulaması açık. Üçüncü saldırıya geçme. ZIP bölünmez.
+
+## 04.12.2026 — FBX15-G01 ekipman test adayı
+Tam FBX15 hash zincirinden oluşturulan ayrı aday. Oyun ZIP SHA-256 `d3292d8f2af156538de12f3eb455197dd9d36f8d8b8fdbd1ed4e7dd569683bbb`, HTML SHA-256 `8f0eb4fefbfd4d918665c0a1be0a0f3a6c1eda13d72de22da6c2135f0d5a68a6`. 123/123 yerel regresyon; ayrı gerçek oyun çanta ve kuşanma QA. [Rapor](qa/3.231-FBX15-G01-Ekipman/RAPOR.md). Fiziksel Android ve canlı yayın yapılmadı. Tam tek index.html ZIP'i özel Drive yedeğinde doğrulandı.
+
+## 04.12.2026 — FBX15 G01 Görsel-3D test adayı
+HTML `0230affc6bff015471602542ebd91165bce6044bc41758f5fdb2ae966c0cbd72`; Drive tam ZIP `ab5770b0951da5ba50d1576d14508d2ff8248399de3a1e652926999583baa409`. 58 G01 görseli, kadın tılsımında gerçek 3D model önizlemesi. [Tam sonuç](qa/3.231-FBX15-G01-Gorsel-3D/RAPOR.md). Canlı, ana dal ve fiziksel Android değişmedi.
+
+## 04.12.2026 — Karakter netliği test adayı
+Aday HTML `4487029234b7ac0de402b99d6411daa6e5358c6af7d8c9b490bfc147113ab2dd`; özel Drive tam ZIP `e005a2d63061fc98aad141ad17bbab7be18e6797d6c6cb362dd4fa180e5652a2`. 123/123 regresyon ve altı oyuncu görünümünde çizim testleri. [Rapor](qa/3.231-FBX15-Karakter-Netlik/RAPOR.md). Canlı ve fiziksel Android yok.
+
+## 04.12.2026 — FBX15 Sahne Sanatı test adayı
+HTML `0b6478a2c353ffb70ff7785e3f525badc97ff4e68a40bc950785e67320ca382a`; tek index.html özel Drive ZIP `3e9fe7abf542df96fd1720c3a0834fd383265b17565a4432c8ee264773770d4b`. Üç özgün 3D dekor 2.5D oyuna bağlandı; çarpışmalar değişmedi. [Rapor](qa/3.231-FBX15-Sahne-Sanat/RAPOR.md). Fiziksel Android ve dört ileri dış bölge açık.
+
+## 04.12.2026 — Yeni 3D Kadro test adayı
+HTML `708b1c8e776efe0cfb378a2977eca3c510c4b66dd65a4f77413dd2868104dd97`; özel Drive tek index.html ZIP `ec053744f90c58d9ba7d872f498a68837877f64f17a55005789b788c0f8685e6`. 21 özgün animasyonlu model, 1056 kare ve 123/123 regresyon. [Rapor](qa/3.231-FBX15-3D-Kadro/RAPOR.md). Binek ve kalan boss/yaratıklar ile fiziksel Android açık; canlıya yayınlanmadı.
+
+## 04.12.2026 — Kolos/Tilki ayrıntı testi
+HTML `7073f7687b3aff5886556f9d0f07d5099a44b3922952e76fd1475f3d5258413a`; tek index.html özel Drive ZIP `364e855a03252a9e18a1dae3c4ffc5943418aee512f5cc344bd7918bced00db1`. Yalnız iki model yeniden yapıldı; 19 atlas aynı, 123/123 regresyon. [Rapor](qa/3.231-FBX15-Kolos-Tilki-Detay/RAPOR.md). Binek/diğer modeller, fiziksel Android ve canlı açık.

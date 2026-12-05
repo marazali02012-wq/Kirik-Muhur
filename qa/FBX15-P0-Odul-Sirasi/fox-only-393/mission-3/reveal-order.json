@@ -1,0 +1,141 @@
+{
+  "timelinePaid": {
+    "seconds": 7.72,
+    "state": {
+      "mission": 4,
+      "phase": "ready",
+      "zone": "forest",
+      "kills": 0,
+      "coins": 595,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3"
+      ],
+      "shown": [
+        "side324-shadows",
+        "mission-3"
+      ],
+      "rewardQueue": [],
+      "rewardOpen": true,
+      "modalHidden": false,
+      "modal": "✦ GÖREV TAMAMLANDI",
+      "reveal": null,
+      "petOpen": true,
+      "suspended": false,
+      "target": null,
+      "pos": [
+        389,
+        747
+      ],
+      "auto": false,
+      "intro": false,
+      "manual": false,
+      "paused": true,
+      "hp": 223,
+      "bosses": [],
+      "reward": {
+        "id": "mission-3",
+        "coins": 90,
+        "title": "GÖZCÜNÜN İMDAT ÇAĞRISI",
+        "npc": "Gözcü Nera"
+      }
+    }
+  },
+  "timelinePopup": {
+    "seconds": 7.72,
+    "state": {
+      "mission": 4,
+      "phase": "ready",
+      "zone": "forest",
+      "kills": 0,
+      "coins": 595,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3"
+      ],
+      "shown": [
+        "side324-shadows",
+        "mission-3"
+      ],
+      "rewardQueue": [],
+      "rewardOpen": true,
+      "modalHidden": false,
+      "modal": "✦ GÖREV TAMAMLANDI",
+      "reveal": null,
+      "petOpen": true,
+      "suspended": false,
+      "target": null,
+      "pos": [
+        389,
+        747
+      ],
+      "auto": false,
+      "intro": false,
+      "manual": false,
+      "paused": true,
+      "hp": 223,
+      "bosses": [],
+      "reward": {
+        "id": "mission-3",
+        "coins": 90,
+        "title": "GÖZCÜNÜN İMDAT ÇAĞRISI",
+        "npc": "Gözcü Nera"
+      }
+    }
+  },
+  "delaySeconds": 0.0,
+  "companionAfter": {
+    "mission": 4,
+    "phase": "hunt",
+    "zone": "forest",
+    "kills": 0,
+    "coins": 595,
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3"
+    ],
+    "shown": [
+      "side324-shadows",
+      "mission-3"
+    ],
+    "rewardQueue": [],
+    "rewardOpen": false,
+    "modalHidden": true,
+    "modal": "✦ GÖREV TAMAMLANDI",
+    "reveal": "Ruh Tilkisi",
+    "petOpen": true,
+    "suspended": false,
+    "target": {
+      "x": 490,
+      "y": 811
+    },
+    "pos": [
+      404,
+      758
+    ],
+    "auto": true,
+    "intro": false,
+    "manual": false,
+    "paused": false,
+    "hp": 223,
+    "bosses": [],
+    "reward": {
+      "id": "mission-3",
+      "coins": 90,
+      "title": "GÖZCÜNÜN İMDAT ÇAĞRISI",
+      "npc": "Gözcü Nera"
+    }
+  }
+}

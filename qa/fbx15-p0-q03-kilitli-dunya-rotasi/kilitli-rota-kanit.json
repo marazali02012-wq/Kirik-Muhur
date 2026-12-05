@@ -1,0 +1,401 @@
+{
+  "red": {
+    "mode": "red",
+    "first": {
+      "zone": "forest",
+      "mission": 16,
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "coins": 4509,
+      "manual": true,
+      "train": false,
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 980,
+        "y": 560
+      },
+      "label": "▶ DEVAM ET",
+      "gate": {
+        "kind": "growth",
+        "lv": 14,
+        "power": 0
+      },
+      "locked": true
+    },
+    "actualMarker": {
+      "x": 980,
+      "y": 560
+    },
+    "rejected": {
+      "zone": "forest",
+      "mission": 16,
+      "side": null,
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "coins": 4509,
+      "manual": true,
+      "train": false,
+      "route": null,
+      "target": null,
+      "label": "▶ DEVAM ET",
+      "gate": {
+        "kind": "growth",
+        "lv": 14,
+        "power": 0
+      },
+      "locked": true
+    },
+    "markerAfterFailure": null,
+    "afterClosing": {
+      "zone": "forest",
+      "mission": 16,
+      "side": null,
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "coins": 4509,
+      "manual": true,
+      "train": false,
+      "route": null,
+      "target": null,
+      "label": "GELİŞİM ŞARTLARI ›",
+      "gate": {
+        "kind": "growth",
+        "lv": 14,
+        "power": 0
+      },
+      "locked": true
+    },
+    "reloaded": {
+      "zone": "forest",
+      "mission": 16,
+      "side": null,
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "coins": 4509,
+      "manual": true,
+      "train": false,
+      "route": null,
+      "target": null,
+      "label": "GELİŞİM ŞARTLARI ›",
+      "gate": {
+        "kind": "growth",
+        "lv": 14,
+        "power": 0
+      },
+      "locked": true
+    },
+    "validRoute": {
+      "zone": "forest",
+      "mission": 16,
+      "side": null,
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "coins": 4509,
+      "manual": false,
+      "train": false,
+      "route": {
+        "zone": "forest",
+        "id": "arenagate",
+        "x": 1200,
+        "y": 545
+      },
+      "target": null,
+      "label": "GELİŞİM ŞARTLARI ›",
+      "gate": {
+        "kind": "growth",
+        "lv": 14,
+        "power": 0
+      },
+      "locked": true
+    },
+    "errors": []
+  },
+  "green": {
+    "mode": "green",
+    "first": {
+      "zone": "forest",
+      "mission": 16,
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "coins": 4509,
+      "manual": true,
+      "train": false,
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 980,
+        "y": 560
+      },
+      "label": "▶ DEVAM ET",
+      "gate": {
+        "kind": "growth",
+        "lv": 14,
+        "power": 0
+      },
+      "locked": true
+    },
+    "actualMarker": {
+      "x": 980,
+      "y": 560
+    },
+    "rejected": {
+      "zone": "forest",
+      "mission": 16,
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "coins": 4509,
+      "manual": true,
+      "train": false,
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 980,
+        "y": 560
+      },
+      "label": "▶ DEVAM ET",
+      "gate": {
+        "kind": "growth",
+        "lv": 14,
+        "power": 0
+      },
+      "locked": true
+    },
+    "markerAfterFailure": {
+      "x": 980,
+      "y": 560
+    },
+    "afterClosing": {
+      "zone": "forest",
+      "mission": 16,
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "coins": 4509,
+      "manual": true,
+      "train": false,
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 980,
+        "y": 560
+      },
+      "label": "▶ DEVAM ET",
+      "gate": {
+        "kind": "growth",
+        "lv": 14,
+        "power": 0
+      },
+      "locked": true
+    },
+    "reloaded": {
+      "zone": "forest",
+      "mission": 16,
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "coins": 4509,
+      "manual": true,
+      "train": false,
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 980,
+        "y": 560
+      },
+      "label": "▶ DEVAM ET",
+      "gate": {
+        "kind": "growth",
+        "lv": 14,
+        "power": 0
+      },
+      "locked": true
+    },
+    "validRoute": {
+      "zone": "forest",
+      "mission": 16,
+      "side": null,
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "coins": 4509,
+      "manual": false,
+      "train": false,
+      "route": {
+        "zone": "forest",
+        "id": "arenagate",
+        "x": 1200,
+        "y": 545
+      },
+      "target": null,
+      "label": "GELİŞİM ŞARTLARI ›",
+      "gate": {
+        "kind": "growth",
+        "lv": 14,
+        "power": 0
+      },
+      "locked": true
+    },
+    "errors": []
+  },
+  "green360": {
+    "mode": "green",
+    "first": {
+      "zone": "forest",
+      "mission": 16,
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "coins": 4509,
+      "manual": true,
+      "train": false,
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 980,
+        "y": 560
+      },
+      "label": "▶ DEVAM ET",
+      "gate": {
+        "kind": "growth",
+        "lv": 14,
+        "power": 0
+      },
+      "locked": true
+    },
+    "actualMarker": {
+      "x": 980,
+      "y": 560
+    },
+    "rejected": {
+      "zone": "forest",
+      "mission": 16,
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "coins": 4509,
+      "manual": true,
+      "train": false,
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 980,
+        "y": 560
+      },
+      "label": "▶ DEVAM ET",
+      "gate": {
+        "kind": "growth",
+        "lv": 14,
+        "power": 0
+      },
+      "locked": true
+    },
+    "markerAfterFailure": {
+      "x": 980,
+      "y": 560
+    },
+    "afterClosing": {
+      "zone": "forest",
+      "mission": 16,
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "coins": 4509,
+      "manual": true,
+      "train": false,
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 980,
+        "y": 560
+      },
+      "label": "▶ DEVAM ET",
+      "gate": {
+        "kind": "growth",
+        "lv": 14,
+        "power": 0
+      },
+      "locked": true
+    },
+    "reloaded": {
+      "zone": "forest",
+      "mission": 16,
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "coins": 4509,
+      "manual": true,
+      "train": false,
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 980,
+        "y": 560
+      },
+      "label": "▶ DEVAM ET",
+      "gate": {
+        "kind": "growth",
+        "lv": 14,
+        "power": 0
+      },
+      "locked": true
+    },
+    "validRoute": {
+      "zone": "forest",
+      "mission": 16,
+      "side": null,
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "coins": 4509,
+      "manual": false,
+      "train": false,
+      "route": {
+        "zone": "forest",
+        "id": "arenagate",
+        "x": 1200,
+        "y": 545
+      },
+      "target": null,
+      "label": "GELİŞİM ŞARTLARI ›",
+      "gate": {
+        "kind": "growth",
+        "lv": 14,
+        "power": 0
+      },
+      "locked": true
+    },
+    "errors": []
+  }
+}

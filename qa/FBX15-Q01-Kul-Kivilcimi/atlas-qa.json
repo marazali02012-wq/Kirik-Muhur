@@ -1,0 +1,14 @@
+{
+  "source": "65832a4770ce2f5f3c8c4f755a81bab56c60ce24cd6133444ef68b3d97c02cb1",
+  "candidate": "75958d01093324d5832d8996f11eba85b13c251b36e2ad1076fb19b515e8cf14",
+  "unchangedModelCount": 25,
+  "frames": 144,
+  "edge_clip_count": 0,
+  "assets": [
+    "kul-kivilcimi-attack.webp",
+    "kul-kivilcimi-death.webp",
+    "kul-kivilcimi-hit.webp",
+    "kul-kivilcimi-idle.webp",
+    "kul-kivilcimi-walk.webp"
+  ]
+}

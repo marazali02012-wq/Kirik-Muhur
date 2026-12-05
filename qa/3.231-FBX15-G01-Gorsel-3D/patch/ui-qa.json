@@ -1,0 +1,252 @@
+[
+  {
+    "which": "old",
+    "width": 393,
+    "height": 852,
+    "colors": [
+      {
+        "star": "1",
+        "look": "kadin",
+        "css": "linear-gradient(145deg, rgb(57, 65, 71), rgb(19, 23, 25)), none",
+        "width": 57
+      },
+      {
+        "star": "2",
+        "look": "kadin",
+        "css": "linear-gradient(145deg, rgb(80, 44, 20), rgb(19, 23, 25)), none",
+        "width": 57
+      },
+      {
+        "star": "3",
+        "look": "kadin",
+        "css": "linear-gradient(145deg, rgb(83, 29, 37), rgb(19, 23, 25)), none",
+        "width": 57
+      },
+      {
+        "star": "4",
+        "look": null,
+        "css": "linear-gradient(145deg, rgb(34, 69, 46), rgb(19, 23, 25)), none",
+        "width": 57
+      },
+      {
+        "star": "5",
+        "look": null,
+        "css": "linear-gradient(145deg, rgb(49, 45, 70), rgb(19, 23, 25)), linear-gradient(120deg, rgb(255, 101, 128), rgb(255, 173, 99), rgb(255, 234, 130), rgb(117, 235, 163), rgb(119, 202, 255), rgb(198, 168, 255))",
+        "width": 57
+      },
+      {
+        "star": "3",
+        "look": "kadin",
+        "css": "linear-gradient(145deg, rgb(83, 29, 37), rgb(19, 23, 25)), none",
+        "width": 57
+      }
+    ],
+    "beforeDef": 207,
+    "equipDef": 349,
+    "afterUnequipDef": 207,
+    "femaleGuardianEquip": true,
+    "unchangedInventory": true,
+    "existingWornLayer": true,
+    "errors": []
+  },
+  {
+    "which": "new",
+    "width": 320,
+    "height": 568,
+    "colors": [
+      {
+        "star": "1",
+        "look": "kadin",
+        "css": "linear-gradient(145deg, rgb(57, 65, 71), rgb(19, 23, 25)), none",
+        "width": 45
+      },
+      {
+        "star": "2",
+        "look": "kadin",
+        "css": "linear-gradient(145deg, rgb(80, 44, 20), rgb(19, 23, 25)), none",
+        "width": 45
+      },
+      {
+        "star": "3",
+        "look": "kadin",
+        "css": "linear-gradient(145deg, rgb(83, 29, 37), rgb(19, 23, 25)), none",
+        "width": 45
+      },
+      {
+        "star": "4",
+        "look": null,
+        "css": "linear-gradient(145deg, rgb(34, 69, 46), rgb(19, 23, 25)), none",
+        "width": 45
+      },
+      {
+        "star": "5",
+        "look": null,
+        "css": "linear-gradient(145deg, rgb(49, 45, 70), rgb(19, 23, 25)), linear-gradient(120deg, rgb(255, 101, 128), rgb(255, 173, 99), rgb(255, 234, 130), rgb(117, 235, 163), rgb(119, 202, 255), rgb(198, 168, 255))",
+        "width": 45
+      },
+      {
+        "star": "3",
+        "look": "kadin",
+        "css": "linear-gradient(145deg, rgb(83, 29, 37), rgb(19, 23, 25)), none",
+        "width": 45
+      }
+    ],
+    "beforeDef": 207,
+    "equipDef": 349,
+    "afterUnequipDef": 207,
+    "femaleGuardianEquip": true,
+    "unchangedInventory": true,
+    "existingWornLayer": true,
+    "errors": []
+  },
+  {
+    "which": "new",
+    "width": 360,
+    "height": 800,
+    "colors": [
+      {
+        "star": "1",
+        "look": "kadin",
+        "css": "linear-gradient(145deg, rgb(57, 65, 71), rgb(19, 23, 25)), none",
+        "width": 51
+      },
+      {
+        "star": "2",
+        "look": "kadin",
+        "css": "linear-gradient(145deg, rgb(80, 44, 20), rgb(19, 23, 25)), none",
+        "width": 51
+      },
+      {
+        "star": "3",
+        "look": "kadin",
+        "css": "linear-gradient(145deg, rgb(83, 29, 37), rgb(19, 23, 25)), none",
+        "width": 51
+      },
+      {
+        "star": "4",
+        "look": null,
+        "css": "linear-gradient(145deg, rgb(34, 69, 46), rgb(19, 23, 25)), none",
+        "width": 51
+      },
+      {
+        "star": "5",
+        "look": null,
+        "css": "linear-gradient(145deg, rgb(49, 45, 70), rgb(19, 23, 25)), linear-gradient(120deg, rgb(255, 101, 128), rgb(255, 173, 99), rgb(255, 234, 130), rgb(117, 235, 163), rgb(119, 202, 255), rgb(198, 168, 255))",
+        "width": 51
+      },
+      {
+        "star": "3",
+        "look": "kadin",
+        "css": "linear-gradient(145deg, rgb(83, 29, 37), rgb(19, 23, 25)), none",
+        "width": 51
+      }
+    ],
+    "beforeDef": 207,
+    "equipDef": 349,
+    "afterUnequipDef": 207,
+    "femaleGuardianEquip": true,
+    "unchangedInventory": true,
+    "existingWornLayer": true,
+    "errors": []
+  },
+  {
+    "which": "new",
+    "width": 393,
+    "height": 852,
+    "colors": [
+      {
+        "star": "1",
+        "look": "kadin",
+        "css": "linear-gradient(145deg, rgb(57, 65, 71), rgb(19, 23, 25)), none",
+        "width": 57
+      },
+      {
+        "star": "2",
+        "look": "kadin",
+        "css": "linear-gradient(145deg, rgb(80, 44, 20), rgb(19, 23, 25)), none",
+        "width": 57
+      },
+      {
+        "star": "3",
+        "look": "kadin",
+        "css": "linear-gradient(145deg, rgb(83, 29, 37), rgb(19, 23, 25)), none",
+        "width": 57
+      },
+      {
+        "star": "4",
+        "look": null,
+        "css": "linear-gradient(145deg, rgb(34, 69, 46), rgb(19, 23, 25)), none",
+        "width": 57
+      },
+      {
+        "star": "5",
+        "look": null,
+        "css": "linear-gradient(145deg, rgb(49, 45, 70), rgb(19, 23, 25)), linear-gradient(120deg, rgb(255, 101, 128), rgb(255, 173, 99), rgb(255, 234, 130), rgb(117, 235, 163), rgb(119, 202, 255), rgb(198, 168, 255))",
+        "width": 57
+      },
+      {
+        "star": "3",
+        "look": "kadin",
+        "css": "linear-gradient(145deg, rgb(83, 29, 37), rgb(19, 23, 25)), none",
+        "width": 57
+      }
+    ],
+    "beforeDef": 207,
+    "equipDef": 349,
+    "afterUnequipDef": 207,
+    "femaleGuardianEquip": true,
+    "unchangedInventory": true,
+    "existingWornLayer": true,
+    "errors": []
+  },
+  {
+    "which": "new",
+    "width": 412,
+    "height": 915,
+    "colors": [
+      {
+        "star": "1",
+        "look": "kadin",
+        "css": "linear-gradient(145deg, rgb(57, 65, 71), rgb(19, 23, 25)), none",
+        "width": 60
+      },
+      {
+        "star": "2",
+        "look": "kadin",
+        "css": "linear-gradient(145deg, rgb(80, 44, 20), rgb(19, 23, 25)), none",
+        "width": 60
+      },
+      {
+        "star": "3",
+        "look": "kadin",
+        "css": "linear-gradient(145deg, rgb(83, 29, 37), rgb(19, 23, 25)), none",
+        "width": 60
+      },
+      {
+        "star": "4",
+        "look": null,
+        "css": "linear-gradient(145deg, rgb(34, 69, 46), rgb(19, 23, 25)), none",
+        "width": 60
+      },
+      {
+        "star": "5",
+        "look": null,
+        "css": "linear-gradient(145deg, rgb(49, 45, 70), rgb(19, 23, 25)), linear-gradient(120deg, rgb(255, 101, 128), rgb(255, 173, 99), rgb(255, 234, 130), rgb(117, 235, 163), rgb(119, 202, 255), rgb(198, 168, 255))",
+        "width": 60
+      },
+      {
+        "star": "3",
+        "look": "kadin",
+        "css": "linear-gradient(145deg, rgb(83, 29, 37), rgb(19, 23, 25)), none",
+        "width": 60
+      }
+    ],
+    "beforeDef": 207,
+    "equipDef": 349,
+    "afterUnequipDef": 207,
+    "femaleGuardianEquip": true,
+    "unchangedInventory": true,
+    "existingWornLayer": true,
+    "errors": []
+  }
+]

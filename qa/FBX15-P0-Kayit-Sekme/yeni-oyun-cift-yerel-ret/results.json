@@ -1,0 +1,208 @@
+[
+  {
+    "width": 360,
+    "case": "dual",
+    "errors": [],
+    "before": {
+      "local": {
+        "sha256": "32f5cda1f58a3c83bc167da9f25be918758d2cc560747b1badac55df178711fd",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "32f5cda1f58a3c83bc167da9f25be918758d2cc560747b1badac55df178711fd",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": []
+    },
+    "warning": "DİKKAT: Yeni oyun kayıtlı ilerlemeni siler. Emin misin?",
+    "after": {
+      "local": {
+        "sha256": "32f5cda1f58a3c83bc167da9f25be918758d2cc560747b1badac55df178711fd",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": "1",
+      "idb": {
+        "sha256": "4129efafac480a93725d21c92816497ad199323700ad44e7b60095b39e4676f1",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "delete",
+          "idb"
+        ],
+        [
+          "set",
+          "marker"
+        ],
+        [
+          "remove",
+          "local"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ]
+      ]
+    },
+    "reopen": {
+      "local": {
+        "sha256": "d632dd06386e7f1837a10afc77c411b8f36bb6971024697c5beb4aa8d15ad80e",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "d632dd06386e7f1837a10afc77c411b8f36bb6971024697c5beb4aa8d15ad80e",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "start_disabled": false,
+    "recovered_both": true,
+    "passed": true
+  },
+  {
+    "width": 393,
+    "case": "dual",
+    "errors": [],
+    "before": {
+      "local": {
+        "sha256": "2fadaa32caedc19cb5cb5cce4d3e3012d7fee985ba99d3d64b05729d9dec956e",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "2fadaa32caedc19cb5cb5cce4d3e3012d7fee985ba99d3d64b05729d9dec956e",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": []
+    },
+    "warning": "DİKKAT: Yeni oyun kayıtlı ilerlemeni siler. Emin misin?",
+    "after": {
+      "local": {
+        "sha256": "2fadaa32caedc19cb5cb5cce4d3e3012d7fee985ba99d3d64b05729d9dec956e",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": "1",
+      "idb": {
+        "sha256": "59dcfaf0e81b69ee80378fd6847b552b6c59a4dd8f3e8de9f495610108922242",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "delete",
+          "idb"
+        ],
+        [
+          "set",
+          "marker"
+        ],
+        [
+          "remove",
+          "local"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ]
+      ]
+    },
+    "reopen": {
+      "local": {
+        "sha256": "fa9f19c63213d6f6860e7c3f2685be7a96005946e6f4b08e40bc0d2c2ead909e",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "fa9f19c63213d6f6860e7c3f2685be7a96005946e6f4b08e40bc0d2c2ead909e",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "start_disabled": false,
+    "recovered_both": true,
+    "passed": true
+  }
+]

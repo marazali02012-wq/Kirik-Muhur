@@ -1,0 +1,15 @@
+{
+  "mission": 8,
+  "level": 7,
+  "xp": 319,
+  "gold": 1183,
+  "receipt": 1,
+  "mountOpen": true,
+  "mount": true,
+  "legacySwipeTutorialVisible": false,
+  "tutorialMarker": true,
+  "duplicates": [
+    false,
+    false
+  ]
+}

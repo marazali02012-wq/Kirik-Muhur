@@ -1,0 +1,326 @@
+{
+  "data": "393x852 Chromium 147 offline, natural persisted test profile",
+  "start": {
+    "mission": 11,
+    "phase": "hunt",
+    "zone": "ashpass",
+    "kills": 0,
+    "coins": 1689,
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "side327-pages",
+      "mission-10"
+    ],
+    "shown": [],
+    "rewardQueue": [],
+    "rewardOpen": false,
+    "modalHidden": true,
+    "modal": "KIRIK MÜHÜR",
+    "reveal": null,
+    "petOpen": true,
+    "suspended": false,
+    "target": {
+      "x": 1068.6388396660564,
+      "y": 409.5523915129296
+    },
+    "pos": [
+      1111,
+      361
+    ],
+    "auto": true,
+    "intro": false,
+    "manual": false,
+    "paused": false,
+    "hp": 299,
+    "bosses": [],
+    "reward": null
+  },
+  "battleSamples": 71,
+  "wispIDs": [
+    "wisp3",
+    "wisp4",
+    "wisp5"
+  ],
+  "HP": [
+    299,
+    247
+  ],
+  "MP": [
+    116,
+    49
+  ],
+  "skillsCooldownMax": {
+    "cd": 0.71,
+    "skill2Cd": 6.9,
+    "skill3Cd": 13.95
+  },
+  "phaseSamples": [
+    {
+      "seconds": 0.0,
+      "state": {
+        "mission": 11,
+        "phase": "hunt",
+        "zone": "ashpass",
+        "kills": 0,
+        "coins": 1689,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4",
+          "mission-5",
+          "lv335-5",
+          "mission-6",
+          "mission-7",
+          "mission-8",
+          "mission-9",
+          "side327-pages",
+          "mission-10"
+        ],
+        "shown": [],
+        "rewardQueue": [],
+        "rewardOpen": false,
+        "modalHidden": true,
+        "modal": "KIRIK MÜHÜR",
+        "reveal": null,
+        "petOpen": true,
+        "suspended": false,
+        "target": {
+          "x": 1068.6388396660564,
+          "y": 409.5523915129296
+        },
+        "pos": [
+          1109,
+          364
+        ],
+        "auto": true,
+        "intro": false,
+        "manual": false,
+        "paused": false,
+        "hp": 299,
+        "bosses": [],
+        "reward": null
+      }
+    },
+    {
+      "seconds": 0.52,
+      "state": {
+        "mission": 11,
+        "phase": "hunt",
+        "zone": "ashpass",
+        "kills": 2,
+        "coins": 1707,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4",
+          "mission-5",
+          "lv335-5",
+          "mission-6",
+          "mission-7",
+          "mission-8",
+          "mission-9",
+          "side327-pages",
+          "mission-10"
+        ],
+        "shown": [],
+        "rewardQueue": [],
+        "rewardOpen": false,
+        "modalHidden": true,
+        "modal": "KIRIK MÜHÜR",
+        "reveal": null,
+        "petOpen": true,
+        "suspended": false,
+        "target": {
+          "x": 1075.8714107189062,
+          "y": 455.90675093264935
+        },
+        "pos": [
+          1091,
+          380
+        ],
+        "auto": true,
+        "intro": false,
+        "manual": false,
+        "paused": false,
+        "hp": 281,
+        "bosses": [],
+        "reward": null
+      }
+    },
+    {
+      "seconds": 2.69,
+      "state": {
+        "mission": 11,
+        "phase": "return",
+        "zone": "ashpass",
+        "kills": 3,
+        "coins": 1716,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4",
+          "mission-5",
+          "lv335-5",
+          "mission-6",
+          "mission-7",
+          "mission-8",
+          "mission-9",
+          "side327-pages",
+          "mission-10"
+        ],
+        "shown": [],
+        "rewardQueue": [],
+        "rewardOpen": false,
+        "modalHidden": true,
+        "modal": "KIRIK MÜHÜR",
+        "reveal": null,
+        "petOpen": true,
+        "suspended": false,
+        "target": {
+          "x": 330,
+          "y": 700
+        },
+        "pos": [
+          1049,
+          407
+        ],
+        "auto": true,
+        "intro": false,
+        "manual": false,
+        "paused": false,
+        "hp": 264,
+        "bosses": [],
+        "reward": null
+      }
+    },
+    {
+      "seconds": 7.16,
+      "state": {
+        "mission": 12,
+        "phase": "ready",
+        "zone": "ashpass",
+        "kills": 0,
+        "coins": 1891,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4",
+          "mission-5",
+          "lv335-5",
+          "mission-6",
+          "mission-7",
+          "mission-8",
+          "mission-9",
+          "side327-pages",
+          "mission-10",
+          "mission-11"
+        ],
+        "shown": [
+          "mission-11"
+        ],
+        "rewardQueue": [],
+        "rewardOpen": true,
+        "modalHidden": false,
+        "modal": "✦ GÖREV TAMAMLANDI",
+        "reveal": null,
+        "petOpen": true,
+        "suspended": false,
+        "target": null,
+        "pos": [
+          379,
+          668
+        ],
+        "auto": false,
+        "intro": false,
+        "manual": false,
+        "paused": true,
+        "hp": 247,
+        "bosses": [],
+        "reward": {
+          "id": "mission-11",
+          "coins": 175,
+          "title": "KÜL KIVILCIMLARI",
+          "npc": "Geçit Bekçisi Varan"
+        }
+      }
+    }
+  ],
+  "reload": {
+    "mission": 12,
+    "phase": "hunt",
+    "zone": "ashpass",
+    "kills": 0,
+    "coins": 1891,
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "side327-pages",
+      "mission-10",
+      "mission-11"
+    ],
+    "shown": [],
+    "rewardQueue": [],
+    "rewardOpen": false,
+    "modalHidden": true,
+    "modal": "KIRIK MÜHÜR",
+    "reveal": null,
+    "petOpen": true,
+    "suspended": false,
+    "target": {
+      "x": 720,
+      "y": 250
+    },
+    "pos": [
+      394,
+      649
+    ],
+    "auto": true,
+    "intro": false,
+    "manual": false,
+    "paused": false,
+    "hp": 247,
+    "bosses": [],
+    "reward": null
+  },
+  "blockedDuplicateAttempts": 2,
+  "pageErrors": []
+}

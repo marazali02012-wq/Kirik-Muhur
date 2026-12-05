@@ -1,0 +1,338 @@
+{
+  "360-keep": {
+    "width": 360,
+    "mode": "keep",
+    "pausedRestored": {
+      "zone": "forest",
+      "x": 389.5847952316936,
+      "y": 774.3050169357248,
+      "side": "pack",
+      "n": 3,
+      "st": "active",
+      "gold": 4509,
+      "xp": 807,
+      "level": 12,
+      "receipt": 0,
+      "opened": false,
+      "queued": [],
+      "target": {
+        "zone": "forest",
+        "x": 354,
+        "y": 796
+      },
+      "manual": true,
+      "battle": false,
+      "moving": false,
+      "distance": 41.67673141983128,
+      "toast": "Manuel kontrol • görev duraklatıldı",
+      "log": [
+        "Manuel kontrol • görev duraklatıldı",
+        "Görev ödülü kaydedilemedi. İlerleme korundu."
+      ],
+      "button": "▶ DEVAM ET",
+      "desc": "Teslim: Gözcü Nera · 3/3"
+    },
+    "paid": {
+      "zone": "forest",
+      "x": 389.5847952316936,
+      "y": 774.3050169357248,
+      "side": null,
+      "n": 3,
+      "st": "done",
+      "gold": 4619,
+      "xp": 947,
+      "level": 12,
+      "receipt": 1,
+      "opened": true,
+      "queued": [],
+      "target": null,
+      "manual": false,
+      "battle": false,
+      "moving": false,
+      "distance": 41.67673141983128,
+      "toast": "YAN GÖREV TAMAMLANDI: Diken Sürüsü",
+      "log": [
+        "YAN GÖREV TAMAMLANDI: Diken Sürüsü",
+        "Yan görev takibi: Diken Sürüsü"
+      ],
+      "button": "GELİŞİM ŞARTLARI ›",
+      "desc": "Sv 12/14"
+    },
+    "duplicateRejections": 2,
+    "pageErrors": [],
+    "denial": {
+      "rejected": 1,
+      "diskSame": true,
+      "ok": false
+    },
+    "finalReceipt": 1,
+    "finalGold": 4619
+  },
+  "393-keep": {
+    "width": 393,
+    "mode": "keep",
+    "pausedRestored": {
+      "zone": "forest",
+      "x": 393.5850169719238,
+      "y": 773.9741715286381,
+      "side": "pack",
+      "n": 3,
+      "st": "active",
+      "gold": 4509,
+      "xp": 807,
+      "level": 12,
+      "receipt": 0,
+      "opened": false,
+      "queued": [],
+      "target": {
+        "zone": "forest",
+        "x": 354,
+        "y": 796
+      },
+      "manual": true,
+      "battle": false,
+      "moving": false,
+      "distance": 45.3002283495056,
+      "toast": "Manuel kontrol • görev duraklatıldı",
+      "log": [
+        "Manuel kontrol • görev duraklatıldı",
+        "Görev ödülü kaydedilemedi. İlerleme korundu."
+      ],
+      "button": "▶ DEVAM ET",
+      "desc": "Teslim: Gözcü Nera · 3/3"
+    },
+    "paid": {
+      "zone": "forest",
+      "x": 393.5850169719238,
+      "y": 773.9741715286381,
+      "side": null,
+      "n": 3,
+      "st": "done",
+      "gold": 4619,
+      "xp": 947,
+      "level": 12,
+      "receipt": 1,
+      "opened": true,
+      "queued": [],
+      "target": null,
+      "manual": false,
+      "battle": false,
+      "moving": false,
+      "distance": 45.3002283495056,
+      "toast": "YAN GÖREV TAMAMLANDI: Diken Sürüsü",
+      "log": [
+        "YAN GÖREV TAMAMLANDI: Diken Sürüsü",
+        "Yan görev takibi: Diken Sürüsü"
+      ],
+      "button": "GELİŞİM ŞARTLARI ›",
+      "desc": "Sv 12/14"
+    },
+    "duplicateRejections": 2,
+    "pageErrors": [],
+    "denial": {
+      "rejected": 1,
+      "diskSame": true,
+      "ok": false
+    },
+    "finalReceipt": 1,
+    "finalGold": 4619
+  },
+  "360-reload": {
+    "width": 360,
+    "mode": "reload",
+    "pausedRestored": {
+      "zone": "forest",
+      "x": 393.6091146932505,
+      "y": 773.9721784840171,
+      "side": "pack",
+      "n": 3,
+      "st": "active",
+      "gold": 4509,
+      "xp": 807,
+      "level": 12,
+      "receipt": 0,
+      "opened": false,
+      "queued": [],
+      "target": {
+        "zone": "forest",
+        "x": 354,
+        "y": 796
+      },
+      "manual": true,
+      "battle": false,
+      "moving": false,
+      "distance": 45.322255984483704,
+      "toast": "Manuel kontrol • görev duraklatıldı",
+      "log": [
+        "Manuel kontrol • görev duraklatıldı",
+        "Görev ödülü kaydedilemedi. İlerleme korundu."
+      ],
+      "button": "▶ DEVAM ET",
+      "desc": "Teslim: Gözcü Nera · 3/3"
+    },
+    "paid": {
+      "zone": "forest",
+      "x": 394,
+      "y": 774,
+      "side": null,
+      "n": 3,
+      "st": "done",
+      "gold": 4619,
+      "xp": 947,
+      "level": 12,
+      "receipt": 1,
+      "opened": true,
+      "queued": [],
+      "target": null,
+      "manual": false,
+      "battle": false,
+      "moving": false,
+      "distance": 45.65084884205331,
+      "toast": "YAN GÖREV TAMAMLANDI: Diken Sürüsü",
+      "log": [
+        "YAN GÖREV TAMAMLANDI: Diken Sürüsü",
+        "Yan görev takibi: Diken Sürüsü"
+      ],
+      "button": "GELİŞİM ŞARTLARI ›",
+      "desc": "Sv 12/14"
+    },
+    "duplicateRejections": 2,
+    "pageErrors": [],
+    "denial": {
+      "rejected": 1,
+      "diskSame": true,
+      "ok": false
+    },
+    "finalReceipt": 1,
+    "finalGold": 4619,
+    "reopened": {
+      "zone": "forest",
+      "x": 394,
+      "y": 774,
+      "side": "pack",
+      "n": 3,
+      "st": "active",
+      "gold": 4509,
+      "xp": 807,
+      "level": 12,
+      "receipt": 0,
+      "opened": false,
+      "queued": [],
+      "target": {
+        "zone": "forest",
+        "x": 354,
+        "y": 796
+      },
+      "manual": true,
+      "battle": false,
+      "moving": false,
+      "distance": 45.65084884205331,
+      "toast": "Kaldığın yerden devam",
+      "log": [
+        "Kaldığın yerden devam",
+        "Görev hazır. Hedefe gitmek için göreve dokun."
+      ],
+      "button": "▶ DEVAM ET",
+      "desc": "Teslim: Gözcü Nera · 3/3"
+    }
+  },
+  "393-reload": {
+    "width": 393,
+    "mode": "reload",
+    "pausedRestored": {
+      "zone": "forest",
+      "x": 393.5850169719238,
+      "y": 773.9741715286381,
+      "side": "pack",
+      "n": 3,
+      "st": "active",
+      "gold": 4509,
+      "xp": 807,
+      "level": 12,
+      "receipt": 0,
+      "opened": false,
+      "queued": [],
+      "target": {
+        "zone": "forest",
+        "x": 354,
+        "y": 796
+      },
+      "manual": true,
+      "battle": false,
+      "moving": false,
+      "distance": 45.3002283495056,
+      "toast": "Manuel kontrol • görev duraklatıldı",
+      "log": [
+        "Manuel kontrol • görev duraklatıldı",
+        "Görev ödülü kaydedilemedi. İlerleme korundu."
+      ],
+      "button": "▶ DEVAM ET",
+      "desc": "Teslim: Gözcü Nera · 3/3"
+    },
+    "paid": {
+      "zone": "forest",
+      "x": 394,
+      "y": 774,
+      "side": null,
+      "n": 3,
+      "st": "done",
+      "gold": 4619,
+      "xp": 947,
+      "level": 12,
+      "receipt": 1,
+      "opened": true,
+      "queued": [],
+      "target": null,
+      "manual": false,
+      "battle": false,
+      "moving": false,
+      "distance": 45.65084884205331,
+      "toast": "YAN GÖREV TAMAMLANDI: Diken Sürüsü",
+      "log": [
+        "YAN GÖREV TAMAMLANDI: Diken Sürüsü",
+        "Yan görev takibi: Diken Sürüsü"
+      ],
+      "button": "GELİŞİM ŞARTLARI ›",
+      "desc": "Sv 12/14"
+    },
+    "duplicateRejections": 2,
+    "pageErrors": [],
+    "denial": {
+      "rejected": 1,
+      "diskSame": true,
+      "ok": false
+    },
+    "finalReceipt": 1,
+    "finalGold": 4619,
+    "reopened": {
+      "zone": "forest",
+      "x": 394,
+      "y": 774,
+      "side": "pack",
+      "n": 3,
+      "st": "active",
+      "gold": 4509,
+      "xp": 807,
+      "level": 12,
+      "receipt": 0,
+      "opened": false,
+      "queued": [],
+      "target": {
+        "zone": "forest",
+        "x": 354,
+        "y": 796
+      },
+      "manual": true,
+      "battle": false,
+      "moving": false,
+      "distance": 45.65084884205331,
+      "toast": "Kaldığın yerden devam",
+      "log": [
+        "Kaldığın yerden devam",
+        "Görev hazır. Hedefe gitmek için göreve dokun."
+      ],
+      "button": "▶ DEVAM ET",
+      "desc": "Teslim: Gözcü Nera · 3/3"
+    }
+  }
+}

@@ -547,7 +547,7 @@ Kung Fu Saga ana görsel referans; özgün Kırık Mühür sanat dili. Önce mev
 - Kök neden: ana görev progress/kill/collect/deliver fonksiyonları yan görev sırasında da çalışıyordu; seçili yan görev kayıt alanı yoktu. Ana ilerleme yan görev, gelişim avı ve manuel harita rotası sırasında duraklatılır. Otomatik yan görev sayaçları yalnız seçili göreve aittir; NPC kabul/teslim mesafesi 62 birim; seçili görev track140 alanında mevcut kayıt anahtarıyla saklanır ve doğrulanarak geri yüklenir. Ana görev/yan görev hedefi mini harita ve dünya haritasında aynı veriden gösterilir. Eski ana görev balonu ve gelişim önerisi yan rota sırasında gizlenir. Ödül ekranında üst üste binen seviye bildirimi kapatılır; ödüldeki seviye ve güç bilgisi korunur.
 - Test: Chromium set_content, kontrollü hızlandırılmış gerçek tick motoru ile ilk ana görev (NPC, ormana geçiş, savaş, geri dönüş, tek ödül, sonraki görev başlangıcı) ve Fener Yağı yan görevi (kabul, iki toplama, NPC teslimi, tek ödül) tamamlandı; ana ilerleme korundu. Seçili yan görev kaydet/restore, iki ortak toplama noktasının ayrımı, yanlış NPC mesafesi, geçersiz takip, harita işareti, 360x800/393x852/412x915 yatay taşma, dinamik joystick bas/sürükle/bırak/iptal ve rota dönüşü geçti. Son görsel düzeltme sonrası ilk ana görev tekrar geçti; yan görev tekrar koşusu süre aşımı nedeniyle tamamlanmadı (önceki aynı sürüm kodunda geçti). localStorage bellek taklidi, fiziksel Android ve kalıcı gerçek depolama açık.
 - Paket: Kirik_Muhur_3_140_Gorev_Takip_Motoru_TEST.zip, 40.669.550 bayt, SHA256 5d6b6ee71c1f3ab2755c94c665186dbb36f23e92440fa768662110888a09d4b7. JS sözdizimi ve ZIP CRC başarılı. ZIP depoya yüklenmedi.
-- [ ] Q01 16 ana ve 12 NPC yan görevin tamamını doğal oynanışta ayrı ayrı doğrula; kilitler, bölge geçişleri, görev türleri, savaş, teslim, kayıt/yeniden giriş.
+- [x] Q01 doğal oynanış denetimi (Chromium): 16/16 başlangıç ana görevi ve 12/12 NPC yan görevi. Her biri doğal rota/hedef, teslim, tek ödül ve yeniden giriş ile GitHub QA kaydında. Fiziksel Android/Q03 ve P0 genel kabulü ayrı ve açık.
 - [ ] Q02 Görev ödülü ve seviye/gelişim açılışları, aynı anda modal/uyarı çakışması; tüm görev türlerinde tek ödül.
 - [ ] Q03 Görev takip işaretleri, doğru hedef/NPC, ölüm/dirilme, joystick ve zindan/arena sonrası doğru göreve dönüş; gerçek Android.
 - [ ] Q04 İleri hikaye ve 1–500+ doğal ilerleme, XP kaynakları ve kilit dengesi; mevcut liste sırasını koru. Q01–Q03 nihai kabulü olmadan görev motorunu tamamlandı sayma; görsel V02–V06 ve kader/kule, meridyen, ruh, ilahi donanım işleri listede açık kalır.
@@ -1297,3 +1297,265 @@ En yeni doğrulanmış oyun temeli FBX15-P0-Sekme özel arşiviydi. Arşiv CRC v
 - [ ] **Q03 görsel.** Ruh Ormanı geçit etiketi kamera sol kenarındayken eski ve yeni karelerde kırpılıyor. [Gerçek oyun karesi](https://github.com/marazali02012-wq/Kirik-Muhur/blob/9e5b74953848e3c54cf08417cf398ebf52f882c8/qa/FBX15-P0-Savas-Duraklatma/gorsel/jump-once-sonra.jpg).
 - [ ] **XP PvE sonuç HUD'ı.** Yenilgi penceresi altında önceki HP çizimi görünmeye devam ediyor. Oyun durumu 0 can ve doğru yenilgi. [Gerçek ekran](https://github.com/marazali02012-wq/Kirik-Muhur/blob/98bd533dae5e6cab08b89cfea2dce7eaf23ca05e/qa/FBX15-P0-Dirilme-Rotasi/gorsel/pve-yenilgi-ve-donus.jpg).
 - [ ] **Kalan P0 kabulü.** Fiziksel Android, FPS/ısınma ve ileri görevlerde tam kayıt/rota/ödül regresyonu. 08.1 ve P1/ileri aşamalar kilitli.
+
+## 3.231-P0.7 TEST — Denetim turu 1 ve 3.237 kurtarması (01.12.2026)
+Temel P0.6 (HTML SHA256 3fa9ec11…fda84d). 3.237 ekipman karşılaştırması ve çift sahiplik kuşanma kapısı geri alındı; iki malzeme kaynağı metni düzeltildi. P2 hata yeniden üretildi ve düzeltildi (çift kimlikli silah kuşanınca bonus kaybı). Menü taraması 85 tıklama ölü düğme yok; ödül, kayıt, ölüm ve 60 sn performans kontrolleri geçti. P0/P1 hata bulunmadı; kapsam dışı alanlar açık. 3.232, 3.241–3.243 kaynakları kurtarılamadı. Tam HTML ZIP parçaları releases/3.231-P0.7/ ve P0.6 parçaları releases/3.231-P0.6/. 08.1 AÇIK. Ayrıntı: qa/3.231-P0.7/RAPOR.md.
+
+## 3.231-P0.8-FBX08 TEST — P0.7 / FBX08 birleşimi (01.12.2026)
+- Claude'un 3.237 ekipman ve kaynak açıklaması düzeltmeleri FBX08 üzerinde doğrulanmış şekilde uygulandı; iki savaş animasyonu ve mobil optimizasyonlar korundu. 30 JS syntax, 50/50 Node, kontrollü Chromium ganimet→çanta→kuşan→demirci +1, dört genişlikte yatay taşma yok. Tam doğal akış ve fiziksel Android açık. Eski 3.232/3.241/3.242 kaynakları bulunamadı, 3.243 doğru temeli bekliyor. 08.1 açık. P0.8-FBX08 güncel temel. Tam ZIP ve QA kaynakları Drive'da, rapor qa/3.231-P0.8-FBX08/RAPOR.md. Üçüncü saldırı ve 09'a geçilmedi.
+
+## 3.231-P0.9-Mail TEST — 08.1 posta kimliği (01.12.2026)
+- [ ] P0.7 ve FBX10 temellerinde çift posta kimliği ve kuşanılmış kimlik aktarımı engellendi. Her temel 13/16 → 16/16, toplam 32/32 kontrollü Node; 60 JS ayrıştırma. Sadece 42 baytlık koruma değişikliği, diğer tüm baytlar aynı. Gerçek tarayıcı/Android, görsel kabul ve doğal görev/ganimet açık. Ana index/main korunur. [Kaynak ve rapor](../qa/3.231-P0.9-Mail/RAPOR.md). Sırada görev durdurma/devam ve kayıt güvenliği; 08.1 açık, 09'a geçilmedi.
+
+## 04.12.2026 · FBX15-P0-Kayit · görev durdurma ve yeniden giriş
+
+- [x] Durdurulan ilk görevi kaydet, oyunu yeniden aç, konumu ve görev durumunu koru, HUD üzerinden devam et ve Bilge’den görevi al. Üç dikey Chromium ekranında doğal akış geçti. İlk sürümde kayıt kontrolü üçünde de takıldı.
+- [ ] 08.1 ve Q01 açık. Doğal ilk savaş, NPC teslimi, tek ödül, tekrar giriş ve fiziksel Android doğrulaması sırada.
+- [Testler, ekran görüntüleri, sürüm ve tam ZIP bilgisi](../qa/FBX15-P0-Kayit/RAPOR.md)
+
+## FBX15-Q01 · Ormanın Gölgeleri
+
+- [x] Taze kayıtta Bilge → orman → üç gölge → Bilge → tek ödül → yeniden giriş. İkinci avdan sonra ganimet alınca eski Chromium’da duran oyun döngüsü onarıldı. 63 → 133 altın ve tek mission-0 makbuzu yeniden girişte korundu.
+- [ ] Sonraki doğal deneme Kırık Mühür Muhafızı: tapınağa ulaşma, tek boss, dönüş, ikinci ödül. Q01 ve 08.1 açık. [Kanıt ve paket](../qa/FBX15-Q01/RAPOR.md)
+
+## FBX15-Q01 · Kırık Mühür Muhafızı
+
+- [x] Kemik Nöbetçisi sürümünde iki temiz profilden ikinci hikâye görevi: gerçek köy → orman → tapınak, tek muhafızla savaş, köyde 208 → 348 altın, tek ödül ve yeniden giriş. [Test, ekranlar ve tekrar çalıştırma](../qa/FBX15-Q01-Muhafiz/RAPOR.md).
+- [ ] Köydeki Kayıp İz, sonraki doğal şartlar, kalan Q01 ve fiziksel Android açık. 08.1 genel kabulü açık.
+
+## FBX15-Q01 · Köydeki Kayıp İz
+
+- [x] İkinci görevin gerçek kaydından üçüncü görev: iz inceleme, Bilge’ye otomatik teslim, 348 → 426 altın, yeniden giriş ve yinelenen teslim reddi. [Kanıtlar](../qa/FBX15-Q01-Kayip-Iz/RAPOR.md).
+- [ ] Dördüncü görevin seviye şartı ve sonraki doğal rota açık. Önceki boss kabulü c3dcf6237f4ef2cc8667105c04af985f6c334464.
+
+## FBX15-Q01 · Gözcünün İmdat Çağrısı
+
+- [x] Seviye şartı: köyden gelişim avını durdur, yeniden gir, sürdür; normal av ve Gölge Avcısı ödülüyle seviye 4. İki görev düşmanı → Gözcü Nera → tek +90 altın → kayıt. [Doğal akış ve kanıtlar](../qa/FBX15-Q01-Gozcu/RAPOR.md).
+- [ ] Ormandaki Ruh Parçaları (5. görev), kalan Q01 ve fiziksel Android açık.
+
+## 04.12.2026 · Aktif durum: uzak dal denetimi ve P0/Q01–Q02 ödül sunumu
+
+- 18 uzak dalın başı ve ağaçları incelendi. [Uzak dal ve çalışma sırası](KIRIK_MUHUR_UZAK_DAL_P0_DENETIMI_2026-12-04.md). G01 yıldız rengi iki gerçek tarayıcı genişliğinde 200 izole varyantta doğrulandı; bu aşamada oyuna birleştirilmedi. Ana dal ve önceki açık işaretler korunur.
+- [x] Gözcü Nera ana görev paneli, Ruh Tilkisi bilgilendirmesinin arkasında yaklaşık 8 saniye bekliyordu. V2 yalnız Tilki sunumunu görev panelinden sonraya aldı; ödül/kayıt ve ayrı binek ekranı sırası aynı. 360/393 gerçek Chromium; kayıt reddinde ödeme/pet gösterimi sızmadı. [Testler ve görüntü](../qa/FBX15-P0-Odul-Sirasi/RAPOR.md).
+- [x] Son HTML'de ilk 6 ana görev doğal Chromium profillerinde doğrulandı. İlk üç taze 393; 4–6 iki genişlikte doğal önceki kayıt. Ruh parçaları 1/3'te durdur–yeniden giriş–sürdür; Tapınağın Yitik Yazıtı +118 görev ve ayrı +150 seviye ödülü, tekil makbuz; son 959 altın.
+- [ ] **Sırada 7. görev Kırık Mühür Taşları.** Q01/08.1 ve kalan ana/yan görevler, Q02–Q04 ve fiziksel Android açık. Kule Kat 4 ve ileri P1–P6 işleri P0 kapısı arkasında. Önceki “sıradaki” satırları tarihsel kanıttır.
+- Tam özel tek HTML ZIP 52427104 bayt SHA-256 `7d5275374b7fcbc62f4aaddfc3fbf68cb81908ecca8da01a8e19d3369fe9f736`, HTML `149c3fba207251d58e12077b9011b2cdac6f43707e4cf9737a3df8cb8146d6bb`; CRC ve özel Drive okuması. ZIP bağlantısı Activity'de; fiziksel Android ve canlı/Play yapılmadı.
+
+## 04.12.2026 · P0/Q01: Kırık Mühür Taşları
+- [x] 7. görev gerçek 393×852 Chromium: Tapınak'ta iki taş, Yazman Tara, 959→1089 altın ve tek +130, yeniden girişte sıra ve makbuz aynı, iki çift teslim reddi. [Kanıt](../qa/FBX15-Q01-Kirik-Muhur-Taslari/RAPOR.md). FBX15-P0 Ödül Sırası V2 HTML/ZIP değişmedi.
+- [ ] Sırada 8. görev Yolculuğa Hazırlık: seviye 7 kapısı, doğal binek açılışı ve görev kaydı. Tüm Q01/08.1, gerçek binek oturuşu ve fiziksel Android açık.
+
+## 04.12.2026 · P0/Q01: Yolculuğa Hazırlık
+- [x] 8. görev seviye kapısı: doğal Sv5/173 XP, av 95/95; bir yerel PvE XP Arena ve iki üç dalgalı XP Zindanı +213/+380/+456 ile Sv7. Ana görev/bakiye dönerken değişmedi. Ahır→Seyis Tolga, tek +94 altın ve Ay Işığı Geyiği; 1.089→1.183, yeniden girişte binek ve tek makbuz, çift teslim reddi. [Test ve oyun ekranı](../qa/FBX15-Q01-Yolculuga-Hazirlik/RAPOR.md). FBX15-P0 V2 HTML/ZIP aynı; 393 Chromium, fiziksel Android ve binek oturuşu ayrı.
+- [ ] **Sıradaki doğal 9. görev.** P0/Q01/08.1 genel kabulü açık; çekirdek tamamlanmadan Kat 4/P1 ve ileri içerik yok.
+
+## 04.12.2026 · P0/Q01: Gözcünün Son Nöbeti
+- [x] 9. görev doğal 393 Chromium: köy→orman, bir gölge, Gözcü Nera, 1.183→1.189→1.294, bir +105 görev ödülü; tek makbuz, reload ve iki yinelenen teslim reddi. [Kanıt ve ekran](../qa/FBX15-Q01-Gozcunun-Son-Nobeti/RAPOR.md). V2 oyun/ZIP aynı.
+- [ ] Sırada 10. görev Mührün Kaynağı. Q01/08.1 ve fiziksel Android açık; sonraki P1 kapısı henüz açılmadı.
+
+## 04.12.2026 · P0/Q01: Mührün Kaynağı
+- [x] Doğal 10. görev, 393 Chromium: orman→tapınak, Kadim Sunak, Yazman Tara, tek +165 (1.294→1.459), yeniden giriş ve iki çift teslim reddi. [Kanıt](../qa/FBX15-Q01-Muhrun-Kaynagi/RAPOR.md). V2 oyun ve test ZIP'i aynı.
+- [ ] Sırada 11. görev Kül Geçidi'ne Çağrı; Lv9/güç 220, gerçek rota ve NPC. Q01/08.1 ve fiziksel Android açık.
+
+## 04.12.2026 · P0/Q01: Kül Geçidi’ne Çağrı
+- [x] 11. görev doğal 393 Chromium. Günlük normal av 95/95; iki PvE XP Arena +342/+342 ve Kayıp Sayfalar +100 XP ile seviye 9/güç 230. Yan görev +80; ana görev tapınak→Kül Geçidi, Varan hedefi ve Münzevi Sela teslimi, ayrı +150 altın. 1.459→1.539→1.689, yeniden giriş ve çift teslim reddi. [Test ve dört gerçek ekran](../qa/FBX15-Q01-Kul-Gecidine-Cagri/RAPOR.md). V2 HTML/ZIP aynı.
+- [ ] Sırada doğal 12. görev Kül Kıvılcımları; Q01/08.1, fiziksel Android ve P1 kapısı açık.
+
+## 04.12.2026 · P0/Q01: Kül Kıvılcımları
+- [x] 12. görev doğal Chromium: 7 hedef içinden 3 farklı hedef, gerçek otomatik vuruş ve 2/3. beceri sayaçları; 3 av +27, Varan teslimi +175 (1.689→1.716→1.891), bir makbuz ve yeniden girişte iki yinelenen teslim reddi. [Kanıt](../qa/FBX15-Q01-Kul-Kivilcimlari/RAPOR.md). FBX15-P0 V2 oyun/ZIP aynı.
+- [ ] 13. Kül Tepesi ve Yıkık Köprü. Q01/08.1 ve Android fiziksel açık; P1 beklemede.
+
+## 04.12.2026 · P0/Q01: Kül Tepesi ve Yıkık Köprü
+- [x] 13. görev doğal Chromium: iki ayrı keşif 0→1→2, Münzevi Sela teslimi +170 (1.891→2.061), bir makbuz, yeniden giriş, iki çift teslim reddi. [Kanıt](../qa/FBX15-Q01-Kul-Tepesi-Kopru/RAPOR.md). FBX15-P0 V2 oyun/ZIP aynı.
+- [ ] 14. doğal Dikenli Tehdit. Q01/08.1, fiziksel Android ve P1 kapısı açık.
+
+## 04.12.2026 · P0/Q01: Kıvılcım Özü yan görevi
+- [x] 14. ana görev kilitliyken gerçek Kıvılcım Özü: dört av, Münzevi Sela, +170 XP, +130 altın, ayrıca ayrı seviye 10 +300; av +36 dahil 2.061→2.527. İki ayrı tek makbuz, kalıcı kayıt ve yan ödülde çift teslim reddi. [Kanıt](../qa/FBX15-Q01-Kivilcim-Ozu/RAPOR.md). V2 oyun/ZIP aynı.
+- [ ] 14. Dikenli Tehdit: seviye 11/güç 300. Doğal yan görev ve ekipman; Q01/08.1 ve P1 kilitleri sürüyor.
+
+## 04.12.2026 · P0/Q01: Kül Nöbeti yan görevi
+- [x] Altı Kül Kıvılcımı, Varan teslimi tek +180 altın/+350 XP; av +54, 2.527→2.761, Sv10/442 XP. Normal av XP 95/95, ana görev ve şartı değişmedi. Yeniden giriş ve çift teslim reddi. [Kanıt](../qa/FBX15-Q01-Kul-Nobeti/RAPOR.md).
+- [ ] 14. Dikenli Tehdit öncesi kalan yan görev, Lv11/güç300. P1 kapısı ve fiziksel Android açık.
+
+## 04.12.2026 · P0 düzeltme: yan göreve doğru geri dön
+- [x] Taş Nöbeti doğal 1/4 durdurma ve yeniden girişte ana görev kilidi yan görevin düğmesini “Gelişim Şartları” diye yanlış etiketliyordu. Mevcut devam eylemi korunup görünür/erişilebilir “Devam Et” yapıldı. Gerçek 393×852 ve 360×800 Chromium, konum/ilerleme, reload→devam→4/4, tek +140 altın/+250 XP ve çift teslim reddi. Ana görev 1–6, Sv4 şartı, 5. görev durdurma ve 31 JS parçası geçti. [Yama ve görsel](../qa/FBX15-P0-Yan-Goreve-Devam/RAPOR.md). [Yeni doğrulanmış TEST ZIP’i](https://drive.google.com/file/d/11w6VWBC93t6HzKB0jWku8Rp2NHfyyY9e/view) e93db20865942e956bcfc95cc97efeb7e82579d0a70d8257dc4c2229c3a39704, HTML 2002f2f1b7e13ef18d8c76bbb9937904f0f7e4e9e2d9adfe222d8f8b0440a507.
+- [ ] 14. ana görev Sv11/güç300: Dikenli Sınır yan görevinin doğal XP'si. Q01/08.1, Android ve P1 kapısı açık.
+
+## 04.12.2026 · P0/Q01: Dikenli Sınır ve doğal yeniden doğma
+- [x] 3/5 avda gerçek ölüm; köyde 372 HP/122 MP, 3/5 ve altın korundu. Kalan iki av ve Gözcü Nera teslimi +155/+300 XP tek kez; reload ve çift teslim reddi. Seviye 11/güç 326 ile 14. ana görev şartları karşılandı. [Gerçek oyun ve kayıt](../qa/FBX15-Q01-Dikenli-Sinir-Dirilme/RAPOR.md). Yeni Yan Göreve Devam HTML/ZIP aynı.
+- [ ] Sıradaki 14. ana görev Dikenli Tehdit teslimi. Fiziksel Android ve Q01 genel kabulü açık.
+
+## 04.12.2026 · P0/Q01: Dikenli Tehdit
+- [x] 14. ana görev doğal 393 Chromium: Sv11/güç326 şart sonrası gerçek Ruh Ormanı ve iki av; +22 av, Otacı Lin +160, 3.142→3.324. Bir makbuz, yeniden giriş ve iki çift teslim reddi. [Kanıt](../qa/FBX15-Q01-Dikenli-Tehdit/RAPOR.md). Yan Göreve Devam TEST HTML ve ZIP aynı.
+- [ ] Sırada 15. Uyanan Nöbetçiler, sonra 16. Kül Lordu. Q01/08.1, fiziksel Android ve P1 açık.
+
+## 04.12.2026 · P0/Q01: Uyanan Nöbetçiler
+- [x] 15. ana görev, doğal 393 Chromium. Ruh Ormanı→Kırık Tapınak, iki Taş Nöbetçi, +20 av, Yazman Tara +185, 3.324→3.529. Tek makbuz, yeniden giriş ve iki çift teslim reddi. [Kanıt](../qa/FBX15-Q01-Uyanan-Nobetciler/RAPOR.md). Oyun/ZIP aynı.
+- [ ] 16. Kül Lordu, aynı anda tek canlı hedef ve tek teslim. 12 NPC yan görevlerin genel kabulü, Android, Q01/08.1 ve P1 kapısı açık.
+
+## 04.12.2026 · P0/Q01: Kül Lordu (ilk 16 ana görev doğrulandı)
+- [x] 16. ana görev doğal 393 Chromium: 38 örneklenmiş durum, tek `ashlord1`, en çok bir canlı boss, can 1.265→0 ve tek görev ilerlemesi. +60 ganimet, Varan +260 görev; 3.529→3.849, tek makbuz, yeniden giriş, iki çift teslim reddi ve sayfa hatası 0. [Kanıt](../qa/FBX15-Q01-Kul-Lordu-Tek-Boss/RAPOR.md). Yan Göreve Devam TEST oyun/ZIP aynı.
+- [ ] Q01 doğal NPC yan görevler 5/12: Kayıp Sayfalar, Kıvılcım Özü, Kül Nöbeti, Taş Nöbeti ve Dikenli Sınır geçti. Kalan Fener Yağı, Şifalı Yosun, Nöbetçi Çekirdeği, Diken Sürüsü, Köyün Erzakları, Gece Otu, Unutulan Kayıtlar. Q01'in tümü açık; Q02–Q04, 08.1/fiziksel Android ve P1 kapısı korunur.
+
+## 04.12.2026 · P0/Q01: Fener Yağı
+- [x] 6/12 doğal NPC yan görevi. Kül Geçidi→Kırık Tapınak→Fener Köyü, iki yağ küpü, Bilge Işın teslimi +50 altın/+60 XP. 3.849→3.899, Sv11/992 XP; tek makbuz, reload, çift teslim reddi. 17. ana görev Sv14 kilidi ve normal av hakkı korundu. [Kanıt](../qa/FBX15-Q01-Fener-Yagi/RAPOR.md).
+- [ ] Sırada Şifalı Yosun, Nöbetçi Çekirdeği, Diken Sürüsü, Köyün Erzakları, Gece Otu ve Unutulan Kayıtlar. İlk 16 ana geçti; Q01/08.1, Android ve P1 henüz açık.
+
+## 04.12.2026 · P0/Q01: Şifalı Yosun
+- [x] Doğal NPC yan görevler 7/12; 3 hedef, +70 altın/+90 XP, tek makbuz, yeniden giriş ve yinelenen teslim reddi. [Oyun kanıtı](../qa/FBX15-Q01-Sifali-Yosun/RAPOR.md). İlk 16 ana görev korundu; oyun/ZIP aynı.
+- [ ] Sırada Nobetci Cekirdegi. Fiziksel Android ve P0 genel kabulü açık.
+
+## 04.12.2026 · P0/Q01: Nöbetçi Çekirdeği
+- [x] Doğal NPC yan görevler 8/12; 2 hedef, +90 altın/+110 XP, tek makbuz, yeniden giriş ve yinelenen teslim reddi. [Oyun kanıtı](../qa/FBX15-Q01-Nobetci-Cekirdegi/RAPOR.md). İlk 16 ana görev korundu; oyun/ZIP aynı.
+- [ ] Sırada Diken Surusu. Fiziksel Android ve P0 genel kabulü açık.
+
+## 04.12.2026 · P0/Q01: Diken Sürüsü
+- [x] Doğal NPC yan görevler 9/12; 3 hedef, +110 altın/+140 XP, tek makbuz, yeniden giriş ve yinelenen teslim reddi. [Oyun kanıtı](../qa/FBX15-Q01-Diken-Surusu/RAPOR.md). İlk 16 ana görev korundu; oyun/ZIP aynı.
+- [ ] Sırada Koyun Erzaklari. Fiziksel Android ve P0 genel kabulü açık.
+
+## 04.12.2026 · P0/Q01: Köyün Erzakları
+- [x] Doğal NPC yan görevler 10/12; 2 hedef, +70 altın/+120 XP, tek makbuz, yeniden giriş ve yinelenen teslim reddi. [Oyun kanıtı](../qa/FBX15-Q01-Koyun-Erzaklari/RAPOR.md). İlk 16 ana görev korundu; oyun/ZIP aynı.
+- [ ] Sırada Gece Otu. Fiziksel Android ve P0 genel kabulü açık.
+
+## 04.12.2026 · P0/Q01: Gece Otu
+- [x] Doğal NPC yan görevler 11/12; 3 hedef, +100 altın/+180 XP, tek makbuz, yeniden giriş ve yinelenen teslim reddi. [Oyun kanıtı](../qa/FBX15-Q01-Gece-Otu/RAPOR.md). İlk 16 ana görev korundu; oyun/ZIP aynı.
+- [ ] Sırada Unutulan Kayitlar. Fiziksel Android ve P0 genel kabulü açık.
+
+## 04.12.2026 · P0/Q01: Unutulan Kayıtlar
+- [x] Doğal NPC yan görevler 12/12; 2 hedef, +120 altın/+220 XP, tek makbuz, yeniden giriş ve yinelenen teslim reddi. [Oyun kanıtı](../qa/FBX15-Q01-Unutulan-Kayitlar/RAPOR.md). İlk 16 ana görev korundu; oyun/ZIP aynı.
+- [ ] Sırada Q02 kayıt ile görev kontrolleri; Q01 görsel/fiziksel kabul bağımsız. Fiziksel Android ve P0 genel kabulü açık.
+
+## 04.12.2026 · Q01 doğal test bölümünün kapanışı
+- [x] 16/16 ana ve 12/12 NPC yan görevi. [Tek sayfalık test dizini](../qa/FBX15-P0-Q01-Kabul/RAPOR.md).
+- [ ] Q02 ödül/kayıt ve panel sırası. Q03 fiziksel Android, Q04 ve P1 ayrı.
+
+## 04.12.2026 · Q02: yerel kayıt reddi, yan görev + seviye ödülü
+- [x] Kontrollü gerçek Chromium Fener Yağı 9→10. Tek kayıt yazma reddinde önceki kayıt, altın, XP, eşya, görev makbuzu ve sıra aynı kaldı. Tekrar denemede +50 ve +300 ayrı panelde, +1 eşya, 2.500→2.850, yeniden giriş ve iki çift teslim reddi. [Önce/sonra ve test](../qa/FBX15-P0-Q02-Kayit-Reddi/RAPOR.md). Oyun/ZIP değişmedi.
+- [ ] Q02 kalan ana görev + seviye + gelişim açılışı çakışmaları, kesintide bildirim sırası ve Q03 fiziksel Android ayrı. P0 genel kabulü açık, P1 başlamadı.
+
+## 04.12.2026 · Q02 düzeltme: binek açılışı ödülü bekletmiyor
+- [x] 8. görevde Ay Işığı Geyiği ekranı ana ödülü 8,024 sn geciktiriyordu. İki dar kod değişikliği: ana ödül → aynı işlemdeyse seviye ödülü → geyik sunumu. 393/360 Chromium ilk ana panel 0,129/0,102 sn, kayıt reddi, Ruh Tilkisi/yan ödül regresyonu, doğal 16/12 test kaydının yeni sürümde geri yüklenmesi, 31 JS kontrolü ve görsel karşılaştırma geçti. [Gerçek ekranlar, yama ve test](../qa/FBX15-P0-Q02-Binek-Odul-Sirasi/RAPOR.md).
+- [x] [Özel tam TEST ZIP’i](https://drive.google.com/file/d/1PXG5AT4PPpnsS22XcHlxuVFUR_o2hL7L/view) 52426101 bayt, geri indirme/CRC/SHA doğrulandı. ZIP `6abc4ccc495c1d11538914c10d38856ba2c1637ae9fa476ac2f38ec7bcfaeb09`; HTML `4c6e5bd0cbd73dd78e41dd2fc0e98fd674047d88cf7e295c49709710fcaf8084`.
+- [ ] Sırada Q02 kesinti ve diğer açılış/ödül çakışmaları; Q03, fiziksel Android ve P0 genel kabulü açık. P1/Kule Kat 4 bekliyor.
+
+## 04.12.2026 · Q02: ödül sırası ve oyun kapanışı
+- [x] Dört normal kapatma (ana panel, paneller arası, seviye, geyik), dört zorunlu Chromium süreç kapanışı (ödül kaydından hemen sonra, ana, seviye, geyik). 16 gerçek soğuk açılışta +94/+300, seviye, bir eşya ve binek hakkı korundu; 16 yinelenen teslim reddi. Kalan bilgi panelleri yeniden oynatılmadı; sayfa hatası 0. [Test, ekran ve kayıt](../qa/FBX15-P0-Q02-Odul-Sirasinda-Kapanis/RAPOR.md). Oyun ve ZIP aynı.
+- [ ] Q02 sonraki dolu çantada seviye/gelişim ödül teslimi; fiziksel Android, Q03 ve P0 genel kabulü ayrı. P1 kapısı açılmadı.
+
+## 04.12.2026 · Q02: dolu çantada ödül postası
+- [x] 54/54 dolu çanta, oyuncu seviyesi 9→10; ekipman postaya tek geçti. Dolu çantada alım reddedildi. Bir yer açıldı; kayıt hatası eşyayı postada bıraktı, daha sonra gerçek arayüzden bir kez alındı. Yeniden giriş, ikinci alım reddi ve sayfa hatası 0. [Kanıt](../qa/FBX15-P0-Q02-Dolu-Canta-Odul-Postasi/RAPOR.md). Oyun/ZIP aynı.
+- [ ] P0 altında Q03 hedef/işaret, arena ve zindan dönüşü, joystick ve fiziksel Android. Genel kabul, 08.1 ve P1 kilitleri korunur.
+
+## 04.12.2026 · Q03: XP Arena ve XP Zindanı sonrası takip
+- [x] İzole gerçek Chromium: Şifalı Yosun 1/3 durduruldu. Bir XP Arena dalgası +513, üç XP Zindanı dalgası +988; iki dönüşte 1/3, konum/altın ve duraklama aynı. Devam Et ile sıra doğru yosun hedefleri, Otacı Lin +70 tek makbuz, yeniden giriş. [Test ve gerçek oyun](../qa/FBX15-P0-Q03-Arena-Zindan-Goreve-Donus/RAPOR.md). Oyun/ZIP değişmedi; kontrollü giriş hakları kaydı doğal 16/12 test profiline aktarılmadı.
+- [ ] Q03 kalan hedef işaretleri, elle hareket/joystick, fiziksel Android; P0 genel kabulü ve P1 kapısı açık.
+
+## 04.12.2026 · Q03 görsel denetimde bulunan açık sorun
+- [ ] Ruh Ormanı köy geçidinde dünya üzerindeki **FENER KÖYÜ** etiketi, sabit şeffaf yan görev panelinin arkasından görev adı ve sayacına taşarak okunurluğu düşürüyor. Doğal konum [257,447], 393×852 Chromium; arena ve zindan dönüşlerinde iki ayrı karede görüldü. [Oyun kaydı](../qa/FBX15-P0-Q03-Arena-Zindan-Goreve-Donus/donus-kaniti.jpg). Rota ve ödülde kayıp yok. Sonraki test: aynı çakışmayı kaydet, yalnız çakışan dünya etiketini uygun şekilde göster; görev panelinin konumunu/şeffaflığını, geçidin etkileşimini ve hedef işaretlerini koru. 360/393/412 önce-sonra doğrula. Bu bulgu henüz düzeltilmedi.
+
+## 04.12.2026 · Q03 düzeltme: geçit etiketi / görev paneli çakışması
+- [x] Ruh Ormanı “Fener Köyü” etiketi artık görev panelini örtmüyor. Gerçek Chromium 360×800, 393×852, 412×915: eski 3/3 çakışma, yeni 0/3; panel konumu/şeffaflığı aynı. Çakışmayan 3/3 doğal yazı çıpası aynı; katla/aç ve 393 dokunmatik gerçek geçiş çalıştı; Şifalı Yosun 1/3 aynı. [Önce/sonra, yama ve ölçüm](../qa/FBX15-P0-Q03-Gecit-Etiketi/RAPOR.md).
+- [x] [Doğrulanmış tek index.html TEST ZIP’i](https://drive.google.com/file/d/1RgD02jsBc6eLIefjVBDy6ILeUYVzzkgt/view) 52426618 bayt; Drive yeniden indirme/CRC/SHA. ZIP `9c4575064c97b3e4cd48adbb499817a62f1aacb5aec9370a0d0df7895fe8050f`; HTML `aa99807c02dfd72bd02ca246d8d66d9c951f364c51b458c637e330e66cfdc0e1`.
+- [ ] Q03 sonraki aktif otomatik rota dokunuşla durdurma, kayıt/yeniden giriş ve tekrar sürdürme. Fiziksel Android/P0 geneli açık, P1 ve Kule Kat 4 bekliyor.
+
+## 04.12.2026 · Q03: dokunmatik joystick / kayıtlı duraklama
+- [x] 393 emülasyon: otomatik Şifalı Yosun 1/3 iken ilk dokunuş rotayı durdurdu; sürükleme elle hareket ettirdi. Bırakınca rota kendiliğinden devam etmedi. Yeniden girişte aynı yan görev, 1/3 ve duraklama korundu; Devam Et doğru ikinci hedefle 2/3’e ulaştı. [Gerçek oyun ve test](../qa/FBX15-P0-Q03-Dokunmatik-Gorevi-Durdur/RAPOR.md). Oyun/ZIP aynı.
+- [ ] Q03 fiziksel Android, daha geniş hedef işareti denetimi ve P0 genel kabulü açık. 08.1 ve P1/Kule Kat 4 bekliyor.
+
+## 04.12.2026 · Q03 düzeltme: gerçek görev hedefi
+- [x] Kilitli ana hikâye ve canlı hedefi kalmayan av harita işareti artık çizilmez. Açık avda doğru türde seçilen canlı rakip veya en yakın uygun canlı rakip; yan görevin kendi hedefi öncelikli. 360/393 gerçek Chromium, doğru canlı hedef, ana/yan toplama, teslim NPC ve yeniden giriş, 412 geçit regresyonu ve doğal 16/12 test kaydı geçti. [Önce/sonra ve kod](../qa/FBX15-P0-Q03-Gorev-Isareti/RAPOR.md).
+- [x] [Özel tek index.html TEST ZIP’i](https://drive.google.com/file/d/1Ai6zz1jtw24dJff9cb-fiN5mwr2iFsn1/view): 52427529 bayt; geri indirme ve CRC. ZIP `a6a4eb6bbc16ecad7e93c4dd223679cf1651321423d4b54cc85bc5149132e832`, HTML `e3f2d4137424221be1f775296cf30519788404b13455eccc05d85f5d6875c7a0`.
+- [ ] Sonraki Q03 bölge haritası hedeflerinin aynı gerçek kaynağı alması ve fiziksel Android. P0 genel kabulü ve P1/Kule Kat 4 bekliyor.
+
+## 04.12.2026 · Eski ve yeni görevler için Kung Fu Saga web denetimi
+- [x] Kullanıcı talimatı: eski görevler de yeni görevler gibi her görev denetiminde Kung Fu Saga web/oynanış kaydıyla karşılaştırılır. [Kaynaklar, kanıt sınırı ve kontrol listesi](KIRIK_MUHUR_KUNG_FU_SAGA_GOREV_KARSILASTIRMASI.md). Oyun/ZIP değişmedi; mekanik referans, varlık veya ekonomi kopyası değil.
+- [ ] Q03 sıradaki büyük harita gerçek hedef konumu; fiziksel Android ve diğer aşama kapıları açık.
+
+### FBX15 P0 / Q03: Kilitli rota reddinde görev odağı korunuyor
+- Eski oyunda tekrarlanan hata giderildi; 393×852 ve 360×800 Chromium testlerinde Şifalı Yosun 1/3 ve harita işareti yenilemeden sonra da kaldı, açık Arena Geçidi rotası çalıştı. [Rapor, kaynak yaması ve görsel kanıt](../qa/fbx15-p0-q03-kilitli-dunya-rotasi/RAPOR.md).
+- [Kung Fu Saga oynanış rehberi](https://www.youtube.com/watch?v=sx9Jm2SDStg) seçili 00:16 ve 00:49 karelerinde süreli karşılaşma ile görev satırı kontrol edildi. İlgili eski ve yeni görevlerde web/video karşılaştırması sürer; yalnızca gerçekten görülen kareler kanıt sayılır.
+- Q03 açık: birleşik durdur/devam/teslim ve fiziksel Android testleri sırada. Ana dal ve yayın yok.
+
+### FBX15 P0 / Q03: Teslimde hedef ve 3/3 görünür
+- Kung Fu Saga oyun referansıyla toplama, NPC'ye dönüş ve ödül ayrı denetlendi. [Web kaynakları, gerçek önce/sonra ve kaynak yaması](../qa/fbx15-p0-q03-teslim-sayaci/RAPOR.md).
+- Yosun 2/3'ten durdur–yeniden aç–devam–3/3–durdur–devam–Otacı Lin'e tek teslim 360/393 emülasyonda geçti. Yan rotada yanlış genel harita bildirimi kalktı, normal harita rotasında korundu. 31 JS ve yeni tam ZIP geri indirme/CRC doğrulandı.
+- Q03 fiziksel Android ve av görevinde birleşik rota, P0 genel kabulü ve diğer aşama kilitleri açık. Ana dal/yayın yok.
+
+### FBX15 P0 / Q03: Av rotası canlı hedefi izliyor
+- Diken Sürüsü 2/3 sonrası yeniden başlatmada sabit doğma noktası yerine doğru canlı kurt hedefleniyor. Köyden ormana geçiş ve tek Gözcü Nera ödülü; 360/393 Chromium, toplama regresyonu, 31 JS ve doğrulanmış tam ZIP. [Kaynak, test, web referansı ve önce/sonra](../qa/fbx15-p0-q03-canli-av/RAPOR.md).
+- Sırada av duraklatılmışken kapanış sonrası kayıt/odak; fiziksel Android ve genel Q03/P0 kabulü açık. Ana dal/yayın yok.
+
+### FBX15 P0 / Q03: Av duraklatıldığı yerden açılıyor
+- 393×852 ve 360×800 gerçek Chromium: sekme kapanınca Diken Sürüsü 2/3 ve seçim kaldı, oyuncu hareketsizdi, savaş kendi kendine başlamadı; DEVAM ET canlı kurdu hedefledi. 360'da köy–orman geçişi de doğrulandı. [Test ve gerçek kareler](../qa/fbx15-p0-q03-av-yeniden-acilis/RAPOR.md).
+- Oyun değişmedi, aynı tam ZIP geçerli. Fiziksel Android arka plan/geri dönüş açık, yoksa laboratuvarda seyahatte arka plan/geri dönüş ve kayıt kenar durumunu dene. P0/Q03 genel kabul, P1 ve Kat 4 kilitli.
+- 393/360 yeniden denendi; gerçek DURDUR etiketi ve çizilen canlı hedef çubuğu beklenerek [görsel kanıt](../qa/fbx15-p0-q03-av-yeniden-acilis/av-yeniden-acilis.jpg) daha açık hale getirildi. Oyun ve tam ZIP aynı.
+
+### FBX15 P0 / Q03: Bölge geçişi, görünürlük ve kayıt
+- 4/4 Chromium görünürlük benzetiminde 1/3 ve kayıt konumu korundu. Aktif rota geri dönüşte yürüdü; durmuş rota yalnız DEVAM ET ile yürüdü. Native yaşam döngüsü ve fiziksel Android doğrulanmadı. [Kanıt ve başarısız native denemesi](../qa/fbx15-p0-q03-bolge-gorunurluk/RAPOR.md).
+- Oyun kodu değişmedi, av test ZIP'i aynı. Sırada gizli olaydan sonra sekmeyi sonlandırma ve temiz açılış.
+
+### FBX15 P0 / Q03: Geçit önünde gizli olaydan sonra sekme kapanışı
+- 4/4 Chromium koşulu: gizli olay benzetimi → gerçek sekmeyi kapat → yeniden aç. 1/3, kayıt konumu ve duraklatma korundu; aktif rota sürdü, durdurulan rota yalnız DEVAM ET ile açıldı. [Kanıt](../qa/fbx15-p0-q03-arka-plan-kapanis/RAPOR.md).
+- Oyun dosyası ve ZIP aynı. Fiziksel Android ve gerçek yerel yaşam döngüsü ayrı açık, P0/Q03 genel kabul yok.
+
+### FBX15 P0 / Q03: Geçit sonrası kayıt ve yeniden açılış
+- 4/4 (360/393 çevrimdışı Chromium, aktif/elle duraklatılmış): gerçek Fener Köyü → Ruh Ormanı geçişi yeni bölgeyi kaydetti. Yeniden açılınca 1/3 ve orman korundu; duraklatılmış durumda otomatik savaş başlamadı; DEVAM ET doğru canlı kurdu seçti. [Rapor ve gerçek oyun kareleri](../qa/fbx15-p0-q03-gecit-sonrasi-acilis/RAPOR.md).
+- HTML ve ZIP değişmedi. Q03/P0 genel kabul yok; fiziksel Android açık. Sırada NPC teslimi yaklaşırken kayıt başarısızlığı ve doğru tek ödül regresyonu.
+
+### FBX15 P0 / Q03: NPC'ye yürüyüşte kayıt reddi ve tek ödül
+- 360/393 gerçek Chromium: Diken Sürüsü 3/3'te Nera'ya gerçek otomatik dönüş; tek başarısız kayıtta rota ve 3/3 kaldı, altın/XP artmadı. Sonraki otomatik teslim tek +110/+140, yeniden açılış ve iki çift teslim reddi. [Üç gerçek ekran ve ölçüm](../qa/fbx15-p0-q03-npc-teslim-kayit-reddi/RAPOR.md).
+- Aynı HTML ve test ZIP. Sırada sürekli yazma reddi ve kurtarma; fiziksel Android/genel Q03/P0/P1 kilitleri açık.
+
+### FBX15 P0 / Q03: Sürekli NPC kayıt reddinde tekrarlı uyarı düzeltildi
+- 360/393 Chromium: dört başarısız yazmada 4→1 bildirim; uzun koşuda 7 reddin 2 uyarısı ~9,10 sn aralıklı. 3/3 ve rota kaldı, yazma geri gelince tek +110/+140; Q02 Fener Yağı + seviye regresyonu ve 31 JS geçti. [Yama, ekran, ölçüm ve doğrulanmış tam ZIP](../qa/fbx15-p0-q03-npc-kayit-uyarisi/RAPOR.md).
+- Q03/P0 genel kabul ve düşük donanım fiziksel Android açık. Sıradaki test: hata sonrası NPC başında durdurma, ardından yazma geri geldiğinde elle Devam Et. P1/Kat 4 bekliyor.
+
+### FBX15 P0 / Q03: NPC tesliminde Durdur, yazma dönüşü ve yeniden açılış
+- 360/393 Chromium 4/4: Diken Sürüsü 3/3, ilk kayıt reddinden sonra DURDUR; kayıt geri geldiğinde veya sekme yeniden açıldığında 0 makbuz. Açıkça DEVAM ET ile tek +110/+140, yeniden giriş ve çift teslim reddi. [Gerçek ekran ve test](../qa/fbx15-p0-q03-npc-durdur-devam/RAPOR.md).
+- HTML/ZIP aynı. Fiziksel Android ve genel Q03/P0 açık. Sırada güncel adayda ölüm/dirilme ve etkin rota/ödül regresyonu, önce mevcut kanıtı kontrol et.
+
+### FBX15 P0 — Eski sekme beşinci görev ödülünü geri alıyor
+
+FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. İlk dört görev normal oyunla tamamlandı. İkinci sekmede Ormandaki Ruh Parçaları teslimi 595 → 691 altın ve tek makbuz verdi. Eski sekmeden çıkınca üçüncü sekmede 595 altın görüldü, görev yeniden açıldı. 393×852 Chromium koşusunda hata yeniden üretildi. Sonraki iş iki sekmenin aynı kayda yazmasını engellemek ve yeniden açılışı doğrulamak. [Başlangıç, teslim, çıkış ve yeniden açılış ölçümleri](../qa/FBX15-P0-Kayit-Sekme/once/sonuc.json) · [Ödül ekranı](../qa/FBX15-P0-Kayit-Sekme/once/teslim.jpg) · [Yeniden açılış](../qa/FBX15-P0-Kayit-Sekme/once/yeniden-acilis.jpg).
+
+### FBX15 P0 — Beşinci görevde eski sekme kayıp regresyonu ayrı adayda geçti
+- 360/393 Chromium: aynı doğal ilk dört görev, 595→691→691; eski sekme yazamadı, iki kayıt ve bir makbuz korundu. [Kanıt, kaynak ve doğrulanan GitHub test ZIP'i](../qa/FBX15-P0-Kayit-Sekme/dogrulama/RAPOR.md).
+- Bağımsız QA kaydı; oyun kodu birleştirilmedi. Fiziksel Android ve genel P0 kabulü açık, P1 bekliyor.
+
+### FBX15 P0 — Eşzamanlı sekmelerde tek yazıcı
+- 360/393 Chromium, 6 doğal + 2 kontrollü yakın açılış: 8/8 tek yazıcı; diğer sekme kayıt/sıfırlayamadı. 5. görev +96, 691 altın ve tek makbuz yeniden açılışta iki kayıt kopyasında aynı. [Test, ekran, kaynak](../qa/FBX15-P0-Kayit-Sekme/es-zamanli/RAPOR.md).
+- QA kaydı; ayrı adayın HTML/ZIP'i değişmedi. Sırada iki kayıt alanı aynı anda yazmayı reddederken sekme devrinin güvenliği. Fiziksel Android ve genel P0 açık.
+
+### FBX15 P0 — Çift yazma reddi sonrası güvenli sekme devri
+- Eski kaynak, yazma geri gelince yeni sekmeyi iki genişlikte kilitli bıraktı. V2 toplam 5/5 Chromium: 2 yeniden açma, 1 aynı bekleyişte toparlanma, 2 tek yazıcı regresyonu. 691 altın, tek makbuz ve duraklama kalıcı. [Kod yaması, test/ekran ve doğrulanmış ZIP](../qa/FBX15-P0-Kayit-Sekme/cift-ret/RAPOR.md).
+- Sırada tek kayıt alanı yazmayı reddederken aktarım ve iki kopyanın toparlanması; fiziksel Android/P0 ve ileri kapılar açık.
+
+### FBX15 P0 — Bir kayıt alanı yazamazken aktarım
+- 360/393 Chromium 8/8: yalnız yerel veya yalnız yedek kayıt, hata eski veya her iki sekmede. 691 altın, bir makbuz ve duraklama kaldı; alan geri gelince iki kopya eşit, yeniden açılış ve çift teslim reddi geçti. [Ekran, test ve ZIP](../qa/FBX15-P0-Kayit-Sekme/tek-kopya/RAPOR.md).
+- Oyun aynı. Sırada kayıt okuma başarısızlığında korunma; fiziksel Android/P0 kabulü ve ileri aşamalar açık.
+
+### FBX15 P0 — Açılışta kayıt okuma hatası
+- 360/393 Chromium 4/4: yerel veya yedek okuma reddinde ilk açılış ve Tekrar Kontrol Et güvenle engellendi; sıfır yazma/silme ve ham kayıt baytları aynı. Okuma dönünce 691, tek makbuz ve duraklatma korundu. [Ekran ve test](../qa/FBX15-P0-Kayit-Sekme/okuma-reddi/RAPOR.md).
+- Kod/ZIP aynı. Sırada tek bozuk kopyanın ham yedeği ve geçerli kayıt güvenliği; fiziksel Android ve genel P0 açık.
+
+### FBX15 P0 — Tek bozuk kayıt kopyası
+- 360/393 Chromium 8/8: yerel/IndexedDB bozuk kopya ham yedeğe alındı; yedek yazılamazken iki asıl alan aynı ve oyun kapalı. Kurtarma sonrası 691 altın, tek makbuz ve duraklama. [Test, ekran ve aynı ZIP](../qa/FBX15-P0-Kayit-Sekme/bozuk-kopya/RAPOR.md).
+- Oyun kodu değişmedi. Sırada iki bozuk kopya ve eksik makbuz; fiziksel Android/P0 ve ileri kapılar açık.
+
+### FBX15 P0 — İki bozuk kopya ve eksik makbuz
+- [x] 360/393 Chromium 8/8. İki geçersiz kayıtta otomatik açılış/sıfırlama yok; asıl baytlar korunuyor. Tek geçerli kopyadan geri açılış: 16 görev, 4509 altın, tek makbuz. [Test ve gerçek ekran](../qa/FBX15-P0-Kayit-Sekme/cift-bozuk/RAPOR.md).
+- Oyun ve V2 ZIP aynı. Fiziksel Android ve genel P0 açık.
+
+### FBX15 P0 — Açık güvenli kayıt kurtarma
+- [x] 360/393 Chromium 6/6: yeni oyun işareti çelişkisi, iptal, yazma reddi ve iki sekmede tek sahip. Açık onay sonrası 16 görev, 4509 altın, tek makbuz, işaret kalktı. [Test ve ekran](../qa/FBX15-P0-Kayit-Sekme/acik-kurtarma/RAPOR.md).
+- Oyun/V2 ZIP değişmedi; fiziksel Android ve genel P0 açık.
+
+### FBX15 P0 — Açık yeni oyunda depolama reddi
+- [x] 360/393 Chromium 8/8: IndexedDB silme iptali, yerel işaret ve yerel ana kayıt silme reddi, normal sıfırlama. Hata koşullarında 16 görev/4509 altın/tek makbuz korundu. [QA ve gerçek ekran](../qa/FBX15-P0-Kayit-Sekme/yeni-oyun-sifirlama/RAPOR.md).
+- V2 ZIP ve oyun değişmedi; fiziksel Android, eşzamanlı reset/devralma ve genel P0 açık.
+
+- [x] 360/393 Chromium 2/2: onaylı yeni oyun sırasında ana kaydın yerel silme ve geri yazma reddi birleşince 16 görev, 4509 altın ve tek makbuz korundu. [QA](../qa/FBX15-P0-Kayit-Sekme/yeni-oyun-cift-yerel-ret/RAPOR.md).
+
+- [x] 360/393 gerçek Chromium 4/4: açık sıfırlama işlemi devam ederken ikinci sekme yazıcı olamadı. İptal edilen silmede 16 görev/4509 altın/tek makbuz, izinli reset sonrası iki kayıt boş ve taze işaret korunuyor. [QA, ölçüm ve görseller](../qa/FBX15-P0-Kayit-Sekme/yeni-oyun-sekme-devri/RAPOR.md). Oyun ve V2 ZIP aynı.
+
+- [ ] **RED:** 360/393 Chromium'da onaylı Yeni Oyun sonrası IndexedDB tamamlandı, eski sekme JS işleyicisi çalışmadan kapandı; iki vakada eski ilerleme geri yüklendi. Native iptal iki farklı genişlikte güvenli, tek yazıcı ve çift teslim reddi korundu. [Teşhis ve gerçek ekran](../qa/FBX15-P0-Kayit-Sekme/yeni-oyun-sekme-kapanisi-red/RAPOR.md). Kod/ZIP aynı; düzeltme henüz yok.

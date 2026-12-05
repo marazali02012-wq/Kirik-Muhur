@@ -1,0 +1,233 @@
+{
+  "capture": [
+    {
+      "name": "once",
+      "klass": "guardian",
+      "gender": "f",
+      "iw": 260,
+      "ih": 225,
+      "cw": 254.96875,
+      "ch": 267.671875,
+      "raw": [
+        137,
+        110
+      ],
+      "scrollWidth": 393
+    },
+    {
+      "name": "once",
+      "klass": "scout",
+      "gender": "f",
+      "iw": 260,
+      "ih": 225,
+      "cw": 254.96875,
+      "ch": 267.671875,
+      "raw": [
+        116,
+        103
+      ],
+      "scrollWidth": 393
+    },
+    {
+      "name": "once",
+      "klass": "weaver",
+      "gender": "f",
+      "iw": 260,
+      "ih": 225,
+      "cw": 254.96875,
+      "ch": 267.671875,
+      "raw": [
+        124,
+        129
+      ],
+      "scrollWidth": 393
+    },
+    {
+      "name": "once",
+      "klass": "guardian",
+      "gender": "m",
+      "iw": 260,
+      "ih": 225,
+      "cw": 254.96875,
+      "ch": 267.671875,
+      "raw": [
+        106,
+        94
+      ],
+      "scrollWidth": 393
+    },
+    {
+      "name": "once",
+      "klass": "scout",
+      "gender": "m",
+      "iw": 260,
+      "ih": 225,
+      "cw": 254.96875,
+      "ch": 267.671875,
+      "raw": [
+        99,
+        93
+      ],
+      "scrollWidth": 393
+    },
+    {
+      "name": "once",
+      "klass": "weaver",
+      "gender": "m",
+      "iw": 260,
+      "ih": 225,
+      "cw": 254.96875,
+      "ch": 267.671875,
+      "raw": [
+        73,
+        78
+      ],
+      "scrollWidth": 393
+    },
+    {
+      "name": "sonra",
+      "klass": "guardian",
+      "gender": "f",
+      "iw": 520,
+      "ih": 450,
+      "cw": 254.96875,
+      "ch": 267.671875,
+      "raw": [
+        137,
+        110
+      ],
+      "scrollWidth": 393
+    },
+    {
+      "name": "sonra",
+      "klass": "scout",
+      "gender": "f",
+      "iw": 520,
+      "ih": 450,
+      "cw": 254.96875,
+      "ch": 267.671875,
+      "raw": [
+        116,
+        103
+      ],
+      "scrollWidth": 393
+    },
+    {
+      "name": "sonra",
+      "klass": "weaver",
+      "gender": "f",
+      "iw": 520,
+      "ih": 450,
+      "cw": 254.96875,
+      "ch": 267.671875,
+      "raw": [
+        124,
+        129
+      ],
+      "scrollWidth": 393
+    },
+    {
+      "name": "sonra",
+      "klass": "guardian",
+      "gender": "m",
+      "iw": 520,
+      "ih": 450,
+      "cw": 254.96875,
+      "ch": 267.671875,
+      "raw": [
+        106,
+        94
+      ],
+      "scrollWidth": 393
+    },
+    {
+      "name": "sonra",
+      "klass": "scout",
+      "gender": "m",
+      "iw": 520,
+      "ih": 450,
+      "cw": 254.96875,
+      "ch": 267.671875,
+      "raw": [
+        99,
+        93
+      ],
+      "scrollWidth": 393
+    },
+    {
+      "name": "sonra",
+      "klass": "weaver",
+      "gender": "m",
+      "iw": 520,
+      "ih": 450,
+      "cw": 254.96875,
+      "ch": 267.671875,
+      "raw": [
+        73,
+        78
+      ],
+      "scrollWidth": 393
+    }
+  ],
+  "resolutions": [
+    {
+      "name": "once",
+      "width": 393,
+      "height": 852,
+      "buffer": [
+        260,
+        225
+      ]
+    },
+    {
+      "name": "sonra",
+      "width": 393,
+      "height": 852,
+      "buffer": [
+        520,
+        450
+      ]
+    },
+    {
+      "name": "sonra",
+      "width": 320,
+      "height": 568,
+      "buffer": [
+        520,
+        450
+      ]
+    },
+    {
+      "name": "sonra",
+      "width": 360,
+      "height": 800,
+      "buffer": [
+        520,
+        450
+      ]
+    },
+    {
+      "name": "sonra",
+      "width": 412,
+      "height": 915,
+      "buffer": [
+        520,
+        450
+      ]
+    }
+  ],
+  "bench": {
+    "same": true,
+    "alphaDiff": 0,
+    "channel": 5854,
+    "process64Ms": 33.5,
+    "hot600Ms": 4.2000000001862645,
+    "liteNoNew": true,
+    "liteCanvas": [
+      260,
+      225
+    ],
+    "cacheSize": 48,
+    "cachedPixels": 273312
+  }
+}

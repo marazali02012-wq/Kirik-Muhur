@@ -1,0 +1,5 @@
+# P0 / Q01: Kül Nöbeti yan görevi
+- FBX15-P0 Ödül Sırası V2; dal `kirik-muhur-3-224-superpowers-qa`; önceki doğrulanmış SHA `efa21820cc66085864174045c68a4320410e86eb`. Oyun, varlıklar ve [test ZIP’i](https://drive.google.com/file/d/14BMKWafoyylaVe-ZMMtRO6KBzJES06Am/view) değişmedi. HTML SHA-256 `149c3fba207251d58e12077b9011b2cdac6f43707e4cf9737a3df8cb8146d6bb`.
+- Doğal 13 ana görevden kalıcı test profili; Chromium 147, 393×852, dokunmatik portre, Playwright, gerçek NPC rotası. 14. ana görevde Sv11/güç300 şartı; normal av XP hakkı 95/95, ana görev sayacı değişmedi.
+- 6 gerçek hedef, Geçit Bekçisi Varan teslimi; görev ödülü +180 altın/+350 XP, ek av altını +54. Altın 2527→2761; seviye/XP 10/92→10/442. Tek `side327-ashPatrol` ve kalıcı kayıt; yeniden teslim reddi, sayfa hatası 0.
+- [Gerçek oyun ekranı](delivery.jpg), [test kaydı](kanit.json). Test aracı önceki Kıvılcım Özü QA’sında `natural_side.py`, seçim `ashPatrol`. Bu kayıt, ekran ve çalışma listesi güncellendi. Fiziksel Android ve Q01 genel kabulü açık. Sırada Taş Nöbeti ve 14. görev şartı.

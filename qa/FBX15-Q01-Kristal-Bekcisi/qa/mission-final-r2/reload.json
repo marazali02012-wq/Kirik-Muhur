@@ -1,0 +1,16 @@
+{
+  "phase": "travel",
+  "zone": "village",
+  "kills": 0,
+  "mission": 1,
+  "gold": 133,
+  "receipts": [
+    "mission-0"
+  ],
+  "paused": false,
+  "shown": [],
+  "pos": [
+    870,
+    474
+  ]
+}

@@ -1,0 +1,867 @@
+{
+  "platform": "Chromium 147 on Playwright mobile emulation, Linux",
+  "beforeAfterOnlyTwoCodeExpressions": true,
+  "runs": {
+    "stone-red": {
+      "resumeLabelPass": false,
+      "pausedStates": {
+        "held": {
+          "m": 13,
+          "phase": "ready",
+          "zone": "arena",
+          "gold": 2771,
+          "lv": 10,
+          "xp": 442,
+          "power": 245,
+          "gate": {
+            "kind": "growth",
+            "lv": 11,
+            "power": 300
+          },
+          "step": {
+            "st": "active",
+            "n": 1
+          },
+          "pos": [
+            534,
+            421
+          ],
+          "auto": false,
+          "autoMain": false,
+          "side": "stonePatrol",
+          "manual": true,
+          "label": "GELİŞİM ŞARTLARI ›",
+          "aria": null,
+          "action": null
+        },
+        "stable": {
+          "m": 13,
+          "phase": "ready",
+          "zone": "arena",
+          "gold": 2771,
+          "lv": 10,
+          "xp": 442,
+          "power": 245,
+          "gate": {
+            "kind": "growth",
+            "lv": 11,
+            "power": 300
+          },
+          "step": {
+            "st": "active",
+            "n": 1
+          },
+          "pos": [
+            534,
+            421
+          ],
+          "auto": false,
+          "autoMain": false,
+          "side": "stonePatrol",
+          "manual": true,
+          "label": "GELİŞİM ŞARTLARI ›",
+          "aria": null,
+          "action": null
+        },
+        "reloaded": {
+          "m": 13,
+          "phase": "ready",
+          "zone": "arena",
+          "gold": 2771,
+          "lv": 10,
+          "xp": 442,
+          "power": 245,
+          "gate": {
+            "kind": "growth",
+            "lv": 11,
+            "power": 300
+          },
+          "step": {
+            "st": "active",
+            "n": 1
+          },
+          "pos": [
+            534,
+            421
+          ],
+          "auto": false,
+          "autoMain": false,
+          "side": "stonePatrol",
+          "manual": true,
+          "label": "GELİŞİM ŞARTLARI ›",
+          "aria": null,
+          "action": null
+        },
+        "resumed": {
+          "m": 13,
+          "phase": "ready",
+          "zone": "arena",
+          "gold": 2771,
+          "lv": 10,
+          "xp": 442,
+          "power": 245,
+          "gate": {
+            "kind": "growth",
+            "lv": 11,
+            "power": 300
+          },
+          "step": {
+            "st": "active",
+            "n": 1
+          },
+          "pos": [
+            539,
+            423
+          ],
+          "auto": false,
+          "autoMain": false,
+          "side": "stonePatrol",
+          "manual": false,
+          "label": "Ⅱ DURDUR",
+          "aria": "Otomatik görevi durdur",
+          "action": "pause"
+        }
+      },
+      "mainGateWithoutSide": "GELİŞİM ŞARTLARI ›",
+      "reward": {
+        "id": "side327-stonePatrol",
+        "title": "Taş Nöbeti",
+        "npc": "Yazman Tara",
+        "coin": 140,
+        "xp": 250,
+        "mat": 4
+      },
+      "result": {
+        "m": 13,
+        "gold": 2941,
+        "lv": 10,
+        "xp": 692,
+        "power": 245,
+        "gate": {
+          "kind": "growth",
+          "lv": 11,
+          "power": 300
+        },
+        "step": {
+          "st": "done",
+          "n": 4
+        },
+        "side": null,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4",
+          "mission-5",
+          "lv335-5",
+          "mission-6",
+          "mission-7",
+          "mission-8",
+          "mission-9",
+          "side327-pages",
+          "mission-10",
+          "mission-11",
+          "mission-12",
+          "side327-ember",
+          "lv335-10",
+          "side327-ashPatrol",
+          "side327-stonePatrol"
+        ]
+      },
+      "reloadSameAward": true,
+      "duplicateBlocked": 1,
+      "pageErrors": []
+    },
+    "stone-green": {
+      "resumeLabelPass": true,
+      "pausedStates": {
+        "held": {
+          "m": 13,
+          "phase": "ready",
+          "zone": "arena",
+          "gold": 2771,
+          "lv": 10,
+          "xp": 442,
+          "power": 245,
+          "gate": {
+            "kind": "growth",
+            "lv": 11,
+            "power": 300
+          },
+          "step": {
+            "st": "active",
+            "n": 1
+          },
+          "pos": [
+            543,
+            425
+          ],
+          "auto": false,
+          "autoMain": false,
+          "side": "stonePatrol",
+          "manual": true,
+          "label": "▶ DEVAM ET",
+          "aria": "Göreve devam et",
+          "action": "resume"
+        },
+        "stable": {
+          "m": 13,
+          "phase": "ready",
+          "zone": "arena",
+          "gold": 2771,
+          "lv": 10,
+          "xp": 442,
+          "power": 245,
+          "gate": {
+            "kind": "growth",
+            "lv": 11,
+            "power": 300
+          },
+          "step": {
+            "st": "active",
+            "n": 1
+          },
+          "pos": [
+            543,
+            425
+          ],
+          "auto": false,
+          "autoMain": false,
+          "side": "stonePatrol",
+          "manual": true,
+          "label": "▶ DEVAM ET",
+          "aria": "Göreve devam et",
+          "action": "resume"
+        },
+        "reloaded": {
+          "m": 13,
+          "phase": "ready",
+          "zone": "arena",
+          "gold": 2771,
+          "lv": 10,
+          "xp": 442,
+          "power": 245,
+          "gate": {
+            "kind": "growth",
+            "lv": 11,
+            "power": 300
+          },
+          "step": {
+            "st": "active",
+            "n": 1
+          },
+          "pos": [
+            543,
+            425
+          ],
+          "auto": false,
+          "autoMain": false,
+          "side": "stonePatrol",
+          "manual": true,
+          "label": "▶ DEVAM ET",
+          "aria": "Göreve devam et",
+          "action": "resume"
+        },
+        "resumed": {
+          "m": 13,
+          "phase": "ready",
+          "zone": "arena",
+          "gold": 2771,
+          "lv": 10,
+          "xp": 442,
+          "power": 245,
+          "gate": {
+            "kind": "growth",
+            "lv": 11,
+            "power": 300
+          },
+          "step": {
+            "st": "active",
+            "n": 1
+          },
+          "pos": [
+            548,
+            427
+          ],
+          "auto": false,
+          "autoMain": false,
+          "side": "stonePatrol",
+          "manual": false,
+          "label": "Ⅱ DURDUR",
+          "aria": "Otomatik görevi durdur",
+          "action": "pause"
+        }
+      },
+      "mainGateWithoutSide": "GELİŞİM ŞARTLARI ›",
+      "reward": {
+        "id": "side327-stonePatrol",
+        "title": "Taş Nöbeti",
+        "npc": "Yazman Tara",
+        "coin": 140,
+        "xp": 250,
+        "mat": 4
+      },
+      "result": {
+        "m": 13,
+        "gold": 2941,
+        "lv": 10,
+        "xp": 692,
+        "power": 301,
+        "gate": {
+          "kind": "growth",
+          "lv": 11,
+          "power": 300
+        },
+        "step": {
+          "st": "done",
+          "n": 4
+        },
+        "side": null,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4",
+          "mission-5",
+          "lv335-5",
+          "mission-6",
+          "mission-7",
+          "mission-8",
+          "mission-9",
+          "side327-pages",
+          "mission-10",
+          "mission-11",
+          "mission-12",
+          "side327-ember",
+          "lv335-10",
+          "side327-ashPatrol",
+          "side327-stonePatrol"
+        ]
+      },
+      "reloadSameAward": true,
+      "duplicateBlocked": 1,
+      "pageErrors": []
+    },
+    "stone-360-final": {
+      "resumeLabelPass": true,
+      "pausedStates": {
+        "held": {
+          "m": 13,
+          "phase": "ready",
+          "zone": "arena",
+          "gold": 2771,
+          "lv": 10,
+          "xp": 442,
+          "power": 245,
+          "gate": {
+            "kind": "growth",
+            "lv": 11,
+            "power": 300
+          },
+          "step": {
+            "st": "active",
+            "n": 1
+          },
+          "pos": [
+            541,
+            424
+          ],
+          "auto": false,
+          "autoMain": false,
+          "side": "stonePatrol",
+          "manual": true,
+          "label": "▶ DEVAM ET",
+          "aria": "Göreve devam et",
+          "action": "resume"
+        },
+        "stable": {
+          "m": 13,
+          "phase": "ready",
+          "zone": "arena",
+          "gold": 2771,
+          "lv": 10,
+          "xp": 442,
+          "power": 245,
+          "gate": {
+            "kind": "growth",
+            "lv": 11,
+            "power": 300
+          },
+          "step": {
+            "st": "active",
+            "n": 1
+          },
+          "pos": [
+            541,
+            424
+          ],
+          "auto": false,
+          "autoMain": false,
+          "side": "stonePatrol",
+          "manual": true,
+          "label": "▶ DEVAM ET",
+          "aria": "Göreve devam et",
+          "action": "resume"
+        },
+        "reloaded": {
+          "m": 13,
+          "phase": "ready",
+          "zone": "arena",
+          "gold": 2771,
+          "lv": 10,
+          "xp": 442,
+          "power": 245,
+          "gate": {
+            "kind": "growth",
+            "lv": 11,
+            "power": 300
+          },
+          "step": {
+            "st": "active",
+            "n": 1
+          },
+          "pos": [
+            541,
+            424
+          ],
+          "auto": false,
+          "autoMain": false,
+          "side": "stonePatrol",
+          "manual": true,
+          "label": "▶ DEVAM ET",
+          "aria": "Göreve devam et",
+          "action": "resume"
+        },
+        "resumed": {
+          "m": 13,
+          "phase": "ready",
+          "zone": "arena",
+          "gold": 2771,
+          "lv": 10,
+          "xp": 442,
+          "power": 245,
+          "gate": {
+            "kind": "growth",
+            "lv": 11,
+            "power": 300
+          },
+          "step": {
+            "st": "active",
+            "n": 1
+          },
+          "pos": [
+            563,
+            433
+          ],
+          "auto": false,
+          "autoMain": false,
+          "side": "stonePatrol",
+          "manual": false,
+          "label": "Ⅱ DURDUR",
+          "aria": "Otomatik görevi durdur",
+          "action": "pause"
+        }
+      },
+      "mainGateWithoutSide": "GELİŞİM ŞARTLARI ›",
+      "reward": {
+        "id": "side327-stonePatrol",
+        "title": "Taş Nöbeti",
+        "npc": "Yazman Tara",
+        "coin": 140,
+        "xp": 250,
+        "mat": 4
+      },
+      "result": {
+        "m": 13,
+        "gold": 2941,
+        "lv": 10,
+        "xp": 692,
+        "power": 245,
+        "gate": {
+          "kind": "growth",
+          "lv": 11,
+          "power": 300
+        },
+        "step": {
+          "st": "done",
+          "n": 4
+        },
+        "side": null,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4",
+          "mission-5",
+          "lv335-5",
+          "mission-6",
+          "mission-7",
+          "mission-8",
+          "mission-9",
+          "side327-pages",
+          "mission-10",
+          "mission-11",
+          "mission-12",
+          "side327-ember",
+          "lv335-10",
+          "side327-ashPatrol",
+          "side327-stonePatrol"
+        ]
+      },
+      "reloadSameAward": true,
+      "duplicateBlocked": 1,
+      "pageErrors": []
+    }
+  },
+  "mainMissionReplay": {
+    "1": {
+      "balance": 133,
+      "receipt": "mission-0",
+      "once": true,
+      "duplicateAttemptsRejected": 2
+    },
+    "2": {
+      "balance": 348,
+      "receipt": "mission-1",
+      "once": true,
+      "duplicateAttemptsRejected": 2
+    },
+    "3": {
+      "balance": 426,
+      "receipt": "mission-2",
+      "once": true,
+      "duplicateAttemptsRejected": 2
+    },
+    "4": {
+      "balance": 595,
+      "receipt": "mission-3",
+      "once": true,
+      "duplicateAttemptsRejected": 2
+    },
+    "5": {
+      "balance": 691,
+      "receipt": "mission-4",
+      "once": true,
+      "duplicateAttemptsRejected": 2
+    },
+    "6": {
+      "balance": 959,
+      "receipt": "mission-5",
+      "once": true,
+      "duplicateAttemptsRejected": 2
+    }
+  },
+  "growthControl": [
+    {
+      "step": "initial",
+      "state": {
+        "mission": 3,
+        "zone": "village",
+        "level": 3,
+        "xp": 190,
+        "gold": 426,
+        "gate": {
+          "kind": "growth",
+          "lv": 4,
+          "power": 0
+        },
+        "train": false,
+        "auto": false,
+        "route": null,
+        "used": 45,
+        "budget": 95,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2"
+        ],
+        "xy": [
+          839,
+          506
+        ],
+        "phase": "ready"
+      }
+    },
+    {
+      "step": "start",
+      "state": {
+        "mission": 3,
+        "zone": "village",
+        "level": 3,
+        "xp": 190,
+        "gold": 426,
+        "gate": {
+          "kind": "growth",
+          "lv": 4,
+          "power": 0
+        },
+        "train": true,
+        "auto": false,
+        "route": null,
+        "used": 45,
+        "budget": 95,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2"
+        ],
+        "xy": [
+          839,
+          506
+        ],
+        "phase": "ready"
+      }
+    },
+    {
+      "step": "stop",
+      "state": {
+        "mission": 3,
+        "zone": "village",
+        "level": 3,
+        "xp": 190,
+        "gold": 426,
+        "gate": {
+          "kind": "growth",
+          "lv": 4,
+          "power": 0
+        },
+        "train": false,
+        "auto": false,
+        "route": null,
+        "used": 45,
+        "budget": 95,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2"
+        ],
+        "xy": [
+          853,
+          512
+        ],
+        "phase": "ready"
+      }
+    },
+    {
+      "step": "stopped_stable",
+      "state": {
+        "mission": 3,
+        "zone": "village",
+        "level": 3,
+        "xp": 190,
+        "gold": 426,
+        "gate": {
+          "kind": "growth",
+          "lv": 4,
+          "power": 0
+        },
+        "train": false,
+        "auto": false,
+        "route": null,
+        "used": 45,
+        "budget": 95,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2"
+        ],
+        "xy": [
+          853,
+          512
+        ],
+        "phase": "ready"
+      }
+    },
+    {
+      "step": "reload_while_stopped",
+      "state": {
+        "mission": 3,
+        "zone": "village",
+        "level": 3,
+        "xp": 190,
+        "gold": 426,
+        "gate": {
+          "kind": "growth",
+          "lv": 4,
+          "power": 0
+        },
+        "train": false,
+        "auto": false,
+        "route": null,
+        "used": 45,
+        "budget": 95,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2"
+        ],
+        "xy": [
+          853,
+          512
+        ],
+        "phase": "ready"
+      }
+    },
+    {
+      "step": "natural_level_4",
+      "state": {
+        "mission": 3,
+        "zone": "forest",
+        "level": 4,
+        "xp": 0,
+        "gold": 493,
+        "gate": null,
+        "train": false,
+        "auto": true,
+        "route": null,
+        "used": 75,
+        "budget": 95,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows"
+        ],
+        "xy": [
+          459,
+          459
+        ],
+        "phase": "hunt"
+      }
+    }
+  ],
+  "fourthMainRevealLatency": 0.0,
+  "fifthMainPauseReloadResume": [
+    {
+      "mission": 4,
+      "phase": "hunt",
+      "zone": "forest",
+      "kills": 1,
+      "coins": 595,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3"
+      ],
+      "shown": [],
+      "rewardQueue": [],
+      "rewardOpen": false,
+      "modalHidden": true,
+      "modal": "KIRIK MÜHÜR",
+      "reveal": null,
+      "petOpen": true,
+      "suspended": false,
+      "target": null,
+      "pos": [
+        650,
+        789
+      ],
+      "auto": false,
+      "intro": false,
+      "manual": true,
+      "paused": false,
+      "hp": 223,
+      "bosses": [],
+      "reward": null
+    },
+    {
+      "mission": 4,
+      "phase": "hunt",
+      "zone": "forest",
+      "kills": 1,
+      "coins": 595,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3"
+      ],
+      "shown": [],
+      "rewardQueue": [],
+      "rewardOpen": false,
+      "modalHidden": true,
+      "modal": "KIRIK MÜHÜR",
+      "reveal": null,
+      "petOpen": true,
+      "suspended": false,
+      "target": null,
+      "pos": [
+        650,
+        789
+      ],
+      "auto": false,
+      "intro": false,
+      "manual": true,
+      "paused": false,
+      "hp": 223,
+      "bosses": [],
+      "reward": null
+    },
+    {
+      "mission": 4,
+      "phase": "hunt",
+      "zone": "forest",
+      "kills": 1,
+      "coins": 595,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3"
+      ],
+      "shown": [],
+      "rewardQueue": [],
+      "rewardOpen": false,
+      "modalHidden": true,
+      "modal": "KIRIK MÜHÜR",
+      "reveal": null,
+      "petOpen": true,
+      "suspended": false,
+      "target": {
+        "x": 760,
+        "y": 808
+      },
+      "pos": [
+        655,
+        790
+      ],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 223,
+      "bosses": [],
+      "reward": null
+    }
+  ],
+  "initialHarnessFailures": [
+    "360px checked HUD one frame too early; rerun waits for normal game render",
+    "fresh continuation attempt stalled at intended level-4 gate; rerun used actual growth controls from saved natural missions 1–3"
+  ],
+  "JSBlocksSyntaxChecked": 31,
+  "uploadedZipSHA256": "e93db20865942e956bcfc95cc97efeb7e82579d0a70d8257dc4c2229c3a39704",
+  "replayFileSHA256": "2002f2f1b7e13ef18d8c76bbb9937904f0f7e4e9e2d9adfe222d8f8b0440a507",
+  "physicalAndroid": false
+}
