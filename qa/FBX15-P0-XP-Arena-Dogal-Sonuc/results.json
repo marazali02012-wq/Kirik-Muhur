@@ -1,0 +1,123 @@
+[
+  {
+    "observed": {
+      "status": "won",
+      "frame": 171,
+      "clock": 83.15999999999893,
+      "pHp": 209,
+      "eHp": 0
+    },
+    "xp": 170,
+    "reward": {
+      "xp": 171,
+      "levels": 1
+    },
+    "level": 5,
+    "nativeCloseAfterCommit": true,
+    "width": 360,
+    "case": "level",
+    "mode": "hold",
+    "used": 1,
+    "seconds": 15.468,
+    "errors": []
+  },
+  {
+    "observed": {
+      "status": "lost",
+      "frame": 15,
+      "clock": 89.3999999999999,
+      "pHp": 0,
+      "eHp": 267
+    },
+    "xp": 17,
+    "reward": {
+      "xp": 0,
+      "levels": 0
+    },
+    "level": 4,
+    "nativeCloseAfterCommit": false,
+    "width": 360,
+    "case": "lost",
+    "mode": "done",
+    "used": 1,
+    "seconds": 0.748,
+    "errors": []
+  },
+  {
+    "observed": {
+      "status": "timeout",
+      "frame": 2250,
+      "clock": 0,
+      "pHp": 237,
+      "eHp": 267
+    },
+    "xp": 17,
+    "reward": {
+      "xp": 0,
+      "levels": 0
+    },
+    "level": 4,
+    "nativeCloseAfterCommit": false,
+    "width": 360,
+    "case": "timeout",
+    "mode": "done",
+    "used": 1,
+    "seconds": 115.777,
+    "errors": []
+  },
+  {
+    "observed": {
+      "status": "won",
+      "frame": 171,
+      "clock": 83.15999999999893,
+      "pHp": 209,
+      "eHp": 0
+    },
+    "xp": 170,
+    "reward": {
+      "xp": 171,
+      "levels": 1
+    },
+    "level": 5,
+    "nativeCloseAfterCommit": false,
+    "width": 393,
+    "case": "level",
+    "mode": "done",
+    "used": 1,
+    "seconds": 8.577,
+    "errors": []
+  },
+  {
+    "frame": 14,
+    "xp": 17,
+    "nativeAbort": true,
+    "width": 393,
+    "case": "lost",
+    "mode": "abort",
+    "used": 1,
+    "seconds": 9.301,
+    "errors": []
+  },
+  {
+    "observed": {
+      "status": "timeout",
+      "frame": 2250,
+      "clock": 0,
+      "pHp": 237,
+      "eHp": 267
+    },
+    "xp": 17,
+    "reward": {
+      "xp": 0,
+      "levels": 0
+    },
+    "level": 4,
+    "nativeCloseAfterCommit": true,
+    "width": 393,
+    "case": "timeout",
+    "mode": "hold",
+    "used": 1,
+    "seconds": 114.748,
+    "errors": []
+  }
+]
