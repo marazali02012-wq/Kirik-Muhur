@@ -30,6 +30,7 @@
 ## İlk uygulama — G01 pilot / G04 Rol
 - [x] 3.241 gerçek ekran temel denetimi ve yeni standart kaydı.
 - [ ] Rol ekranının referans görüntüsü, mevcut gerçek ekranı ve menü bağlantılarını karşılaştır.
+  - **V17 G01 Rol pilotu (05.12.2026):** Mevcut `km-g01-visual-pass`'in Kahraman ekranındaki boşlukları kapatıldı. 6 istatistik kutusuna ve Terfiler/Kostüm/Kanat düğmelerine KayKit-60 ikonları eklendi, tekrar eden glifler kaldırıldı. Kutu ve düğme konumları V16 ile piksel piksel aynı; 320, 360, 393 ve 412'de 28/28. V17 `f45f98a8…`, [rapor](../qa/G01-Rol-Pilot/RAPOR.md). Sanat kabulü kullanıcıda; fiziksel Android açık.
 - [ ] Mevcut rol işlevlerini koruyarak ortak özgün ikonları, model/güç/stat hiyerarşisini ve tek geri yolunu uygula. Yeni sistem ekleme.
 - [ ] Önce eski sürümde kabul testini çalıştır, sonra yeni kodda dört boyut ve gerçek geçişleri doğrula. Görsel ve kod testleri ayrı raporlanır.
 - [ ] Kaynak yamasını, test ve önce/sonra kanıtını ayrı geliştirme dalına kaydet; tek index.html içeren ZIP teslim et. Ana oyun index.html değişmez.
