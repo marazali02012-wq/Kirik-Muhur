@@ -1,0 +1,5 @@
+{"level": 25, "hp": 736, "atk": 297, "def": 296, "boss": {"hp": 2860, "atk": 29, "def": 9}, "power": 1277, "status": "won", "sec": 4, "hpLeft": 735}
+{"level": 40, "hp": 1021, "atk": 342, "def": 311, "boss": {"hp": 2860, "atk": 29, "def": 9}, "power": 1499, "status": "won", "sec": 2, "hpLeft": 1020}
+{"level": 100, "hp": 2221, "atk": 639, "def": 519, "boss": {"hp": 2860, "atk": 29, "def": 9}, "power": 2854, "status": "won", "sec": 1, "hpLeft": 2220}
+{"gear":"none","level": 25, "hp": 636, "atk": 94, "def": 32, "boss": {"hp": 2860, "atk": 29, "def": 9}, "power": 455, "status": "won", "sec": 16, "hpLeft": 528}
+{"gear":"none","level": 40, "hp": 921, "atk": 139, "def": 47, "boss": {"hp": 2860, "atk": 29, "def": 9}, "power": 677, "status": "won", "sec": 10.6, "hpLeft": 838}

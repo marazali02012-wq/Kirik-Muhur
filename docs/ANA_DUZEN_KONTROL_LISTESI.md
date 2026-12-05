@@ -1598,4 +1598,6 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
 - [ ] 12.1 açık: 1,5× EXP iksiri ve Farm Kartı (gerçek kaynak/mağaza gerekli), günlük av, iki cihaz/sunucu saati (14.x).
 - [x] 10.1 / KFS-E15 Uçan Ayakkabı: günlük giriş ödülü kaynağı (+1, sınır 99), görev panelinde açık ana görev hedefine (bölgeler arası, açık bölge) ışınlanma, tek otomatik tüketim, zindan/duraklatma/ölüm/kilitli bölge/yakın hedefte red, sıkı kayıt ve tam geri alma; ücretsiz rota aynı (V11 `cf1ef934…`, 21/21 ×2; regresyon 12.1 20/20, XP zindanı 19/19, kule 19/19, yoldaş 31/31, malzeme 35/35, VM 50/50). [Rapor](../qa/10.1-Ucan-Ayakkabi/RAPOR.md).
 - [ ] 10.1 açık: 46 görev sonrası özgün görev/bölge grafiği (ref 161), dükkan kaynağı, yan görev hedefleri.
-- [ ] Sıradaki: 11.1 açıkları (kaynak zindanı) ve 12.x günlük av; önerilen değerlerle.
+- [x] 11.1 kaynak zindanı "Hazine Mahzeni": Sv25 + 12 görev, günde 2 hak, Demir Mahzen yolu (giriş, hak, süre, desen, zafer kaydı), zaferde 150+8×Sv altın ve 12+⌊Sv/4⌋ toz, eşya yok, yenilgide ödül yok; gerçek kilit mesajı (V12 `5afc79d8…`, 13/13 ×2; regresyon ayakkabı 21/21, XP zindanı 19/19, kule 19/19, çevrim dışı 20/20, malzeme 35/35, yoldaş 31/31, VM 50/50; denge ölçümü raporda). [Rapor](../qa/11.1-Kaynak-Zindani/RAPOR.md).
+- [ ] 11.1 açık: Yeşim Kolye Parçası → bilet tarifi, XP Arenası zorlukları, kaynak zindanı denge eğrisi.
+- [ ] Sıradaki: 12.x günlük av (Etkinlik › Günlük "henüz uygulanmadı"); önerilen değerlerle.

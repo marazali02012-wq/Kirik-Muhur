@@ -1,0 +1,166 @@
+{
+ "width": 360,
+ "steps": {
+  "locked": {
+   "item": "◆ Hazine Mahzeni Sv25 · 12 ana görev · 2 günlük hak · altın ve ruh tozu Kilitli · Sv 25",
+   "title": "HAZİNE MAHZENİ",
+   "rights": "Tek oyuncu · 180 sn · Günlük 2/2 hak",
+   "enter": true,
+   "tiles": [
+    "◆ 310 Altın",
+    "❖ 17 Ruh tozu"
+   ],
+   "req": "Seviye 20 / 25 Ana görev 16 / 12",
+   "state": "Gerekli: Sv 25",
+   "overflow": false
+  },
+  "forcedLow": {
+   "ok": false,
+   "r": false
+  },
+  "open": {
+   "item": "◆ Hazine Mahzeni Sv25 · 12 ana görev · 2 günlük hak · altın ve ruh tozu Açık",
+   "title": "HAZİNE MAHZENİ",
+   "rights": "Tek oyuncu · 180 sn · Günlük 2/2 hak",
+   "enter": false,
+   "tiles": [
+    "◆ 470 Altın",
+    "❖ 22 Ruh tozu"
+   ],
+   "req": "Seviye 40 / 25 Ana görev 16 / 12",
+   "state": "Günlük hak: 2/2",
+   "overflow": false
+  },
+  "before": {
+   "c": 5459,
+   "m": 27,
+   "inv": 5,
+   "mail": 0,
+   "wins": 0,
+   "left": 2
+  },
+  "run": {
+   "name": "Hazine Bekçisi",
+   "lvl": 25,
+   "hp": 2860,
+   "left": 1
+  },
+  "won": {
+   "status": "won",
+   "reward": {
+    "gold": 470,
+    "dust": 22,
+    "item": null
+   },
+   "c": 5929,
+   "m": 49,
+   "inv": 5,
+   "text": "ZAFER\n\nBağımsız zindan motoru • Test aşaması\n\nDeneme sona erdi. Ana dünya ilerlemesi korunmuştur.\n\nKAZANILAN ÖDÜLLER\n◆\n470\nAltın\n❖\n22\nRuh tozu\n\nBoss bileti: 6/6 • Yenileme kartı: 0\n\nGünlük hak: 1/2 • Yenilenme: 00.00 (UTC+3)\n\nTEKRAR DENE\nANA DÜNYAYA DÖN"
+  },
+  "after": {
+   "c": 5929,
+   "m": 49,
+   "inv": 5,
+   "mail": 0,
+   "wins": 1,
+   "left": 1
+  },
+  "lost": {
+   "status": "lost",
+   "reward": null,
+   "c": 5929,
+   "m": 49
+  },
+  "spent": {
+   "item": "◆ Hazine Mahzeni Sv25 · 12 ana görev · 2 günlük hak · altın ve ruh tozu Kilitli · Günlük hak: 0/2 • 6:25:50",
+   "title": "HAZİNE MAHZENİ",
+   "rights": "Tek oyuncu · 180 sn · Günlük 0/2 hak",
+   "enter": true,
+   "tiles": [
+    "◆ 470 Altın",
+    "❖ 22 Ruh tozu"
+   ],
+   "req": "Seviye 40 / 25 Ana görev 16 / 12",
+   "state": "Günlük hak: 0/2 • 6:25:49",
+   "overflow": false
+  },
+  "forced": {
+   "ok": false,
+   "r": false
+  },
+  "reload": {
+   "before": {
+    "c": 5929,
+    "m": 49,
+    "inv": 5,
+    "mail": 0,
+    "wins": 1,
+    "left": 0
+   },
+   "after": {
+    "c": 5929,
+    "m": 49,
+    "inv": 5,
+    "mail": 0,
+    "wins": 1,
+    "left": 0
+   }
+  }
+ },
+ "errors": [],
+ "checks": [
+  [
+   "Sv20: entry locked, Sv 25 shown, button disabled",
+   true
+  ],
+  [
+   "Sv20: forced start refused",
+   true
+  ],
+  [
+   "menu entry real: Hazine Mahzeni open, 2/2 rights",
+   true
+  ],
+  [
+   "shown reward: 470 gold + 22 dust at Sv40, no equipment tile",
+   true
+  ],
+  [
+   "no horizontal overflow",
+   true
+  ],
+  [
+   "run started: Hazine Bekçisi, right spent on entry",
+   true
+  ],
+  [
+   "victory pays exactly 470 gold + 22 dust, no item",
+   true
+  ],
+  [
+   "world keeps reward, 1 win, 1 right left, no mail item",
+   true
+  ],
+  [
+   "defeat: no gold, no dust",
+   true
+  ],
+  [
+   "both rights used: 0/2, button closed",
+   true
+  ],
+  [
+   "forced 3rd entry refused",
+   true
+  ],
+  [
+   "reload: gold, dust, wins and rights persist",
+   true
+  ],
+  [
+   "no page errors",
+   true
+  ]
+ ],
+ "passed": true
+}
