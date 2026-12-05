@@ -1,0 +1,178 @@
+{
+  "isolated_matrix": [
+    {
+      "mode": "abort",
+      "width": 360,
+      "native_abort": true,
+      "old_state_exact": true,
+      "restored_frame": 32
+    },
+    {
+      "mode": "conflict",
+      "width": 360,
+      "stale_terminal_rejected": true,
+      "fresh_progress_exact": true,
+      "restored_frame": 40
+    },
+    {
+      "mode": "hold",
+      "width": 360,
+      "status": "won",
+      "reward": {
+        "xp": 171,
+        "levels": 0
+      },
+      "observed": {
+        "status": "won",
+        "frame": 171,
+        "clock": 83.15999999999893,
+        "pHp": 209,
+        "eHp": 0
+      },
+      "same_id": true,
+      "reload_byte_equal": true,
+      "duplicate_refused": true,
+      "world_xp": 188,
+      "used": 1
+    },
+    {
+      "mode": "lost",
+      "width": 360,
+      "status": "lost",
+      "reward": {
+        "xp": 0,
+        "levels": 0
+      },
+      "observed": {
+        "status": "lost",
+        "frame": 33,
+        "clock": 88.6799999999998,
+        "pHp": 0,
+        "eHp": 237
+      },
+      "same_id": true,
+      "reload_byte_equal": true,
+      "duplicate_refused": true,
+      "world_xp": 17,
+      "used": 1
+    },
+    {
+      "mode": "queued",
+      "width": 360,
+      "native_close_while_queued": true,
+      "old_state_exact": true
+    },
+    {
+      "mode": "win",
+      "width": 360,
+      "status": "won",
+      "reward": {
+        "xp": 171,
+        "levels": 0
+      },
+      "observed": {
+        "status": "won",
+        "frame": 171,
+        "clock": 83.15999999999893,
+        "pHp": 209,
+        "eHp": 0
+      },
+      "same_id": true,
+      "reload_byte_equal": true,
+      "duplicate_refused": true,
+      "world_xp": 188,
+      "used": 1
+    },
+    {
+      "mode": "abort",
+      "width": 393,
+      "native_abort": true,
+      "old_state_exact": true,
+      "restored_frame": 32
+    },
+    {
+      "mode": "conflict",
+      "width": 393,
+      "stale_terminal_rejected": true,
+      "fresh_progress_exact": true,
+      "restored_frame": 40
+    },
+    {
+      "mode": "hold",
+      "width": 393,
+      "status": "won",
+      "reward": {
+        "xp": 171,
+        "levels": 0
+      },
+      "observed": {
+        "status": "won",
+        "frame": 171,
+        "clock": 83.15999999999893,
+        "pHp": 209,
+        "eHp": 0
+      },
+      "same_id": true,
+      "reload_byte_equal": true,
+      "duplicate_refused": true,
+      "world_xp": 188,
+      "used": 1
+    },
+    {
+      "mode": "lost",
+      "width": 393,
+      "status": "lost",
+      "reward": {
+        "xp": 0,
+        "levels": 0
+      },
+      "observed": {
+        "status": "lost",
+        "frame": 33,
+        "clock": 88.6799999999998,
+        "pHp": 0,
+        "eHp": 237
+      },
+      "same_id": true,
+      "reload_byte_equal": true,
+      "duplicate_refused": true,
+      "world_xp": 17,
+      "used": 1
+    },
+    {
+      "mode": "queued",
+      "width": 393,
+      "native_close_while_queued": true,
+      "old_state_exact": true
+    },
+    {
+      "mode": "win",
+      "width": 393,
+      "status": "won",
+      "reward": {
+        "xp": 171,
+        "levels": 0
+      },
+      "observed": {
+        "status": "won",
+        "frame": 171,
+        "clock": 83.15999999999893,
+        "pHp": 209,
+        "eHp": 0
+      },
+      "same_id": true,
+      "reload_byte_equal": true,
+      "duplicate_refused": true,
+      "world_xp": 188,
+      "used": 1
+    }
+  ],
+  "ordinary_guard": {
+    "width": 393,
+    "mode": "ordinary no-query original route",
+    "reward": 171,
+    "qa_receipt": false,
+    "stock_retry_button": true,
+    "js_errors": []
+  }
+}
