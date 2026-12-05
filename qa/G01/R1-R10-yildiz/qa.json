@@ -1,0 +1,42 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "cards": 600,
+    "uniqueKeys": 600,
+    "failures": [],
+    "overflow": false,
+    "filters": true,
+    "errors": []
+  },
+  {
+    "width": 360,
+    "height": 800,
+    "cards": 600,
+    "uniqueKeys": 600,
+    "failures": [],
+    "overflow": false,
+    "filters": true,
+    "errors": []
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "cards": 600,
+    "uniqueKeys": 600,
+    "failures": [],
+    "overflow": false,
+    "filters": true,
+    "errors": []
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "cards": 600,
+    "uniqueKeys": 600,
+    "failures": [],
+    "overflow": false,
+    "filters": true,
+    "errors": []
+  }
+]

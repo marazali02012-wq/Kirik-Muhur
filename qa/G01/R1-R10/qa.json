@@ -1,0 +1,122 @@
+{
+  "palette": [
+    {
+      "rank": "R1",
+      "tier": "Çırak",
+      "tone": "Çelik grisi",
+      "hex": "#AAB4BE",
+      "textContrast": 17.33,
+      "accentAgainstDark": 8.81
+    },
+    {
+      "rank": "R2",
+      "tier": "Mühürlü",
+      "tone": "Bakır",
+      "hex": "#D59472",
+      "textContrast": 17.33,
+      "accentAgainstDark": 7.33
+    },
+    {
+      "rank": "R3",
+      "tier": "Kül Dövme",
+      "tone": "Yeşim",
+      "hex": "#64CC9C",
+      "textContrast": 17.33,
+      "accentAgainstDark": 9.4
+    },
+    {
+      "rank": "R4",
+      "tier": "Kadim",
+      "tone": "Turkuaz",
+      "hex": "#50C8D4",
+      "textContrast": 17.33,
+      "accentAgainstDark": 9.31
+    },
+    {
+      "rank": "R5",
+      "tier": "Sis Çeliği",
+      "tone": "Safir mavisi",
+      "hex": "#81A9FF",
+      "textContrast": 17.33,
+      "accentAgainstDark": 7.99
+    },
+    {
+      "rank": "R6",
+      "tier": "Kristal",
+      "tone": "Ametist",
+      "hex": "#B7A0F5",
+      "textContrast": 17.33,
+      "accentAgainstDark": 8.26
+    },
+    {
+      "rank": "R7",
+      "tier": "Demir Yemin",
+      "tone": "Ay gümüşü",
+      "hex": "#DCECF5",
+      "textContrast": 17.33,
+      "accentAgainstDark": 15.31
+    },
+    {
+      "rank": "R8",
+      "tier": "Aytaşı",
+      "tone": "Kızıl yakut",
+      "hex": "#FF8192",
+      "textContrast": 17.33,
+      "accentAgainstDark": 7.77
+    },
+    {
+      "rank": "R9",
+      "tier": "Gece Dövme",
+      "tone": "Kehribar",
+      "hex": "#F0AF62",
+      "textContrast": 17.33,
+      "accentAgainstDark": 9.72
+    },
+    {
+      "rank": "R10",
+      "tier": "Gök Demiri",
+      "tone": "Güneş altını",
+      "hex": "#FFE491",
+      "textContrast": 17.33,
+      "accentAgainstDark": 14.78
+    }
+  ],
+  "qa": [
+    {
+      "width": 320,
+      "height": 568,
+      "count": 120,
+      "rankFilters": 10,
+      "allReset": true,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "count": 120,
+      "rankFilters": 10,
+      "allReset": true,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "count": 120,
+      "rankFilters": 10,
+      "allReset": true,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "count": 120,
+      "rankFilters": 10,
+      "allReset": true,
+      "overflow": false,
+      "errors": []
+    }
+  ]
+}
