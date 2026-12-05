@@ -1496,3 +1496,5 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
 - [x] 360/393 Chromium 2/2: onaylı yeni oyun sırasında ana kaydın yerel silme ve geri yazma reddi birleşince 16 görev, 4509 altın ve tek makbuz korundu. [QA](../qa/FBX15-P0-Kayit-Sekme/yeni-oyun-cift-yerel-ret/RAPOR.md).
 
 - [x] 360/393 gerçek Chromium 4/4: açık sıfırlama işlemi devam ederken ikinci sekme yazıcı olamadı. İptal edilen silmede 16 görev/4509 altın/tek makbuz, izinli reset sonrası iki kayıt boş ve taze işaret korunuyor. [QA, ölçüm ve görseller](../qa/FBX15-P0-Kayit-Sekme/yeni-oyun-sekme-devri/RAPOR.md). Oyun ve V2 ZIP aynı.
+
+- [ ] **RED:** 360/393 Chromium'da onaylı Yeni Oyun sonrası IndexedDB tamamlandı, eski sekme JS işleyicisi çalışmadan kapandı; iki vakada eski ilerleme geri yüklendi. Native iptal iki farklı genişlikte güvenli, tek yazıcı ve çift teslim reddi korundu. [Teşhis ve gerçek ekran](../qa/FBX15-P0-Kayit-Sekme/yeni-oyun-sekme-kapanisi-red/RAPOR.md). Kod/ZIP aynı; düzeltme henüz yok.
