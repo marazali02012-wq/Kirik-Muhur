@@ -1,0 +1,166 @@
+{
+ "width": 360,
+ "steps": {
+  "A": {
+   "run": false,
+   "disk": {
+    "src": "local",
+    "int": true,
+    "entry": {
+     "id": "xp_arena",
+     "day": 20792,
+     "at": 1796489592011,
+     "fought": 0,
+     "ticket": 0,
+     "prev": {
+      "row": null,
+      "wallet": {
+       "day": 20792,
+       "lastAt": 0,
+       "tickets": 6,
+       "cards": 0,
+       "giftDay": -1
+      },
+      "jade": null
+     }
+    },
+    "refund": {
+     "day": 20792,
+     "ids": []
+    },
+    "xpa": 1,
+    "xpd": 0,
+    "jade": null
+   }
+  },
+  "A2": {
+   "msg": "Giriş tamamlanamadı • giriş hakkı iade edildi • güvenli kopyadan yüklendi",
+   "left": 3,
+   "before": 3,
+   "disk": {
+    "src": "local",
+    "int": false,
+    "entry": null,
+    "refund": {
+     "day": 20792,
+     "ids": [
+      "xp_arena"
+     ]
+    },
+    "xpa": 0,
+    "xpd": 0,
+    "jade": null
+   }
+  }
+ },
+ "errors": [],
+ "trace": [
+  [
+   "booted",
+   {
+    "shift": 0,
+    "deny": 0
+   },
+   {
+    "ls": {
+     "at": 1796489590530,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20792,
+      "ids": []
+     },
+     "xpa": null
+    },
+    "idb": {
+     "at": 1796489590530,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20792,
+      "ids": []
+     },
+     "xpa": null
+    },
+    "fromIdb": false
+   }
+  ],
+  [
+   "pre-crash",
+   {
+    "shift": 0,
+    "deny": 0
+   },
+   {
+    "ls": {
+     "at": 1796489592011,
+     "int": true,
+     "e": "xp_arena/0",
+     "cap": {
+      "day": 20792,
+      "ids": []
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489592010,
+      "wins": 0
+     }
+    },
+    "idb": {
+     "at": 1796489592011,
+     "int": true,
+     "e": "xp_arena/0",
+     "cap": {
+      "day": 20792,
+      "ids": []
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489592010,
+      "wins": 0
+     }
+    },
+    "fromIdb": false
+   }
+  ],
+  [
+   "booted",
+   {
+    "shift": 0,
+    "deny": 0
+   },
+   {
+    "ls": {
+     "at": 1796489594979,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20792,
+      "ids": [
+       "xp_arena"
+      ]
+     },
+     "xpa": null
+    },
+    "idb": {
+     "at": 1796489594979,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20792,
+      "ids": [
+       "xp_arena"
+      ]
+     },
+     "xpa": null
+    },
+    "fromIdb": true
+   }
+  ]
+ ],
+ "right_lost": false
+}
