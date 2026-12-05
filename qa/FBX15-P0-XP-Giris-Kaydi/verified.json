@@ -1,0 +1,1275 @@
+{
+  "cases": [
+    {
+      "width": 360,
+      "kind": "xparena",
+      "case": "dual",
+      "passed": true,
+      "blocked": [
+        "local",
+        "idb",
+        "local",
+        "idb"
+      ],
+      "retry": {
+        "current": 2,
+        "other": 2,
+        "active": "active"
+      },
+      "before": [
+        3,
+        2
+      ],
+      "after": [
+        3,
+        2
+      ],
+      "progressBefore": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          258,
+          446
+        ],
+        "hp": 180
+      },
+      "progressAfter": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          258,
+          446
+        ],
+        "hp": 180
+      },
+      "diskBefore": {
+        "local": "47aad02f31806f00f0b19839a244d8ccd54e2437dd89cafc2a29166d53727809",
+        "idb": "47aad02f31806f00f0b19839a244d8ccd54e2437dd89cafc2a29166d53727809"
+      },
+      "diskDuring": {
+        "local": "47aad02f31806f00f0b19839a244d8ccd54e2437dd89cafc2a29166d53727809",
+        "idb": "47aad02f31806f00f0b19839a244d8ccd54e2437dd89cafc2a29166d53727809"
+      }
+    },
+    {
+      "width": 360,
+      "kind": "xparena",
+      "case": "idb",
+      "passed": true,
+      "blocked": [
+        "idb"
+      ],
+      "before": [
+        3,
+        2
+      ],
+      "after": [
+        2,
+        2
+      ],
+      "progressBefore": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          258,
+          446
+        ],
+        "hp": 180
+      },
+      "progressAfter": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          258,
+          446
+        ],
+        "hp": 180
+      },
+      "diskBefore": {
+        "local": "bf9b8c6316ddbe9377cdf98d29174ac9b901427589f6f0f4f28d214916f52e31",
+        "idb": "bf9b8c6316ddbe9377cdf98d29174ac9b901427589f6f0f4f28d214916f52e31"
+      },
+      "diskDuring": {
+        "local": "7dc9e49149bb33f1d7b50c29a40d8b0c9ece9b7ab2d58c4f758c5a05966f7b8e",
+        "idb": "bf9b8c6316ddbe9377cdf98d29174ac9b901427589f6f0f4f28d214916f52e31"
+      }
+    },
+    {
+      "width": 360,
+      "kind": "xparena",
+      "case": "local",
+      "passed": true,
+      "blocked": [
+        "local"
+      ],
+      "before": [
+        3,
+        2
+      ],
+      "after": [
+        2,
+        2
+      ],
+      "progressBefore": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          261,
+          447
+        ],
+        "hp": 180
+      },
+      "progressAfter": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          261,
+          447
+        ],
+        "hp": 180
+      },
+      "diskBefore": {
+        "local": "ad3ee785dc678d376863c66ca01fe9ed4aa1380773c53480dbe5b974e0ded984",
+        "idb": "ad3ee785dc678d376863c66ca01fe9ed4aa1380773c53480dbe5b974e0ded984"
+      },
+      "diskDuring": {
+        "local": "ad3ee785dc678d376863c66ca01fe9ed4aa1380773c53480dbe5b974e0ded984",
+        "idb": "641550614d7b82a56e6107a00d526f1e2fb17f79d97bfbb352a65b6866895601"
+      }
+    },
+    {
+      "width": 360,
+      "kind": "xparena",
+      "case": "pending",
+      "passed": true,
+      "held": {
+        "locked": true,
+        "entering": true,
+        "active": false,
+        "failed": false
+      },
+      "blocked": [
+        "local",
+        "idb"
+      ],
+      "retry": {
+        "current": 2,
+        "other": 2,
+        "active": "active"
+      },
+      "before": [
+        3,
+        2
+      ],
+      "after": [
+        3,
+        2
+      ],
+      "progressBefore": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          268,
+          448
+        ],
+        "hp": 180
+      },
+      "progressAfter": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          268,
+          448
+        ],
+        "hp": 180
+      },
+      "diskBefore": {
+        "local": "43c6710948137834538907c11ac84530f16bebde566bd2c5f1e73ef3cc834df2",
+        "idb": "43c6710948137834538907c11ac84530f16bebde566bd2c5f1e73ef3cc834df2"
+      },
+      "diskDuring": {
+        "local": "43c6710948137834538907c11ac84530f16bebde566bd2c5f1e73ef3cc834df2",
+        "idb": "43c6710948137834538907c11ac84530f16bebde566bd2c5f1e73ef3cc834df2"
+      }
+    },
+    {
+      "width": 360,
+      "kind": "xparena",
+      "case": "pending-local",
+      "passed": true,
+      "red": true,
+      "reason": "World was locked before any visible battle, but the local-only reservation persisted and used exactly one right.",
+      "held": {
+        "locked": true,
+        "entering": true,
+        "active": false,
+        "failed": false
+      },
+      "blocked": [
+        "idb"
+      ],
+      "before": [
+        3,
+        2
+      ],
+      "after": [
+        2,
+        2
+      ],
+      "progressBefore": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          270,
+          448
+        ],
+        "hp": 180
+      },
+      "progressAfter": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          270,
+          448
+        ],
+        "hp": 180
+      },
+      "diskBefore": {
+        "local": "780a8453b99484ae24979518c96d3ab292a8842a47fc1f23b9d5e50c7d0996c7",
+        "idb": "780a8453b99484ae24979518c96d3ab292a8842a47fc1f23b9d5e50c7d0996c7"
+      },
+      "diskDuring": {
+        "local": "7e0b5bc041aff389923cdac24b12b3826b7ceb90fa9e7beb12d462578af64dd8",
+        "idb": "780a8453b99484ae24979518c96d3ab292a8842a47fc1f23b9d5e50c7d0996c7"
+      }
+    },
+    {
+      "width": 360,
+      "kind": "xparena",
+      "case": "pending-native",
+      "passed": true,
+      "red": true,
+      "reason": "No match displayed; real queued IndexedDB transaction and native tab closure, but local reservation spent a right.",
+      "held": {
+        "entering": true,
+        "active": false,
+        "locked": true,
+        "checkpointMarked": true
+      },
+      "before": [
+        3,
+        2
+      ],
+      "after": [
+        2,
+        2
+      ],
+      "progressBefore": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          260,
+          447
+        ],
+        "hp": 180
+      },
+      "progressAfter": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          260,
+          447
+        ],
+        "hp": 180
+      }
+    },
+    {
+      "width": 360,
+      "kind": "xpdungeon",
+      "case": "dual",
+      "passed": true,
+      "blocked": [
+        "local",
+        "idb",
+        "local",
+        "idb"
+      ],
+      "retry": {
+        "current": 1,
+        "other": 3,
+        "active": "active"
+      },
+      "before": [
+        3,
+        2
+      ],
+      "after": [
+        3,
+        2
+      ],
+      "progressBefore": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          258,
+          446
+        ],
+        "hp": 180
+      },
+      "progressAfter": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          258,
+          446
+        ],
+        "hp": 180
+      },
+      "diskBefore": {
+        "local": "958c7bb9e4eb935d29f9ed0955abdf5eec1b24a778706f8b726a541b53f49d5d",
+        "idb": "958c7bb9e4eb935d29f9ed0955abdf5eec1b24a778706f8b726a541b53f49d5d"
+      },
+      "diskDuring": {
+        "local": "958c7bb9e4eb935d29f9ed0955abdf5eec1b24a778706f8b726a541b53f49d5d",
+        "idb": "958c7bb9e4eb935d29f9ed0955abdf5eec1b24a778706f8b726a541b53f49d5d"
+      }
+    },
+    {
+      "width": 360,
+      "kind": "xpdungeon",
+      "case": "idb",
+      "passed": true,
+      "blocked": [
+        "idb"
+      ],
+      "before": [
+        3,
+        2
+      ],
+      "after": [
+        3,
+        1
+      ],
+      "progressBefore": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          260,
+          447
+        ],
+        "hp": 180
+      },
+      "progressAfter": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          260,
+          447
+        ],
+        "hp": 180
+      },
+      "diskBefore": {
+        "local": "2dea030383cbe41f61ab386a2cca97d8ea716edd9b15609bdee69580cc373e57",
+        "idb": "2dea030383cbe41f61ab386a2cca97d8ea716edd9b15609bdee69580cc373e57"
+      },
+      "diskDuring": {
+        "local": "3773d817f1c8b32d36140accd8331e1eefab0a7d237b801ef6ffd37663458400",
+        "idb": "2dea030383cbe41f61ab386a2cca97d8ea716edd9b15609bdee69580cc373e57"
+      }
+    },
+    {
+      "width": 360,
+      "kind": "xpdungeon",
+      "case": "local",
+      "passed": true,
+      "blocked": [
+        "local"
+      ],
+      "before": [
+        3,
+        2
+      ],
+      "after": [
+        3,
+        1
+      ],
+      "progressBefore": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          263,
+          447
+        ],
+        "hp": 180
+      },
+      "progressAfter": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          263,
+          447
+        ],
+        "hp": 180
+      },
+      "diskBefore": {
+        "local": "2b90ba0623bee00d32d552201492b3aa1bdb58e342e735fc1f5b8198c3a6b0d7",
+        "idb": "2b90ba0623bee00d32d552201492b3aa1bdb58e342e735fc1f5b8198c3a6b0d7"
+      },
+      "diskDuring": {
+        "local": "2b90ba0623bee00d32d552201492b3aa1bdb58e342e735fc1f5b8198c3a6b0d7",
+        "idb": "90982bad23e6879d4dc1fb7408dcf8a15199ddfdf10175b973536ed1b17f4b03"
+      }
+    },
+    {
+      "width": 360,
+      "kind": "xpdungeon",
+      "case": "pending",
+      "passed": true,
+      "held": {
+        "locked": true,
+        "entering": true,
+        "active": false,
+        "failed": false
+      },
+      "blocked": [
+        "local",
+        "idb"
+      ],
+      "retry": {
+        "current": 1,
+        "other": 3,
+        "active": "active"
+      },
+      "before": [
+        3,
+        2
+      ],
+      "after": [
+        3,
+        2
+      ],
+      "progressBefore": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          263,
+          447
+        ],
+        "hp": 180
+      },
+      "progressAfter": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          263,
+          447
+        ],
+        "hp": 180
+      },
+      "diskBefore": {
+        "local": "3bbd9609933151be342a7e923e0cf078f6b7565f7ee879dae5e96d0b9e5d1230",
+        "idb": "3bbd9609933151be342a7e923e0cf078f6b7565f7ee879dae5e96d0b9e5d1230"
+      },
+      "diskDuring": {
+        "local": "3bbd9609933151be342a7e923e0cf078f6b7565f7ee879dae5e96d0b9e5d1230",
+        "idb": "3bbd9609933151be342a7e923e0cf078f6b7565f7ee879dae5e96d0b9e5d1230"
+      }
+    },
+    {
+      "width": 393,
+      "kind": "xparena",
+      "case": "dual",
+      "passed": true,
+      "blocked": [
+        "local",
+        "idb",
+        "local",
+        "idb"
+      ],
+      "retry": {
+        "current": 2,
+        "other": 2,
+        "active": "active"
+      },
+      "before": [
+        3,
+        2
+      ],
+      "after": [
+        3,
+        2
+      ],
+      "progressBefore": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          266,
+          447
+        ],
+        "hp": 180
+      },
+      "progressAfter": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          266,
+          447
+        ],
+        "hp": 180
+      },
+      "diskBefore": {
+        "local": "64c30cc43993b8e622f9d6df78ed7413e3e94902aa18928e091471ec837f2295",
+        "idb": "64c30cc43993b8e622f9d6df78ed7413e3e94902aa18928e091471ec837f2295"
+      },
+      "diskDuring": {
+        "local": "64c30cc43993b8e622f9d6df78ed7413e3e94902aa18928e091471ec837f2295",
+        "idb": "64c30cc43993b8e622f9d6df78ed7413e3e94902aa18928e091471ec837f2295"
+      }
+    },
+    {
+      "width": 393,
+      "kind": "xparena",
+      "case": "idb",
+      "passed": true,
+      "blocked": [
+        "idb"
+      ],
+      "before": [
+        3,
+        2
+      ],
+      "after": [
+        2,
+        2
+      ],
+      "progressBefore": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          268,
+          452
+        ],
+        "hp": 180
+      },
+      "progressAfter": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          268,
+          452
+        ],
+        "hp": 180
+      },
+      "diskBefore": {
+        "local": "9e0c75f6012c90d14cad5c08368faae37518150f41902a08e5bb58d99b5520bf",
+        "idb": "9e0c75f6012c90d14cad5c08368faae37518150f41902a08e5bb58d99b5520bf"
+      },
+      "diskDuring": {
+        "local": "5f73c3fb15d96400b94494b141c0c92e625d3d05ad8e7821c01ace6eb8f6c747",
+        "idb": "9e0c75f6012c90d14cad5c08368faae37518150f41902a08e5bb58d99b5520bf"
+      }
+    },
+    {
+      "width": 393,
+      "kind": "xparena",
+      "case": "local",
+      "passed": true,
+      "blocked": [
+        "local"
+      ],
+      "before": [
+        3,
+        2
+      ],
+      "after": [
+        2,
+        2
+      ],
+      "progressBefore": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          263,
+          447
+        ],
+        "hp": 180
+      },
+      "progressAfter": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          263,
+          447
+        ],
+        "hp": 180
+      },
+      "diskBefore": {
+        "local": "2bdf5097ea3e10ff0597f95c9935c451c9b08b8b57014ca8c049c4ef11bbc269",
+        "idb": "2bdf5097ea3e10ff0597f95c9935c451c9b08b8b57014ca8c049c4ef11bbc269"
+      },
+      "diskDuring": {
+        "local": "2bdf5097ea3e10ff0597f95c9935c451c9b08b8b57014ca8c049c4ef11bbc269",
+        "idb": "b93cc446f9b96a5d6e49d94c49b26ffaa34fcfb3f9d9ce7e4fb1dfd4fd35f82e"
+      }
+    },
+    {
+      "width": 393,
+      "kind": "xparena",
+      "case": "pending",
+      "passed": true,
+      "held": {
+        "locked": true,
+        "entering": true,
+        "active": false,
+        "failed": false
+      },
+      "blocked": [
+        "local",
+        "idb"
+      ],
+      "retry": {
+        "current": 2,
+        "other": 2,
+        "active": "active"
+      },
+      "before": [
+        3,
+        2
+      ],
+      "after": [
+        3,
+        2
+      ],
+      "progressBefore": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          263,
+          447
+        ],
+        "hp": 180
+      },
+      "progressAfter": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          263,
+          447
+        ],
+        "hp": 180
+      },
+      "diskBefore": {
+        "local": "78fcea528024602038a34dde5958481df549d678e28cb4a0e6935bed073d0450",
+        "idb": "78fcea528024602038a34dde5958481df549d678e28cb4a0e6935bed073d0450"
+      },
+      "diskDuring": {
+        "local": "78fcea528024602038a34dde5958481df549d678e28cb4a0e6935bed073d0450",
+        "idb": "78fcea528024602038a34dde5958481df549d678e28cb4a0e6935bed073d0450"
+      }
+    },
+    {
+      "width": 393,
+      "kind": "xpdungeon",
+      "case": "dual",
+      "passed": true,
+      "blocked": [
+        "local",
+        "idb",
+        "local",
+        "idb"
+      ],
+      "retry": {
+        "current": 1,
+        "other": 3,
+        "active": "active"
+      },
+      "before": [
+        3,
+        2
+      ],
+      "after": [
+        3,
+        2
+      ],
+      "progressBefore": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          266,
+          447
+        ],
+        "hp": 180
+      },
+      "progressAfter": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          266,
+          447
+        ],
+        "hp": 180
+      },
+      "diskBefore": {
+        "local": "f8a22668baa8632a1fa1169b60bd43c1018bae84c943a63bb3e5ca84411c448b",
+        "idb": "f8a22668baa8632a1fa1169b60bd43c1018bae84c943a63bb3e5ca84411c448b"
+      },
+      "diskDuring": {
+        "local": "f8a22668baa8632a1fa1169b60bd43c1018bae84c943a63bb3e5ca84411c448b",
+        "idb": "f8a22668baa8632a1fa1169b60bd43c1018bae84c943a63bb3e5ca84411c448b"
+      }
+    },
+    {
+      "width": 393,
+      "kind": "xpdungeon",
+      "case": "idb",
+      "passed": true,
+      "blocked": [
+        "idb"
+      ],
+      "before": [
+        3,
+        2
+      ],
+      "after": [
+        3,
+        1
+      ],
+      "progressBefore": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          258,
+          446
+        ],
+        "hp": 180
+      },
+      "progressAfter": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          258,
+          446
+        ],
+        "hp": 180
+      },
+      "diskBefore": {
+        "local": "33d754b3d9c9949c96b92491883ae5b3f4bf65b6d64c5277d1fd21f99fef300c",
+        "idb": "33d754b3d9c9949c96b92491883ae5b3f4bf65b6d64c5277d1fd21f99fef300c"
+      },
+      "diskDuring": {
+        "local": "649a3804e3d2d1860671b405983e53ccb089be074f741f0480c9d1b6022110cb",
+        "idb": "33d754b3d9c9949c96b92491883ae5b3f4bf65b6d64c5277d1fd21f99fef300c"
+      }
+    },
+    {
+      "width": 393,
+      "kind": "xpdungeon",
+      "case": "local",
+      "passed": true,
+      "blocked": [
+        "local"
+      ],
+      "before": [
+        3,
+        2
+      ],
+      "after": [
+        3,
+        1
+      ],
+      "progressBefore": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          261,
+          447
+        ],
+        "hp": 180
+      },
+      "progressAfter": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          261,
+          447
+        ],
+        "hp": 180
+      },
+      "diskBefore": {
+        "local": "b8dc8214ecfefb8851ca1d033e5e41b847238f134ad1b7b44aa7ace24e2e223b",
+        "idb": "b8dc8214ecfefb8851ca1d033e5e41b847238f134ad1b7b44aa7ace24e2e223b"
+      },
+      "diskDuring": {
+        "local": "b8dc8214ecfefb8851ca1d033e5e41b847238f134ad1b7b44aa7ace24e2e223b",
+        "idb": "393957cb076d827a84aa3c52957d340d40b3abbc84e9a04876f151e9603c687e"
+      }
+    },
+    {
+      "width": 393,
+      "kind": "xpdungeon",
+      "case": "pending",
+      "passed": true,
+      "held": {
+        "locked": true,
+        "entering": true,
+        "active": false,
+        "failed": false
+      },
+      "blocked": [
+        "local",
+        "idb"
+      ],
+      "retry": {
+        "current": 1,
+        "other": 3,
+        "active": "active"
+      },
+      "before": [
+        3,
+        2
+      ],
+      "after": [
+        3,
+        2
+      ],
+      "progressBefore": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          261,
+          447
+        ],
+        "hp": 180
+      },
+      "progressAfter": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          261,
+          447
+        ],
+        "hp": 180
+      },
+      "diskBefore": {
+        "local": "daa1a9023317d4db2bb42c6ab6508dc900e9af2e0a03bf3431eebf24e6c033a0",
+        "idb": "daa1a9023317d4db2bb42c6ab6508dc900e9af2e0a03bf3431eebf24e6c033a0"
+      },
+      "diskDuring": {
+        "local": "daa1a9023317d4db2bb42c6ab6508dc900e9af2e0a03bf3431eebf24e6c033a0",
+        "idb": "daa1a9023317d4db2bb42c6ab6508dc900e9af2e0a03bf3431eebf24e6c033a0"
+      }
+    },
+    {
+      "width": 393,
+      "kind": "xpdungeon",
+      "case": "pending-local",
+      "passed": true,
+      "red": true,
+      "reason": "World was locked before any visible battle, but the local-only reservation persisted and used exactly one right.",
+      "held": {
+        "locked": true,
+        "entering": true,
+        "active": false,
+        "failed": false
+      },
+      "blocked": [
+        "idb"
+      ],
+      "before": [
+        3,
+        2
+      ],
+      "after": [
+        3,
+        1
+      ],
+      "progressBefore": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          266,
+          447
+        ],
+        "hp": 180
+      },
+      "progressAfter": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          266,
+          447
+        ],
+        "hp": 180
+      },
+      "diskBefore": {
+        "local": "ea92209d8cf70e5861f850a8a44db7105ac8725d9987e5d4e28852d95c869b67",
+        "idb": "ea92209d8cf70e5861f850a8a44db7105ac8725d9987e5d4e28852d95c869b67"
+      },
+      "diskDuring": {
+        "local": "31ca9db88573b76524ba701902a59d152ecb108af39109265cf74fe3c02b2fe7",
+        "idb": "ea92209d8cf70e5861f850a8a44db7105ac8725d9987e5d4e28852d95c869b67"
+      }
+    },
+    {
+      "width": 393,
+      "kind": "xpdungeon",
+      "case": "pending-native",
+      "passed": true,
+      "red": true,
+      "reason": "No match displayed; real queued IndexedDB transaction and native tab closure, but local reservation spent a right.",
+      "held": {
+        "entering": true,
+        "active": false,
+        "locked": true,
+        "checkpointMarked": true
+      },
+      "before": [
+        3,
+        2
+      ],
+      "after": [
+        3,
+        1
+      ],
+      "progressBefore": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          266,
+          447
+        ],
+        "hp": 180
+      },
+      "progressAfter": {
+        "m": 16,
+        "zone": "forest",
+        "gold": 4509,
+        "lv": 4,
+        "xp": 17,
+        "moss": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "xy": [
+          266,
+          447
+        ],
+        "hp": 180
+      }
+    }
+  ]
+}
+
