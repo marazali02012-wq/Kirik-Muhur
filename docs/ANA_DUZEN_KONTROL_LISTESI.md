@@ -1602,4 +1602,6 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
 - [ ] 11.1 açık: Yeşim Kolye Parçası → bilet tarifi, XP Arenası zorlukları, kaynak zindanı denge eğrisi.
 - [x] 12.2 günlük av emirleri (KFS-E23 kısmi): 1. görevden sonra her gün en çok 3 emir (gerçek doğan yaratık + açık bölge, güne göre dönüş), 6/8/10 av, yalnız yazılı bölgede; gerçek "Avla" otomatik av (yürüyüş, savaş, kendiliğinden durma, görev düğmesiyle iptal); tek ödeme altın/toz/yan XP, sıkı kayıt ve tam geri alma, saat geri alma koruması, menü kuralı gerçek (V13 `1ff98dc8…`, 22/22 ×2; regresyon çevrim dışı 20, ayakkabı 21, kaynak 13, XP zindanı 19, kule 19, malzeme 35, yoldaş 31, VM 50). [Rapor](../qa/12.2-Gunluk-Av/RAPOR.md).
 - [ ] 12.2 açık: Akın Bileti, haftalık av, kaynak kurtarma; 46 sonrası bölgeler havuza.
-- [ ] Sıradaki: 11.1 XP Arenası zorlukları; ardından Yeşim Kolye Parçası → bilet tarifi.
+- [x] 11.1 XP Arenası dört zorluk: XP Zindanı tablosu (Sv, XP, can, saldırı) arenada; arena kendi 3 hakkı, ayrı seçim ve ayrı ilk zafer kaydı (yarı prim 200/750/2000 altın), aynı kayıtta geri alma, kilitli seçim Normal'e düşer (V14 `493397f2…`, 19/19 ×2; regresyon XP zindanı 19, günlük av 22, çevrim dışı 20, ayakkabı 21, kaynak 13, kule 19, malzeme 35, yoldaş 31, VM 50). [Rapor](../qa/11.1-XP-Arena-Zorluk/RAPOR.md).
+- [ ] 11.1 açık: arena denge (ekipmanlı kahraman her zorlukta 1–9 sn), Yeşim Kolye Parçası → bilet tarifi.
+- [ ] Sıradaki: Yeşim Kolye Parçası → bilet tarifi (kullanıcının Kung Fu Saga referans kullanımı sorusunun cevabı bekleniyor).
