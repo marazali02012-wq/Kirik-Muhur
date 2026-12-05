@@ -107,3 +107,76 @@ Hepsi V20 üzerinde, 360×800, Chromium:
 - **G01 Etkinlik takvimi:** saatli canlı etkinlikler hâlâ yok ("Saatli canlı etkinlikler henüz uygulanmadı" notu doğru, korunuyor). Sıradaki iş bu.
 - Kung Fu Saga referans sayfası bu turda yeniden incelenmedi.
 - Fiziksel Android, FPS ve ısınma ölçülmedi.
+
+---
+
+# G04 tamamlama — Uçan Ayakkabı tavanı, seviye ödülleri, ödül postası (V21)
+
+| Alan | Kayıt |
+|---|---|
+| Temel → aday | V20 `83290b9f…` → V21 `7d957fab4461e4994f97b41cc879e60a528e23afb22d65ad093bc8868a1d5386` ([paket](../../releases/G04-Odul-Merkezi-V21/BIRLESTIRME.md)) |
+| Kaynak | Kullanıcının yüklediği komut ([KOMUT_EKSIK_SISTEMLER_05122026.md](../../docs/KOMUT_EKSIK_SISTEMLER_05122026.md)), P1 G04: "seviye … ödülleri; hak edildi/teslim edildi/kaçırıldı; tek teslim, dolu çanta, yeniden giriş. Gerçek olmayan ödül gösterme." |
+| Değişiklik | [patch_reward_centre_v21.py](patch_reward_centre_v21.py): 9 çapa, ters çevirme V20'ye bayt bayt dönüyor, 33/33 JS sözdizimi temiz. Ödül miktarı ve yeni ödül kaynağı yok. |
+
+## KÖK NEDEN — tavandayken giriş ödülündeki Uçan Ayakkabı kayboluyordu
+- `km3131Claim`, Uçan Ayakkabıyı `Math.min(KM1010.cap, sayı+1)` ile ekliyor.
+- Oyuncu 99/99 iken günlük giriş ödülü alınıyor, altın ve toz veriliyor, ama ayakkabı sessizce siliniyordu.
+- V20'de yeniden üretildi ([sonuç](sonuc-v20-baseline-ayakkabi-360.json)): +30 altın, ayakkabı 99 → 99.
+
+**ALT3:**
+1. Fazla ayakkabıyı altına çevirmek denge kararı gerektirir; onaysız yapılmadı.
+2. Ödülü ödül postasına koymak olmadı; posta yalnız ekipman tutuyor.
+3. **Seçilen:** alma reddediliyor ve nedeni söyleniyor.
+   - Kart "Ayakkabı dolu" yazıyor; HEPSİNİ AL bu ödülü almıyor.
+   - Oyuncu bir ayakkabı kullanınca ödül alınabiliyor.
+   - Gün biterse ödülün süresi geçer; bu, alınmamış her ödülle aynı kural.
+
+## Seviye ödülleri ve ödül postası
+- **Önce yapılan kontrol:** Sv5, Sv10 ve Sv15 ödülleri (`KM335_LVREW`) oyunun kendi 2 saniyelik döngüsüyle otomatik veriliyor.
+- **Dolu çanta:** ekipman var olan yerleştirme kodu (`km200Place`) ile ödül postasına gidiyor. Ödül beklemiyor, kaybolmuyor. İlk taslaktaki "çanta dolu, bekliyor" durumu bu yüzden **yanlıştı ve kaldırıldı**.
+- **Ödül merkezinde gösterilenler:**
+  - Her seviye ödülünün durumu: Teslim edildi / Sv n / Otomatik gelir.
+  - Ödül postasında bekleyen eşya sayısı ve çanta doluluğu. "Aç" düğmesi var olan Posta sayfasını açıyor.
+- Yeni alma yolu yok; otomatik ödül iki kez alınamıyor.
+
+## TEST
+- [test_reward_centre_v21.py](test_reward_centre_v21.py): **11/11 × 4 boyut**.
+  - Sonuçlar: [320](sonuc-v21-320.json) · [360](sonuc-v21-360.json) · [393](sonuc-v21-393.json) · [412](sonuc-v21-412.json).
+  - V20'de RED yeniden üretildi: 2/2.
+- V20'nin ana testi V21'de: **18/18 × 4** ([360](sonuc-v21-g04ana-360.json)).
+
+| Kontrol | 320 | 360 | 393 | 412 |
+|---|---|---|---|---|
+| Tavanda: giriş kartı "Ayakkabı dolu" ve kapalı, HEPSİNİ AL boş, başlıkta 0 hazır | ✓ | ✓ | ✓ | ✓ |
+| Tavanda: tek tek ve toplu alma reddediliyor (`fly`), hiçbir şey kaybolmuyor | ✓ | ✓ | ✓ | ✓ |
+| Tavanın bir altında: HEPSİNİ AL (1) +30 altın +3 toz verir, ayakkabı tavana ulaşır | ✓ | ✓ | ✓ | ✓ |
+| Sv5/10/15 "Teslim edildi" (oyunun kendi teslimi) | ✓ | ✓ | ✓ | ✓ |
+| Yatay taşma yok | ✓ | ✓ | ✓ | ✓ |
+| Sv15'e ulaşılmamış: kart "Sv 15" | ✓ | ✓ | ✓ | ✓ |
+| Sv15'e ekran açıkken (oyun duraklatılmışken) ulaşıldı: "Otomatik gelir", henüz verilmedi | ✓ | ✓ | ✓ | ✓ |
+| Oyun Sv15 ödülünü kendisi bir kez veriyor: +500 altın +12 toz, dolu çantada ekipman postaya gidiyor | ✓ | ✓ | ✓ | ✓ |
+| Merkezde Sv15 "Teslim edildi" ve postada bekleyen eşya görünüyor | ✓ | ✓ | ✓ | ✓ |
+| "Aç" var olan Ödül postası sayfasını açıyor | ✓ | ✓ | ✓ | ✓ |
+| Sayfa hatası yok | ✓ | ✓ | ✓ | ✓ |
+
+**Testte bulunan ve düzeltilen hatalar:**
+- **"Aç" düğmesi:** ilk sürümde Çanta'yı açıyordu, çünkü envanter açılırken sayfa Çanta'ya sıfırlanıyor. Düğme artık var olan Posta sekmesini seçiyor.
+- **320'deki "Otomatik gelir" kontrolü (testin kendi yarışı):** test, seviyeyi ekran açılmadan önce yükseltiyordu ve oyun ödülü o arada teslim etti. Teslim doğruydu. Test, seviyeyi ekran açıkken yükseltecek şekilde düzeltildi; beklenti gevşetilmedi.
+
+![V21](gorsel/v21-ayakkabi-seviye-posta.jpg)
+
+## Gerileme (V21, 360×800)
+- 08.1 35/35 · 08.2 32/32 · 09.1 32/32.
+- 11 Kule 19 · 11.1 Kaynak 13 · XP Arenası 19 · XP Zindanı 19 · Bilet 19.
+- 12.1 20/20 · 12.2 22/22 · 10.1 Uçan Ayakkabı 21/21.
+- Niyet 20/20 · İade 13/13 · VM [50/50](legacy-vm-v21.tap) · HUD `0/237`.
+
+## G04 durumu: KONTROLLU_TEST_GECTI (fiziksel onay bekliyor)
+| Komuttaki parça | Durum |
+|---|---|
+| Günlük ve haftalık giriş, etkinlik puanı, görev ödülleri | V20: hazır/alındı/süresi geçti, HEPSİNİ AL |
+| Seviye ödülleri | V21: durum görünür, otomatik teslim, dolu çanta → posta |
+| Dolu çanta / tavan | V21: Uçan Ayakkabı tavanı; ekipman → posta |
+| Yeniden giriş, tek teslim | V20 testleri: diskte kalıcı, çift alma yok |
+| Başarı ödülleri | **BEKLIYOR:** oyunda başarı ödülü kaynağı yok (P1 "Başarı, unvan" maddesi ayrı iş). Sahte ödül gösterilmedi. |
+| Fiziksel Android | **BEKLIYOR** |
