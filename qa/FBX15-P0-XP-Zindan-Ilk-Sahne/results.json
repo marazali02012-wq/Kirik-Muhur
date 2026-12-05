@@ -1,0 +1,127 @@
+{
+  "native": [
+    {
+      "width": 360,
+      "mode": "done",
+      "strict_initial": true,
+      "scene": {
+        "id": "4e1dc098-823f-4d3d-8499-b73b7376f309",
+        "seed": 2737727672,
+        "zone": "arena",
+        "clock": 150,
+        "wave": 1,
+        "actor": [
+          850,
+          600,
+          237,
+          86,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "foe": [
+          [
+            "km3132-1-0",
+            930,
+            445,
+            126,
+            0
+          ],
+          [
+            "km3132-1-1",
+            850,
+            445,
+            126,
+            0
+          ]
+        ],
+        "xp": 17,
+        "used": 1,
+        "paused": true,
+        "auto": false
+      },
+      "before_scene_not_open_after_commit": true
+    },
+    {
+      "width": 360,
+      "mode": "abort",
+      "old_world_byte_exact": true,
+      "row_missing": true,
+      "used": 0,
+      "native_abort_handler_observed": true
+    },
+    {
+      "width": 393,
+      "mode": "done",
+      "strict_initial": true,
+      "scene": {
+        "id": "b36c885a-7d00-4a52-a311-3eef984b565c",
+        "seed": 4077663764,
+        "zone": "arena",
+        "clock": 150,
+        "wave": 1,
+        "actor": [
+          850,
+          600,
+          237,
+          86,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "foe": [
+          [
+            "km3132-1-0",
+            930,
+            445,
+            126,
+            0
+          ],
+          [
+            "km3132-1-1",
+            850,
+            445,
+            126,
+            0
+          ]
+        ],
+        "xp": 17,
+        "used": 1,
+        "paused": true,
+        "auto": false
+      },
+      "before_scene_not_open_after_commit": true
+    },
+    {
+      "width": 393,
+      "mode": "abort",
+      "old_world_byte_exact": true,
+      "row_missing": true,
+      "used": 0,
+      "native_abort_handler_observed": true
+    }
+  ],
+  "scope": [
+    {
+      "mode": "qa-wrong-arena",
+      "world_byte_exact": true,
+      "qa_slot": null,
+      "error": []
+    },
+    {
+      "mode": "stock-dungeon",
+      "qa_slot": null,
+      "run": {
+        "wave": 1,
+        "left": 149.48330000000007,
+        "id": "xp_dungeon",
+        "used": 1
+      },
+      "error": []
+    }
+  ]
+}
