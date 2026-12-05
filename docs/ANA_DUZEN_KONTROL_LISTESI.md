@@ -1600,4 +1600,6 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
 - [ ] 10.1 açık: 46 görev sonrası özgün görev/bölge grafiği (ref 161), dükkan kaynağı, yan görev hedefleri.
 - [x] 11.1 kaynak zindanı "Hazine Mahzeni": Sv25 + 12 görev, günde 2 hak, Demir Mahzen yolu (giriş, hak, süre, desen, zafer kaydı), zaferde 150+8×Sv altın ve 12+⌊Sv/4⌋ toz, eşya yok, yenilgide ödül yok; gerçek kilit mesajı (V12 `5afc79d8…`, 13/13 ×2; regresyon ayakkabı 21/21, XP zindanı 19/19, kule 19/19, çevrim dışı 20/20, malzeme 35/35, yoldaş 31/31, VM 50/50; denge ölçümü raporda). [Rapor](../qa/11.1-Kaynak-Zindani/RAPOR.md).
 - [ ] 11.1 açık: Yeşim Kolye Parçası → bilet tarifi, XP Arenası zorlukları, kaynak zindanı denge eğrisi.
-- [ ] Sıradaki: 12.x günlük av (Etkinlik › Günlük "henüz uygulanmadı"); önerilen değerlerle.
+- [x] 12.2 günlük av emirleri (KFS-E23 kısmi): 1. görevden sonra her gün en çok 3 emir (gerçek doğan yaratık + açık bölge, güne göre dönüş), 6/8/10 av, yalnız yazılı bölgede; gerçek "Avla" otomatik av (yürüyüş, savaş, kendiliğinden durma, görev düğmesiyle iptal); tek ödeme altın/toz/yan XP, sıkı kayıt ve tam geri alma, saat geri alma koruması, menü kuralı gerçek (V13 `1ff98dc8…`, 22/22 ×2; regresyon çevrim dışı 20, ayakkabı 21, kaynak 13, XP zindanı 19, kule 19, malzeme 35, yoldaş 31, VM 50). [Rapor](../qa/12.2-Gunluk-Av/RAPOR.md).
+- [ ] 12.2 açık: Akın Bileti, haftalık av, kaynak kurtarma; 46 sonrası bölgeler havuza.
+- [ ] Sıradaki: 11.1 XP Arenası zorlukları; ardından Yeşim Kolye Parçası → bilet tarifi.

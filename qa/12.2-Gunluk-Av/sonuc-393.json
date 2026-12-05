@@ -1,0 +1,376 @@
+{
+ "width": 393,
+ "steps": {
+  "rules": {
+   "open0": false,
+   "pool0": [
+    "shade"
+   ],
+   "pool16": [
+    "shade",
+    "sentinel",
+    "thorn",
+    "wisp"
+   ],
+   "bad": {
+    "day": 5,
+    "lastAt": 1,
+    "list": []
+   },
+   "neg": {
+    "day": 5,
+    "lastAt": 1,
+    "list": [
+     {
+      "t": "shade",
+      "z": "forest",
+      "need": 6,
+      "n": 0,
+      "c": false
+     }
+    ]
+   }
+  },
+  "day0": {
+   "day": 20792,
+   "lastAt": 1796483908985,
+   "list": [
+    {
+     "t": "shade",
+     "z": "forest",
+     "need": 6,
+     "n": 0,
+     "c": false
+    },
+    {
+     "t": "sentinel",
+     "z": "arena",
+     "need": 8,
+     "n": 0,
+     "c": false
+    },
+    {
+     "t": "thorn",
+     "z": "forest",
+     "need": 10,
+     "n": 0,
+     "c": false
+    }
+   ]
+  },
+  "ui0": {
+   "cards": [
+    {
+     "text": "Gölge avı · Ruh Ormanı ◆ 72 altın · ❖ 2 ruh tozu · ✦ 422 XP 0/6 av Avla",
+     "btn": "Avla",
+     "dis": false,
+     "claim": null,
+     "go": null
+    },
+    {
+     "text": "Taş Nöbetçi avı · Kırık Tapınak ◆ 160 altın · ❖ 4 ruh tozu · ✦ 690 XP 0/8 av Avla",
+     "btn": "Avla",
+     "dis": false,
+     "claim": null,
+     "go": null
+    },
+    {
+     "text": "Diken Kurdu avı · Ruh Ormanı ◆ 160 altın · ❖ 6 ruh tozu · ✦ 865 XP 0/10 av Avla",
+     "btn": "Avla",
+     "dis": false,
+     "claim": null,
+     "go": null
+    }
+   ],
+   "body": "GÜNLÜK PLAN · 1 hazır ödül\nETKİNLİK\n×\nGünlük\nTakvim\nÖdüller\nSefer\nGünlük yenilenme\n05:41:31\nHaftalık\n29:41:31\nGÜNLÜK ETKİNLİK PUANI\n0/100\nHaftalık toplam 0/700\nGünlük görevler\nGünlük av\n◆ 40 altın · ❖ 4 ruh tozu\n0/12 · 40 puan\nKilitli\nGörev teslimi\n◆ 50 altın · ❖ 5 ruh tozu\n0/2 · 40 puan\nKilitli\nMücadele zaferi\n◆ 60 altın · ❖ 6 ruh tozu\n0/1 · 20 puan\nKilitli\nGörevlere git\nBoss menüsü\nGünlük av emirleri\nGölge avı · Ruh Ormanı\n◆ 72 altın · ❖ 2 ruh tozu · ✦ 422 XP\n0/6 av\nAvla\nTaş Nöbetçi avı · Kırık Tapınak\n◆ 160 altın · ❖ 4 ruh tozu · ✦ 690 XP\n0/8 av\nAvla\nDiken Kurdu avı · Ruh Ormanı\n◆ 160 altın · ❖ 6 ruh tozu · ✦ 865 XP\n0/10 av\nAvla\n\nEmirler Türkiye saatiyle 00.00'da yenilenir. Avla: kahraman bölgeye yürür ve otomatik avlanır; görev düğmesi avı durdurur. Yalnız yazılı bölgedeki av sayılır; yeni açılan bölgeler ertesi günün emirlerine katılır.\n\nÇevrim dışı eğitim\n0:00 / 20:00 birikti\nOyun kapalıyken süre birikir · en çok 20 saat\nİncele\n\nNormal av, gerçek görev teslimi ve kazanılan boss/kule mücadeleleri sayılır.\n\nOYUNA DÖN",
+   "overflow": false
+  },
+  "rule": {
+   "ready": true,
+   "detail": "Av emirleri 0/3 · 00.00 yenilenir"
+  },
+  "wrong": 0,
+  "start1": {
+   "go": 1,
+   "status": "↝ AV EMRİNE GİDİLİYOR: Kırık Tapınak",
+   "btn": "AV EMRİ / DURDUR",
+   "modal": false
+  },
+  "stop1": {
+   "go": null,
+   "manual": true,
+   "route": null
+  },
+  "hud": "⚔ AV EMRİ • 1/6",
+  "full": {
+   "t": "shade",
+   "z": "forest",
+   "need": 6,
+   "n": 6,
+   "c": false
+  },
+  "afterGo": null,
+  "ui1": {
+   "cards": [
+    {
+     "text": "Gölge avı · Ruh Ormanı ◆ 72 altın · ❖ 2 ruh tozu · ✦ 422 XP 6/6 av Al",
+     "btn": "Al",
+     "dis": false,
+     "claim": "0",
+     "go": null
+    },
+    {
+     "text": "Taş Nöbetçi avı · Kırık Tapınak ◆ 160 altın · ❖ 4 ruh tozu · ✦ 690 XP 0/8 av Avla",
+     "btn": "Avla",
+     "dis": false,
+     "claim": null,
+     "go": null
+    },
+    {
+     "text": "Diken Kurdu avı · Ruh Ormanı ◆ 160 altın · ❖ 6 ruh tozu · ✦ 865 XP 1/10 av Avla",
+     "btn": "Avla",
+     "dis": false,
+     "claim": null,
+     "go": null
+    }
+   ],
+   "body": "GÜNLÜK PLAN · 1 hazır ödül\nETKİNLİK\n×\nGünlük\nTakvim\nÖdüller\nSefer\nGünlük yenilenme\n05:40:56\nHaftalık\n29:40:56\nGÜNLÜK ETKİNLİK PUANI\n0/100\nHaftalık toplam 0/700\nGünlük görevler\nGünlük av\n◆ 40 altın · ❖ 4 ruh tozu\n7/12 · 40 puan\nKilitli\nGörev teslimi\n◆ 50 altın · ❖ 5 ruh tozu\n0/2 · 40 puan\nKilitli\nMücadele zaferi\n◆ 60 altın · ❖ 6 ruh tozu\n0/1 · 20 puan\nKilitli\nGörevlere git\nBoss menüsü\nGünlük av emirleri\nGölge avı · Ruh Ormanı\n◆ 72 altın · ❖ 2 ruh tozu · ✦ 422 XP\n6/6 av\nAl\nTaş Nöbetçi avı · Kırık Tapınak\n◆ 160 altın · ❖ 4 ruh tozu · ✦ 690 XP\n0/8 av\nAvla\nDiken Kurdu avı · Ruh Ormanı\n◆ 160 altın · ❖ 6 ruh tozu · ✦ 865 XP\n1/10 av\nAvla\n\nEmirler Türkiye saatiyle 00.00'da yenilenir. Avla: kahraman bölgeye yürür ve otomatik avlanır; görev düğmesi avı durdurur. Yalnız yazılı bölgedeki av sayılır; yeni açılan bölgeler ertesi günün emirlerine katılır.\n\nÇevrim dışı eğitim\n0:00 / 20:00 birikti\nOyun kapalıyken süre birikir · en çok 20 saat\nİncele\n\nNormal av, gerçek görev teslimi ve kazanılan boss/kule mücadeleleri sayılır.\n\nOYUNA DÖN",
+   "overflow": false
+  },
+  "expect": {
+   "gold": 72,
+   "dust": 2,
+   "xp": 422
+  },
+  "denied": {
+   "lv": 35,
+   "xp": 215,
+   "coins": 5603,
+   "mat": 37,
+   "h": {
+    "day": 20792,
+    "lastAt": 1796483944453,
+    "list": [
+     {
+      "t": "shade",
+      "z": "forest",
+      "need": 6,
+      "n": 6,
+      "c": false
+     },
+     {
+      "t": "sentinel",
+      "z": "arena",
+      "need": 8,
+      "n": 0,
+      "c": false
+     },
+     {
+      "t": "thorn",
+      "z": "forest",
+      "need": 10,
+      "n": 1,
+      "c": false
+     }
+    ]
+   }
+  },
+  "claimed": {
+   "lv": 35,
+   "xp": 637,
+   "coins": 5675,
+   "mat": 39,
+   "h": {
+    "day": 20792,
+    "lastAt": 1796483945455,
+    "list": [
+     {
+      "t": "shade",
+      "z": "forest",
+      "need": 6,
+      "n": 6,
+      "c": true
+     },
+     {
+      "t": "sentinel",
+      "z": "arena",
+      "need": 8,
+      "n": 0,
+      "c": false
+     },
+     {
+      "t": "thorn",
+      "z": "forest",
+      "need": 10,
+      "n": 1,
+      "c": false
+     }
+    ]
+   }
+  },
+  "second": {
+   "ok": false,
+   "why": "locked"
+  },
+  "reload": {
+   "lv": 35,
+   "xp": 637,
+   "coins": 5675,
+   "mat": 39,
+   "h": {
+    "day": 20792,
+    "lastAt": 1796483945455,
+    "list": [
+     {
+      "t": "shade",
+      "z": "forest",
+      "need": 6,
+      "n": 6,
+      "c": true
+     },
+     {
+      "t": "sentinel",
+      "z": "arena",
+      "need": 8,
+      "n": 0,
+      "c": false
+     },
+     {
+      "t": "thorn",
+      "z": "forest",
+      "need": 10,
+      "n": 1,
+      "c": false
+     }
+    ]
+   }
+  },
+  "back": {
+   "blocked": true,
+   "same": true
+  },
+  "backClaim": {
+   "ok": false,
+   "why": "clock"
+  },
+  "next": {
+   "day": 20793,
+   "lastAt": 1796570352637,
+   "list": [
+    {
+     "t": "sentinel",
+     "z": "arena",
+     "need": 6,
+     "n": 0,
+     "c": false
+    },
+    {
+     "t": "thorn",
+     "z": "forest",
+     "need": 8,
+     "n": 0,
+     "c": false
+    },
+    {
+     "t": "wisp",
+     "z": "ashpass",
+     "need": 10,
+     "n": 0,
+     "c": false
+    }
+   ]
+  }
+ },
+ "errors": [],
+ "checks": [
+  [
+   "locked before mission 1; pool = real spawns",
+   true
+  ],
+  [
+   "corrupt field sanitized (story boss dropped, negative count, fake claim)",
+   true
+  ],
+  [
+   "3 orders, rotation by day, needs 6/8/10",
+   true
+  ],
+  [
+   "Etkinlik > Günlük shows 3 real orders with Avla, no \"henüz uygulanmadı\"",
+   true
+  ],
+  [
+   "no horizontal overflow",
+   true
+  ],
+  [
+   "menu rule daily is real",
+   true
+  ],
+  [
+   "kill in another zone does not count",
+   true
+  ],
+  [
+   "Avla closes the screen, HUD shows the order",
+   true
+  ],
+  [
+   "quest button stops the hunt",
+   true
+  ],
+  [
+   "hero walked to the order zone by itself",
+   true
+  ],
+  [
+   "natural auto battle filled the order and the hunt stopped",
+   true
+  ],
+  [
+   "no count past need",
+   true
+  ],
+  [
+   "card ready: Al enabled",
+   true
+  ],
+  [
+   "reward formula",
+   true
+  ],
+  [
+   "save failure: gold, dust, XP, order all rolled back",
+   true
+  ],
+  [
+   "claim pays exactly once",
+   true
+  ],
+  [
+   "second claim refused, card says Alındı",
+   true
+  ],
+  [
+   "reload: claim kept, no new payout",
+   true
+  ],
+  [
+   "clock back: blocked, kill not counted",
+   true
+  ],
+  [
+   "clock back: claim refused",
+   true
+  ],
+  [
+   "next day: new rotated orders, reset",
+   true
+  ],
+  [
+   "no page errors",
+   true
+  ]
+ ],
+ "passed": true
+}
