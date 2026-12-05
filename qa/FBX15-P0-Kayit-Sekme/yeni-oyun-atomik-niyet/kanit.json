@@ -1,0 +1,1921 @@
+{
+ "base": {
+  "html": "880ed0bdd3791c423fa3ac2a347dcd89b2873e8759bdd4095269e78afa385213",
+  "reproducedFrom": "releases/FBX15-P0-Dirilme-Rotasi/index.html (08b69bf7…) + cift-ret/patch_handoff_retry.py"
+ },
+ "candidate": {
+  "html": "c22315f49290b4cc4a61b90e4e4118f9fbbfe7c91689b1b98e4abbcc0bef1cef",
+  "bytes": 69981348,
+  "zip": "dc866f7f06725c50db71f9eae96faddb92b3c7f0c12d4c89c7e1073787d4c836",
+  "zipBytes": 52429701
+ },
+ "browser": "Chrome for Testing 158.0.8127.88 headless, Playwright Python, touch+mobile viewport",
+ "seed": {
+  "sha256": "6d43170196a02b5e8d397f3445b1013b4f4a99640931dca321bb512bb75c2c33",
+  "note": "Drive seed d8de7b… erisilemedi; ayni 16/4509/1 sentetik profil gercek karakter olusturma ve oyunun save() fonksiyonu ile uretildi (mkseed.py). Seviye 1 kaldi."
+ },
+ "runs": {
+  "v2": {
+   "cift_yerel_ret/evidence/360-dual": {
+    "passed": true,
+    "reopen": {
+     "local": {
+      "sha256": "b6f16bfe49f601dba1146b8733afee99fbcfa7bdd1fddcdbe35871c493662721",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "b6f16bfe49f601dba1146b8733afee99fbcfa7bdd1fddcdbe35871c493662721",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "remove",
+       "marker"
+      ]
+     ]
+    },
+    "errors": []
+   },
+   "cift_yerel_ret/evidence/393-dual": {
+    "passed": true,
+    "reopen": {
+     "local": {
+      "sha256": "b1aa3e7cd2f3f9015a55fa8b8d89368a8bc55b34c3cf389ef7558d2ac59b0d97",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "b1aa3e7cd2f3f9015a55fa8b8d89368a8bc55b34c3cf389ef7558d2ac59b0d97",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "remove",
+       "marker"
+      ]
+     ]
+    },
+    "errors": []
+   },
+   "sekme_devri/evidence/360-abort": {
+    "passed": true,
+    "reopen": {
+     "local": {
+      "sha256": "5b16146e60b879b82957fac7300cbb82c44d7a867fe326e3b5fb3b45ad8e7e5d",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "5b16146e60b879b82957fac7300cbb82c44d7a867fe326e3b5fb3b45ad8e7e5d",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "remove",
+       "marker"
+      ]
+     ]
+    },
+    "pageErrors": []
+   },
+   "sekme_devri/evidence/360-success": {
+    "passed": true,
+    "reopen": {
+     "local": null,
+     "marker": "1",
+     "idb": null,
+     "ops": []
+    },
+    "pageErrors": []
+   },
+   "sekme_devri/evidence/393-abort": {
+    "passed": true,
+    "reopen": {
+     "local": {
+      "sha256": "e40ad4d773c53b14e45c6eb8a41689a6c0656fd32a54d8675375f41cf90c6440",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "e40ad4d773c53b14e45c6eb8a41689a6c0656fd32a54d8675375f41cf90c6440",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "remove",
+       "marker"
+      ]
+     ]
+    },
+    "pageErrors": []
+   },
+   "sekme_devri/evidence/393-success": {
+    "passed": true,
+    "reopen": {
+     "local": null,
+     "marker": "1",
+     "idb": null,
+     "ops": []
+    },
+    "pageErrors": []
+   },
+   "sekme_kapanisi/evidence/360-abort": {
+    "diagnosticCompleted": true,
+    "firstAfterClose": {
+     "local": {
+      "sha256": "1ec959bda1c33e4c741835666f88e6fb484febe1efc21fe23a3fc753a8c43285",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "6196bfc4f3b60ad99ede67de6d6b5e17a5622b8e2a913be55e1dc8ca8f294879",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ]
+     ]
+    },
+    "reopen": {
+     "local": {
+      "sha256": "2252b9e90b13b45586a5bbb9d138feebd0ebc04f680c66d2646ef34bad9a75c9",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "2252b9e90b13b45586a5bbb9d138feebd0ebc04f680c66d2646ef34bad9a75c9",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "remove",
+       "marker"
+      ]
+     ]
+    },
+    "pageErrors": []
+   },
+   "sekme_kapanisi/evidence/360-success": {
+    "diagnosticCompleted": true,
+    "confirmedResetLost": true,
+    "firstAfterClose": {
+     "local": {
+      "sha256": "21a72b530244f8800925ccc952743d2744c19007c3d76a27f0702cfc1c734f86",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "8544f874df5ee8a74935e00fe5d1edb2255c24d40dff43c132a41409e992cc31",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ]
+     ]
+    },
+    "reopen": {
+     "local": {
+      "sha256": "a750f363c4cd8c12953f29bb9448c2abedf9b501b0dd304f25707c2e245236d1",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "a750f363c4cd8c12953f29bb9448c2abedf9b501b0dd304f25707c2e245236d1",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "remove",
+       "marker"
+      ]
+     ]
+    },
+    "pageErrors": []
+   },
+   "sekme_kapanisi/evidence/393-abort": {
+    "diagnosticCompleted": true,
+    "firstAfterClose": {
+     "local": {
+      "sha256": "5e470b7bf3d91d807f301e4a2c4e78808275e7f8123107094aa01f09a19a9562",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "d7aeeef1a5e47b4e6275f4bf696bc4292de80cccd29ecf36dfd7204697dd96b2",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ]
+     ]
+    },
+    "reopen": {
+     "local": {
+      "sha256": "b92889462c1556912c9d195d4ad23fbbafca756a30c80a1274ad6d0ee62416dc",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "b92889462c1556912c9d195d4ad23fbbafca756a30c80a1274ad6d0ee62416dc",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "remove",
+       "marker"
+      ]
+     ]
+    },
+    "pageErrors": []
+   },
+   "sekme_kapanisi/evidence/393-success": {
+    "diagnosticCompleted": true,
+    "confirmedResetLost": true,
+    "firstAfterClose": {
+     "local": {
+      "sha256": "6d1ffdd9186a7b3d533b09076e6d0970e73ddc7889d993a37a8276751c5297ec",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "6d1ffdd9186a7b3d533b09076e6d0970e73ddc7889d993a37a8276751c5297ec",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "remove",
+       "marker"
+      ]
+     ]
+    },
+    "reopen": {
+     "local": {
+      "sha256": "f3753697badfd4f967f56b0bc69b03f919ef6a7dc22196f5588d9e69b13028c9",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "f3753697badfd4f967f56b0bc69b03f919ef6a7dc22196f5588d9e69b13028c9",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "remove",
+       "marker"
+      ]
+     ]
+    },
+    "pageErrors": []
+   },
+   "sifirlama/evidence/360-idb": {
+    "passed": true,
+    "reopen": {
+     "local": {
+      "sha256": "4f1c7f2f4b39206acf2204f9b62abd5951477c7edf1103fcbb4840befa656769",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "4f1c7f2f4b39206acf2204f9b62abd5951477c7edf1103fcbb4840befa656769",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "remove",
+       "marker"
+      ]
+     ]
+    },
+    "errors": []
+   },
+   "sifirlama/evidence/360-marker": {
+    "passed": true,
+    "reopen": {
+     "local": {
+      "sha256": "13387a399319103dd44ccb016ba9eec9cccb497c327c0316a4cd43760669188e",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "13387a399319103dd44ccb016ba9eec9cccb497c327c0316a4cd43760669188e",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "remove",
+       "marker"
+      ]
+     ]
+    },
+    "errors": []
+   },
+   "sifirlama/evidence/360-remove": {
+    "passed": true,
+    "reopen": {
+     "local": {
+      "sha256": "809b9f50607480ec592cc62f771f5f672a4745c45904f8c8d5f323f26940f430",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "809b9f50607480ec592cc62f771f5f672a4745c45904f8c8d5f323f26940f430",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "remove",
+       "marker"
+      ]
+     ]
+    },
+    "errors": []
+   },
+   "sifirlama/evidence/360-success": {
+    "passed": true,
+    "reopen": {
+     "local": null,
+     "marker": "1",
+     "idb": null,
+     "ops": []
+    },
+    "errors": []
+   },
+   "sifirlama/evidence/393-idb": {
+    "passed": true,
+    "reopen": {
+     "local": {
+      "sha256": "fbd8c664455f3264e0b4e8771825c93a611c2b983d37499a2eb5a2956233e666",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "fbd8c664455f3264e0b4e8771825c93a611c2b983d37499a2eb5a2956233e666",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "remove",
+       "marker"
+      ]
+     ]
+    },
+    "errors": []
+   },
+   "sifirlama/evidence/393-marker": {
+    "passed": true,
+    "reopen": {
+     "local": {
+      "sha256": "d551ba1c00d6cfa79616fecf42ef5523e1fb45c4c8549ffc8aa465c697e72bb6",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "d551ba1c00d6cfa79616fecf42ef5523e1fb45c4c8549ffc8aa465c697e72bb6",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "remove",
+       "marker"
+      ]
+     ]
+    },
+    "errors": []
+   },
+   "sifirlama/evidence/393-remove": {
+    "passed": true,
+    "reopen": {
+     "local": {
+      "sha256": "a8decd4b487e65835ca0c43f7e776b9bf86abf13e9d70c979c232982cb221f8b",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "a8decd4b487e65835ca0c43f7e776b9bf86abf13e9d70c979c232982cb221f8b",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "remove",
+       "marker"
+      ]
+     ]
+    },
+    "errors": []
+   },
+   "sifirlama/evidence/393-success": {
+    "passed": true,
+    "reopen": {
+     "local": null,
+     "marker": "1",
+     "idb": null,
+     "ops": []
+    },
+    "errors": []
+   },
+   "acik-kurtarma/evidence/360-cancel": {
+    "pageErrors": []
+   },
+   "acik-kurtarma/evidence/360-deny": {
+    "pageErrors": []
+   },
+   "acik-kurtarma/evidence/360-two": {
+    "pageErrors": []
+   },
+   "acik-kurtarma/evidence/393-cancel": {
+    "pageErrors": []
+   },
+   "acik-kurtarma/evidence/393-deny": {
+    "pageErrors": []
+   },
+   "acik-kurtarma/evidence/393-two": {
+    "pageErrors": []
+   },
+   "cift-bozuk/evidence/360-dual-json": {
+    "errors": []
+   },
+   "cift-bozuk/evidence/360-dual-receipt": {
+    "errors": []
+   },
+   "cift-bozuk/evidence/360-idb-gap": {
+    "errors": []
+   },
+   "cift-bozuk/evidence/360-local-gap": {
+    "errors": []
+   },
+   "cift-bozuk/evidence/393-dual-json": {
+    "errors": []
+   },
+   "cift-bozuk/evidence/393-dual-receipt": {
+    "errors": []
+   },
+   "cift-bozuk/evidence/393-idb-gap": {
+    "errors": []
+   },
+   "cift-bozuk/evidence/393-local-gap": {
+    "errors": []
+   }
+  },
+  "v3": {
+   "cift_yerel_ret/evidence/360-dual": {
+    "passed": true,
+    "reopen": {
+     "local": {
+      "sha256": "2f29a9d4691b59e71f88b2080f2db960ab0d3923b72a16f0cdbfeebfc8678bdd",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "2f29a9d4691b59e71f88b2080f2db960ab0d3923b72a16f0cdbfeebfc8678bdd",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "remove",
+       "marker"
+      ]
+     ]
+    },
+    "errors": []
+   },
+   "cift_yerel_ret/evidence/393-dual": {
+    "passed": true,
+    "reopen": {
+     "local": {
+      "sha256": "056fd7d8a07e2060b7a52afd66478dbaae2ee4f8c05b8d115942ab8627ca4130",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "056fd7d8a07e2060b7a52afd66478dbaae2ee4f8c05b8d115942ab8627ca4130",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "remove",
+       "marker"
+      ]
+     ]
+    },
+    "errors": []
+   },
+   "sekme_devri/evidence/360-abort": {
+    "passed": true,
+    "reopen": {
+     "local": {
+      "sha256": "5db40ee0122436c1fffbe1d43baf5300474db224908eeb05cad0407688b0c24a",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "5db40ee0122436c1fffbe1d43baf5300474db224908eeb05cad0407688b0c24a",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "remove",
+       "marker"
+      ]
+     ]
+    },
+    "pageErrors": []
+   },
+   "sekme_devri/evidence/360-success": {
+    "passed": true,
+    "reopen": {
+     "local": null,
+     "marker": "1",
+     "idb": null,
+     "ops": []
+    },
+    "pageErrors": []
+   },
+   "sekme_devri/evidence/393-abort": {
+    "passed": true,
+    "reopen": {
+     "local": {
+      "sha256": "79215db18e051b0db833b0ee11f20eafef50728574fa87b3d1537cba66b1ebe8",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "79215db18e051b0db833b0ee11f20eafef50728574fa87b3d1537cba66b1ebe8",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "remove",
+       "marker"
+      ]
+     ]
+    },
+    "pageErrors": []
+   },
+   "sekme_devri/evidence/393-success": {
+    "passed": true,
+    "reopen": {
+     "local": null,
+     "marker": "1",
+     "idb": null,
+     "ops": []
+    },
+    "pageErrors": []
+   },
+   "sekme_kapanisi/evidence/360-abort": {
+    "diagnosticCompleted": true,
+    "firstAfterClose": {
+     "local": {
+      "sha256": "c96c5cfe2fcc79b274b49da93e8233e7a27feffe83663cd27ecf225c9e82c352",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "943cb1eec4a7d4b4eaaf1d6212e547af3df369489d4e2476ec2de2006f5eaa7a",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ]
+     ]
+    },
+    "reopen": {
+     "local": {
+      "sha256": "8adb0b0934c380361cfdf0b8ba5f482bbaa159c96812071b25a75364d285b80e",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "c9c473ebd326885b71edc75bcf417252f252950e567a36a14fda5da682546316",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ]
+     ]
+    },
+    "pageErrors": []
+   },
+   "sekme_kapanisi/evidence/360-success": {
+    "diagnosticCompleted": true,
+    "confirmedResetLost": false,
+    "firstAfterClose": {
+     "local": null,
+     "marker": "1",
+     "idb": null,
+     "ops": [
+      [
+       "set",
+       "marker"
+      ],
+      [
+       "remove",
+       "local"
+      ]
+     ]
+    },
+    "reopen": {
+     "local": null,
+     "marker": "1",
+     "idb": null,
+     "ops": []
+    },
+    "pageErrors": []
+   },
+   "sekme_kapanisi/evidence/393-abort": {
+    "diagnosticCompleted": true,
+    "firstAfterClose": {
+     "local": {
+      "sha256": "ff6c38d6991dc3dd2e81c627526c10f33a726f21420c23806dce9b8d6bde1fae",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "2f717498c4da2617fc383c3277e0b87b6a1947e544b8506f303e85d429b5fb71",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ]
+     ]
+    },
+    "reopen": {
+     "local": {
+      "sha256": "d29b14ab4d694725ba30df5446b6b2cde00d9f485de9f0930f7da81457d06414",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "d29b14ab4d694725ba30df5446b6b2cde00d9f485de9f0930f7da81457d06414",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "remove",
+       "marker"
+      ]
+     ]
+    },
+    "pageErrors": []
+   },
+   "sekme_kapanisi/evidence/393-success": {
+    "diagnosticCompleted": true,
+    "confirmedResetLost": false,
+    "firstAfterClose": {
+     "local": null,
+     "marker": "1",
+     "idb": null,
+     "ops": [
+      [
+       "set",
+       "marker"
+      ],
+      [
+       "remove",
+       "local"
+      ]
+     ]
+    },
+    "reopen": {
+     "local": null,
+     "marker": "1",
+     "idb": null,
+     "ops": []
+    },
+    "pageErrors": []
+   },
+   "sifirlama/evidence/360-idb": {
+    "passed": true,
+    "reopen": {
+     "local": {
+      "sha256": "5ddc9a5e6ca9b4792105588f2b507d421b77477e815f8a71cd0a43991fadc7e6",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "5ddc9a5e6ca9b4792105588f2b507d421b77477e815f8a71cd0a43991fadc7e6",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "remove",
+       "marker"
+      ]
+     ]
+    },
+    "errors": []
+   },
+   "sifirlama/evidence/360-marker": {
+    "passed": true,
+    "reopen": {
+     "local": {
+      "sha256": "6eea7c52c5cc45072654b4678cf80451d7e7f47761ad115c3f87e1de5e4ba3a1",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "6eea7c52c5cc45072654b4678cf80451d7e7f47761ad115c3f87e1de5e4ba3a1",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "remove",
+       "marker"
+      ]
+     ]
+    },
+    "errors": []
+   },
+   "sifirlama/evidence/360-remove": {
+    "passed": true,
+    "reopen": {
+     "local": {
+      "sha256": "ac7b66fc5cb3c5d5662da31b5b0777754ec5afd681f28ef87357216efecdb38c",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "ac7b66fc5cb3c5d5662da31b5b0777754ec5afd681f28ef87357216efecdb38c",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "remove",
+       "marker"
+      ]
+     ]
+    },
+    "errors": []
+   },
+   "sifirlama/evidence/360-success": {
+    "passed": true,
+    "reopen": {
+     "local": null,
+     "marker": "1",
+     "idb": null,
+     "ops": []
+    },
+    "errors": []
+   },
+   "sifirlama/evidence/393-idb": {
+    "passed": true,
+    "reopen": {
+     "local": {
+      "sha256": "70c27df642125960800e2be2958929b65b498b29e15f802a29e23979b6f1416b",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "70c27df642125960800e2be2958929b65b498b29e15f802a29e23979b6f1416b",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "remove",
+       "marker"
+      ]
+     ]
+    },
+    "errors": []
+   },
+   "sifirlama/evidence/393-marker": {
+    "passed": true,
+    "reopen": {
+     "local": {
+      "sha256": "333720c7269d9c8126058eb3f84341d8eb550b96695c36fd8a01da2e1b9b6782",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "333720c7269d9c8126058eb3f84341d8eb550b96695c36fd8a01da2e1b9b6782",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "remove",
+       "marker"
+      ]
+     ]
+    },
+    "errors": []
+   },
+   "sifirlama/evidence/393-remove": {
+    "passed": true,
+    "reopen": {
+     "local": {
+      "sha256": "237c0046effd16ca62c342aef33760100b9b8577564543baa938fd0167128284",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "marker": null,
+     "idb": {
+      "sha256": "237c0046effd16ca62c342aef33760100b9b8577564543baa938fd0167128284",
+      "mission": 16,
+      "gold": 4509,
+      "receipt": 1
+     },
+     "ops": [
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "set",
+       "local"
+      ],
+      [
+       "put",
+       "idb"
+      ],
+      [
+       "remove",
+       "marker"
+      ]
+     ]
+    },
+    "errors": []
+   },
+   "sifirlama/evidence/393-success": {
+    "passed": true,
+    "reopen": {
+     "local": null,
+     "marker": "1",
+     "idb": null,
+     "ops": []
+    },
+    "errors": []
+   },
+   "acik-kurtarma/evidence/360-cancel": {
+    "pageErrors": []
+   },
+   "acik-kurtarma/evidence/360-deny": {
+    "pageErrors": []
+   },
+   "acik-kurtarma/evidence/360-two": {
+    "pageErrors": []
+   },
+   "acik-kurtarma/evidence/393-cancel": {
+    "pageErrors": []
+   },
+   "acik-kurtarma/evidence/393-deny": {
+    "pageErrors": []
+   },
+   "acik-kurtarma/evidence/393-two": {
+    "pageErrors": []
+   },
+   "cift-bozuk/evidence/360-dual-json": {
+    "errors": []
+   },
+   "cift-bozuk/evidence/360-dual-receipt": {
+    "errors": []
+   },
+   "cift-bozuk/evidence/360-idb-gap": {
+    "errors": []
+   },
+   "cift-bozuk/evidence/360-local-gap": {
+    "errors": []
+   },
+   "cift-bozuk/evidence/393-dual-json": {
+    "errors": []
+   },
+   "cift-bozuk/evidence/393-dual-receipt": {
+    "errors": []
+   },
+   "cift-bozuk/evidence/393-idb-gap": {
+    "errors": []
+   },
+   "cift-bozuk/evidence/393-local-gap": {
+    "errors": []
+   }
+  },
+  "v3_edges": {
+   "360": {
+    "width": 360,
+    "cases": {
+     "E1_conflict": {
+      "unsafe": false,
+      "mode": "game",
+      "toast": "Kaldığın yerden devam",
+      "disk": {
+       "local": [
+        16,
+        777,
+        1
+       ],
+       "idb": [
+        16,
+        777,
+        1
+       ],
+       "intent": false,
+       "marker": null
+      }
+     },
+     "E2_stale": {
+      "unsafe": false,
+      "mode": "game",
+      "toast": "Kaldığın yerden devam",
+      "disk": {
+       "local": [
+        16,
+        4509,
+        1
+       ],
+       "idb": [
+        16,
+        4509,
+        1
+       ],
+       "intent": false,
+       "marker": null
+      }
+     },
+     "E3_garbage": {
+      "unsafe": false,
+      "mode": "game",
+      "toast": "Kaldığın yerden devam",
+      "disk": {
+       "local": [
+        16,
+        4509,
+        1
+       ],
+       "idb": [
+        16,
+        4509,
+        1
+       ],
+       "intent": false,
+       "marker": null
+      }
+     },
+     "E4_unreadable": {
+      "unsafe": true,
+      "mode": "select",
+      "toast": "",
+      "disk": {
+       "local": [
+        16,
+        4509,
+        1
+       ],
+       "idb": null,
+       "intent": true,
+       "marker": null
+      }
+     },
+     "E5_committed": {
+      "unsafe": false,
+      "mode": "select",
+      "toast": "",
+      "disk": {
+       "local": null,
+       "idb": null,
+       "intent": false,
+       "marker": "1"
+      }
+     },
+     "E6_inTabRemoveRefused": {
+      "unsafe": false,
+      "mode": "game",
+      "toast": "Kaldığın yerden devam",
+      "afterFail": {
+       "local": [
+        16,
+        4509,
+        1
+       ],
+       "idb": [
+        16,
+        4509,
+        1
+       ],
+       "intent": false,
+       "marker": null
+      },
+      "disk": {
+       "local": [
+        16,
+        4509,
+        1
+       ],
+       "idb": [
+        16,
+        4509,
+        1
+       ],
+       "intent": false,
+       "marker": null
+      }
+     },
+     "E7_fullResetThenNewHero": {
+      "unsafe": false,
+      "mode": "game",
+      "toast": "Kaldığın yerden devam",
+      "afterReset": {
+       "local": null,
+       "idb": null,
+       "intent": false,
+       "marker": "1"
+      },
+      "disk": {
+       "local": [
+        0,
+        45,
+        0
+       ],
+       "idb": [
+        0,
+        45,
+        0
+       ],
+       "intent": false,
+       "marker": null
+      }
+     }
+    },
+    "pageErrors": [],
+    "passed": true
+   },
+   "393": {
+    "width": 393,
+    "cases": {
+     "E1_conflict": {
+      "unsafe": false,
+      "mode": "game",
+      "toast": "Kaldığın yerden devam",
+      "disk": {
+       "local": [
+        16,
+        777,
+        1
+       ],
+       "idb": [
+        16,
+        777,
+        1
+       ],
+       "intent": false,
+       "marker": null
+      }
+     },
+     "E2_stale": {
+      "unsafe": false,
+      "mode": "game",
+      "toast": "Kaldığın yerden devam",
+      "disk": {
+       "local": [
+        16,
+        4509,
+        1
+       ],
+       "idb": [
+        16,
+        4509,
+        1
+       ],
+       "intent": false,
+       "marker": null
+      }
+     },
+     "E3_garbage": {
+      "unsafe": false,
+      "mode": "game",
+      "toast": "Kaldığın yerden devam",
+      "disk": {
+       "local": [
+        16,
+        4509,
+        1
+       ],
+       "idb": [
+        16,
+        4509,
+        1
+       ],
+       "intent": false,
+       "marker": null
+      }
+     },
+     "E4_unreadable": {
+      "unsafe": true,
+      "mode": "select",
+      "toast": "",
+      "disk": {
+       "local": [
+        16,
+        4509,
+        1
+       ],
+       "idb": null,
+       "intent": true,
+       "marker": null
+      }
+     },
+     "E5_committed": {
+      "unsafe": false,
+      "mode": "select",
+      "toast": "",
+      "disk": {
+       "local": null,
+       "idb": null,
+       "intent": false,
+       "marker": "1"
+      }
+     },
+     "E6_inTabRemoveRefused": {
+      "unsafe": false,
+      "mode": "game",
+      "toast": "Kaldığın yerden devam",
+      "afterFail": {
+       "local": [
+        16,
+        4509,
+        1
+       ],
+       "idb": [
+        16,
+        4509,
+        1
+       ],
+       "intent": false,
+       "marker": null
+      },
+      "disk": {
+       "local": [
+        16,
+        4509,
+        1
+       ],
+       "idb": [
+        16,
+        4509,
+        1
+       ],
+       "intent": false,
+       "marker": null
+      }
+     },
+     "E7_fullResetThenNewHero": {
+      "unsafe": false,
+      "mode": "game",
+      "toast": "Kaldığın yerden devam",
+      "afterReset": {
+       "local": null,
+       "idb": null,
+       "intent": false,
+       "marker": "1"
+      },
+      "disk": {
+       "local": [
+        0,
+        45,
+        0
+       ],
+       "idb": [
+        0,
+        45,
+        0
+       ],
+       "intent": false,
+       "marker": null
+      }
+     }
+    },
+    "pageErrors": [],
+    "passed": true
+   }
+  },
+  "natural_smoke": {
+   "v2-393": {
+    "width": 393,
+    "errors": [],
+    "headlessFps5s": 58.2,
+    "after75s": {
+     "mission": 3,
+     "coins": 426,
+     "xp": 190,
+     "level": 3,
+     "zone": "village",
+     "hp": 218
+    },
+    "diskAfterPlay": {
+     "same": true,
+     "idb": true,
+     "intent": false
+    },
+    "afterReload": {
+     "mission": 3,
+     "coins": 426
+    },
+    "afterReset": {
+     "same": false,
+     "idb": false,
+     "intent": false
+    },
+    "mode": "select",
+    "local": null,
+    "ok": true
+   },
+   "v3-393": {
+    "width": 393,
+    "errors": [],
+    "headlessFps5s": 58,
+    "after75s": {
+     "mission": 3,
+     "coins": 426,
+     "xp": 190,
+     "level": 3,
+     "zone": "village",
+     "hp": 218
+    },
+    "diskAfterPlay": {
+     "same": true,
+     "idb": true,
+     "intent": false
+    },
+    "afterReload": {
+     "mission": 3,
+     "coins": 426
+    },
+    "afterReset": {
+     "same": false,
+     "idb": false,
+     "intent": false
+    },
+    "mode": "select",
+    "local": null,
+    "ok": true
+   },
+   "v3-360": {
+    "width": 360,
+    "errors": [],
+    "headlessFps5s": 58.2,
+    "after75s": {
+     "mission": 3,
+     "coins": 426,
+     "xp": 190,
+     "level": 3,
+     "zone": "village",
+     "hp": 218
+    },
+    "diskAfterPlay": {
+     "same": true,
+     "idb": true,
+     "intent": false
+    },
+    "afterReload": {
+     "mission": 3,
+     "coins": 426
+    },
+    "afterReset": {
+     "same": false,
+     "idb": false,
+     "intent": false
+    },
+    "mode": "select",
+    "local": null,
+    "ok": true
+   }
+  }
+ },
+ "legacyVM": {
+  "v2": " 50\n# suites 0\n# pass 50\n# fail 0\n# cancelled 0\n# skipped 0\n",
+  "v3": " 50\n# suites 0\n# pass 50\n# fail 0\n# cancelled 0\n# skipped 0\n"
+ },
+ "visualDiff393": {
+  "oyun-75sn": {
+   "size": [
+    393,
+    852
+   ],
+   "changedPx>40": 0,
+   "ratio": 0.0
+  },
+  "ayarlar-yeni-oyun": {
+   "size": [
+    393,
+    852
+   ],
+   "changedPx>40": 0,
+   "ratio": 0.0
+  },
+  "yeni-oyun-sonrasi": {
+   "size": [
+    393,
+    852
+   ],
+   "changedPx>40": 0,
+   "ratio": 0.0
+  }
+ }
+}

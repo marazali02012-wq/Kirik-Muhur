@@ -1558,7 +1558,7 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
 
 - [x] 360/393 gerçek Chromium 4/4: açık sıfırlama işlemi devam ederken ikinci sekme yazıcı olamadı. İptal edilen silmede 16 görev/4509 altın/tek makbuz, izinli reset sonrası iki kayıt boş ve taze işaret korunuyor. [QA, ölçüm ve görseller](../qa/FBX15-P0-Kayit-Sekme/yeni-oyun-sekme-devri/RAPOR.md). Oyun ve V2 ZIP aynı.
 
-- [ ] **RED:** 360/393 Chromium'da onaylı Yeni Oyun sonrası IndexedDB tamamlandı, eski sekme JS işleyicisi çalışmadan kapandı; iki vakada eski ilerleme geri yüklendi. Native iptal iki farklı genişlikte güvenli, tek yazıcı ve çift teslim reddi korundu. [Teşhis ve gerçek ekran](../qa/FBX15-P0-Kayit-Sekme/yeni-oyun-sekme-kapanisi-red/RAPOR.md). Kod/ZIP aynı; düzeltme henüz yok.
+- [x] ~~**RED**~~ → 05.12.2026 V3 atomik niyetle Chromium'da düzeldi (aşağıda). Tarihsel kayıt: 360/393 Chromium'da onaylı Yeni Oyun sonrası IndexedDB tamamlandı, eski sekme JS işleyicisi çalışmadan kapandı; iki vakada eski ilerleme geri yüklendi. Native iptal iki farklı genişlikte güvenli, tek yazıcı ve çift teslim reddi korundu. [Teşhis ve gerçek ekran](../qa/FBX15-P0-Kayit-Sekme/yeni-oyun-sekme-kapanisi-red/RAPOR.md). Kod/ZIP aynı; düzeltme henüz yok.
 
 ### 04.12.2026 · FBX15-P0-Savaş-Duraklatma
 
@@ -1575,3 +1575,9 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
 - [x] XP Zindanı ve XP Arena yenilgi regresyonu 2/2. Yenilgi ödülü yok, tek hak düşüyor, duraklatılmış ana dünya kaydı korunuyor. Oyun ve ZIP aynı. [Sonuç ve ilk başarısız doğrulama](../qa/FBX15-P0-Dirilme-Rotasi/RAPOR.md#ek-regresyon--xp-zindanı-ve-xp-arena-yenilgisi).
 - [ ] XP PvE sonuç HUD'ı. Yenilgi modalının altında önceki tam HP çizimi kalıyor. Gerçek can 0 ve yenilgi/ödül sonucu doğru. [Ekran kanıtı](../qa/FBX15-P0-Dirilme-Rotasi/gorsel/pve-yenilgi-ve-donus.jpg).
 - [x] P0 arşiv VM düzeneği. `kmHasOwn` gerçek aday HTML'den yüklendi. Güncel FBX15-P0-Dirilme-Rotası 50/50 ve eski P0.7 50/50. Önceki 39/50 hata kayıtları korundu. [Yöntem ve TAP](../qa/legacy-regression/RAPOR.md).
+
+### 05.12.2026 · FBX15-P0-Yeni-Oyun-Niyeti (Claude dalı `ccr-73eb4179-ft2htl`)
+- [x] Dal birleşimi: main + `kirik-muhur-3-224-superpowers-qa` + `kirik-muhur/fbx15-p0-savas-duraklatma`. V2 HTML (`880ed0bd…`) Drive olmadan depodaki Dirilme-Rotası + `cift-ret/patch_handoff_retry.py` ile birebir yeniden üretildi.
+- [x] P0 kayıt güvenliği: onaylı Yeni Oyun silmesi ile sıfırlama niyeti aynı IndexedDB işleminde; açılışta tek sahip altında tam bayt eşleşmesiyle tamamlanır, çelişkide kahraman korunur. 360/393 gerçek Chromium: RED 2/2 → temiz yeni oyun 2/2; iptal 2/2; önceki sıfırlama/devir/kurtarma/bozuk kayıt 28/28 her iki sürümde; yeni kenar durumları 14/14; arşiv VM 50/50; doğal 75 sn oyun ve gerçek Ayarlar→Yeni Oyun aynı sonuç; görsel fark 0. [Rapor](../qa/FBX15-P0-Kayit-Sekme/yeni-oyun-atomik-niyet/RAPOR.md) · [TEST ZIP](../releases/FBX15-P0-Yeni-Oyun-Niyeti/BIRLESTIRME.md).
+- [ ] Drive sentetik profili ve doğal Chrome profili gerektiren 5 kayıt testi bu oturumda koşulamadı (erişim yok); yeni sentetik profil ile eşdeğer ölçüt kullanıldı. Fiziksel Android/WebView, genel P0 kabulü, ana dal ve Play açık. 08.1 ve P1 bekliyor.
+- [ ] Sıradaki P0: açık kalan Q03 maddeleri (Ruh Ormanı geçit etiketi kenar kırpması, XP PvE yenilgi HUD'ında eski tam HP çizimi), ardından FBX15 savaş/görev P0 genel kabul turu.

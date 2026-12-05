@@ -40,3 +40,7 @@ HTML `708b1c8e776efe0cfb378a2977eca3c510c4b66dd65a4f77413dd2868104dd97`; özel D
 
 ## 04.12.2026 — Kolos/Tilki ayrıntı testi
 HTML `7073f7687b3aff5886556f9d0f07d5099a44b3922952e76fd1475f3d5258413a`; tek index.html özel Drive ZIP `364e855a03252a9e18a1dae3c4ffc5943418aee512f5cc344bd7918bced00db1`. Yalnız iki model yeniden yapıldı; 19 atlas aynı, 123/123 regresyon. [Rapor](qa/3.231-FBX15-Kolos-Tilki-Detay/RAPOR.md). Binek/diğer modeller, fiziksel Android ve canlı açık.
+
+## 05.12.2026 — Güncel P0 test temeli (Claude dalı `ccr-73eb4179-ft2htl`)
+FBX15-P0-Yeni-Oyun-Niyeti: HTML SHA256 `c22315f49290b4cc4a61b90e4e4118f9fbbfe7c91689b1b98e4abbcc0bef1cef`, ZIP `dc866f7f06725c50db71f9eae96faddb92b3c7f0c12d4c89c7e1073787d4c836`; iki parça `releases/FBX15-P0-Yeni-Oyun-Niyeti/`. Zincir: Dirilme-Rotası (`08b69bf7…`, git'te) → `qa/FBX15-P0-Kayit-Sekme/cift-ret/patch_handoff_retry.py` (V2 `880ed0bd…`) → `qa/FBX15-P0-Kayit-Sekme/yeni-oyun-atomik-niyet/patch_reset_intent.py`. Sonraki yamalar bu HTML üzerine kurulmalı. Drive yüklemesi yapılmadı; fiziksel Android açık. [Rapor](qa/FBX15-P0-Kayit-Sekme/yeni-oyun-atomik-niyet/RAPOR.md).
+
