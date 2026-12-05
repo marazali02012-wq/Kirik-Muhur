@@ -386,7 +386,7 @@ Aşağıdaki önerilerin hepsi aynı oyunda bulunmaz; farklı referanslardan uya
 - [ ] F07 Dünya bossu katkı/ödül hakkı, lonca bossu ve grup zindanı; aynı katılım iki ödül üretmez, kopma sonrası kayıt.
 - [ ] F08 Son oyun 300/400/500+ bölümleri; ustalık ve ekipman sınavları, haftalık zorluklar, sezon hedefleri; mevcut seviyeyi silen zorunlu sıfırlama yok.
 - [ ] F09 Her mücadele için seçim→koşul/hak→onay→yükleme→otomatik savaş→sonuç→ödül→doğru kategori/şehre dönüş; içeriklere özel ekran.
-- [ ] F10 Daha önce tamamlanmış kolay içeriğin hızlı tamamlama özelliği yalnız gerçek zafer ve hak tüketimiyle; XP/ödül açığı yok.
+- [ ] F10 Daha önce tamamlanmış kolay içeriğin hızlı tamamlama özelliği yalnız gerçek zafer ve hak tüketimiyle; XP/ödül açığı yok. — V23 (05.12.2026): Hazine Mahzeni ve Demir Mahzen için HIZLI AKIN; önceki gerçek zafer şart, 1 günlük hak, zaferle aynı ödül (posta dahil), tek katı kayıt ve tam geri alma; 13/13 × 4 ([rapor](../qa/P1-Akin-Hizli-Tamamlama/RAPOR.md)). Açık: Akın Bileti ekonomisi, miktar seçimi, XP akını (onay).
 
 ### G. Günlük ve süreli sistemler (mevcut sıradaki iş)
 - [ ] G01 Günlük/haftalık görev puanı ve basamak ödülleri; gerçek etkinlik takvimi, açılma, bitiş, geri sayım. — V22 (05.12.2026): Etkinlik > Takvim gerçek hak/sayaçlardan Aktif/Yaklaşan/Bugün biten/Kilitli, TSİ saat, canlı geri sayım, saat geri alma kilidi; 13/13 × 4 ([rapor](../qa/G01-Etkinlik-Takvimi/RAPOR.md)). Açık: saatli canlı etkinlik (denge onayı), sunucu saati, fiziksel Android.
