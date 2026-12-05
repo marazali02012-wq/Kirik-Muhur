@@ -1513,3 +1513,5 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
 - [ ] **P0 XP rezervasyon V3 (RED):** İlk bekleyen sekme kapanışında 4/4 aynı hakla açıkça devam; ikinci kayıt sınırında 2/2 tekrar hak kaybı. [Aday ve gerçek tarayıcı kanıtı](../qa/FBX15-P0-XP-Rezervasyon-V3-Red/RAPOR.md). HTML/ZIP/ana dal değişmedi; güvenli düzeltme ve fiziksel Android açık.
 
 - [ ] **P0 XP hazırlık sahnesi/native son kayıt (RED):** 360 Arena ve 393 Zindan, son yazma tamamlanmadan kapanınca aynı hakla döner. Native yazma kesinleşip savaş açılmadan kapanırsa 2/2 hak kaybı kaldı. [Gerçek oyun, test ve sonraki adım](../qa/FBX15-P0-XP-Sahne-Native-Red/RAPOR.md). Bu aday oyuna/ZIP’e alınmadı; gerçek aynı-mücadele devamı, fiziksel Android ve canlı açık.
+
+- [ ] **P0 XP Arena devam bileşeni:** İki gerçek XP Arena kaydını kullanan ayrı IndexedDB prototipinde native kapanış, çakışma ve tek ödül makbuzu geçti. Oyun motoruna bağlanmadı; mevcut HTML ve ZIP aynı, aktif maç devamı ve fiziksel Android açık. [Bileşen kanıtı](../qa/FBX15-P0-XP-Kalici-Mucadele-Bilesen/RAPOR.md).
