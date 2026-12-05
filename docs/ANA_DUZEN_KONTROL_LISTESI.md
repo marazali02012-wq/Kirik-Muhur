@@ -1596,4 +1596,6 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
 - [ ] 11.1 açık: para/kaynak zindanı, Yeşim Kolye Parçası → bilet tarifi, XP Arenası zorlukları.
 - [x] 12.1 çevrim dışı eğitim (KFS-E23 kısmi): Sv10, yalnız kapalı/arka plan süresi, 20 saat tavan, ⌊Sv×95/800⌋ XP/dk, tek sıkı kayıtla toplama ve tam geri alma, saat geri alma koruması, eski kayıtta geriye dönük ödül yok; Etkinlik › Günlük kartı gerçek (V10 `a7bdaafd…`, 20/20 ×2; regresyon XP zindanı 19/19, kule 19/19, yoldaş 31/31, VM 50/50). [Rapor](../qa/12.1-Cevrimdisi-Egitim/RAPOR.md).
 - [ ] 12.1 açık: 1,5× EXP iksiri ve Farm Kartı (gerçek kaynak/mağaza gerekli), günlük av, iki cihaz/sunucu saati (14.x).
-- [ ] Sıradaki: 10.1 Uçan Ayakkabı ışınlanma eşyası; önerilen değerlerle.
+- [x] 10.1 / KFS-E15 Uçan Ayakkabı: günlük giriş ödülü kaynağı (+1, sınır 99), görev panelinde açık ana görev hedefine (bölgeler arası, açık bölge) ışınlanma, tek otomatik tüketim, zindan/duraklatma/ölüm/kilitli bölge/yakın hedefte red, sıkı kayıt ve tam geri alma; ücretsiz rota aynı (V11 `cf1ef934…`, 21/21 ×2; regresyon 12.1 20/20, XP zindanı 19/19, kule 19/19, yoldaş 31/31, malzeme 35/35, VM 50/50). [Rapor](../qa/10.1-Ucan-Ayakkabi/RAPOR.md).
+- [ ] 10.1 açık: 46 görev sonrası özgün görev/bölge grafiği (ref 161), dükkan kaynağı, yan görev hedefleri.
+- [ ] Sıradaki: 11.1 açıkları (kaynak zindanı) ve 12.x günlük av; önerilen değerlerle.
