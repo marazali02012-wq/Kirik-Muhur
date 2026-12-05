@@ -1,0 +1,26 @@
+{
+ "width": 360,
+ "baseline": true,
+ "steps": {
+  "ui0": {
+   "rows": {},
+   "clock": null,
+   "warn": false,
+   "body": "GÜNLÜK PLAN · 1 hazır ödül\nETKİNLİK\n×\nGünlük\nTakvim\nÖdüller\nSefer\nGünlük yenilenme\n00:40:54\nHaftalık\n24:40:54\nHaftalık giriş takvimi\nPt\n—\n30 Kas\nSa\n—\n1 Ara\nÇa\n—\n2 Ara\nPe\n—\n3 Ara\nCu\n—\n4 Ara\nCt\n●\n5 Ara\nPa\n·\n6 Ara\n\nKaçırılan günler geriye dönük alınamaz. Pazartesi 00.00'da haftalık haklar yenilenir.\n\nGünlük giriş\n◆ 30 altın · ❖ 3 ruh tozu · ⇪ 1 Uçan Ayakkabı\nAl\nAçık etkinlikler\nGünlük etkinlik\n00.00–24.00 • 5 Ara\nAçık\nHaftalık görevler\n30 Kas – 6 Ara\nAçık\n\nSaatli canlı etkinlikler henüz uygulanmadı.\n\nOYUNA DÖN",
+   "overflow": false
+  }
+ },
+ "errors": [],
+ "pass": 2,
+ "total": 2,
+ "results": [
+  {
+   "name": "V21 RED: calendar has no rights, timers or access (\"Saatli canlı etkinlikler henüz uygulanmadı\")",
+   "pass": true
+  },
+  {
+   "name": "no page errors",
+   "pass": true
+  }
+ ]
+}

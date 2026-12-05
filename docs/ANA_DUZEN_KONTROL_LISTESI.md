@@ -389,7 +389,7 @@ Aşağıdaki önerilerin hepsi aynı oyunda bulunmaz; farklı referanslardan uya
 - [ ] F10 Daha önce tamamlanmış kolay içeriğin hızlı tamamlama özelliği yalnız gerçek zafer ve hak tüketimiyle; XP/ödül açığı yok.
 
 ### G. Günlük ve süreli sistemler (mevcut sıradaki iş)
-- [ ] G01 Günlük/haftalık görev puanı ve basamak ödülleri; gerçek etkinlik takvimi, açılma, bitiş, geri sayım.
+- [ ] G01 Günlük/haftalık görev puanı ve basamak ödülleri; gerçek etkinlik takvimi, açılma, bitiş, geri sayım. — V22 (05.12.2026): Etkinlik > Takvim gerçek hak/sayaçlardan Aktif/Yaklaşan/Bugün biten/Kilitli, TSİ saat, canlı geri sayım, saat geri alma kilidi; 13/13 × 4 ([rapor](../qa/G01-Etkinlik-Takvimi/RAPOR.md)). Açık: saatli canlı etkinlik (denge onayı), sunucu saati, fiziksel Android.
 - [ ] G02 Günlük giriş takvimi ve kaçırılmış gün davranışı; haftalık ödüller, aylık/özel dönem etkinlikleri.
 - [ ] G03 Hak, bilet, yenilenme, çevrim dışı süre, saat geri alma, tek ödül ve kayıt; online olunca yetkili sunucu saati.
 - [ ] G04 Ödül merkezi: hazır/alınmış/süresi geçmiş; otomatik görev ödülünü tekrar alma yok. — V20 (05.12.2026): Etkinlik > Ödüller özet + HEPSİNİ AL (tek kayıt, ret durumunda tam geri alma), süresi geçen ödül kaydı ve listesi, 18/18 × 4 boyut ([rapor](../qa/G04-Odul-Merkezi/RAPOR.md)). V21: Uçan Ayakkabı tavanında giriş ödülü kaybı düzeltildi, seviye ödülü durumu ve ödül postası merkeze bağlandı (11/11 × 4). Açık: başarı ödülleri (gerçek kaynak yok), sunucu postası, fiziksel Android.

@@ -71,7 +71,8 @@ with sync_playwright() as p:
     check('result screen names difficulty and bonus', 'Zor' in r2['text'] and 'İlk Zor zaferi' in r2['text'], r2['text'])
     check('two entries used from one shared right', r2['left'] == 0, r2)
     import re as _re
-    check('reset countdown reads h:mm:ss', bool(_re.search(r'\b\d{1,2}:\d\d:\d\d\b', r2['text'])) and not _re.search(r'\b\d{3,}:\d\d\b', r2['text']), r2['text'])
+    # game prints h:mm:ss, and mm:ss in the last hour before 00.00 (km3102Time); the check used to fail every day 23:00-24:00
+    check('reset countdown reads h:mm:ss (mm:ss in the last hour)', bool(_re.search(r'\b(\d{1,2}:[0-5]\d:[0-5]\d|[0-5]?\d:[0-5]\d)\b', r2['text'])) and not _re.search(r'\b\d{3,}:\d\d\b', r2['text']), r2['text'])
     t.locator('#km3132Exit').tap(); t.wait_for_timeout(500); open_detail(); d3 = S['detail3'] = detail()
     check('no third entry on any difficulty', d3['enter'] is True, d3)
     check('Zor no longer offers the first win', 'İlk zafer' not in (d3['facts'] or '') and 'XP ×1,25' in d3['buttons'][1]['t'], d3)
