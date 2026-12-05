@@ -21,7 +21,7 @@ Drive'daki 52 MB ZIP'ler bağlayıcının 10 MB indirme sınırını aşıyor, b
 |---|---|---|---|
 | Ortak kök V2 | Dirilme-Rotası + `cift-ret` | `880ed0bd…85213` | — |
 | Kayıt V4 | V2 → V3 `patch.py` → `patch-v4.py` | `5b9a082d…7728b` | `224feb33` |
-| XP Yenilgi HUD (Drive'da en yeni) | V4 → `hud_patch.py` | `dcf04728…f48a6` (aynı HTML'in kopyası `dcf0472…a9dee` olarak raporlu) | `f35100d2` |
+| XP Yenilgi HUD (Drive'da en yeni) | V4 → `hud_patch.py` | `dcf0472851420bf92b629711ae6a26efc9207a9f9c47016240d04436dd7a9dee` | `f35100d2` |
 | V2K geri dönüş aracı | V2 → `patch-rollback.py` | `d0ffe573…f91d9` | `0b6fdc20` |
 | **V15 (bu dal)** | V2 → atomik niyet → HUD → Q03 → V5 … V15 | `dd4224a4…e2d4` | `11fbc185` |
 
