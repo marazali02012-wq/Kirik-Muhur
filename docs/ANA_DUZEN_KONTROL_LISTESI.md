@@ -1611,3 +1611,25 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
   - Hak ve bilet ayrı; giriş iptalinde bilet iade edilir; saat geri alınırsa kapanır.
 - [ ] 11.1 açık: kişisel boss bileti (girişte 2) → kişisel boss ganimeti; arena denge.
 - [ ] Sıradaki: 12.1 EXP iksiri / Farm Kartı ya da 11.1 kişisel boss bileti (referans mekaniği, özgün adlar).
+
+### 05.12.2026 · `kirik-muhur-3-224-superpowers-qa` dalından birleştirilen P0 kayıt/XP QA kayıtları
+- [ ] **RED:** 360/393 Chromium'da onaylı Yeni Oyun sonrası IndexedDB tamamlandı, eski sekme JS işleyicisi çalışmadan kapandı; iki vakada eski ilerleme geri yüklendi. Native iptal iki farklı genişlikte güvenli, tek yazıcı ve çift teslim reddi korundu. [Teşhis ve gerçek ekran](../qa/FBX15-P0-Kayit-Sekme/yeni-oyun-sekme-kapanisi-red/RAPOR.md). Kod/ZIP aynı; düzeltme henüz yok.
+
+- [x] **P0 yerel V3:** Onaylanan Yeni Oyun, güvenli kayıt silindikten sonra eski sekme kapanırsa yeni sahip tarafından tamamlanıyor. İptalde ve çelişkide ilerleme korunuyor. [Test ve tam ZIP](../qa/FBX15-P0-Kayit-Sekme/yeni-oyun-sekme-kapanisi-v3/RAPOR.md). Fiziksel Android, sürümler arası geçiş ve yayın açık; önceki RED tarihî kanıt olarak duruyor.
+
+- [x] **P0 yerel V4:** Geçersiz boş sıfırlama niyetleri, kayıt yokmuş gibi açılış/otomatik yazma başlatmıyor; ana veriler aynen korunuyor. [SHA, tam test paketi ve QA](../qa/FBX15-P0-Kayit-Sekme/yeni-oyun-niyet-v4/RAPOR.md).
+- [ ] **RED / sürüm dönüşü:** Bekleyen V3/V4 sıfırlaması varken V2 aynı tarayıcı profilinde açılmamalı. V2 onaylı sıfırlamayı anlamıyor ve eski kopyayı geri aynalıyor. İlerleme silinmedi; sonraki V3/V4 güvenli açılış engeli uyguluyor. Fiziksel Android ve canlı yayın yok.
+
+- [x] **P0 V2K kontrollü geri dönüş aracı:** Ayrı korumalı QA sürümü bekleyen V4 sıfırlamasını geri almıyor; iptalde ve yazma reddinde eski veri korunuyor. [Test, özel test paketi ve kanıt](../qa/FBX15-P0-Kayit-Sekme/v2k-geri-donus/RAPOR.md). Orijinal V2 için sürüm dönüşü kısıtı sürer; V4 ve ana oyun değişmedi. Fiziksel Android ve yayın açık.
+
+- [x] **P0 XP yenilgisinde sekme kapanışı ve can göstergesi:** 360/393 × Arena/Zindan 4/4; görev 1/3, duraklama, dünya canı ve iki kayıt, haklar, XP ve altın doğru. Dolgun can çubuğu 4/4 eski hata; düzeltme sonrası 0/237 ve boş. Bir XP Arena zaferi +171 XP tek sefer; yeniden açılış geçti. [Tam test ZIP, SHA ve görsel kanıt](../qa/FBX15-P0-XP-Yenilgi-Sekme/RAPOR.md). Fiziksel Android, genel P0 ve sonraki aşamalar açık.
+
+- [ ] **P0 XP giriş kaydı:** Çift kayıt reddinde hak ve görev korunuyor (8/8); tek yazma ortamı bozukken sağlam kopya ile 8/8 giriş ve eşleme. **RED 4/4:** XP Arena/Zindan mücadele ekranı henüz açılmadan sekme kapanırsa yazılmış rezervasyon bir günlük hakkı düşürüyor. İlerleme/kasa/diğer hak korunuyor. [Yeniden üretim, kanıt ve sonraki adım](../qa/FBX15-P0-XP-Giris-Kaydi/RAPOR.md). Oyun ve tam ZIP aynı; düzeltme, fiziksel Android ve canlı açık.
+
+- [ ] **P0 XP rezervasyon V3 (RED):** İlk bekleyen sekme kapanışında 4/4 aynı hakla açıkça devam; ikinci kayıt sınırında 2/2 tekrar hak kaybı. [Aday ve gerçek tarayıcı kanıtı](../qa/FBX15-P0-XP-Rezervasyon-V3-Red/RAPOR.md). HTML/ZIP/ana dal değişmedi; güvenli düzeltme ve fiziksel Android açık.
+
+- [ ] **P0 XP hazırlık sahnesi/native son kayıt (RED):** 360 Arena ve 393 Zindan, son yazma tamamlanmadan kapanınca aynı hakla döner. Native yazma kesinleşip savaş açılmadan kapanırsa 2/2 hak kaybı kaldı. [Gerçek oyun, test ve sonraki adım](../qa/FBX15-P0-XP-Sahne-Native-Red/RAPOR.md). Bu aday oyuna/ZIP’e alınmadı; gerçek aynı-mücadele devamı, fiziksel Android ve canlı açık.
+
+- [ ] **P0 XP Arena devam bileşeni:** İki gerçek XP Arena kaydını kullanan ayrı IndexedDB prototipinde native kapanış, çakışma ve tek ödül makbuzu geçti. Oyun motoruna bağlanmadı; mevcut HTML ve ZIP aynı, aktif maç devamı ve fiziksel Android açık. [Bileşen kanıtı](../qa/FBX15-P0-XP-Kalici-Mucadele-Bilesen/RAPOR.md).
+
+- [ ] **P0 XP Arena ilk sahne köprüsü (izole QA):** 360/393 gerçek native sırada kapanış 2/2 ve abort 2/2 dünyayı/hakkı korudu; strict commit sonrası ekrana gelmeden kapanış 2/2 aynı ilk sahneyi tek hakla duraklatılmış olarak açtı. Savaş sürdürme, RNG, orta aşama, sonuç makbuzu ve Android açık; dağıtılan oyun/ZIP aynı. [Kanıt](../qa/FBX15-P0-XP-Ilk-Sahne-Kopru/RAPOR.md).

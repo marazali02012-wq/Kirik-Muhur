@@ -1,0 +1,987 @@
+[
+  {
+    "width": 360,
+    "kind": "xparena",
+    "case": "after-commit",
+    "errors": [],
+    "start": {
+      "m": 16,
+      "phase": "ready",
+      "zone": "village",
+      "gold": 4509,
+      "lv": 4,
+      "xp": 17,
+      "side": null,
+      "moss": null,
+      "manual": false,
+      "auto": false,
+      "fight": false,
+      "xy": [
+        475,
+        580
+      ],
+      "hp": 180,
+      "receipts": [
+        "mission-0",
+        "mission-1",
+        "mission-2",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "mission-10",
+        "mission-11",
+        "mission-12",
+        "mission-13",
+        "mission-14",
+        "mission-15"
+      ],
+      "label": "GELİŞİM ŞARTLARI ›",
+      "action": null,
+      "arena": 3,
+      "dungeon": 2
+    },
+    "paused": {
+      "m": 16,
+      "phase": "ready",
+      "zone": "forest",
+      "gold": 4509,
+      "lv": 4,
+      "xp": 17,
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "manual": true,
+      "auto": false,
+      "fight": false,
+      "xy": [
+        261,
+        447
+      ],
+      "hp": 180,
+      "receipts": [
+        "mission-0",
+        "mission-1",
+        "mission-2",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "mission-10",
+        "mission-11",
+        "mission-12",
+        "mission-13",
+        "mission-14",
+        "mission-15"
+      ],
+      "label": "▶ DEVAM ET",
+      "action": "resume",
+      "arena": 3,
+      "dungeon": 2
+    },
+    "held": {
+      "s": "preparing",
+      "left": 90,
+      "c": null,
+      "dt": 90,
+      "b": false,
+      "paused": true,
+      "hp": 237,
+      "enemies": [
+        [
+          267,
+          "km3132-1-0",
+          930,
+          445
+        ]
+      ],
+      "zone": "arena",
+      "key": "HAZIRLANIYOR",
+      "label": "GİRİŞ KAYDEDİLİYOR",
+      "desc": "Savaş ve süre beklemede"
+    },
+    "reopen": {
+      "m": 16,
+      "phase": "ready",
+      "zone": "forest",
+      "gold": 4509,
+      "lv": 4,
+      "xp": 17,
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "manual": true,
+      "auto": false,
+      "fight": false,
+      "xy": [
+        261,
+        447
+      ],
+      "hp": 180,
+      "receipts": [
+        "mission-0",
+        "mission-1",
+        "mission-2",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "mission-10",
+        "mission-11",
+        "mission-12",
+        "mission-13",
+        "mission-14",
+        "mission-15"
+      ],
+      "label": "▶ DEVAM ET",
+      "action": "resume",
+      "arena": 2,
+      "dungeon": 2
+    },
+    "red": true,
+    "reason": "Native IDB promotion committed after the real locked scene is painted but before live combat starts. The right still cannot be resumed on tab closure.",
+    "passed": true
+  },
+  {
+    "width": 360,
+    "kind": "xparena",
+    "case": "before-commit",
+    "errors": [],
+    "start": {
+      "m": 16,
+      "phase": "ready",
+      "zone": "village",
+      "gold": 4509,
+      "lv": 4,
+      "xp": 17,
+      "side": null,
+      "moss": null,
+      "manual": false,
+      "auto": false,
+      "fight": false,
+      "xy": [
+        475,
+        580
+      ],
+      "hp": 180,
+      "receipts": [
+        "mission-0",
+        "mission-1",
+        "mission-2",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "mission-10",
+        "mission-11",
+        "mission-12",
+        "mission-13",
+        "mission-14",
+        "mission-15"
+      ],
+      "label": "GELİŞİM ŞARTLARI ›",
+      "action": null,
+      "arena": 3,
+      "dungeon": 2
+    },
+    "paused": {
+      "m": 16,
+      "phase": "ready",
+      "zone": "forest",
+      "gold": 4509,
+      "lv": 4,
+      "xp": 17,
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "manual": true,
+      "auto": false,
+      "fight": false,
+      "xy": [
+        258,
+        446
+      ],
+      "hp": 180,
+      "receipts": [
+        "mission-0",
+        "mission-1",
+        "mission-2",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "mission-10",
+        "mission-11",
+        "mission-12",
+        "mission-13",
+        "mission-14",
+        "mission-15"
+      ],
+      "label": "▶ DEVAM ET",
+      "action": "resume",
+      "arena": 3,
+      "dungeon": 2
+    },
+    "held": {
+      "s": "preparing",
+      "left": 90,
+      "c": null,
+      "dt": 90,
+      "b": false,
+      "paused": true,
+      "hp": 237,
+      "enemies": [
+        [
+          267,
+          "km3132-1-0",
+          930,
+          445
+        ]
+      ],
+      "zone": "arena",
+      "key": "HAZIRLANIYOR",
+      "label": "GİRİŞ KAYDEDİLİYOR",
+      "desc": "Savaş ve süre beklemede"
+    },
+    "reopen": {
+      "m": 16,
+      "phase": "ready",
+      "zone": "forest",
+      "gold": 4509,
+      "lv": 4,
+      "xp": 17,
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "manual": true,
+      "auto": false,
+      "fight": false,
+      "xy": [
+        258,
+        446
+      ],
+      "hp": 180,
+      "receipts": [
+        "mission-0",
+        "mission-1",
+        "mission-2",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "mission-10",
+        "mission-11",
+        "mission-12",
+        "mission-13",
+        "mission-14",
+        "mission-15"
+      ],
+      "label": "▶ DEVAM ET",
+      "action": "resume",
+      "arena": 2,
+      "dungeon": 2
+    },
+    "resumed": {
+      "right": 2,
+      "pending": null,
+      "xp": 17
+    },
+    "passed": true
+  },
+  {
+    "width": 360,
+    "kind": "xparena",
+    "case": "dual",
+    "errors": [],
+    "start": {
+      "m": 16,
+      "phase": "ready",
+      "zone": "village",
+      "gold": 4509,
+      "lv": 4,
+      "xp": 17,
+      "side": null,
+      "moss": null,
+      "manual": false,
+      "auto": false,
+      "fight": false,
+      "xy": [
+        475,
+        580
+      ],
+      "hp": 180,
+      "receipts": [
+        "mission-0",
+        "mission-1",
+        "mission-2",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "mission-10",
+        "mission-11",
+        "mission-12",
+        "mission-13",
+        "mission-14",
+        "mission-15"
+      ],
+      "label": "GELİŞİM ŞARTLARI ›",
+      "action": null,
+      "arena": 3,
+      "dungeon": 2
+    },
+    "paused": {
+      "m": 16,
+      "phase": "ready",
+      "zone": "forest",
+      "gold": 4509,
+      "lv": 4,
+      "xp": 17,
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "manual": true,
+      "auto": false,
+      "fight": false,
+      "xy": [
+        260,
+        447
+      ],
+      "hp": 180,
+      "receipts": [
+        "mission-0",
+        "mission-1",
+        "mission-2",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "mission-10",
+        "mission-11",
+        "mission-12",
+        "mission-13",
+        "mission-14",
+        "mission-15"
+      ],
+      "label": "▶ DEVAM ET",
+      "action": "resume",
+      "arena": 3,
+      "dungeon": 2
+    },
+    "dual": {
+      "p": {
+        "v": 1,
+        "id": "xp_arena",
+        "at": 1796479854204,
+        "used": 1
+      },
+      "fault": "dual",
+      "count": 6,
+      "action": "resume"
+    },
+    "reopen": {
+      "m": 16,
+      "phase": "ready",
+      "zone": "forest",
+      "gold": 4509,
+      "lv": 4,
+      "xp": 17,
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "manual": true,
+      "auto": false,
+      "fight": false,
+      "xy": [
+        260,
+        447
+      ],
+      "hp": 180,
+      "receipts": [
+        "mission-0",
+        "mission-1",
+        "mission-2",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "mission-10",
+        "mission-11",
+        "mission-12",
+        "mission-13",
+        "mission-14",
+        "mission-15"
+      ],
+      "label": "▶ DEVAM ET",
+      "action": "resume",
+      "arena": 2,
+      "dungeon": 2
+    },
+    "resumed": {
+      "right": 2,
+      "pending": null,
+      "xp": 17
+    },
+    "passed": true
+  },
+  {
+    "width": 393,
+    "kind": "xparena",
+    "case": "pending-native",
+    "errors": [],
+    "start": {
+      "m": 16,
+      "phase": "ready",
+      "zone": "village",
+      "gold": 4509,
+      "lv": 4,
+      "xp": 17,
+      "side": null,
+      "moss": null,
+      "manual": false,
+      "auto": false,
+      "fight": false,
+      "xy": [
+        475,
+        580
+      ],
+      "hp": 180,
+      "receipts": [
+        "mission-0",
+        "mission-1",
+        "mission-2",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "mission-10",
+        "mission-11",
+        "mission-12",
+        "mission-13",
+        "mission-14",
+        "mission-15"
+      ],
+      "label": "GELİŞİM ŞARTLARI ›",
+      "action": null,
+      "arena": 3,
+      "dungeon": 2
+    },
+    "paused": {
+      "m": 16,
+      "phase": "ready",
+      "zone": "forest",
+      "gold": 4509,
+      "lv": 4,
+      "xp": 17,
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "manual": true,
+      "auto": false,
+      "fight": false,
+      "xy": [
+        258,
+        446
+      ],
+      "hp": 180,
+      "receipts": [
+        "mission-0",
+        "mission-1",
+        "mission-2",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "mission-10",
+        "mission-11",
+        "mission-12",
+        "mission-13",
+        "mission-14",
+        "mission-15"
+      ],
+      "label": "▶ DEVAM ET",
+      "action": "resume",
+      "arena": 3,
+      "dungeon": 2
+    },
+    "held": {
+      "entering": true,
+      "active": false,
+      "locked": true,
+      "checkpointMarked": true
+    },
+    "reopen": {
+      "m": 16,
+      "phase": "ready",
+      "zone": "forest",
+      "gold": 4509,
+      "lv": 4,
+      "xp": 17,
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "manual": true,
+      "auto": false,
+      "fight": false,
+      "xy": [
+        258,
+        446
+      ],
+      "hp": 180,
+      "receipts": [
+        "mission-0",
+        "mission-1",
+        "mission-2",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "mission-10",
+        "mission-11",
+        "mission-12",
+        "mission-13",
+        "mission-14",
+        "mission-15"
+      ],
+      "label": "▶ DEVAM ET",
+      "action": "resume",
+      "arena": 2,
+      "dungeon": 2
+    },
+    "persisted": {
+      "v": 1,
+      "id": "xp_arena",
+      "at": 1796479853872,
+      "used": 1
+    },
+    "resumed": {
+      "active": "active",
+      "right": 2,
+      "pending": null,
+      "xp": 17
+    },
+    "again": {
+      "m": 16,
+      "phase": "ready",
+      "zone": "forest",
+      "gold": 4509,
+      "lv": 4,
+      "xp": 17,
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "manual": true,
+      "auto": false,
+      "fight": false,
+      "xy": [
+        258,
+        446
+      ],
+      "hp": 180,
+      "receipts": [
+        "mission-0",
+        "mission-1",
+        "mission-2",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "mission-10",
+        "mission-11",
+        "mission-12",
+        "mission-13",
+        "mission-14",
+        "mission-15"
+      ],
+      "label": "▶ DEVAM ET",
+      "action": "resume",
+      "arena": 2,
+      "dungeon": 2
+    },
+    "passed": true
+  },
+  {
+    "width": 393,
+    "kind": "xpdungeon",
+    "case": "after-commit",
+    "errors": [],
+    "start": {
+      "m": 16,
+      "phase": "ready",
+      "zone": "village",
+      "gold": 4509,
+      "lv": 4,
+      "xp": 17,
+      "side": null,
+      "moss": null,
+      "manual": false,
+      "auto": false,
+      "fight": false,
+      "xy": [
+        475,
+        580
+      ],
+      "hp": 180,
+      "receipts": [
+        "mission-0",
+        "mission-1",
+        "mission-2",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "mission-10",
+        "mission-11",
+        "mission-12",
+        "mission-13",
+        "mission-14",
+        "mission-15"
+      ],
+      "label": "GELİŞİM ŞARTLARI ›",
+      "action": null,
+      "arena": 3,
+      "dungeon": 2
+    },
+    "paused": {
+      "m": 16,
+      "phase": "ready",
+      "zone": "forest",
+      "gold": 4509,
+      "lv": 4,
+      "xp": 17,
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "manual": true,
+      "auto": false,
+      "fight": false,
+      "xy": [
+        263,
+        447
+      ],
+      "hp": 180,
+      "receipts": [
+        "mission-0",
+        "mission-1",
+        "mission-2",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "mission-10",
+        "mission-11",
+        "mission-12",
+        "mission-13",
+        "mission-14",
+        "mission-15"
+      ],
+      "label": "▶ DEVAM ET",
+      "action": "resume",
+      "arena": 3,
+      "dungeon": 2
+    },
+    "held": {
+      "s": "preparing",
+      "left": 150,
+      "c": null,
+      "dt": 150,
+      "b": false,
+      "paused": true,
+      "hp": 237,
+      "enemies": [
+        [
+          126,
+          "km3132-1-0",
+          930,
+          445
+        ],
+        [
+          126,
+          "km3132-1-1",
+          850,
+          445
+        ]
+      ],
+      "zone": "arena",
+      "key": "HAZIRLANIYOR",
+      "label": "GİRİŞ KAYDEDİLİYOR",
+      "desc": "Savaş ve süre beklemede"
+    },
+    "reopen": {
+      "m": 16,
+      "phase": "ready",
+      "zone": "forest",
+      "gold": 4509,
+      "lv": 4,
+      "xp": 17,
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "manual": true,
+      "auto": false,
+      "fight": false,
+      "xy": [
+        263,
+        447
+      ],
+      "hp": 180,
+      "receipts": [
+        "mission-0",
+        "mission-1",
+        "mission-2",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "mission-10",
+        "mission-11",
+        "mission-12",
+        "mission-13",
+        "mission-14",
+        "mission-15"
+      ],
+      "label": "▶ DEVAM ET",
+      "action": "resume",
+      "arena": 3,
+      "dungeon": 1
+    },
+    "red": true,
+    "reason": "Native IDB promotion committed after the real locked scene is painted but before live combat starts. The right still cannot be resumed on tab closure.",
+    "passed": true
+  },
+  {
+    "width": 393,
+    "kind": "xpdungeon",
+    "case": "before-commit",
+    "errors": [],
+    "start": {
+      "m": 16,
+      "phase": "ready",
+      "zone": "village",
+      "gold": 4509,
+      "lv": 4,
+      "xp": 17,
+      "side": null,
+      "moss": null,
+      "manual": false,
+      "auto": false,
+      "fight": false,
+      "xy": [
+        475,
+        580
+      ],
+      "hp": 180,
+      "receipts": [
+        "mission-0",
+        "mission-1",
+        "mission-2",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "mission-10",
+        "mission-11",
+        "mission-12",
+        "mission-13",
+        "mission-14",
+        "mission-15"
+      ],
+      "label": "GELİŞİM ŞARTLARI ›",
+      "action": null,
+      "arena": 3,
+      "dungeon": 2
+    },
+    "paused": {
+      "m": 16,
+      "phase": "ready",
+      "zone": "forest",
+      "gold": 4509,
+      "lv": 4,
+      "xp": 17,
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "manual": true,
+      "auto": false,
+      "fight": false,
+      "xy": [
+        264,
+        450
+      ],
+      "hp": 180,
+      "receipts": [
+        "mission-0",
+        "mission-1",
+        "mission-2",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "mission-10",
+        "mission-11",
+        "mission-12",
+        "mission-13",
+        "mission-14",
+        "mission-15"
+      ],
+      "label": "▶ DEVAM ET",
+      "action": "resume",
+      "arena": 3,
+      "dungeon": 2
+    },
+    "held": {
+      "s": "preparing",
+      "left": 150,
+      "c": null,
+      "dt": 150,
+      "b": false,
+      "paused": true,
+      "hp": 237,
+      "enemies": [
+        [
+          126,
+          "km3132-1-0",
+          930,
+          445
+        ],
+        [
+          126,
+          "km3132-1-1",
+          850,
+          445
+        ]
+      ],
+      "zone": "arena",
+      "key": "HAZIRLANIYOR",
+      "label": "GİRİŞ KAYDEDİLİYOR",
+      "desc": "Savaş ve süre beklemede"
+    },
+    "reopen": {
+      "m": 16,
+      "phase": "ready",
+      "zone": "forest",
+      "gold": 4509,
+      "lv": 4,
+      "xp": 17,
+      "side": "moss",
+      "moss": {
+        "st": "active",
+        "n": 1
+      },
+      "manual": true,
+      "auto": false,
+      "fight": false,
+      "xy": [
+        264,
+        450
+      ],
+      "hp": 180,
+      "receipts": [
+        "mission-0",
+        "mission-1",
+        "mission-2",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "mission-10",
+        "mission-11",
+        "mission-12",
+        "mission-13",
+        "mission-14",
+        "mission-15"
+      ],
+      "label": "▶ DEVAM ET",
+      "action": "resume",
+      "arena": 3,
+      "dungeon": 1
+    },
+    "resumed": {
+      "right": 1,
+      "pending": null,
+      "xp": 17
+    },
+    "passed": true
+  }
+]
