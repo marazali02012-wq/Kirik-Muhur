@@ -1,0 +1,214 @@
+{
+ "width": 360,
+ "steps": {
+  "low": 0,
+  "ui0": {
+   "item": "0:00 / 20:00 birikti Oyun kapalıyken süre birikir · en çok 20 saat İncele",
+   "pending": "0:00 / 20:00",
+   "gain": "0 XP · tavanla sınırlı",
+   "hero": "Birikmiş süre yok",
+   "claim": true,
+   "done": "",
+   "facts": "Açılış\nSv 10\nDakika başı XP\n4\nSaatlik XP\n240\nToplanacak XP\n0 XP · tavanla sınırlı\nAzami süre\n20 saat",
+   "overflow": false
+  },
+  "online": {
+   "lv": 35,
+   "xp": 0,
+   "off": {
+    "at": 1796471147167,
+    "min": 0
+   },
+   "rate": 4
+  },
+  "after2h": {
+   "lv": 35,
+   "xp": 0,
+   "off": {
+    "at": 1796478348835,
+    "min": 120
+   },
+   "rate": 4
+  },
+  "ui1": {
+   "item": "2:00 / 20:00 birikti Oyun kapalıyken süre birikir · en çok 20 saat İncele",
+   "pending": "2:00 / 20:00",
+   "gain": "480 XP · tavanla sınırlı",
+   "hero": "Toplanmaya hazır",
+   "claim": false,
+   "done": "",
+   "facts": "Açılış\nSv 10\nDakika başı XP\n4\nSaatlik XP\n240\nToplanacak XP\n480 XP · tavanla sınırlı\nAzami süre\n20 saat",
+   "overflow": false
+  },
+  "denied": {
+   "lv": 35,
+   "xp": 0,
+   "off": {
+    "at": 1796478348835,
+    "min": 120
+   },
+   "rate": 4
+  },
+  "claimed": {
+   "lv": 35,
+   "xp": 480,
+   "off": {
+    "at": 1796478350530,
+    "min": 0
+   },
+   "rate": 4
+  },
+  "reload": {
+   "lv": 35,
+   "xp": 480,
+   "off": {
+    "at": 1796478352559,
+    "min": 0
+   },
+   "rate": 4
+  },
+  "cap": {
+   "lv": 35,
+   "xp": 480,
+   "off": {
+    "at": 1796586354719,
+    "min": 1200
+   },
+   "rate": 4
+  },
+  "clockBack": {
+   "lv": 35,
+   "xp": 480,
+   "off": {
+    "at": 1796586355257,
+    "min": 1200
+   },
+   "rate": 4
+  },
+  "ui6": {
+   "item": "20:00 / 20:00 birikti Oyun kapalıyken süre birikir · en çok 20 saat İncele",
+   "pending": "20:00 / 20:00",
+   "gain": "4800 XP · tavanla sınırlı",
+   "hero": "Cihaz saatini kontrol et · birikme ve toplama durdu",
+   "claim": true,
+   "done": "",
+   "facts": "Açılış\nSv 10\nDakika başı XP\n4\nSaatlik XP\n240\nToplanacak XP\n4800 XP · tavanla sınırlı\nAzami süre\n20 saat",
+   "overflow": false
+  },
+  "forcedClaim": {
+   "ok": false,
+   "why": "clock"
+  },
+  "clockFwd": {
+   "lv": 35,
+   "xp": 480,
+   "off": {
+    "at": 1796587560999,
+    "min": 1200
+   },
+   "rate": 4
+  },
+  "oldSave": {
+   "lv": 36,
+   "xp": 1955,
+   "off": {
+    "at": 1796605565013,
+    "min": 0
+   },
+   "rate": 4
+  },
+  "background": {
+   "lv": 36,
+   "xp": 1955,
+   "off": {
+    "at": 1796605925531,
+    "min": 6
+   },
+   "rate": 4
+  }
+ },
+ "errors": [],
+ "checks": [
+  [
+   "below Sv 10 no accrual",
+   true
+  ],
+  [
+   "Etkinlik > Günlük card is real (0:00/20:00, rule text)",
+   true
+  ],
+  [
+   "empty: 0:00 / 20:00, claim disabled",
+   true
+  ],
+  [
+   "no horizontal overflow",
+   true
+  ],
+  [
+   "online 3 min does not accrue",
+   true
+  ],
+  [
+   "2 h closed accrues 120 min at boot",
+   true
+  ],
+  [
+   "screen shows 2:00 and exact XP",
+   true
+  ],
+  [
+   "rate = floor(Sv*95/800)",
+   true
+  ],
+  [
+   "save failure: XP/level unchanged, 120 min kept",
+   true
+  ],
+  [
+   "claim grants exactly rate*min XP and clears time",
+   true
+  ],
+  [
+   "second tap has nothing to claim",
+   true
+  ],
+  [
+   "reload: XP kept, no second claim",
+   true
+  ],
+  [
+   "30 h closed is capped at 20 h",
+   true
+  ],
+  [
+   "clock back: no accrual, anchor kept in the future",
+   true
+  ],
+  [
+   "clock back: claim disabled and refused",
+   true
+  ],
+  [
+   "clock restored: anchor resumes, cap still 20 h",
+   true
+  ],
+  [
+   "capped claim grants rate*1200",
+   true
+  ],
+  [
+   "old save without field: no retroactive grant",
+   true
+  ],
+  [
+   "6 min heartbeat gap accrues 6 min",
+   true
+  ],
+  [
+   "no page errors",
+   true
+  ]
+ ],
+ "passed": true
+}

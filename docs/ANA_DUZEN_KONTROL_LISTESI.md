@@ -1594,4 +1594,6 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
 - [x] 08.2 yıldız/renk kuralı: füzyon tarif menüsü eski "Altın/Kızıl/Pembe/Prizmatik" adlarından kural adlarına bağlandı (V8 `5b1eb20e…`, V7 27/32 → V8 32/32). [Rapor](../qa/08.2-Yildiz-Renk/RAPOR.md).
 - [x] 11.1 XP Zindanı dört zorluk (Normal/Zor/Kâbus/Cehennem): ortak günlük hak, girişte sabit zorluk, düşman ölçeği, XP çarpanı, zorluk başına tek seferlik ilk zafer ödülü, kayıt hatasında tam geri alma; önerilen değerlerle (V9 `30ad1b0b…`, 19/19 ×2, denge ölçümü raporda). [Rapor](../qa/11.1-XP-Zindan-Zorluk/RAPOR.md).
 - [ ] 11.1 açık: para/kaynak zindanı, Yeşim Kolye Parçası → bilet tarifi, XP Arenası zorlukları.
-- [ ] Sıradaki: 12.1 çevrim dışı eğitim (referans 20 saat, 1,5×/1 saat) ve 10.1 ışınlanma eşyası; önerilen değerlerle.
+- [x] 12.1 çevrim dışı eğitim (KFS-E23 kısmi): Sv10, yalnız kapalı/arka plan süresi, 20 saat tavan, ⌊Sv×95/800⌋ XP/dk, tek sıkı kayıtla toplama ve tam geri alma, saat geri alma koruması, eski kayıtta geriye dönük ödül yok; Etkinlik › Günlük kartı gerçek (V10 `a7bdaafd…`, 20/20 ×2; regresyon XP zindanı 19/19, kule 19/19, yoldaş 31/31, VM 50/50). [Rapor](../qa/12.1-Cevrimdisi-Egitim/RAPOR.md).
+- [ ] 12.1 açık: 1,5× EXP iksiri ve Farm Kartı (gerçek kaynak/mağaza gerekli), günlük av, iki cihaz/sunucu saati (14.x).
+- [ ] Sıradaki: 10.1 Uçan Ayakkabı ışınlanma eşyası; önerilen değerlerle.
