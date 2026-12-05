@@ -27,6 +27,8 @@
 | G09 | Etkinlik, sosyal, ileri sistemler | Takvim, ödül ve gerçek durumlar; sunucu olmayan işlevler etkin gösterilmez | Açık |
 | G10 | Genel görsel/işlevsel cihaz kabulü | Tüm ekran durumları, fiziksel Android, doğal oynanış, kayıt, performans ve kullanıcı görsel kabulü | Açık |
 
+G08 notu (V18, 05.12.2026): Kule Mühür Devi savaş görseli 3D atlasa geçti; sanat onayı bekliyor. [Rapor](../qa/FBX18-Kule-Muhur-Devi/RAPOR.md)
+
 ## İlk uygulama — G01 pilot / G04 Rol
 - [x] 3.241 gerçek ekran temel denetimi ve yeni standart kaydı.
 - [ ] Rol ekranının referans görüntüsü, mevcut gerçek ekranı ve menü bağlantılarını karşılaştır.
