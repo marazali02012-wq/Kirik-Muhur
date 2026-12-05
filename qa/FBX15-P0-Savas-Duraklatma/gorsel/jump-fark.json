@@ -1,0 +1,81 @@
+{
+  "mode": "layout",
+  "original": {
+    "width": 393,
+    "height": 852
+  },
+  "clone": {
+    "width": 393,
+    "height": 852
+  },
+  "compared_at": {
+    "width": 393,
+    "height": 852
+  },
+  "height_delta_pct": 0.0,
+  "score": 80.5,
+  "verdict": "close",
+  "regions": [
+    {
+      "x": 96,
+      "y": 352,
+      "w": 224,
+      "h": 192,
+      "cells": 26,
+      "where": "middle centre"
+    },
+    {
+      "x": 288,
+      "y": 192,
+      "w": 96,
+      "h": 128,
+      "cells": 8,
+      "where": "top right"
+    },
+    {
+      "x": 224,
+      "y": 608,
+      "w": 64,
+      "h": 32,
+      "cells": 2,
+      "where": "bottom right"
+    },
+    {
+      "x": 0,
+      "y": 160,
+      "w": 32,
+      "h": 32,
+      "cells": 1,
+      "where": "top left"
+    },
+    {
+      "x": 256,
+      "y": 320,
+      "w": 32,
+      "h": 32,
+      "cells": 1,
+      "where": "middle right"
+    },
+    {
+      "x": 320,
+      "y": 352,
+      "w": 32,
+      "h": 32,
+      "cells": 1,
+      "where": "middle right"
+    },
+    {
+      "x": 96,
+      "y": 384,
+      "w": 32,
+      "h": 32,
+      "cells": 1,
+      "where": "middle left"
+    }
+  ],
+  "files": {
+    "original": "/workspace/scratch/km/baseline-final/jump-paused.png",
+    "clone": "/workspace/scratch/km/final-proof/jump-paused.png"
+  },
+  "diff_image": "qa/FBX15-P0-Savas-Duraklatma/gorsel/jump-fark.png"
+}

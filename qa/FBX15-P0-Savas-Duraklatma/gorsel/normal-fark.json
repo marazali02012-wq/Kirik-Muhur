@@ -1,0 +1,57 @@
+{
+  "mode": "layout",
+  "original": {
+    "width": 360,
+    "height": 800
+  },
+  "clone": {
+    "width": 360,
+    "height": 800
+  },
+  "compared_at": {
+    "width": 360,
+    "height": 800
+  },
+  "height_delta_pct": 0.0,
+  "score": 93.3,
+  "verdict": "matches",
+  "regions": [
+    {
+      "x": 270,
+      "y": 210,
+      "w": 30,
+      "h": 30,
+      "cells": 1,
+      "where": "top right"
+    },
+    {
+      "x": 330,
+      "y": 270,
+      "w": 30,
+      "h": 30,
+      "cells": 1,
+      "where": "middle right"
+    },
+    {
+      "x": 210,
+      "y": 300,
+      "w": 30,
+      "h": 30,
+      "cells": 1,
+      "where": "middle centre"
+    },
+    {
+      "x": 60,
+      "y": 690,
+      "w": 30,
+      "h": 30,
+      "cells": 1,
+      "where": "bottom left"
+    }
+  ],
+  "files": {
+    "original": "/workspace/scratch/km/baseline-final/normal-paused.png",
+    "clone": "/workspace/scratch/km/final-proof/normal-paused.png"
+  },
+  "diff_image": "qa/FBX15-P0-Savas-Duraklatma/gorsel/normal-fark.png"
+}

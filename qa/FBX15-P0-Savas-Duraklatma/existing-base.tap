@@ -1,0 +1,932 @@
+TAP version 13
+# Subtest: zero XP is not presented as an earned reward
+ok 1 - zero XP is not presented as an earned reward
+  ---
+  duration_ms: 1.777758
+  type: 'test'
+  ...
+# Subtest: level reward subtitle does not repeat generic heading
+ok 2 - level reward subtitle does not repeat generic heading
+  ---
+  duration_ms: 0.57703
+  type: 'test'
+  ...
+# Subtest: nonzero quest XP, NPC, title and other reward cards remain
+ok 3 - nonzero quest XP, NPC, title and other reward cards remain
+  ---
+  duration_ms: 0.635907
+  type: 'test'
+  ...
+# Subtest: failed save keeps gear drop available and rolls back gear sequence, inventory and definitions
+not ok 4 - failed save keeps gear drop available and rolls back gear sequence, inventory and definitions
+  ---
+  duration_ms: 49.960056
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.226/tests/loot226.test.cjs:10:1'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km222Settle (evalmachine.<anonymous>:53:57)
+    km226PickWorldGear (evalmachine.<anonymous>:6:11)
+    Object.pickDrop (evalmachine.<anonymous>:21:76)
+    Object.pick (/workspace/scratch/km/existing-base/3.226/tests/loot226.test.cjs:8:25)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.226/tests/loot226.test.cjs:10:135)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.start (node:internal/test_runner/test:1262:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17)
+  ...
+# Subtest: normal gear pickup commits once and full inventory routes to mail
+not ok 5 - normal gear pickup commits once and full inventory routes to mail
+  ---
+  duration_ms: 47.048299
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.226/tests/loot226.test.cjs:11:1'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km222Settle (evalmachine.<anonymous>:53:57)
+    km226PickWorldGear (evalmachine.<anonymous>:6:11)
+    Object.pickDrop (evalmachine.<anonymous>:21:76)
+    Object.pick (/workspace/scratch/km/existing-base/3.226/tests/loot226.test.cjs:8:25)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.226/tests/loot226.test.cjs:11:135)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+    Test.postRun (node:internal/test_runner/test:1542:19)
+    Test.run (node:internal/test_runner/test:1467:12)
+  ...
+# Subtest: existing gear identifier is never overwritten
+ok 6 - existing gear identifier is never overwritten
+  ---
+  duration_ms: 48.407072
+  type: 'test'
+  ...
+# Subtest: dungeon temporary loot retains existing route
+ok 7 - dungeon temporary loot retains existing route
+  ---
+  duration_ms: 47.595594
+  type: 'test'
+  ...
+# Subtest: dust drop remains when strict save fails then grants exactly once
+not ok 8 - dust drop remains when strict save fails then grants exactly once
+  ---
+  duration_ms: 82.147032
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.228/tests/loot228.test.cjs:10:1'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km222Settle (evalmachine.<anonymous>:56:57)
+    km228PickWorldResource (evalmachine.<anonymous>:12:11)
+    Object.pickDrop (evalmachine.<anonymous>:21:98)
+    Object.pick (/workspace/scratch/km/existing-base/3.228/tests/loot228.test.cjs:8:25)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.228/tests/loot228.test.cjs:10:107)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.start (node:internal/test_runner/test:1262:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17)
+  ...
+# Subtest: first relic rolls back on failed save and grants once on retry
+not ok 9 - first relic rolls back on failed save and grants once on retry
+  ---
+  duration_ms: 80.875538
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.228/tests/loot228.test.cjs:11:1'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km222Settle (evalmachine.<anonymous>:56:57)
+    km228PickWorldResource (evalmachine.<anonymous>:12:11)
+    Object.pickDrop (evalmachine.<anonymous>:21:98)
+    Object.pick (/workspace/scratch/km/existing-base/3.228/tests/loot228.test.cjs:8:25)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.228/tests/loot228.test.cjs:11:117)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+    Test.postRun (node:internal/test_runner/test:1542:19)
+    Test.run (node:internal/test_runner/test:1467:12)
+  ...
+# Subtest: duplicate relic still converts to one dust
+not ok 10 - duplicate relic still converts to one dust
+  ---
+  duration_ms: 81.546728
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.228/tests/loot228.test.cjs:12:1'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km222Settle (evalmachine.<anonymous>:56:57)
+    km228PickWorldResource (evalmachine.<anonymous>:12:11)
+    Object.pickDrop (evalmachine.<anonymous>:21:98)
+    Object.pick (/workspace/scratch/km/existing-base/3.228/tests/loot228.test.cjs:8:25)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.228/tests/loot228.test.cjs:12:99)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+    Test.postRun (node:internal/test_runner/test:1542:19)
+    Test.run (node:internal/test_runner/test:1467:12)
+  ...
+# Subtest: overflowing dust balance is not modified or consumed
+not ok 11 - overflowing dust balance is not modified or consumed
+  ---
+  duration_ms: 110.973633
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.228/tests/loot228.test.cjs:13:1'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km222Settle (evalmachine.<anonymous>:56:57)
+    km228PickWorldResource (evalmachine.<anonymous>:12:11)
+    Object.pickDrop (evalmachine.<anonymous>:21:98)
+    Object.pick (/workspace/scratch/km/existing-base/3.228/tests/loot228.test.cjs:8:25)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.228/tests/loot228.test.cjs:13:119)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+    Test.postRun (node:internal/test_runner/test:1542:19)
+    Test.run (node:internal/test_runner/test:1467:12)
+  ...
+# Subtest: temporary dungeon dust behavior stays unchanged
+ok 12 - temporary dungeon dust behavior stays unchanged
+  ---
+  duration_ms: 86.003646
+  type: 'test'
+  ...
+# Subtest: inactive equipment supplies no base, upgrade, gem or set bonus: level
+not ok 13 - inactive equipment supplies no base, upgrade, gem or set bonus: level
+  ---
+  duration_ms: 60.778497
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.233/tests/eligibility233.test.cjs:9:83'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km209GemGear (evalmachine.<anonymous>:12:71)
+    baseStats (evalmachine.<anonymous>:1:421)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    run (/workspace/scratch/km/existing-base/3.233/tests/eligibility233.test.cjs:8:21)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.233/tests/eligibility233.test.cjs:9:475)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.start (node:internal/test_runner/test:1262:17)
+  ...
+# Subtest: inactive equipment supplies no base, upgrade, gem or set bonus: class
+not ok 14 - inactive equipment supplies no base, upgrade, gem or set bonus: class
+  ---
+  duration_ms: 60.133637
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.233/tests/eligibility233.test.cjs:9:83'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km209GemGear (evalmachine.<anonymous>:12:71)
+    baseStats (evalmachine.<anonymous>:1:421)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    run (/workspace/scratch/km/existing-base/3.233/tests/eligibility233.test.cjs:8:21)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.233/tests/eligibility233.test.cjs:9:475)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+  ...
+# Subtest: inactive equipment supplies no base, upgrade, gem or set bonus: missing
+not ok 15 - inactive equipment supplies no base, upgrade, gem or set bonus: missing
+  ---
+  duration_ms: 59.297021
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.233/tests/eligibility233.test.cjs:9:83'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km209GemGear (evalmachine.<anonymous>:12:71)
+    baseStats (evalmachine.<anonymous>:1:421)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    run (/workspace/scratch/km/existing-base/3.233/tests/eligibility233.test.cjs:8:21)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.233/tests/eligibility233.test.cjs:9:475)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+  ...
+# Subtest: inactive equipment supplies no base, upgrade, gem or set bonus: duplicate
+not ok 16 - inactive equipment supplies no base, upgrade, gem or set bonus: duplicate
+  ---
+  duration_ms: 60.232904
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.233/tests/eligibility233.test.cjs:9:83'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km209GemGear (evalmachine.<anonymous>:12:71)
+    baseStats (evalmachine.<anonymous>:1:421)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    run (/workspace/scratch/km/existing-base/3.233/tests/eligibility233.test.cjs:8:21)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.233/tests/eligibility233.test.cjs:9:475)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+  ...
+# Subtest: inactive equipment supplies no base, upgrade, gem or set bonus: depot
+not ok 17 - inactive equipment supplies no base, upgrade, gem or set bonus: depot
+  ---
+  duration_ms: 59.699611
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.233/tests/eligibility233.test.cjs:9:83'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km209GemGear (evalmachine.<anonymous>:12:71)
+    baseStats (evalmachine.<anonymous>:1:421)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    run (/workspace/scratch/km/existing-base/3.233/tests/eligibility233.test.cjs:8:21)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.233/tests/eligibility233.test.cjs:9:475)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+  ...
+# Subtest: inactive equipment supplies no base, upgrade, gem or set bonus: mail
+not ok 18 - inactive equipment supplies no base, upgrade, gem or set bonus: mail
+  ---
+  duration_ms: 59.600403
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.233/tests/eligibility233.test.cjs:9:83'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km209GemGear (evalmachine.<anonymous>:12:71)
+    baseStats (evalmachine.<anonymous>:1:421)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    run (/workspace/scratch/km/existing-base/3.233/tests/eligibility233.test.cjs:8:21)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.233/tests/eligibility233.test.cjs:9:475)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+  ...
+# Subtest: inactive equipment supplies no base, upgrade, gem or set bonus: slot
+not ok 19 - inactive equipment supplies no base, upgrade, gem or set bonus: slot
+  ---
+  duration_ms: 59.04137
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.233/tests/eligibility233.test.cjs:9:83'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km209GemGear (evalmachine.<anonymous>:12:71)
+    baseStats (evalmachine.<anonymous>:1:421)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    run (/workspace/scratch/km/existing-base/3.233/tests/eligibility233.test.cjs:8:21)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.233/tests/eligibility233.test.cjs:9:475)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+  ...
+# Subtest: valid item keeps existing base, strengthening and gem/set benefits
+not ok 20 - valid item keeps existing base, strengthening and gem/set benefits
+  ---
+  duration_ms: 60.434916
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.233/tests/eligibility233.test.cjs:10:1'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km209GemGear (evalmachine.<anonymous>:12:71)
+    baseStats (evalmachine.<anonymous>:1:421)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    run (/workspace/scratch/km/existing-base/3.233/tests/eligibility233.test.cjs:8:21)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.233/tests/eligibility233.test.cjs:10:96)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+  ...
+# Subtest: ineligible equipment cannot consume upgrade resources: level
+not ok 21 - ineligible equipment cannot consume upgrade resources: level
+  ---
+  duration_ms: 54.69036
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.234/tests/forge234.test.cjs:5:38'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km218ForgePlan (evalmachine.<anonymous>:13:45)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    Object.run (/workspace/scratch/km/existing-base/3.234/tests/forge234.test.cjs:4:968)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.234/tests/forge234.test.cjs:5:224)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.start (node:internal/test_runner/test:1262:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17)
+  ...
+# Subtest: ineligible equipment cannot consume upgrade resources: class
+not ok 22 - ineligible equipment cannot consume upgrade resources: class
+  ---
+  duration_ms: 53.427429
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.234/tests/forge234.test.cjs:5:38'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km218ForgePlan (evalmachine.<anonymous>:13:45)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    Object.run (/workspace/scratch/km/existing-base/3.234/tests/forge234.test.cjs:4:968)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.234/tests/forge234.test.cjs:5:224)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+    Test.postRun (node:internal/test_runner/test:1542:19)
+  ...
+# Subtest: inactive equipment cannot count for forge quest: level
+not ok 23 - inactive equipment cannot count for forge quest: level
+  ---
+  duration_ms: 54.579295
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.234/tests/forge234.test.cjs:6:65'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km208ForgeCount (evalmachine.<anonymous>:15:125)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    Object.run (/workspace/scratch/km/existing-base/3.234/tests/forge234.test.cjs:4:968)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.234/tests/forge234.test.cjs:6:400)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+    Test.postRun (node:internal/test_runner/test:1542:19)
+  ...
+# Subtest: inactive equipment cannot count for forge quest: class
+not ok 24 - inactive equipment cannot count for forge quest: class
+  ---
+  duration_ms: 52.991581
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.234/tests/forge234.test.cjs:6:65'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km208ForgeCount (evalmachine.<anonymous>:15:125)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    Object.run (/workspace/scratch/km/existing-base/3.234/tests/forge234.test.cjs:4:968)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.234/tests/forge234.test.cjs:6:400)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+    Test.postRun (node:internal/test_runner/test:1542:19)
+  ...
+# Subtest: inactive equipment cannot count for forge quest: duplicate
+not ok 25 - inactive equipment cannot count for forge quest: duplicate
+  ---
+  duration_ms: 60.855252
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.234/tests/forge234.test.cjs:6:65'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km208ForgeCount (evalmachine.<anonymous>:15:125)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    Object.run (/workspace/scratch/km/existing-base/3.234/tests/forge234.test.cjs:4:968)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.234/tests/forge234.test.cjs:6:400)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+    Test.postRun (node:internal/test_runner/test:1542:19)
+  ...
+# Subtest: inactive equipment cannot count for forge quest: depot
+not ok 26 - inactive equipment cannot count for forge quest: depot
+  ---
+  duration_ms: 52.83085
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.234/tests/forge234.test.cjs:6:65'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km208ForgeCount (evalmachine.<anonymous>:15:125)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    Object.run (/workspace/scratch/km/existing-base/3.234/tests/forge234.test.cjs:4:968)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.234/tests/forge234.test.cjs:6:400)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+    Test.postRun (node:internal/test_runner/test:1542:19)
+  ...
+# Subtest: inactive equipment cannot count for forge quest: mail
+not ok 27 - inactive equipment cannot count for forge quest: mail
+  ---
+  duration_ms: 52.751743
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.234/tests/forge234.test.cjs:6:65'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km208ForgeCount (evalmachine.<anonymous>:15:125)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    Object.run (/workspace/scratch/km/existing-base/3.234/tests/forge234.test.cjs:4:968)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.234/tests/forge234.test.cjs:6:400)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+    Test.postRun (node:internal/test_runner/test:1542:19)
+  ...
+# Subtest: eligible equipment still spends exactly one upgrade and counts at +10
+not ok 28 - eligible equipment still spends exactly one upgrade and counts at +10
+  ---
+  duration_ms: 54.161703
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.234/tests/forge234.test.cjs:7:1'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km218ForgePlan (evalmachine.<anonymous>:13:45)
+    km332Enhance (evalmachine.<anonymous>:14:46)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    Object.run (/workspace/scratch/km/existing-base/3.234/tests/forge234.test.cjs:4:968)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.234/tests/forge234.test.cjs:7:114)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+  ...
+# Subtest: strict stone identifier, not a coerced array or object
+ok 29 - strict stone identifier, not a coerced array or object
+  ---
+  duration_ms: 15.297112
+  type: 'test'
+  ...
+# Subtest: existing craft and merge recipes expose exact source and output
+ok 30 - existing craft and merge recipes expose exact source and output
+  ---
+  duration_ms: 16.105226
+  type: 'test'
+  ...
+# Subtest: recipe availability rejects insufficient inputs and full output
+ok 31 - recipe availability rejects insufficient inputs and full output
+  ---
+  duration_ms: 15.009634
+  type: 'test'
+  ...
+# Subtest: source to crafting to merging to equipment conserves quantities and cost
+not ok 32 - source to crafting to merging to equipment conserves quantities and cost
+  ---
+  duration_ms: 15.035042
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.235/tests/gem235.test.cjs:8:1'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km209GemGear (evalmachine.<anonymous>:6:71)
+    km3133Change (evalmachine.<anonymous>:35:36)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    Object.run (/workspace/scratch/km/existing-base/3.235/tests/gem235.test.cjs:4:533)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.235/tests/gem235.test.cjs:8:423)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+  ...
+# Subtest: failed craft restores resources, bag and journal
+ok 33 - failed craft restores resources, bag and journal
+  ---
+  duration_ms: 13.84541
+  type: 'test'
+  ...
+# Subtest: stale stone identity cannot remove a different stone
+ok 34 - stale stone identity cannot remove a different stone
+  ---
+  duration_ms: 21.278991
+  type: 'test'
+  ...
+# Subtest: material catalog uses the same gem recipe, including input identity
+not ok 35 - material catalog uses the same gem recipe, including input identity
+  ---
+  duration_ms: 15.031867
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.236/tests/gem236.test.cjs:6:1'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km213Resource (evalmachine.<anonymous>:8:1384)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    Object.run (/workspace/scratch/km/existing-base/3.236/tests/gem236.test.cjs:4:543)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.236/tests/gem236.test.cjs:6:112)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+    Test.postRun (node:internal/test_runner/test:1542:19)
+  ...
+# Subtest: material sources include real world hunt and loot
+not ok 36 - material sources include real world hunt and loot
+  ---
+  duration_ms: 16.016223
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.236/tests/gem236.test.cjs:7:1'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km213Resource (evalmachine.<anonymous>:8:1384)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    Object.run (/workspace/scratch/km/existing-base/3.236/tests/gem236.test.cjs:4:543)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.236/tests/gem236.test.cjs:7:94)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+    Test.postRun (node:internal/test_runner/test:1542:19)
+  ...
+# Subtest: invalid candidate must not replace equipped gear: duplicate
+not ok 37 - invalid candidate must not replace equipped gear: duplicate
+  ---
+  duration_ms: 36.462303
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.237/tests/combat237.test.cjs:5:49'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km237Candidate (evalmachine.<anonymous>:4:48)
+    km332Equip (evalmachine.<anonymous>:6:205)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    Object.run (/workspace/scratch/km/existing-base/3.237/tests/combat237.test.cjs:4:1092)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.237/tests/combat237.test.cjs:5:249)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.start (node:internal/test_runner/test:1262:17)
+  ...
+# Subtest: invalid candidate must not replace equipped gear: depot
+not ok 38 - invalid candidate must not replace equipped gear: depot
+  ---
+  duration_ms: 35.098732
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.237/tests/combat237.test.cjs:5:49'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km237Candidate (evalmachine.<anonymous>:4:48)
+    km332Equip (evalmachine.<anonymous>:6:205)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    Object.run (/workspace/scratch/km/existing-base/3.237/tests/combat237.test.cjs:4:1092)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.237/tests/combat237.test.cjs:5:249)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+  ...
+# Subtest: invalid candidate must not replace equipped gear: mail
+not ok 39 - invalid candidate must not replace equipped gear: mail
+  ---
+  duration_ms: 37.236466
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.237/tests/combat237.test.cjs:5:49'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km237Candidate (evalmachine.<anonymous>:4:48)
+    km332Equip (evalmachine.<anonymous>:6:205)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    Object.run (/workspace/scratch/km/existing-base/3.237/tests/combat237.test.cjs:4:1092)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.237/tests/combat237.test.cjs:5:249)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+  ...
+# Subtest: comparison reflects capped combat attributes, not raw star difference
+not ok 40 - comparison reflects capped combat attributes, not raw star difference
+  ---
+  duration_ms: 34.712047
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.237/tests/combat237.test.cjs:6:1'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km237Candidate (evalmachine.<anonymous>:4:48)
+    km237Compare (evalmachine.<anonymous>:5:40)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    Object.run (/workspace/scratch/km/existing-base/3.237/tests/combat237.test.cjs:4:1092)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.237/tests/combat237.test.cjs:6:144)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+  ...
+# Subtest: ineligible candidate has no hypothetical bonus
+not ok 41 - ineligible candidate has no hypothetical bonus
+  ---
+  duration_ms: 33.234466
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.237/tests/combat237.test.cjs:7:1'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km237Candidate (evalmachine.<anonymous>:4:48)
+    km237Compare (evalmachine.<anonymous>:5:40)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    Object.run (/workspace/scratch/km/existing-base/3.237/tests/combat237.test.cjs:4:1092)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.237/tests/combat237.test.cjs:7:117)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+  ...
+# Subtest: valid comparison equals actual change in combat stats and equip succeeds
+not ok 42 - valid comparison equals actual change in combat stats and equip succeeds
+  ---
+  duration_ms: 32.284301
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.237/tests/combat237.test.cjs:8:1'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km237Candidate (evalmachine.<anonymous>:4:48)
+    km237Compare (evalmachine.<anonymous>:5:40)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    Object.run (/workspace/scratch/km/existing-base/3.237/tests/combat237.test.cjs:4:1092)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.237/tests/combat237.test.cjs:8:197)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+  ...
+# Subtest: fusion never reuses reserved identity in inv
+not ok 43 - fusion never reuses reserved identity in inv
+  ---
+  duration_ms: 65.517044
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.238/tests/fusion238.test.cjs:5:58'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km3162Recipe (evalmachine.<anonymous>:29:38)
+    km3162Fuse (evalmachine.<anonymous>:34:48)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    Object.fuse (/workspace/scratch/km/existing-base/3.238/tests/fusion238.test.cjs:4:1305)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.238/tests/fusion238.test.cjs:5:227)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.start (node:internal/test_runner/test:1262:17)
+  ...
+# Subtest: fusion never reuses reserved identity in depot
+not ok 44 - fusion never reuses reserved identity in depot
+  ---
+  duration_ms: 62.992415
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.238/tests/fusion238.test.cjs:5:58'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km3162Recipe (evalmachine.<anonymous>:29:38)
+    km3162Fuse (evalmachine.<anonymous>:34:48)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    Object.fuse (/workspace/scratch/km/existing-base/3.238/tests/fusion238.test.cjs:4:1305)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.238/tests/fusion238.test.cjs:5:227)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+  ...
+# Subtest: fusion never reuses reserved identity in mail200
+not ok 45 - fusion never reuses reserved identity in mail200
+  ---
+  duration_ms: 61.668734
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.238/tests/fusion238.test.cjs:5:58'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km3162Recipe (evalmachine.<anonymous>:29:38)
+    km3162Fuse (evalmachine.<anonymous>:34:48)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    Object.fuse (/workspace/scratch/km/existing-base/3.238/tests/fusion238.test.cjs:4:1305)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.238/tests/fusion238.test.cjs:5:227)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+  ...
+# Subtest: fusion never reuses reserved identity in equipment
+not ok 46 - fusion never reuses reserved identity in equipment
+  ---
+  duration_ms: 83.310784
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.238/tests/fusion238.test.cjs:5:58'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km3162Recipe (evalmachine.<anonymous>:29:38)
+    km3162Fuse (evalmachine.<anonymous>:34:48)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    Object.fuse (/workspace/scratch/km/existing-base/3.238/tests/fusion238.test.cjs:4:1305)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.238/tests/fusion238.test.cjs:5:227)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+  ...
+# Subtest: invalid or exhausted gear sequence rejects before spending: -1
+not ok 47 - invalid or exhausted gear sequence rejects before spending: -1
+  ---
+  duration_ms: 62.142058
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.238/tests/fusion238.test.cjs:6:51'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km3162Recipe (evalmachine.<anonymous>:29:38)
+    km3162Fuse (evalmachine.<anonymous>:34:48)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    Object.fuse (/workspace/scratch/km/existing-base/3.238/tests/fusion238.test.cjs:4:1305)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.238/tests/fusion238.test.cjs:6:208)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+  ...
+# Subtest: invalid or exhausted gear sequence rejects before spending: 1.5
+not ok 48 - invalid or exhausted gear sequence rejects before spending: 1.5
+  ---
+  duration_ms: 62.307325
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.238/tests/fusion238.test.cjs:6:51'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km3162Recipe (evalmachine.<anonymous>:29:38)
+    km3162Fuse (evalmachine.<anonymous>:34:48)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    Object.fuse (/workspace/scratch/km/existing-base/3.238/tests/fusion238.test.cjs:4:1305)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.238/tests/fusion238.test.cjs:6:208)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+  ...
+# Subtest: invalid or exhausted gear sequence rejects before spending: 9007199254740991
+not ok 49 - invalid or exhausted gear sequence rejects before spending: 9007199254740991
+  ---
+  duration_ms: 67.450954
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.238/tests/fusion238.test.cjs:6:51'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km3162Recipe (evalmachine.<anonymous>:29:38)
+    km3162Fuse (evalmachine.<anonymous>:34:48)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    Object.fuse (/workspace/scratch/km/existing-base/3.238/tests/fusion238.test.cjs:4:1305)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.238/tests/fusion238.test.cjs:6:208)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+  ...
+# Subtest: failed save rolls back skipped identity and all inputs
+not ok 50 - failed save rolls back skipped identity and all inputs
+  ---
+  duration_ms: 68.933673
+  type: 'test'
+  location: '/workspace/scratch/km/existing-base/3.238/tests/fusion238.test.cjs:7:1'
+  failureType: 'testCodeFailure'
+  error: 'kmHasOwn is not defined'
+  code: 'ERR_TEST_FAILURE'
+  name: 'ReferenceError'
+  stack: |-
+    km3162Recipe (evalmachine.<anonymous>:29:38)
+    km3162Fuse (evalmachine.<anonymous>:34:48)
+    evalmachine.<anonymous>:1:1
+    Script.runInContext (node:vm:149:12)
+    Object.runInContext (node:vm:301:6)
+    Object.fuse (/workspace/scratch/km/existing-base/3.238/tests/fusion238.test.cjs:4:1305)
+    TestContext.<anonymous> (/workspace/scratch/km/existing-base/3.238/tests/fusion238.test.cjs:7:165)
+    Test.runInAsyncScope (node:async_hooks:227:14)
+    Test.run (node:internal/test_runner/test:1402:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+  ...
+1..50
+# tests 50
+# suites 0
+# pass 11
+# fail 39
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4309.990515

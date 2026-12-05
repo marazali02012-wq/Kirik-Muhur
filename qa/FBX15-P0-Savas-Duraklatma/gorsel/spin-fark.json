@@ -1,0 +1,49 @@
+{
+  "mode": "layout",
+  "original": {
+    "width": 360,
+    "height": 800
+  },
+  "clone": {
+    "width": 360,
+    "height": 800
+  },
+  "compared_at": {
+    "width": 360,
+    "height": 800
+  },
+  "height_delta_pct": 0.0,
+  "score": 96.3,
+  "verdict": "matches",
+  "regions": [
+    {
+      "x": 270,
+      "y": 180,
+      "w": 90,
+      "h": 120,
+      "cells": 9,
+      "where": "top right"
+    },
+    {
+      "x": 210,
+      "y": 330,
+      "w": 30,
+      "h": 30,
+      "cells": 1,
+      "where": "middle centre"
+    },
+    {
+      "x": 240,
+      "y": 600,
+      "w": 30,
+      "h": 30,
+      "cells": 1,
+      "where": "bottom right"
+    }
+  ],
+  "files": {
+    "original": "/workspace/scratch/km/baseline-final/spin-paused.png",
+    "clone": "/workspace/scratch/km/final-proof/spin-paused.png"
+  },
+  "diff_image": "qa/FBX15-P0-Savas-Duraklatma/gorsel/spin-fark.png"
+}

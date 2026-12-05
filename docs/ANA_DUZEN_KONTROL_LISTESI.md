@@ -1559,3 +1559,19 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
 - [x] 360/393 gerçek Chromium 4/4: açık sıfırlama işlemi devam ederken ikinci sekme yazıcı olamadı. İptal edilen silmede 16 görev/4509 altın/tek makbuz, izinli reset sonrası iki kayıt boş ve taze işaret korunuyor. [QA, ölçüm ve görseller](../qa/FBX15-P0-Kayit-Sekme/yeni-oyun-sekme-devri/RAPOR.md). Oyun ve V2 ZIP aynı.
 
 - [ ] **RED:** 360/393 Chromium'da onaylı Yeni Oyun sonrası IndexedDB tamamlandı, eski sekme JS işleyicisi çalışmadan kapandı; iki vakada eski ilerleme geri yüklendi. Native iptal iki farklı genişlikte güvenli, tek yazıcı ve çift teslim reddi korundu. [Teşhis ve gerçek ekran](../qa/FBX15-P0-Kayit-Sekme/yeni-oyun-sekme-kapanisi-red/RAPOR.md). Kod/ZIP aynı; düzeltme henüz yok.
+
+### 04.12.2026 · FBX15-P0-Savaş-Duraklatma
+
+- [x] P0 / M04–M10 / Q03 alt düzeltmesi. Bekleyen kılıç/mühür darbeleri ve büyü mermisi duraklamada iptal ediliyor. Yoldaşın otomatik hasarı Devam Et'e kadar duruyor. Altı Chromium koşulu, kalıcı kayıt, tek NPC ödülü ve eski sekme kapanışı doğrulandı. [Kaynak, test, önce/sonra ve açıklar](../qa/FBX15-P0-Savas-Duraklatma/RAPOR.md).
+- [x] Tam HTML, CRC/SHA-256 ve TEST ZIP kaydı. ZIP iki isteğe bağlı parça halinde de hazırlanmıştır. [Dosyalar ve boyutlar](../releases/FBX15-P0-Savas-Duraklatma/BIRLESTIRME.md).
+- [ ] P0 ve Q03 genel kabulü, fiziksel Android, ölüm/dirilme/aynı göreve dönüş ve ileri görevler açık. Arşiv VM'de iki sürümde de aynı 39/50 test `kmHasOwn` bağlamı eksikliğinden başarısız. 08.1 ve P1/ileri aşamalar bekliyor.
+- [ ] Q03 görsel kenar durumu. Ruh Ormanı geçit etiketi kamera kenarındayken sol taraftan kırpılıyor. Eski ve yeni savaş karelerinde görüldü. [Gerçek ekran](../qa/FBX15-P0-Savas-Duraklatma/gorsel/jump-once-sonra.jpg).
+
+### 04.12.2026 · FBX15-P0-Dirilme-Rotası
+
+- [x] P0 / Q03 / M23 alt düzeltmesi. Açık dünya ölümünde kayıtlı görev duraklatılır. Dirildikten veya kaydı açtıktan sonra Devam Et aynı avı sürdürür. 360×800 ve 393×852 koşularında gerçek ölüm/dirilme, 1/3 koruma, rota ve tek NPC ödülü doğrulandı. Önceki savaş durdurma regresyonu 6/6. [Kaynak, test ve önce/sonra](../qa/FBX15-P0-Dirilme-Rotasi/RAPOR.md).
+- [x] Tam HTML ve iki parçalı ZIP kaydı. [CRC, boyut ve SHA-256](../releases/FBX15-P0-Dirilme-Rotasi/BIRLESTIRME.md).
+- [ ] Sıradaki P0 kabulü fiziksel Android, zindan ölümü ve ileri görevlerin kayıt/rota/ödül zinciri. 08.1 ve P1/ileri aşamalar bekliyor.
+- [x] XP Zindanı ve XP Arena yenilgi regresyonu 2/2. Yenilgi ödülü yok, tek hak düşüyor, duraklatılmış ana dünya kaydı korunuyor. Oyun ve ZIP aynı. [Sonuç ve ilk başarısız doğrulama](../qa/FBX15-P0-Dirilme-Rotasi/RAPOR.md#ek-regresyon--xp-zindanı-ve-xp-arena-yenilgisi).
+- [ ] XP PvE sonuç HUD'ı. Yenilgi modalının altında önceki tam HP çizimi kalıyor. Gerçek can 0 ve yenilgi/ödül sonucu doğru. [Ekran kanıtı](../qa/FBX15-P0-Dirilme-Rotasi/gorsel/pve-yenilgi-ve-donus.jpg).
+- [x] P0 arşiv VM düzeneği. `kmHasOwn` gerçek aday HTML'den yüklendi. Güncel FBX15-P0-Dirilme-Rotası 50/50 ve eski P0.7 50/50. Önceki 39/50 hata kayıtları korundu. [Yöntem ve TAP](../qa/legacy-regression/RAPOR.md).
