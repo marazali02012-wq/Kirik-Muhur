@@ -1,0 +1,259 @@
+{
+ "width": 360,
+ "steps": {
+  "table": {
+   "n": 500,
+   "big": 100,
+   "everyFifth": true,
+   "lvUp": true,
+   "pwUp": true,
+   "goldBig": true,
+   "ids": 500,
+   "f1": {
+    "lv": 10,
+    "p": 250,
+    "u": 10
+   },
+   "f5": {
+    "lv": 18,
+    "g": "Mühür Devi",
+    "big": true
+   },
+   "f499": {
+    "lv": 500,
+    "big": false,
+    "g": "Demir Muhafız"
+   },
+   "f500": {
+    "lv": 500,
+    "p": 8500,
+    "u": 40,
+    "big": true,
+    "g": "Ufuk Kolosu",
+    "visual": "world",
+    "loot": {
+     "gold": 12580,
+     "dust": 507,
+     "slot": "boots",
+     "tier": 24,
+     "rarity": 5,
+     "stars": 4
+    }
+   }
+  },
+  "pre": {
+   "audit": {
+    "ok": true,
+    "reason": "ok"
+   },
+   "next": 500,
+   "cleared": 499,
+   "power": 7511,
+   "need": 8500,
+   "access": {
+    "row": {
+     "day": 20792,
+     "used": 0,
+     "readyAt": 0,
+     "lastAt": 0,
+     "wins": 0
+    },
+    "remaining": null,
+    "cooldown": 0,
+    "allowed": false,
+    "rollback": false,
+    "resetAt": 1796504400000,
+    "locked": true,
+    "ticketOK": true
+   },
+   "label": "Kat 500 • Güç 7511/8500",
+   "xp": false
+  },
+  "preBoost": {
+   "power": 8511,
+   "label": "Kat 500/500 • 03:00"
+  },
+  "floorList": "Kat 491\nAsker boss · Sv 492 · Güç 8.364\n✓ Tamamlandı\nKat 492\nAsker boss · Sv 493 · Güç 8.381\n✓ Tamamlandı\nKat 493\nAsker boss · Sv 494 · Güç 8.398\n✓ Tamamlandı\nKat 494\nAsker boss · Sv 495 · Güç 8.414\n✓ Tamamlandı\nKat 495 ◆\nBüyük boss · Sv 496 · Güç 8.431\n✓ Tamamlandı\nKat 496\nAsker boss · Sv 497 · Güç 8.448\n✓ Tamamlandı\nKat 497\nAsker boss · Sv 498 · Güç 8.465\n✓ Tamamlandı\nKat 498\nAsker boss · Sv 499 · Güç 8.482\n✓ Tamamlandı\nKat 499\nAsker boss · Sv 500 · Güç 8.498\n✓ Tamamlandı\nKat 500 ◆\nBüyük boss · Sv 500 · Güç 8.500\nAçık",
+  "fight": {
+   "name": "Ufuk Kolosu",
+   "hp": 66161,
+   "visual": "world",
+   "boss": true
+  },
+  "won": {
+   "reward": {
+    "gold": 12580,
+    "dust": 507,
+    "slot": "boots",
+    "tier": 24,
+    "rarity": 5,
+    "stars": 4,
+    "converted": false,
+    "name": "Ebedi Çizme",
+    "item": "g3",
+    "mailed": false
+   },
+   "cleared": 500,
+   "next": null,
+   "advance": false
+  },
+  "after500": {
+   "before": {
+    "g": 1950,
+    "d": 124,
+    "inv": 5,
+    "mail": 0
+   },
+   "after": {
+    "g": 14530,
+    "d": 631,
+    "inv": 6,
+    "mail": 0,
+    "cleared": 500,
+    "label": "500/500 kat tamamlandı",
+    "daily": {
+     "n": 500,
+     "day": 20792,
+     "amount": 10,
+     "allowed": true
+    }
+   },
+   "newReceipts": []
+  },
+  "heroScreen": {
+   "xp": true,
+   "role": true,
+   "head": "KAHRAMAN",
+   "cls": "km3126screen km3127screen km3143role"
+  },
+  "peri": {
+   "before": {
+    "atk": 2029,
+    "def": 512,
+    "hp": 9701,
+    "mp": 3062
+   },
+   "after": {
+    "atk": 2033,
+    "def": 514,
+    "hp": 9726,
+    "mp": 3070,
+    "peri": {
+     "lv": 1,
+     "xp": 0,
+     "legacyLevel": 0
+    },
+    "label": "Peri 1",
+    "xp": true,
+    "again": false
+   }
+  },
+  "periXP": {
+   "need": 47500,
+   "a": {
+    "xp": 47510,
+    "levels": 1
+   },
+   "hunt": {
+    "xp": 0,
+    "levels": 0
+   },
+   "peri": {
+    "lv": 2,
+    "xp": 10,
+    "legacyLevel": 0
+   },
+   "level": 500
+  },
+  "reload": {
+   "peri": {
+    "lv": 2,
+    "xp": 10,
+    "legacyLevel": 0
+   },
+   "cleared": 500,
+   "level": 500,
+   "atk": 2037
+  }
+ },
+ "errors": [],
+ "checks": [
+  [
+   "500 unique floors",
+   true
+  ],
+  [
+   "big boss exactly every 5th floor (100)",
+   true
+  ],
+  [
+   "level and power never decrease",
+   true
+  ],
+  [
+   "every 5th floor reward > previous floor",
+   true
+  ],
+  [
+   "floor 500 is Sv500 big boss",
+   true
+  ],
+  [
+   "save audit ok with 40 receipts",
+   true
+  ],
+  [
+   "floor 500 is next after 499",
+   true
+  ],
+  [
+   "power gate label shown",
+   true
+  ],
+  [
+   "XP closed at Sv500 before Peri",
+   true
+  ],
+  [
+   "floor 500 listed as open big boss",
+   true
+  ],
+  [
+   "floor 500 reward paid once",
+   true
+  ],
+  [
+   "500/500 complete, no next floor",
+   true
+  ],
+  [
+   "daily tower reward capped at 10 essence",
+   true
+  ],
+  [
+   "Peri entry button on hero screen",
+   true
+  ],
+  [
+   "Peri 1 via real button, +4/+2/+25/+8",
+   true
+  ],
+  [
+   "XP reopens after Peri, no second ascension",
+   true
+  ],
+  [
+   "Peri XP levels up, hunt gives none, Sv stays 500",
+   true
+  ],
+  [
+   "persist after reload",
+   true
+  ],
+  [
+   "no page errors",
+   true
+  ]
+ ],
+ "passed": true
+}
