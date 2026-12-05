@@ -1610,7 +1610,7 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
   - Tarif: Füzyon › Zindan bileti, 10 kırık + 200 altın = Sınav Mührü.
   - Kullanım: XP Zindanı hakları bitince biletle ek giriş, günde en çok 2.
   - Hak ve bilet ayrı; giriş iptalinde bilet iade edilir; saat geri alınırsa kapanır.
-- [ ] 11.1 açık: kişisel boss bileti (girişte 2) → kişisel boss ganimeti; arena denge.
+- [ ] 11.1 açık: kişisel boss bileti (girişte 2) → kişisel boss ganimeti; arena denge. — V24 (06.12.2026): kişisel boss bileti/hak/kart/ganimet kuralları gerçek akışta doğrulandı (hak ve bilet ayrı sınır, ilk zafer kartı günde 1, yenilgi ödülsüz, saat geri alma reddi); boss ekranındaki yanlış "altın ve toza dönüşür" yazısı gerçek kurala (Ödül postası) çevrildi, düğmeler 44 px; V23 13/15 → V24 15/15 × 4 ([rapor](../qa/P4-Kisisel-Boss-Bileti/RAPOR.md)). Açık: arena denge, ileri ganimet kademeleri.
 - [ ] Sıradaki: 12.1 EXP iksiri / Farm Kartı ya da 11.1 kişisel boss bileti (referans mekaniği, özgün adlar).
 
 ### 05.12.2026 · `kirik-muhur-3-224-superpowers-qa` dalından birleştirilen P0 kayıt/XP QA kayıtları

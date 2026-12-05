@@ -20,7 +20,14 @@ SHIFT = "(()=>{try{const q=Number(localStorage.getItem('__qaNext')||0);if(q){loc
 with sync_playwright() as p:
     br = p.chromium.launch(executable_path=os.environ.get('CHROME', '/opt/pw-browsers/chromium-1243/chrome-linux64/chrome'), args=['--no-sandbox'])
     c = br.new_context(viewport={'width': width, 'height': 852 if width == 393 else 915 if width == 412 else 568 if width == 320 else 800}, has_touch=True, is_mobile=True)
-    c.add_init_script("try{if(!sessionStorage.getItem('seeded')){localStorage.setItem(%s,%s);sessionStorage.setItem('seeded','1')}}catch(e){}" % (json.dumps(K), json.dumps(fx['save'])))
+    # Start on the next Tuesday 10.00 TSİ: the three single-day steps then stay inside one Monday-based week.
+    # Without this the run failed 15/18 on Sundays (the "next day" step crossed into a new week). Found 06.12.2026.
+    import time, datetime
+    _now = int(time.time() * 1000); _tday = (_now + 3 * 3600000) // DAY
+    _dow = datetime.datetime.utcfromtimestamp(_tday * 86400).weekday()  # 0 = Monday
+    _tue = _tday + ((1 - _dow) % 7 or 7)
+    START = _tue * DAY - 3 * 3600000 + 10 * 3600000 - _now
+    c.add_init_script("try{if(!sessionStorage.getItem('seeded')){localStorage.setItem(%s,%s);localStorage.setItem('__qaShift','%d');sessionStorage.setItem('seeded','1')}}catch(e){}" % (json.dumps(K), json.dumps(fx['save']), START))
     c.add_init_script(DENY); c.add_init_script(SHIFT)
     t = c.new_page(); t.on('pageerror', lambda e: R['errors'].append(str(e)))
     def boot():
@@ -56,6 +63,9 @@ with sync_playwright() as p:
         away(DAY); u2 = S['ui2'] = tab(); l2 = led()
         check('V19 RED: yesterday unclaimed rewards vanish without record', 'expired' not in l2 and 'Süresi geçti' not in u2['body'], {'led': l2})
     else:
+        # Records already expired at boot belong to the seed's own day (its login was never claimed); the game is right to
+        # list them on any later day. Keep them as the baseline, so the checks below see exactly what this run creates.
+        E0 = sorted((x['id'], x['day']) for x in led()['expired']); S['expiredAtBoot'] = E0
         u0 = S['ui0'] = tab(); t.screenshot(path=f'{out}/odul-0.jpg', quality=70)
         check('summary: only login ready, button shows count', u0['all'] and u0['all']['text'] == 'HEPSİNİ AL (1)' and not u0['all']['dis'] and u0['sum'][0] == 'Hazır 1' and u0['all']['h'] >= 44, u0)
         check('no horizontal overflow', not u0['overflow'], u0)
@@ -75,14 +85,14 @@ with sync_playwright() as p:
         check('double claim refused (claim all and single)', S['again'] == {'ok': False, 'why': 'none'} and S['single'] is False and wallet() == w1, S)
         # day 2: progress one task, leave it and login unclaimed -> expire at day 3
         away(DAY); d2 = led()
-        check('next day resets daily claims, keeps login day in week', d2['claimed'] == [] and len(d2['loginDays']) == 1 and d2['expired'] == [], d2)
+        check('next day resets daily claims, keeps login day in week', d2['claimed'] == [] and len(d2['loginDays']) == 1 and sorted((x['id'], x['day']) for x in d2['expired']) == E0, d2)
         t.evaluate("()=>{for(let i=0;i<12;i++)km3131Count(state,'hunt');if(!save(false,null,true))throw Error('save')}")
         day2 = d2['day']; w2 = wallet()
         away(DAY); d3 = S['d3'] = led(); u3 = S['ui3'] = tab()
         t.evaluate("document.querySelector('.km204exp')?.scrollIntoView({block:'center'})"); t.screenshot(path=f'{out}/odul-suresi-gecti.jpg', quality=70)
         exp_ids = sorted((x['id'], x['day']) for x in d3['expired'])
-        check('rollover records ready-but-unclaimed as expired (Günlük av, its 40 puan, Günlük giriş)', exp_ids == sorted([('hunt', day2), ('d40', day2), ('login', day2)]), d3['expired'])
-        check('expired cards shown, button disabled "Süresi geçti"', len(u3['exp']) == 3 and all(e['dis'] and 'Süresi geçti' in e['text'] for e in u3['exp']) and u3['sum'][2] == 'Süresi geçti 3', u3)
+        check('rollover records ready-but-unclaimed as expired (Günlük av, its 40 puan, Günlük giriş)', sorted(set(exp_ids) - set(E0)) == sorted([('hunt', day2), ('d40', day2), ('login', day2)]) and set(E0) <= set(exp_ids) and len(exp_ids) == len(E0) + 3, d3['expired'])
+        check('expired cards shown, button disabled "Süresi geçti"', len(u3['exp']) == 3 + len(E0) and all(e['dis'] and 'Süresi geçti' in e['text'] for e in u3['exp']) and u3['sum'][2] == 'Süresi geçti %d' % (3 + len(E0)), u3)
         check('expired never claimable, wallet unchanged', t.evaluate("km3131Claim('hunt')") is False and wallet()['coins'] == w2['coins'] and led()['counts']['hunt'] == 0, wallet())
         # persists through a save and reload
         t.evaluate("()=>{if(!save(false,null,true))throw Error('save')}"); reload()
