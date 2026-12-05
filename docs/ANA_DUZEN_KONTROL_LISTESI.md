@@ -1500,3 +1500,6 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
 - [ ] **RED:** 360/393 Chromium'da onaylı Yeni Oyun sonrası IndexedDB tamamlandı, eski sekme JS işleyicisi çalışmadan kapandı; iki vakada eski ilerleme geri yüklendi. Native iptal iki farklı genişlikte güvenli, tek yazıcı ve çift teslim reddi korundu. [Teşhis ve gerçek ekran](../qa/FBX15-P0-Kayit-Sekme/yeni-oyun-sekme-kapanisi-red/RAPOR.md). Kod/ZIP aynı; düzeltme henüz yok.
 
 - [x] **P0 yerel V3:** Onaylanan Yeni Oyun, güvenli kayıt silindikten sonra eski sekme kapanırsa yeni sahip tarafından tamamlanıyor. İptalde ve çelişkide ilerleme korunuyor. [Test ve tam ZIP](../qa/FBX15-P0-Kayit-Sekme/yeni-oyun-sekme-kapanisi-v3/RAPOR.md). Fiziksel Android, sürümler arası geçiş ve yayın açık; önceki RED tarihî kanıt olarak duruyor.
+
+- [x] **P0 yerel V4:** Geçersiz boş sıfırlama niyetleri, kayıt yokmuş gibi açılış/otomatik yazma başlatmıyor; ana veriler aynen korunuyor. [SHA, tam test paketi ve QA](../qa/FBX15-P0-Kayit-Sekme/yeni-oyun-niyet-v4/RAPOR.md).
+- [ ] **RED / sürüm dönüşü:** Bekleyen V3/V4 sıfırlaması varken V2 aynı tarayıcı profilinde açılmamalı. V2 onaylı sıfırlamayı anlamıyor ve eski kopyayı geri aynalıyor. İlerleme silinmedi; sonraki V3/V4 güvenli açılış engeli uyguluyor. Fiziksel Android ve canlı yayın yok.
