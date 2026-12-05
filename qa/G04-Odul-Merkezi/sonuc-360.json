@@ -1,0 +1,458 @@
+{
+ "width": 360,
+ "baseline": false,
+ "steps": {
+  "ui0": {
+   "all": {
+    "text": "HEPSİNİ AL (1)",
+    "dis": false,
+    "h": 44
+   },
+   "sum": [
+    "Hazır 1",
+    "Alındı 0",
+    "Süresi geçti 0"
+   ],
+   "exp": [],
+   "body": "GÜNLÜK PLAN · 1 hazır ödül\nETKİNLİK\n×\nGünlük\nTakvim\nÖdüller\nSefer\nGünlük yenilenme\n01:14:06\nHaftalık\n25:14:06\nHazır\n1\nAlındı\n0\nSüresi geçti\n0\nHEPSİNİ AL (1)\nGünlük ödüller\nGünlük giriş\n◆ 30 altın · ❖ 3 ruh tozu · ⇪ 1 Uçan Ayakkabı\nAl\n40 etkinlik puanı\n◆ 40 altın · ❖ 4 ruh tozu\nKilitli\n80 etkinlik puanı\n◆ 80 altın · ❖ 8 ruh tozu\nKilitli\n100 etkinlik puanı\n◆ 100 altın · ❖ 10 ruh tozu\nKilitli\nHaftalık ödüller\n\nGiriş 0/7 · Puan 0/700\n\nHaftalık 3 giriş\n◆ 120 altın · ❖ 12 ruh tozu\nKilitli\nHaftalık 5 giriş\n◆ 200 altın · ❖ 20 ruh tozu\nKilitli\nHaftalık 240 etkinlik puanı\n◆ 160 altın · ❖ 16 ruh tozu\nKilitli\nGörev ödülleri\nGünlük av\n◆ 40 altın · ❖ 4 ruh tozu\n0/12 · 40 puan\nKilitli\nGörev teslimi\n◆ 50 altın · ❖ 5 ruh tozu\n0/2 · 40 puan\nKilitli\nMücadele zaferi\n◆ 60 altın · ❖ 6 ruh tozu\n0/1 · 20 puan\nKilitli\nSüresi geçen ödüller\n\nSüresi geçen ödül yok.\n\nHikâye ve boss zafer ödülleri burada tekrar alınmaz. Alınmamış günlük/haftalık ödüller dönem sonunda sona erer.\n\nOYUNA DÖN",
+   "overflow": false
+  },
+  "ui1": {
+   "all": {
+    "text": "HEPSİNİ AL (7)",
+    "dis": false,
+    "h": 44
+   },
+   "sum": [
+    "Hazır 7",
+    "Alındı 0",
+    "Süresi geçti 0"
+   ],
+   "exp": [],
+   "body": "GÜNLÜK PLAN · 7 hazır ödül\nETKİNLİK\n×\nGünlük\nTakvim\nÖdüller\nSefer\nGünlük yenilenme\n01:14:05\nHaftalık\n25:14:05\nHazır\n7\nAlındı\n0\nSüresi geçti\n0\nHEPSİNİ AL (7)\nGünlük ödüller\nGünlük giriş\n◆ 30 altın · ❖ 3 ruh tozu · ⇪ 1 Uçan Ayakkabı\nAl\n40 etkinlik puanı\n◆ 40 altın · ❖ 4 ruh tozu\nAl\n80 etkinlik puanı\n◆ 80 altın · ❖ 8 ruh tozu\nAl\n100 etkinlik puanı\n◆ 100 altın · ❖ 10 ruh tozu\nAl\nHaftalık ödüller\n\nGiriş 0/7 · Puan 100/700\n\nHaftalık 3 giriş\n◆ 120 altın · ❖ 12 ruh tozu\nKilitli\nHaftalık 5 giriş\n◆ 200 altın · ❖ 20 ruh tozu\nKilitli\nHaftalık 240 etkinlik puanı\n◆ 160 altın · ❖ 16 ruh tozu\nKilitli\nGörev ödülleri\nGünlük av\n◆ 40 altın · ❖ 4 ruh tozu\n12/12 · 40 puan\nAl\nGörev teslimi\n◆ 50 altın · ❖ 5 ruh tozu\n2/2 · 40 puan\nAl\nMücadele zaferi\n◆ 60 altın · ❖ 6 ruh tozu\n1/1 · 20 puan\nAl\nSüresi geçen ödüller\n\nSüresi geçen ödül yok.\n\nHikâye ve boss zafer ödülleri burada tekrar alınmaz. Alınmamış günlük/haftalık ödüller dönem sonunda sona erer.\n\nOYUNA DÖN",
+   "overflow": false
+  },
+  "denied": {
+   "w": {
+    "coins": 5459,
+    "mat": 27,
+    "fly": 0
+   },
+   "led": {
+    "day": 20792,
+    "week": 20787,
+    "lastAt": 1796499956017,
+    "counts": {
+     "hunt": 12,
+     "quest": 2,
+     "boss": 1
+    },
+    "claimed": [],
+    "weekClaimed": [],
+    "loginDays": [],
+    "weekPoints": 100,
+    "expired": []
+   }
+  },
+  "w1": {
+   "coins": 5859,
+   "mat": 67,
+   "fly": 1
+  },
+  "l1": {
+   "day": 20792,
+   "week": 20787,
+   "lastAt": 1796499956531,
+   "counts": {
+    "hunt": 12,
+    "quest": 2,
+    "boss": 1
+   },
+   "claimed": [
+    "hunt",
+    "quest",
+    "boss",
+    "login",
+    "d40",
+    "d80",
+    "d100"
+   ],
+   "weekClaimed": [],
+   "loginDays": [
+    20792
+   ],
+   "weekPoints": 100,
+   "expired": []
+  },
+  "disk1": {
+   "coins": 5859,
+   "mat": 67,
+   "fly": 1,
+   "ev": {
+    "day": 20792,
+    "week": 20787,
+    "lastAt": 1796499956092,
+    "counts": {
+     "hunt": 12,
+     "quest": 2,
+     "boss": 1
+    },
+    "claimed": [
+     "hunt",
+     "quest",
+     "boss",
+     "login",
+     "d40",
+     "d80",
+     "d100"
+    ],
+    "weekClaimed": [],
+    "loginDays": [
+     20792
+    ],
+    "weekPoints": 100,
+    "expired": []
+   }
+  },
+  "ui2": {
+   "all": {
+    "text": "HAZIR ÖDÜL YOK",
+    "dis": true,
+    "h": 44
+   },
+   "sum": [
+    "Hazır 0",
+    "Alındı 7",
+    "Süresi geçti 0"
+   ],
+   "exp": [],
+   "body": "GÜNLÜK PLAN · 0 hazır ödül\nETKİNLİK\n×\nGünlük\nTakvim\nÖdüller\nSefer\nGünlük yenilenme\n01:14:03\nHaftalık\n25:14:03\nHazır\n0\nAlındı\n7\nSüresi geçti\n0\nHAZIR ÖDÜL YOK\nGünlük ödüller\nGünlük giriş\n◆ 30 altın · ❖ 3 ruh tozu · ⇪ 1 Uçan Ayakkabı\nAlındı\n40 etkinlik puanı\n◆ 40 altın · ❖ 4 ruh tozu\nAlındı\n80 etkinlik puanı\n◆ 80 altın · ❖ 8 ruh tozu\nAlındı\n100 etkinlik puanı\n◆ 100 altın · ❖ 10 ruh tozu\nAlındı\nHaftalık ödüller\n\nGiriş 1/7 · Puan 100/700\n\nHaftalık 3 giriş\n◆ 120 altın · ❖ 12 ruh tozu\nKilitli\nHaftalık 5 giriş\n◆ 200 altın · ❖ 20 ruh tozu\nKilitli\nHaftalık 240 etkinlik puanı\n◆ 160 altın · ❖ 16 ruh tozu\nKilitli\nGörev ödülleri\nGünlük av\n◆ 40 altın · ❖ 4 ruh tozu\n12/12 · 40 puan\nAlındı\nGörev teslimi\n◆ 50 altın · ❖ 5 ruh tozu\n2/2 · 40 puan\nAlındı\nMücadele zaferi\n◆ 60 altın · ❖ 6 ruh tozu\n1/1 · 20 puan\nAlındı\nSüresi geçen ödüller\n\nSüresi geçen ödül yok.\n\nHikâye ve boss zafer ödülleri burada tekrar alınmaz. Alınmamış günlük/haftalık ödüller dönem sonunda sona erer.\n\nOYUNA DÖN",
+   "overflow": false
+  },
+  "again": {
+   "ok": false,
+   "why": "none"
+  },
+  "single": false,
+  "d3": {
+   "day": 20794,
+   "week": 20794,
+   "lastAt": 1796672764592,
+   "counts": {
+    "hunt": 0,
+    "quest": 0,
+    "boss": 0
+   },
+   "claimed": [],
+   "weekClaimed": [],
+   "loginDays": [],
+   "weekPoints": 0,
+   "expired": [
+    {
+     "id": "hunt",
+     "day": 20793,
+     "w": 0
+    },
+    {
+     "id": "login",
+     "day": 20793,
+     "w": 0
+    },
+    {
+     "id": "d40",
+     "day": 20793,
+     "w": 0
+    }
+   ]
+  },
+  "ui3": {
+   "all": {
+    "text": "HEPSİNİ AL (1)",
+    "dis": false,
+    "h": 44
+   },
+   "sum": [
+    "Hazır 1",
+    "Alındı 0",
+    "Süresi geçti 3"
+   ],
+   "exp": [
+    {
+     "text": "40 etkinlik puanı 6 Ara · ◆ 40 altın · ❖ 4 ruh tozu Süresi geçti",
+     "dis": true
+    },
+    {
+     "text": "Günlük giriş 6 Ara · ◆ 30 altın · ❖ 3 ruh tozu Süresi geçti",
+     "dis": true
+    },
+    {
+     "text": "Günlük av 6 Ara · ◆ 40 altın · ❖ 4 ruh tozu Süresi geçti",
+     "dis": true
+    }
+   ],
+   "body": "GÜNLÜK PLAN · 1 hazır ödül\nETKİNLİK\n×\nGünlük\nTakvim\nÖdüller\nSefer\nGünlük yenilenme\n01:13:55\nHaftalık\n145:13:55\nHazır\n1\nAlındı\n0\nSüresi geçti\n3\nHEPSİNİ AL (1)\nGünlük ödüller\nGünlük giriş\n◆ 30 altın · ❖ 3 ruh tozu · ⇪ 1 Uçan Ayakkabı\nAl\n40 etkinlik puanı\n◆ 40 altın · ❖ 4 ruh tozu\nKilitli\n80 etkinlik puanı\n◆ 80 altın · ❖ 8 ruh tozu\nKilitli\n100 etkinlik puanı\n◆ 100 altın · ❖ 10 ruh tozu\nKilitli\nHaftalık ödüller\n\nGiriş 0/7 · Puan 0/700\n\nHaftalık 3 giriş\n◆ 120 altın · ❖ 12 ruh tozu\nKilitli\nHaftalık 5 giriş\n◆ 200 altın · ❖ 20 ruh tozu\nKilitli\nHaftalık 240 etkinlik puanı\n◆ 160 altın · ❖ 16 ruh tozu\nKilitli\nGörev ödülleri\nGünlük av\n◆ 40 altın · ❖ 4 ruh tozu\n0/12 · 40 puan\nKilitli\nGörev teslimi\n◆ 50 altın · ❖ 5 ruh tozu\n0/2 · 40 puan\nKilitli\nMücadele zaferi\n◆ 60 altın · ❖ 6 ruh tozu\n0/1 · 20 puan\nKilitli\nSüresi geçen ödüller\n40 etkinlik puanı\n6 Ara · ◆ 40 altın · ❖ 4 ruh tozu\nSüresi geçti\nGünlük giriş\n6 Ara · ◆ 30 altın · ❖ 3 ruh tozu\nSüresi geçti\nGünlük av\n6 Ara · ◆ 40 altın · ❖ 4 ruh tozu\nSüresi geçti\n\nHikâye ve boss zafer ödülleri burada tekrar alınmaz. Alınmamış günlük/haftalık ödüller dönem sonunda sona erer.\n\nOYUNA DÖN",
+   "overflow": false
+  },
+  "disk3": {
+   "coins": 5859,
+   "mat": 67,
+   "fly": 1,
+   "ev": {
+    "day": 20794,
+    "week": 20794,
+    "lastAt": 1796672768014,
+    "counts": {
+     "hunt": 0,
+     "quest": 0,
+     "boss": 0
+    },
+    "claimed": [],
+    "weekClaimed": [],
+    "loginDays": [],
+    "weekPoints": 0,
+    "expired": [
+     {
+      "id": "hunt",
+      "day": 20793,
+      "w": 0
+     },
+     {
+      "id": "login",
+      "day": 20793,
+      "w": 0
+     },
+     {
+      "id": "d40",
+      "day": 20793,
+      "w": 0
+     }
+    ]
+   }
+  },
+  "dw": {
+   "day": 20801,
+   "week": 20801,
+   "lastAt": 1797277571550,
+   "counts": {
+    "hunt": 0,
+    "quest": 0,
+    "boss": 0
+   },
+   "claimed": [],
+   "weekClaimed": [],
+   "loginDays": [],
+   "weekPoints": 0,
+   "expired": [
+    {
+     "id": "hunt",
+     "day": 20793,
+     "w": 0
+    },
+    {
+     "id": "login",
+     "day": 20793,
+     "w": 0
+    },
+    {
+     "id": "d40",
+     "day": 20793,
+     "w": 0
+    },
+    {
+     "id": "login",
+     "day": 20794,
+     "w": 0
+    },
+    {
+     "id": "w240",
+     "day": 20794,
+     "w": 1
+    }
+   ]
+  },
+  "san": [
+   {
+    "id": "d80",
+    "day": 108,
+    "w": 0
+   },
+   {
+    "id": "d80",
+    "day": 109,
+    "w": 0
+   },
+   {
+    "id": "d80",
+    "day": 110,
+    "w": 0
+   },
+   {
+    "id": "d80",
+    "day": 111,
+    "w": 0
+   },
+   {
+    "id": "d80",
+    "day": 112,
+    "w": 0
+   },
+   {
+    "id": "d80",
+    "day": 113,
+    "w": 0
+   },
+   {
+    "id": "d80",
+    "day": 114,
+    "w": 0
+   },
+   {
+    "id": "d80",
+    "day": 115,
+    "w": 0
+   },
+   {
+    "id": "d80",
+    "day": 116,
+    "w": 0
+   },
+   {
+    "id": "d80",
+    "day": 117,
+    "w": 0
+   },
+   {
+    "id": "d80",
+    "day": 118,
+    "w": 0
+   },
+   {
+    "id": "d80",
+    "day": 119,
+    "w": 0
+   }
+  ],
+  "uic": {
+   "all": {
+    "text": "SAAT HATASI",
+    "dis": true,
+    "h": 44
+   },
+   "sum": [
+    "Hazır 0",
+    "Alındı 0",
+    "Süresi geçti 5"
+   ],
+   "exp": [
+    {
+     "text": "Haftalık 240 etkinlik puanı Hafta 7 Ara – 13 Ara · ◆ 160 altın · ❖ 16 ruh tozu Süresi geçti",
+     "dis": true
+    },
+    {
+     "text": "Günlük giriş 7 Ara · ◆ 30 altın · ❖ 3 ruh tozu Süresi geçti",
+     "dis": true
+    },
+    {
+     "text": "40 etkinlik puanı 6 Ara · ◆ 40 altın · ❖ 4 ruh tozu Süresi geçti",
+     "dis": true
+    },
+    {
+     "text": "Günlük giriş 6 Ara · ◆ 30 altın · ❖ 3 ruh tozu Süresi geçti",
+     "dis": true
+    },
+    {
+     "text": "Günlük av 6 Ara · ◆ 40 altın · ❖ 4 ruh tozu Süresi geçti",
+     "dis": true
+    }
+   ],
+   "body": "GÜNLÜK PLAN · 0 hazır ödül\nETKİNLİK\n×\nGünlük\nTakvim\nÖdüller\nSefer\nGünlük yenilenme\nSaat hatası\nHaftalık\nSaat hatası\n\nCihaz saati geri alınmış. Ödüller geçici olarak kilitli.\n\nHazır\n0\nAlındı\n0\nSüresi geçti\n5\nSAAT HATASI\nGünlük ödüller\nGünlük giriş\n◆ 30 altın · ❖ 3 ruh tozu · ⇪ 1 Uçan Ayakkabı\nSaat hatası\n40 etkinlik puanı\n◆ 40 altın · ❖ 4 ruh tozu\nKilitli\n80 etkinlik puanı\n◆ 80 altın · ❖ 8 ruh tozu\nKilitli\n100 etkinlik puanı\n◆ 100 altın · ❖ 10 ruh tozu\nKilitli\nHaftalık ödüller\n\nGiriş 0/7 · Puan 0/700\n\nHaftalık 3 giriş\n◆ 120 altın · ❖ 12 ruh tozu\nKilitli\nHaftalık 5 giriş\n◆ 200 altın · ❖ 20 ruh tozu\nKilitli\nHaftalık 240 etkinlik puanı\n◆ 160 altın · ❖ 16 ruh tozu\nKilitli\nGörev ödülleri\nGünlük av\n◆ 40 altın · ❖ 4 ruh tozu\n0/12 · 40 puan\nKilitli\nGörev teslimi\n◆ 50 altın · ❖ 5 ruh tozu\n0/2 · 40 puan\nKilitli\nMücadele zaferi\n◆ 60 altın · ❖ 6 ruh tozu\n0/1 · 20 puan\nKilitli\nSüresi geçen ödüller\nHaftalık 240 etkinlik puanı\nHafta 7 Ara – 13 Ara · ◆ 160 altın · ❖ 16 ruh tozu\nSüresi geçti\nGünlük giriş\n7 Ara · ◆ 30 altın · ❖ 3 ruh tozu\nSüresi geçti\n40 etkinlik puanı\n6 Ara · ◆ 40 altın · ❖ 4 ruh tozu\nSüresi geçti\nGünlük giriş\n6 Ara · ◆ 30 altın · ❖ 3 ruh tozu\nSüresi geçti\nGünlük av\n6 Ara · ◆ 40 altın · ❖ 4 ruh tozu\nSüresi geçti\n\nHikâye ve boss zafer ödülleri burada tekrar alınmaz. Alınmamış günlük/haftalık ödüller dönem sonunda sona erer.\n\nOYUNA DÖN",
+   "overflow": false
+  },
+  "clock": {
+   "ok": false,
+   "why": "clock"
+  },
+  "rule": {
+   "r": "Açık · İncele",
+   "rd": "0 hazır ödül · 5 süresi geçti",
+   "c": "Açık · İncele"
+  }
+ },
+ "errors": [],
+ "pass": 18,
+ "total": 18,
+ "results": [
+  {
+   "name": "summary: only login ready, button shows count",
+   "pass": true
+  },
+  {
+   "name": "no horizontal overflow",
+   "pass": true
+  },
+  {
+   "name": "7 real rewards ready after daily progress",
+   "pass": true
+  },
+  {
+   "name": "save denied: wallet, claims and login day rolled back",
+   "pass": true
+  },
+  {
+   "name": "claim all: +400 altın +40 ruh tozu (+1 Uçan Ayakkabı up to cap)",
+   "pass": true
+  },
+  {
+   "name": "all 7 marked claimed, on disk too",
+   "pass": true
+  },
+  {
+   "name": "after claim: button disabled, Alındı 7",
+   "pass": true
+  },
+  {
+   "name": "double claim refused (claim all and single)",
+   "pass": true
+  },
+  {
+   "name": "next day resets daily claims, keeps login day in week",
+   "pass": true
+  },
+  {
+   "name": "rollover records ready-but-unclaimed as expired (Günlük av, its 40 puan, Günlük giriş)",
+   "pass": true
+  },
+  {
+   "name": "expired cards shown, button disabled \"Süresi geçti\"",
+   "pass": true
+  },
+  {
+   "name": "expired never claimable, wallet unchanged",
+   "pass": true
+  },
+  {
+   "name": "expired list persisted on disk and after reload",
+   "pass": true
+  },
+  {
+   "name": "week rollover: ready weekly rewards expire as week entries",
+   "pass": true
+  },
+  {
+   "name": "corrupt expired field sanitized, capped at 12, no duplicates",
+   "pass": true
+  },
+  {
+   "name": "clock moved back: button \"SAAT HATASI\" disabled, claim refused",
+   "pass": true
+  },
+  {
+   "name": "menu entries no longer \"Mekanik hazırlanıyor\"",
+   "pass": true
+  },
+  {
+   "name": "no page errors",
+   "pass": true
+  }
+ ]
+}

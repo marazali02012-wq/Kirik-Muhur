@@ -392,7 +392,7 @@ Aşağıdaki önerilerin hepsi aynı oyunda bulunmaz; farklı referanslardan uya
 - [ ] G01 Günlük/haftalık görev puanı ve basamak ödülleri; gerçek etkinlik takvimi, açılma, bitiş, geri sayım.
 - [ ] G02 Günlük giriş takvimi ve kaçırılmış gün davranışı; haftalık ödüller, aylık/özel dönem etkinlikleri.
 - [ ] G03 Hak, bilet, yenilenme, çevrim dışı süre, saat geri alma, tek ödül ve kayıt; online olunca yetkili sunucu saati.
-- [ ] G04 Ödül merkezi: hazır/alınmış/süresi geçmiş; otomatik görev ödülünü tekrar alma yok.
+- [ ] G04 Ödül merkezi: hazır/alınmış/süresi geçmiş; otomatik görev ödülünü tekrar alma yok. — V20 (05.12.2026): Etkinlik > Ödüller özet + HEPSİNİ AL (tek kayıt, ret durumunda tam geri alma), süresi geçen ödül kaydı ve listesi, 18/18 × 4 boyut ([rapor](../qa/G04-Odul-Merkezi/RAPOR.md)). Açık: başarı/sandık ödülleri (gerçek kaynak yok), posta (sunucu), fiziksel Android.
 - [ ] G05 Geri dönen oyuncu ve yeni başlayan telafi/rehberleri; bedava kaynakların kötüye kullanımına karşı kayıt ve hak.
 - [ ] G06 Sezon hedefleri, dönemsel koleksiyon; ücretli yükselme ile uyumlu koşullar, pass/VIP ayrıntıları açık.
 - [ ] G07 Kısıtlı XP dağıtımı ve 1–500+ doğal ilerleme ölçümleri; karakter, meslek, pet, binek ve lonca puanları ayrı.
