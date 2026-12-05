@@ -1,0 +1,406 @@
+{
+ "width": 360,
+ "steps": {
+  "pet-1": {
+   "shown": {
+    "Vuruş hasarı": "12 → 14",
+    "Saldırı aralığı": "3.40 sn → 3.28 sn",
+    "Kalıcı saldırı": "2 → 3",
+    "Kalıcı can": "7"
+   },
+   "before": {
+    "atk": 33,
+    "def": 13,
+    "hp": 258,
+    "speed": 156,
+    "pet": 1,
+    "mount": 1
+   },
+   "after": {
+    "atk": 34,
+    "def": 13,
+    "hp": 258,
+    "speed": 156,
+    "pet": 2,
+    "mount": 1
+   }
+  },
+  "pet-2": {
+   "shown": {
+    "Vuruş hasarı": "14 → 16",
+    "Saldırı aralığı": "3.28 sn → 3.16 sn",
+    "Kalıcı saldırı": "3 → 4",
+    "Kalıcı can": "7"
+   },
+   "before": {
+    "atk": 34,
+    "def": 13,
+    "hp": 258,
+    "speed": 156,
+    "pet": 2,
+    "mount": 1
+   },
+   "after": {
+    "atk": 35,
+    "def": 13,
+    "hp": 258,
+    "speed": 156,
+    "pet": 3,
+    "mount": 1
+   }
+  },
+  "pet-3": {
+   "shown": {
+    "Vuruş hasarı": "16 → 17",
+    "Saldırı aralığı": "3.16 sn → 3.04 sn",
+    "Kalıcı saldırı": "4 → 5",
+    "Kalıcı can": "7"
+   },
+   "before": {
+    "atk": 35,
+    "def": 13,
+    "hp": 258,
+    "speed": 156,
+    "pet": 3,
+    "mount": 1
+   },
+   "after": {
+    "atk": 36,
+    "def": 13,
+    "hp": 258,
+    "speed": 156,
+    "pet": 4,
+    "mount": 1
+   }
+  },
+  "pet-stop": {
+   "lv": 4,
+   "why": "Karakter seviyesi yetersiz"
+  },
+  "mount-1": {
+   "shown": {
+    "Biniş hızı": "%55 → %58",
+    "Kalıcı can": "14 → 18",
+    "Kalıcı savunma": "2 → 3"
+   },
+   "before": {
+    "atk": 36,
+    "def": 13,
+    "hp": 258,
+    "speed": 156,
+    "pet": 4,
+    "mount": 1
+   },
+   "after": {
+    "atk": 36,
+    "def": 14,
+    "hp": 262,
+    "speed": 156,
+    "pet": 4,
+    "mount": 2
+   }
+  },
+  "mount-2": {
+   "shown": {
+    "Biniş hızı": "%58 → %61",
+    "Kalıcı can": "18 → 21",
+    "Kalıcı savunma": "3 → 4"
+   },
+   "before": {
+    "atk": 36,
+    "def": 14,
+    "hp": 262,
+    "speed": 156,
+    "pet": 4,
+    "mount": 2
+   },
+   "after": {
+    "atk": 36,
+    "def": 15,
+    "hp": 265,
+    "speed": 156,
+    "pet": 4,
+    "mount": 3
+   }
+  },
+  "mount-3": {
+   "shown": {
+    "Biniş hızı": "%61 → %64",
+    "Kalıcı can": "21 → 25",
+    "Kalıcı savunma": "4 → 5"
+   },
+   "before": {
+    "atk": 36,
+    "def": 15,
+    "hp": 265,
+    "speed": 156,
+    "pet": 4,
+    "mount": 3
+   },
+   "after": {
+    "atk": 36,
+    "def": 16,
+    "hp": 269,
+    "speed": 156,
+    "pet": 4,
+    "mount": 4
+   }
+  },
+  "mount-stop": {
+   "lv": 4,
+   "why": "Karakter seviyesi yetersiz"
+  },
+  "petCombat": {
+   "dmg": 34,
+   "hits": 2,
+   "want": 17,
+   "cd": 3.04
+  },
+  "ride": {
+   "riding": true,
+   "ride": 255.84000000000003,
+   "walk": 156,
+   "mul": 1.6400000000000001
+  },
+  "wingButtons": [
+   [
+    "km3122Close",
+    "×",
+    false
+   ],
+   [
+    "km3144Role",
+    "Kahraman",
+    false
+   ],
+   [
+    "km3144WingTab",
+    "Kanatlar",
+    false
+   ],
+   [
+    "km3144Growth",
+    "Gelişim",
+    false
+   ],
+   [
+    "",
+    "‹",
+    false
+   ],
+   [
+    "",
+    "›",
+    false
+   ],
+   [
+    "",
+    "Kanat modeli",
+    false
+   ],
+   [
+    "",
+    "Karakter üzerinde",
+    false
+   ],
+   [
+    "km3144Hide",
+    "Gizle",
+    true
+   ],
+   [
+    "",
+    "✧Şafak KanatlarıSv 5 · 10. ana",
+    false
+   ],
+   [
+    "",
+    "✧Kristal KanatlarSv 10 · 10. a",
+    false
+   ],
+   [
+    "",
+    "✧Kor KanatlarıSv 18 · 10. ana ",
+    false
+   ],
+   [
+    "",
+    "AÇ",
+    false
+   ],
+   [
+    "",
+    "Temel",
+    true
+   ],
+   [
+    "",
+    "Taçlı",
+    true
+   ]
+  ],
+  "wing": {
+   "a": true,
+   "b": true,
+   "u": true,
+   "u2": true,
+   "n": 3,
+   "bonus": {
+    "atk": 6,
+    "def": 3,
+    "hp": 24
+   },
+   "shape": true,
+   "shapeSaved": "crest"
+  },
+  "reload": {
+   "before": {
+    "atk": 60,
+    "def": 25,
+    "hp": 407,
+    "speed": 156,
+    "pet": 4,
+    "mount": 4,
+    "look": "{\"costumes\":{},\"wings\":{\"feather\":3},\"costume\":null,\"wing\":\"feather\",\"wingHidden\":false,\"wingShape\":{\"feather\":\"crest\"}}"
+   },
+   "after": {
+    "atk": 60,
+    "def": 25,
+    "hp": 407,
+    "speed": 156,
+    "pet": 4,
+    "mount": 4,
+    "look": "{\"costumes\":{},\"wings\":{\"feather\":3},\"costume\":null,\"wing\":\"feather\",\"wingHidden\":false,\"wingShape\":{\"feather\":\"crest\"}}"
+   }
+  },
+  "overflow": false
+ },
+ "errors": [],
+ "checks": [
+  [
+   "pet level +1 at Sv1",
+   true
+  ],
+  [
+   "pet attack shown 2.0->3.0",
+   true
+  ],
+  [
+   "pet hit shown 14.0 == real 14",
+   true
+  ],
+  [
+   "pet level +1 at Sv2",
+   true
+  ],
+  [
+   "pet attack shown 3.0->4.0",
+   true
+  ],
+  [
+   "pet hit shown 16.0 == real 16",
+   true
+  ],
+  [
+   "pet level +1 at Sv3",
+   true
+  ],
+  [
+   "pet attack shown 4.0->5.0",
+   true
+  ],
+  [
+   "pet hit shown 17.0 == real 17",
+   true
+  ],
+  [
+   "pet capped by hero level",
+   true
+  ],
+  [
+   "mount level +1 at Sv1",
+   true
+  ],
+  [
+   "mount hp shown 14.0->18.0",
+   true
+  ],
+  [
+   "mount def shown 2.0->3.0",
+   true
+  ],
+  [
+   "mount speed shown %58.0 == real %58",
+   true
+  ],
+  [
+   "mount level +1 at Sv2",
+   true
+  ],
+  [
+   "mount hp shown 18.0->21.0",
+   true
+  ],
+  [
+   "mount def shown 3.0->4.0",
+   true
+  ],
+  [
+   "mount speed shown %61.0 == real %61",
+   true
+  ],
+  [
+   "mount level +1 at Sv3",
+   true
+  ],
+  [
+   "mount hp shown 21.0->25.0",
+   true
+  ],
+  [
+   "mount def shown 4.0->5.0",
+   true
+  ],
+  [
+   "mount speed shown %64.0 == real %64",
+   true
+  ],
+  [
+   "mount capped by hero level",
+   true
+  ],
+  [
+   "pet hits in real tick",
+   true
+  ],
+  [
+   "mount riding speed",
+   true
+  ],
+  [
+   "wing unlock/equip/up",
+   true
+  ],
+  [
+   "wing bonus applied",
+   true
+  ],
+  [
+   "wing shape at 3 stars",
+   true
+  ],
+  [
+   "persist after reload",
+   true
+  ],
+  [
+   "no horizontal overflow",
+   true
+  ],
+  [
+   "no page errors",
+   true
+  ]
+ ],
+ "passed": true
+}

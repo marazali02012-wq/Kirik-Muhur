@@ -1586,4 +1586,7 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
 - [x] 08.1 / KFS-E04 gösterilen üstün nitelikler (Kritik, Zırh kırma): gerçek vuruş formülü, ekipman farkı ve sınırlar 360/393'te doğrulandı; ondalık gösterimi "%0,5" olarak düzeltildi (V6 `887ed0ec…`). [Rapor](../qa/08.1-E04-Ust-Nitelik/RAPOR.md).
 - [ ] KFS-E04 ek nitelikler (isabet/kaçınma, kritik hasarı/direnci, hasar azaltma) oyunda yok; denge ve kaynak kararı gerekiyor.
 - [x] 08.1 malzeme kimliği/miktar/kaynak/tüketici tablosu: 7 kaynak, 10 kullanım, kader, bilet ve kart gerçek fonksiyonlarla ölçüldü; altın/toz metnindeki eksik kaynak (boss/kule, etkinlik, gelişim) ve kullanımlar (beceri, kostüm/kanat, İlahi Mühür, Ruh Donanımı) düzeltildi (V7 `24c21db2…`, V6 27/35 → V7 35/35). KFS-E02 mücevher kaynağı (Sv1 üretim, üstü 3→1 birleştirme) doğrulandı. [Rapor](../qa/08.1-Malzeme-Tablosu/RAPOR.md).
-- [ ] Sıradaki 08.1: KFS-E06 set taşı kutusu. Fiziksel Android açık.
+- [ ] 08.1 / KFS-E06 set taşı kutusu: oyunda set taşı kavramı yok; gerçek kaynağı 14.2 Onur Mağazası. Kaynaksız kutu sahte sistem olacağından eklenmedi; set kompozisyonu kararıyla birlikte 14.2'de.
+- [x] 09.1 / KFS-E07–E09 mevcut katman: pet/binek yükseltme, seviye sınırı, ekranda yazan ↔ uygulanan stat, pet gerçek vuruşu, biniş hızı, kanat aç/kuşan/yükselt/şekil ve kalıcılık V7'de 31/31 (360, 393); kod değişikliği gerekmedi. [Rapor](../qa/09.1-Yoldas-Kanat/RAPOR.md).
+- [ ] 09.1 açık: pet/binek evrimi, haplar, Mürekkep Bambu, kanat esansları oyunda yok; referans kanıtı + kaynak + denge kararı bekliyor.
+- [ ] Sıradaki: 11.x kule (500 kat, her 5. kat boss, 500 sonrası peri) denetimi; 10.1 ışınlanma eşyası kaynak kararı.
