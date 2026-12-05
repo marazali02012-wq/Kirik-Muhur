@@ -2,7 +2,7 @@
 import hashlib,json,os,pathlib,sys
 from playwright.sync_api import sync_playwright
 root=pathlib.Path(".").resolve()
-assert hashlib.sha256((root/"index.html").read_bytes()).hexdigest() in {"880ed0bdd3791c423fa3ac2a347dcd89b2873e8759bdd4095269e78afa385213","c22315f49290b4cc4a61b90e4e4118f9fbbfe7c91689b1b98e4abbcc0bef1cef"}
+assert hashlib.sha256((root/"index.html").read_bytes()).hexdigest() in {"880ed0bdd3791c423fa3ac2a347dcd89b2873e8759bdd4095269e78afa385213","c22315f49290b4cc4a61b90e4e4118f9fbbfe7c91689b1b98e4abbcc0bef1cef","82b30d82b68bd84c8029afe12dd0de5359371313b4e81ce778e5add1683061f3"}
 raw=(root/"seed.json").read_bytes()
 assert hashlib.sha256(raw).hexdigest() in {"d8de7b5679b011f09651147869be50a350fb6de836ff4f3197342a10cc274c16","6d43170196a02b5e8d397f3445b1013b4f4a99640931dca321bb512bb75c2c33"}
 record=json.loads(raw)["save"]

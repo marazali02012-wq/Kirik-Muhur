@@ -1565,7 +1565,7 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
 - [x] P0 / M04–M10 / Q03 alt düzeltmesi. Bekleyen kılıç/mühür darbeleri ve büyü mermisi duraklamada iptal ediliyor. Yoldaşın otomatik hasarı Devam Et'e kadar duruyor. Altı Chromium koşulu, kalıcı kayıt, tek NPC ödülü ve eski sekme kapanışı doğrulandı. [Kaynak, test, önce/sonra ve açıklar](../qa/FBX15-P0-Savas-Duraklatma/RAPOR.md).
 - [x] Tam HTML, CRC/SHA-256 ve TEST ZIP kaydı. ZIP iki isteğe bağlı parça halinde de hazırlanmıştır. [Dosyalar ve boyutlar](../releases/FBX15-P0-Savas-Duraklatma/BIRLESTIRME.md).
 - [ ] P0 ve Q03 genel kabulü, fiziksel Android, ölüm/dirilme/aynı göreve dönüş ve ileri görevler açık. Arşiv VM'de iki sürümde de aynı 39/50 test `kmHasOwn` bağlamı eksikliğinden başarısız. 08.1 ve P1/ileri aşamalar bekliyor.
-- [ ] Q03 görsel kenar durumu. Ruh Ormanı geçit etiketi kamera kenarındayken sol taraftan kırpılıyor. Eski ve yeni savaş karelerinde görüldü. [Gerçek ekran](../qa/FBX15-P0-Savas-Duraklatma/gorsel/jump-once-sonra.jpg).
+- [x] 05.12.2026 V5'te düzeldi ([rapor](../qa/FBX15-P0-Q03-Gecit-Kenar/RAPOR.md)). Tarihsel: Q03 görsel kenar durumu. Ruh Ormanı geçit etiketi kamera kenarındayken sol taraftan kırpılıyor. Eski ve yeni savaş karelerinde görüldü. [Gerçek ekran](../qa/FBX15-P0-Savas-Duraklatma/gorsel/jump-once-sonra.jpg).
 
 ### 04.12.2026 · FBX15-P0-Dirilme-Rotası
 
@@ -1573,11 +1573,12 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
 - [x] Tam HTML ve iki parçalı ZIP kaydı. [CRC, boyut ve SHA-256](../releases/FBX15-P0-Dirilme-Rotasi/BIRLESTIRME.md).
 - [ ] Sıradaki P0 kabulü fiziksel Android, zindan ölümü ve ileri görevlerin kayıt/rota/ödül zinciri. 08.1 ve P1/ileri aşamalar bekliyor.
 - [x] XP Zindanı ve XP Arena yenilgi regresyonu 2/2. Yenilgi ödülü yok, tek hak düşüyor, duraklatılmış ana dünya kaydı korunuyor. Oyun ve ZIP aynı. [Sonuç ve ilk başarısız doğrulama](../qa/FBX15-P0-Dirilme-Rotasi/RAPOR.md#ek-regresyon--xp-zindanı-ve-xp-arena-yenilgisi).
-- [ ] XP PvE sonuç HUD'ı. Yenilgi modalının altında önceki tam HP çizimi kalıyor. Gerçek can 0 ve yenilgi/ödül sonucu doğru. [Ekran kanıtı](../qa/FBX15-P0-Dirilme-Rotasi/gorsel/pve-yenilgi-ve-donus.jpg).
+- [x] 05.12.2026 V4'te düzeldi ([rapor](../qa/FBX15-P0-PvE-Sonuc-HUD/RAPOR.md)). Tarihsel: XP PvE sonuç HUD'ı. Yenilgi modalının altında önceki tam HP çizimi kalıyor. Gerçek can 0 ve yenilgi/ödül sonucu doğru. [Ekran kanıtı](../qa/FBX15-P0-Dirilme-Rotasi/gorsel/pve-yenilgi-ve-donus.jpg).
 - [x] P0 arşiv VM düzeneği. `kmHasOwn` gerçek aday HTML'den yüklendi. Güncel FBX15-P0-Dirilme-Rotası 50/50 ve eski P0.7 50/50. Önceki 39/50 hata kayıtları korundu. [Yöntem ve TAP](../qa/legacy-regression/RAPOR.md).
 
 ### 05.12.2026 · FBX15-P0-Yeni-Oyun-Niyeti (Claude dalı `ccr-73eb4179-ft2htl`)
 - [x] Dal birleşimi: main + `kirik-muhur-3-224-superpowers-qa` + `kirik-muhur/fbx15-p0-savas-duraklatma`. V2 HTML (`880ed0bd…`) Drive olmadan depodaki Dirilme-Rotası + `cift-ret/patch_handoff_retry.py` ile birebir yeniden üretildi.
 - [x] P0 kayıt güvenliği: onaylı Yeni Oyun silmesi ile sıfırlama niyeti aynı IndexedDB işleminde; açılışta tek sahip altında tam bayt eşleşmesiyle tamamlanır, çelişkide kahraman korunur. 360/393 gerçek Chromium: RED 2/2 → temiz yeni oyun 2/2; iptal 2/2; önceki sıfırlama/devir/kurtarma/bozuk kayıt 28/28 her iki sürümde; yeni kenar durumları 14/14; arşiv VM 50/50; doğal 75 sn oyun ve gerçek Ayarlar→Yeni Oyun aynı sonuç; görsel fark 0. [Rapor](../qa/FBX15-P0-Kayit-Sekme/yeni-oyun-atomik-niyet/RAPOR.md) · [TEST ZIP](../releases/FBX15-P0-Yeni-Oyun-Niyeti/BIRLESTIRME.md).
 - [ ] Drive sentetik profili ve doğal Chrome profili gerektiren 5 kayıt testi bu oturumda koşulamadı (erişim yok); yeni sentetik profil ile eşdeğer ölçüt kullanıldı. Fiziksel Android/WebView, genel P0 kabulü, ana dal ve Play açık. 08.1 ve P1 bekliyor.
-- [ ] Sıradaki P0: açık kalan Q03 maddeleri (Ruh Ormanı geçit etiketi kenar kırpması, XP PvE yenilgi HUD'ında eski tam HP çizimi), ardından FBX15 savaş/görev P0 genel kabul turu.
+- [x] PvE sonuç HUD'ı (V4) ve geçit etiketi kenar kırpması (V5) düzeltildi; V5 TEST ZIP `releases/FBX15-P0-Q03-Gecit-PvE-HUD/`, HTML `82b30d82…`.
+- [ ] Sıradaki: 08.1 (bacak koruyucu ve eksik temel yuva, malzeme kimliği/miktar/kaynak/tüketici). P0 genel kabulü ve fiziksel Android açık.
