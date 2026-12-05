@@ -9,4 +9,6 @@ Tek `index.html`. Zincir: V10 (`a7bdaafd…`, [paket](../12.1-V10-Cevrimdisi/BIR
 | `…zip.part00` | 27000000 | `0ee0b3cd1e3d2e67cca16766366916414e67a2a5f98fc1baf8864f1929f82148` |
 | `…zip.part01` | 25435183 | `ec52535832e9fedee0debfef97d0a7fbea72358f6e09f8e3975bfcc9a7afb330` |
 
+Tam ZIP bölünmeden de bu klasörde: `Kirik_Muhur_10_1_V11_TEST.zip` (kullanıcı isteği, 05.12.2026; GitHub Releases bu oturumda kapalı). Parçalar eski yöntemle korunuyor.
+
 `cat Kirik_Muhur_10_1_V11_TEST.zip.part00 Kirik_Muhur_10_1_V11_TEST.zip.part01 > Kirik_Muhur_10_1_V11_TEST.zip && unzip -t Kirik_Muhur_10_1_V11_TEST.zip` · Windows: `copy /b …part00+…part01 Kirik_Muhur_10_1_V11_TEST.zip`. ZIP Drive'a yüklenmedi (52 MB araçla gönderilemiyor); hash notu Drive'a yazıldı. Ana dal, `index.html`, Play ve canlı sürüm değişmedi.
