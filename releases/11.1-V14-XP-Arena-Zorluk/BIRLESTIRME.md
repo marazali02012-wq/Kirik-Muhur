@@ -9,4 +9,4 @@ Tek `index.html`. Zincir: V13 (`1ff98dc8…`, [paket](../12.2-V13-Gunluk-Av/BIRL
 | `…zip.part00` | 27000000 | `45808b4b812cd03e0c7d1fb7ea9c60c55baa6b46c6e62b1db5e921d64c3e188a` |
 | `…zip.part01` | 25440591 | `98745ca5f32ccaf99c09ff85a93c4633620b458a170f4068286e7789e7343ee6` |
 
-Tam ZIP bölünmeden bu klasörde; parçalar eski yöntemle de korunuyor (`cat …part00 …part01 > …zip`, Windows `copy /b`). Drive'a henüz yüklenmedi. Ana dal, `index.html`, Play ve canlı sürüm değişmedi.
+Tam ZIP bölünmeden bu klasörde; parçalar eski yöntemle de korunuyor (`cat …part00 …part01 > …zip`, Windows `copy /b`). Drive: `Kirik_Muhur_V14_TEST_parcali` klasöründe 8 parça (7 MB, `.p00`–`.p07`) + `BIRLESTIRME_V14.txt`. Ana dal, `index.html`, Play ve canlı sürüm değişmedi.

@@ -11,4 +11,5 @@ Tek `index.html`. Zincir: V14 (`493397f2…`, [paket](../11.1-V14-XP-Arena-Zorlu
 
 - Tam ZIP bölünmeden bu klasörde duruyor.
 - Parçalar eski yöntemle birleştirilebilir: `cat …part00 …part01 > …zip` (Windows'ta `copy /b`).
+- Drive: `Kirik_Muhur_V15_TEST_parcali` klasöründe 8 parça (7 MB, `.p00`–`.p07`) + `BIRLESTIRME_V15.txt`.
 - Ana dal, `index.html`, Play ve canlı sürüm değişmedi.
