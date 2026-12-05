@@ -36,3 +36,18 @@ Gelişim > Pet/Binek ekranı (`km3129Comp`) "Mevcut → sonraki" değerlerini ke
 
 ## Tekrar
 `CHROME=/yol/chrome python3 test_companion_wing.py index.html seed.json 393 cikti/` (ve 360).
+
+## Test kararsızlığının kök nedeni (05.12.2026, V18 üzerinde)
+- **Belirti:** V16 ve V17 gerilemesinde son kontrol olan "no horizontal overflow" bazen `None` döndü (30/31). Yeniden çalıştırınca geçti.
+- **Kanıt:** başarısız koşunun kaydında kontrol anında `km325RewardOpen: true`. Geçen koşularda `false`.
+- **Oyun davranışı doğru:**
+  - Ödül penceresi açıkken `km3124Category` bilerek `false` döner (`km196`/`km197` koruması, ödül sırası).
+  - Doğrudan deneyle doğrulandı: ödül açıkken Gelişim > Pet ekranı açılmıyor.
+- **KÖK NEDEN (testte):**
+  - Yeniden yüklemeden sonra sentetik seviye sıçraması **iki** seviye ödülü üretiyor. Zaman kaydı: ilk okumada `açık=1, kuyruk=1`.
+  - Birincisi DEVAM ile kapanınca ikincisi bir oyun tikinden sonra açılıyor.
+  - Eski döngü yalnız 300 ms sonra "pencere açık mı" diye bakıyordu, kuyruğa bakmıyordu. Yük altında ikinci pencere geç açılınca döngü çıkıyor, menü kontrolü engellenmiş menüye çarpıyordu.
+- **Düzeltme:** test her ödülü kapatıyor ve devam etmek için kuyruğun boş, pencerenin kapalı olduğu 1,5 sn sessizlik bekliyor. Bu bekleme ayrı bir kontrol olarak eklendi; taşma kontrolü gevşetilmedi. Oyun kodu değişmedi. Bekleme zaman kaydı `rewardSettle` olarak sonuçta tutuluyor.
+- **Sonuç:** V18 üzerinde yeni testin 7 koşusu 360'ta ve 1 koşusu 393'te geçti, hepsi 32/32.
+  - Tipik zaman kaydı (ms, açık, kuyruk): `(0,1,1) (432,1,0) (849,0,0) …`
+  - Eski test aynı oturumda 3/3 geçti; hata yük altında ortaya çıkıyor, her koşuda değil.

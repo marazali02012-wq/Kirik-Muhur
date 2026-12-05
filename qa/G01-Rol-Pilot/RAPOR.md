@@ -66,4 +66,4 @@ Hepsi V17 üzerinde, 360×800, Chromium:
 - Sanat kabulü sizde (V-G07). Otomatik test, sanat onayı yerine geçmez.
 - Fiziksel Android, FPS ve ısınma ölçülmedi.
 - Rol ekranı dışındaki G01 boşlukları (örneğin Beceri ve Kader sekmeleri) ayrı maddeler olarak kaldı.
-- 09.1 testindeki rastgele `.km3129screen` hatasının kök nedeni henüz bulunmadı.
+- 09.1 testindeki rastgele `.km3129screen` hatasının kök nedeni bulundu: test, ikinci seviye ödülü penceresini beklemiyordu; oyun doğru davranıyor. [Ayrıntı](../09.1-Yoldas-Kanat/RAPOR.md#test-kararsızlığının-kök-nedeni-05122026-v18-üzerinde)
