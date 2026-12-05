@@ -1,0 +1,70 @@
+[
+ {
+  "status": "won",
+  "wave": 3,
+  "left": 144.0502000000001,
+  "diff": 1,
+  "hp": 823,
+  "level": 30,
+  "hero": {
+   "tier": 5,
+   "atk": 355,
+   "def": 358,
+   "hp": 831,
+   "power": 1523
+  },
+  "entered": true,
+  "seconds": 6.3
+ },
+ {
+  "status": "won",
+  "wave": 3,
+  "left": 135.0338999999971,
+  "diff": 2,
+  "hp": 1801,
+  "level": 80,
+  "hero": {
+   "tier": 7,
+   "atk": 588,
+   "def": 513,
+   "hp": 1821,
+   "power": 2593
+  },
+  "entered": true,
+  "seconds": 15.3
+ },
+ {
+  "status": "won",
+  "wave": 3,
+  "left": 130.6006999999948,
+  "diff": 3,
+  "hp": 2097,
+  "level": 150,
+  "hero": {
+   "tier": 10,
+   "atk": 922,
+   "def": 743,
+   "hp": 3211,
+   "power": 4128
+  },
+  "entered": true,
+  "seconds": 19.8
+ },
+ {
+  "status": "won",
+  "wave": 3,
+  "left": 144.13360000000017,
+  "diff": 0,
+  "hp": 824,
+  "level": 30,
+  "hero": {
+   "tier": 5,
+   "atk": 355,
+   "def": 358,
+   "hp": 831,
+   "power": 1523
+  },
+  "entered": true,
+  "seconds": 6.3
+ }
+]

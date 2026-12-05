@@ -81,6 +81,10 @@ with sync_playwright() as p:
     re_ = t.evaluate(stats + "&&{...(" + stats + "),look:JSON.stringify(km3134San(state.look134))}")
     S['reload'] = {'before': snap, 'after': re_}
     check('persist after reload', {k: snap[k] for k in ('pet', 'mount', 'look', 'atk', 'def', 'hp')} == {k: re_[k] for k in ('pet', 'mount', 'look', 'atk', 'def', 'hp')}, (snap, re_))
+    for _ in range(10):   # the synthetic Sv jump's level reward may open after reload; close it with DEVAM
+        if not t.evaluate('km325RewardOpen'): break
+        t.locator('#km325RewardOk').tap(); t.wait_for_timeout(300)
+    S['beforeOverflow'] = t.evaluate("({reward:km325RewardOpen,h1:document.querySelector('#modalBody h1')?.textContent||null,can:km3134Can(),mode:state.mode,hp:state.player.hp})")
     S['overflow'] = t.evaluate("(()=>{km3124Category('growth',1);const a=document.querySelector('.km3129screen');return a?a.scrollWidth>a.clientWidth+1:null})()")
     check('no horizontal overflow', S['overflow'] is False)
     br.close()

@@ -1592,4 +1592,6 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
 - [x] 11.x Mühür Kulesi 500 kat / her 5. kat büyük boss / 500 sonrası Peri: tablo, kapılar, Kat 500 gerçek giriş ve zafer, tek ödül, 500/500 durumu, Peri dönüşümü, Peri XP ve kalıcılık V7'de 19/19 (360, 393); kod değişikliği gerekmedi. [Rapor](../qa/11-Kule-500-Peri/RAPOR.md).
 - [ ] 11.x açık: 1→500 doğal denge eğrisi ve Peri 100 tavanının tarayıcı testi.
 - [x] 08.2 yıldız/renk kuralı: füzyon tarif menüsü eski "Altın/Kızıl/Pembe/Prizmatik" adlarından kural adlarına bağlandı (V8 `5b1eb20e…`, V7 27/32 → V8 32/32). [Rapor](../qa/08.2-Yildiz-Renk/RAPOR.md).
-- [ ] Sıradaki: 11.1 zindan zorlukları ve bilet/hak ayrımı denetimi; 10.1 ışınlanma eşyası kaynak kararı.
+- [x] 11.1 XP Zindanı dört zorluk (Normal/Zor/Kâbus/Cehennem): ortak günlük hak, girişte sabit zorluk, düşman ölçeği, XP çarpanı, zorluk başına tek seferlik ilk zafer ödülü, kayıt hatasında tam geri alma; önerilen değerlerle (V9 `30ad1b0b…`, 19/19 ×2, denge ölçümü raporda). [Rapor](../qa/11.1-XP-Zindan-Zorluk/RAPOR.md).
+- [ ] 11.1 açık: para/kaynak zindanı, Yeşim Kolye Parçası → bilet tarifi, XP Arenası zorlukları.
+- [ ] Sıradaki: 12.1 çevrim dışı eğitim (referans 20 saat, 1,5×/1 saat) ve 10.1 ışınlanma eşyası; önerilen değerlerle.

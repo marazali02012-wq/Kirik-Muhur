@@ -1,0 +1,270 @@
+{
+ "width": 393,
+ "steps": {
+  "table": "Görev ödülü · Av · Boss ve kule zaferi · Zindan ilk zaferi · Eşya eritme · Etkinlik ve gelişim ödülü | Görev ödülü · Dünya ganimeti · Boss ve kule zaferi · Zindan ilk zaferi · Eşya eritme · Etkinlik ve gelişim ödülü",
+  "detail0": {
+   "buttons": [
+    {
+     "i": 0,
+     "on": "true",
+     "dis": false,
+     "t": "Normal XP ×1"
+    },
+    {
+     "i": 1,
+     "on": "false",
+     "dis": false,
+     "t": "Zor İlk zafer ödülü"
+    },
+    {
+     "i": 2,
+     "on": "false",
+     "dis": true,
+     "t": "Kâbus Sv 80"
+    },
+    {
+     "i": 3,
+     "on": "false",
+     "dis": true,
+     "t": "Cehennem Sv 150"
+    }
+   ],
+   "facts": "Giriş şartı\nSv 4 · 3 ana görev\nGünlük hak\n2/2 · 00.00 yenilenir\nSüre\n02:30\nZafer ödülü\n2660 XP · tavanla sınırlı\nNormal av XP\n0/95 bugün\nZorluk\nNormal · düşman can ×1 · saldırı ×1",
+   "enter": false,
+   "note": "Hak girişte düşer. Yenilgi, süre dolması ve çıkışta XP verilmez. Boss bileti kullanılmaz. Dört zorluk aynı günlük hakkı kullanır.",
+   "overflow": false
+  },
+  "detail1": {
+   "buttons": [
+    {
+     "i": 0,
+     "on": "false",
+     "dis": false,
+     "t": "Normal XP ×1"
+    },
+    {
+     "i": 1,
+     "on": "true",
+     "dis": false,
+     "t": "Zor İlk zafer ödülü"
+    },
+    {
+     "i": 2,
+     "on": "false",
+     "dis": true,
+     "t": "Kâbus Sv 80"
+    },
+    {
+     "i": 3,
+     "on": "false",
+     "dis": true,
+     "t": "Cehennem Sv 150"
+    }
+   ],
+   "facts": "Giriş şartı\nSv 4 · 3 ana görev\nGünlük hak\n2/2 · 00.00 yenilenir\nSüre\n02:30\nZafer ödülü\n3325 XP · tavanla sınırlı\nNormal av XP\n0/95 bugün\nZorluk\nZor · düşman can ×1,6 · saldırı ×1,35\nİlk zafer\n+400 altın · +30 ruh tozu · bir kez",
+   "enter": false,
+   "note": "Hak girişte düşer. Yenilgi, süre dolması ve çıkışta XP verilmez. Boss bileti kullanılmaz. Dört zorluk aynı günlük hakkı kullanır.",
+   "overflow": false
+  },
+  "run1": {
+   "info": {
+    "diff": 1,
+    "hp": [
+     846,
+     846
+    ],
+    "atk": [
+     52,
+     52
+    ],
+    "lv": 35
+   },
+   "res": {
+    "status": "won",
+    "reward": {
+     "xp": 0,
+     "failed": true
+    },
+    "coins": 1950,
+    "mat": 124,
+    "first": false,
+    "left": 1,
+    "text": "XP Zindanı · Zor\nZAFER\n✦\nKayıt başarısız\n\nAna dünya ilerlemesi korunur\n\nGünlük hak: 1/2\n\nTEKRAR DENEİÇERİK MENÜSÜNE DÖN"
+   },
+   "base": {
+    "c": 1950,
+    "m": 124,
+    "xp": 0,
+    "lv": 35,
+    "left": 2
+   }
+  },
+  "run2": {
+   "info": {
+    "diff": 1,
+    "hp": [
+     846,
+     846
+    ],
+    "atk": [
+     52,
+     52
+    ],
+    "lv": 35
+   },
+   "res": {
+    "status": "won",
+    "reward": {
+     "xp": 3325,
+     "levels": 1,
+     "diff": 1,
+     "first": {
+      "gold": 400,
+      "dust": 30
+     }
+    },
+    "coins": 2350,
+    "mat": 154,
+    "first": true,
+    "left": 0,
+    "text": "XP Zindanı · Zor\nZAFER\n✦\n+3325 XP\n\nSeviye +1\n\nİlk Zor zaferi: +400 altın · +30 ruh tozu\n\nGünlük hak: 0/2 • 9:55:06\n\nTEKRAR DENEİÇERİK MENÜSÜNE DÖN"
+   }
+  },
+  "detail3": {
+   "buttons": [
+    {
+     "i": 0,
+     "on": "false",
+     "dis": false,
+     "t": "Normal XP ×1"
+    },
+    {
+     "i": 1,
+     "on": "true",
+     "dis": false,
+     "t": "Zor XP ×1,25"
+    },
+    {
+     "i": 2,
+     "on": "false",
+     "dis": true,
+     "t": "Kâbus Sv 80"
+    },
+    {
+     "i": 3,
+     "on": "false",
+     "dis": true,
+     "t": "Cehennem Sv 150"
+    }
+   ],
+   "facts": "Giriş şartı\nSv 4 · 3 ana görev\nGünlük hak\n0/2 · 00.00 yenilenir\nSüre\n02:30\nZafer ödülü\n3420 XP · tavanla sınırlı\nNormal av XP\n0/95 bugün\nZorluk\nZor · düşman can ×1,6 · saldırı ×1,35",
+   "enter": true,
+   "note": "Hak girişte düşer. Yenilgi, süre dolması ve çıkışta XP verilmez. Boss bileti kullanılmaz. Dört zorluk aynı günlük hakkı kullanır.",
+   "overflow": false
+  },
+  "forced": {
+   "ok": false,
+   "run": false
+  },
+  "reload": {
+   "before": {
+    "c": 2350,
+    "m": 154,
+    "first": true,
+    "lv": 36,
+    "xp": 0
+   },
+   "after": {
+    "c": 2350,
+    "m": 154,
+    "first": true,
+    "lv": 36,
+    "xp": 0
+   }
+  },
+  "fallback": {
+   "ok": true,
+   "diff": 0
+  }
+ },
+ "errors": [],
+ "checks": [
+  [
+   "material table names dungeon first win",
+   true
+  ],
+  [
+   "4 difficulties; Sv35 opens Normal+Zor only",
+   true
+  ],
+  [
+   "shared daily right is stated",
+   true
+  ],
+  [
+   "locked Kâbus cannot be chosen",
+   true
+  ],
+  [
+   "Zor selected, prize x1.25 and first-win line shown",
+   true
+  ],
+  [
+   "no horizontal overflow",
+   true
+  ],
+  [
+   "run fixed at Zor; wave-1 enemies HP x1.6",
+   true
+  ],
+  [
+   "save failure at victory: no XP, no bonus, no first flag",
+   true
+  ],
+  [
+   "first-win still pending after rollback",
+   true
+  ],
+  [
+   "Zor win: XP x1.25 and one-time 400 gold + 30 dust",
+   true
+  ],
+  [
+   "result screen names difficulty and bonus",
+   true
+  ],
+  [
+   "two entries used from one shared right",
+   true
+  ],
+  [
+   "reset countdown reads h:mm:ss",
+   true
+  ],
+  [
+   "no third entry on any difficulty",
+   true
+  ],
+  [
+   "Zor no longer offers the first win",
+   true
+  ],
+  [
+   "forced entry without right is refused",
+   true
+  ],
+  [
+   "persist after reload (first flag, wallet, XP)",
+   true
+  ],
+  [
+   "locked choice falls back to Normal",
+   true
+  ],
+  [
+   "no page errors",
+   true
+  ]
+ ],
+ "passed": true
+}
