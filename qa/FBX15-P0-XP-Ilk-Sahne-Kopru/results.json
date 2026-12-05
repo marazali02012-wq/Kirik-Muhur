@@ -1,0 +1,104 @@
+[
+  {
+    "width": 360,
+    "mode": "abort",
+    "old_world_byte_exact": true,
+    "row_missing": true,
+    "used": 0,
+    "native_abort_handler_observed": true
+  },
+  {
+    "width": 360,
+    "mode": "done",
+    "strict_initial": true,
+    "scene": {
+      "id": "4bb613fb-0861-485d-a06e-f7aaab15ebf3",
+      "seed": 4026006496,
+      "zone": "arena",
+      "clock": 90,
+      "wave": 1,
+      "actor": [
+        850,
+        600,
+        237,
+        86,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "foe": [
+        "km3132-1-0",
+        930,
+        445,
+        267,
+        0
+      ],
+      "xp": 17,
+      "used": 1,
+      "paused": true,
+      "auto": false
+    },
+    "before_scene_not_open_after_commit": true
+  },
+  {
+    "width": 360,
+    "mode": "queued",
+    "native_queued_close": true,
+    "old_world_byte_exact": true,
+    "row_missing": true,
+    "used": 0
+  },
+  {
+    "width": 393,
+    "mode": "abort",
+    "old_world_byte_exact": true,
+    "row_missing": true,
+    "used": 0,
+    "native_abort_handler_observed": true
+  },
+  {
+    "width": 393,
+    "mode": "done",
+    "strict_initial": true,
+    "scene": {
+      "id": "6b3e94b5-cb72-4731-9d35-ae8ba7eb407b",
+      "seed": 3893308559,
+      "zone": "arena",
+      "clock": 90,
+      "wave": 1,
+      "actor": [
+        850,
+        600,
+        237,
+        86,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "foe": [
+        "km3132-1-0",
+        930,
+        445,
+        267,
+        0
+      ],
+      "xp": 17,
+      "used": 1,
+      "paused": true,
+      "auto": false
+    },
+    "before_scene_not_open_after_commit": true
+  },
+  {
+    "width": 393,
+    "mode": "queued",
+    "native_queued_close": true,
+    "old_world_byte_exact": true,
+    "row_missing": true,
+    "used": 0
+  }
+]
