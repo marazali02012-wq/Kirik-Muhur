@@ -1,0 +1,587 @@
+{
+  "diagnosticOnly": true,
+  "sha256": "4d57ef554acec5b174a40365c6e0098c8348cbab1372dd76a2543879f3825a61",
+  "total": 8,
+  "midBattle": [
+    {
+      "mode": "commit",
+      "width": 360,
+      "initial": {
+        "id": "c3b33fac-b970-4e76-828a-d2469763ba6f",
+        "frame": 0,
+        "rng": 3324191066,
+        "clock": 90,
+        "scene": [
+          850,
+          600,
+          237,
+          86,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          930,
+          445,
+          267,
+          0,
+          false,
+          null
+        ],
+        "motion": {
+          "moveTarget": null,
+          "path": [],
+          "pathDestination": "",
+          "flash": [],
+          "deathFX": [],
+          "km329Shots": [],
+          "km329Glow": 0,
+          "normal": null,
+          "visual": {
+            "dir": 0,
+            "attackDir": 0,
+            "kind": "attack"
+          }
+        },
+        "xp": 17,
+        "used": 1,
+        "paused": true
+      },
+      "pending": {
+        "id": "c3b33fac-b970-4e76-828a-d2469763ba6f",
+        "frame": 32,
+        "rng": 3809360798,
+        "clock": 88.7199999999998,
+        "scene": [
+          936.4145589086226,
+          455.3693171950425,
+          230,
+          86,
+          0.76,
+          0,
+          0,
+          0,
+          0,
+          0.64,
+          917.0528941493621,
+          471.7004733046682,
+          237,
+          1.2199999999999993,
+          false,
+          "km3132-1-0"
+        ],
+        "motion": {
+          "moveTarget": null,
+          "path": [],
+          "pathDestination": "",
+          "flash": [],
+          "deathFX": [],
+          "km329Shots": [],
+          "km329Glow": 0,
+          "normal": {
+            "enemy": "km3132-1-0",
+            "extra": null
+          },
+          "visual": {
+            "dir": 14,
+            "attackDir": 14,
+            "kind": "attack"
+          }
+        },
+        "xp": 17,
+        "used": 1,
+        "paused": true
+      },
+      "after_actual_close": {
+        "id": "c3b33fac-b970-4e76-828a-d2469763ba6f",
+        "frame": 40,
+        "rng": 2881543584,
+        "clock": 88.39999999999975,
+        "scene": [
+          936.4145589086226,
+          455.3693171950425,
+          230,
+          86,
+          0.43999999999999984,
+          0,
+          0,
+          0,
+          0,
+          0.32,
+          917.0528941493621,
+          471.7004733046682,
+          207,
+          0.899999999999999,
+          false,
+          "km3132-1-0"
+        ],
+        "motion": {
+          "moveTarget": null,
+          "path": [],
+          "pathDestination": "",
+          "flash": [
+            {
+              "x": 917.0528941493621,
+              "y": 438.7004733046682,
+              "t": 0.22000000000000006,
+              "r": 25,
+              "col": "#ffe0a2",
+              "kind": "impact"
+            },
+            {
+              "kind": "normalCut",
+              "x": 917.0528941493621,
+              "y": 441.7004733046682,
+              "t": 0.12999999999999998,
+              "r": 24,
+              "angle": 2.4408966150559017
+            }
+          ],
+          "deathFX": [],
+          "km329Shots": [],
+          "km329Glow": 0,
+          "normal": null,
+          "visual": {
+            "dir": 14,
+            "attackDir": 14,
+            "kind": "attack"
+          }
+        },
+        "xp": 17,
+        "used": 1,
+        "paused": true
+      },
+      "complete_world_exact": true,
+      "one_entry": true
+    },
+    {
+      "mode": "abort",
+      "width": 360,
+      "native_abort": true,
+      "old_state_exact": true,
+      "restored": {
+        "id": "6b1f7fa5-632c-4711-9241-be6b9d6b4bcf",
+        "frame": 32,
+        "rng": 3279743370,
+        "clock": 88.7199999999998,
+        "scene": [
+          936.4145589086226,
+          455.3693171950425,
+          230,
+          86,
+          0.76,
+          0,
+          0,
+          0,
+          0,
+          0.64,
+          917.0528941493621,
+          471.7004733046682,
+          237,
+          1.2199999999999993,
+          false,
+          "km3132-1-0"
+        ],
+        "motion": {
+          "moveTarget": null,
+          "path": [],
+          "pathDestination": "",
+          "flash": [],
+          "deathFX": [],
+          "km329Shots": [],
+          "km329Glow": 0,
+          "normal": {
+            "enemy": "km3132-1-0",
+            "extra": null
+          },
+          "visual": {
+            "dir": 14,
+            "attackDir": 14,
+            "kind": "attack"
+          }
+        },
+        "xp": 17,
+        "used": 1,
+        "paused": true
+      }
+    },
+    {
+      "mode": "queued",
+      "width": 360,
+      "native_tab_closed_WHILE_progress_waits": true,
+      "prior_row_byte_exact": true,
+      "restored": {
+        "id": "37241524-3bc4-4a33-bda1-684aeb878ce8",
+        "frame": 32,
+        "rng": 1393761449,
+        "clock": 88.7199999999998,
+        "scene": [
+          936.4145589086226,
+          455.3693171950425,
+          230,
+          86,
+          0.76,
+          0,
+          0,
+          0,
+          0,
+          0.64,
+          917.0528941493621,
+          471.7004733046682,
+          237,
+          1.2199999999999993,
+          false,
+          "km3132-1-0"
+        ],
+        "motion": {
+          "moveTarget": null,
+          "path": [],
+          "pathDestination": "",
+          "flash": [],
+          "deathFX": [],
+          "km329Shots": [],
+          "km329Glow": 0,
+          "normal": {
+            "enemy": "km3132-1-0",
+            "extra": null
+          },
+          "visual": {
+            "dir": 14,
+            "attackDir": 14,
+            "kind": "attack"
+          }
+        },
+        "xp": 17,
+        "used": 1,
+        "paused": true
+      }
+    },
+    {
+      "mode": "commit",
+      "width": 393,
+      "initial": {
+        "id": "82b0ac18-8304-48d8-abc3-b462f889ae94",
+        "frame": 0,
+        "rng": 1441476046,
+        "clock": 90,
+        "scene": [
+          850,
+          600,
+          237,
+          86,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          930,
+          445,
+          267,
+          0,
+          false,
+          null
+        ],
+        "motion": {
+          "moveTarget": null,
+          "path": [],
+          "pathDestination": "",
+          "flash": [],
+          "deathFX": [],
+          "km329Shots": [],
+          "km329Glow": 0,
+          "normal": null,
+          "visual": {
+            "dir": 0,
+            "attackDir": 0,
+            "kind": "attack"
+          }
+        },
+        "xp": 17,
+        "used": 1,
+        "paused": true
+      },
+      "pending": {
+        "id": "82b0ac18-8304-48d8-abc3-b462f889ae94",
+        "frame": 32,
+        "rng": 973883655,
+        "clock": 88.7199999999998,
+        "scene": [
+          936.4145589086226,
+          455.3693171950425,
+          230,
+          86,
+          0.76,
+          0,
+          0,
+          0,
+          0,
+          0.64,
+          917.0528941493621,
+          471.7004733046682,
+          237,
+          1.2199999999999993,
+          false,
+          "km3132-1-0"
+        ],
+        "motion": {
+          "moveTarget": null,
+          "path": [],
+          "pathDestination": "",
+          "flash": [],
+          "deathFX": [],
+          "km329Shots": [],
+          "km329Glow": 0,
+          "normal": {
+            "enemy": "km3132-1-0",
+            "extra": null
+          },
+          "visual": {
+            "dir": 14,
+            "attackDir": 14,
+            "kind": "attack"
+          }
+        },
+        "xp": 17,
+        "used": 1,
+        "paused": true
+      },
+      "after_actual_close": {
+        "id": "82b0ac18-8304-48d8-abc3-b462f889ae94",
+        "frame": 40,
+        "rng": 3602047665,
+        "clock": 88.39999999999975,
+        "scene": [
+          936.4145589086226,
+          455.3693171950425,
+          230,
+          86,
+          0.43999999999999984,
+          0,
+          0,
+          0,
+          0,
+          0.32,
+          917.0528941493621,
+          471.7004733046682,
+          207,
+          0.899999999999999,
+          false,
+          "km3132-1-0"
+        ],
+        "motion": {
+          "moveTarget": null,
+          "path": [],
+          "pathDestination": "",
+          "flash": [
+            {
+              "x": 917.0528941493621,
+              "y": 438.7004733046682,
+              "t": 0.22000000000000006,
+              "r": 25,
+              "col": "#ffe0a2",
+              "kind": "impact"
+            },
+            {
+              "kind": "normalCut",
+              "x": 917.0528941493621,
+              "y": 441.7004733046682,
+              "t": 0.12999999999999998,
+              "r": 24,
+              "angle": 2.4408966150559017
+            }
+          ],
+          "deathFX": [],
+          "km329Shots": [],
+          "km329Glow": 0,
+          "normal": null,
+          "visual": {
+            "dir": 14,
+            "attackDir": 14,
+            "kind": "attack"
+          }
+        },
+        "xp": 17,
+        "used": 1,
+        "paused": true
+      },
+      "complete_world_exact": true,
+      "one_entry": true
+    },
+    {
+      "mode": "abort",
+      "width": 393,
+      "native_abort": true,
+      "old_state_exact": true,
+      "restored": {
+        "id": "a18535c2-7935-4f9b-9659-894bc193bcbf",
+        "frame": 32,
+        "rng": 3635315971,
+        "clock": 88.7199999999998,
+        "scene": [
+          936.4145589086226,
+          455.3693171950425,
+          230,
+          86,
+          0.76,
+          0,
+          0,
+          0,
+          0,
+          0.64,
+          917.0528941493621,
+          471.7004733046682,
+          237,
+          1.2199999999999993,
+          false,
+          "km3132-1-0"
+        ],
+        "motion": {
+          "moveTarget": null,
+          "path": [],
+          "pathDestination": "",
+          "flash": [],
+          "deathFX": [],
+          "km329Shots": [],
+          "km329Glow": 0,
+          "normal": {
+            "enemy": "km3132-1-0",
+            "extra": null
+          },
+          "visual": {
+            "dir": 14,
+            "attackDir": 14,
+            "kind": "attack"
+          }
+        },
+        "xp": 17,
+        "used": 1,
+        "paused": true
+      }
+    },
+    {
+      "mode": "queued",
+      "width": 393,
+      "native_tab_closed_WHILE_progress_waits": true,
+      "prior_row_byte_exact": true,
+      "restored": {
+        "id": "2cf10b0c-99bc-4c78-8c32-8e6c8f0672e5",
+        "frame": 32,
+        "rng": 480536324,
+        "clock": 88.7199999999998,
+        "scene": [
+          936.4145589086226,
+          455.3693171950425,
+          230,
+          86,
+          0.76,
+          0,
+          0,
+          0,
+          0,
+          0.64,
+          917.0528941493621,
+          471.7004733046682,
+          237,
+          1.2199999999999993,
+          false,
+          "km3132-1-0"
+        ],
+        "motion": {
+          "moveTarget": null,
+          "path": [],
+          "pathDestination": "",
+          "flash": [],
+          "deathFX": [],
+          "km329Shots": [],
+          "km329Glow": 0,
+          "normal": {
+            "enemy": "km3132-1-0",
+            "extra": null
+          },
+          "visual": {
+            "dir": 14,
+            "attackDir": 14,
+            "kind": "attack"
+          }
+        },
+        "xp": 17,
+        "used": 1,
+        "paused": true
+      }
+    }
+  ],
+  "initialRegressions": [
+    {
+      "width": 360,
+      "mode": "done",
+      "strict_initial": true,
+      "scene": {
+        "id": "1e4dd988-6c6e-4c4c-bbcb-fbf72ce9b755",
+        "seed": 4208642280,
+        "zone": "arena",
+        "clock": 90,
+        "wave": 1,
+        "actor": [
+          850,
+          600,
+          237,
+          86,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "foe": [
+          "km3132-1-0",
+          930,
+          445,
+          267,
+          0
+        ],
+        "xp": 17,
+        "used": 1,
+        "paused": true,
+        "auto": false
+      },
+      "before_scene_not_open_after_commit": true
+    },
+    {
+      "width": 393,
+      "mode": "done",
+      "strict_initial": true,
+      "scene": {
+        "id": "09af22ab-8e0b-4fcf-8502-ad6e0ff40c9c",
+        "seed": 2079686012,
+        "zone": "arena",
+        "clock": 90,
+        "wave": 1,
+        "actor": [
+          850,
+          600,
+          237,
+          86,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "foe": [
+          "km3132-1-0",
+          930,
+          445,
+          267,
+          0
+        ],
+        "xp": 17,
+        "used": 1,
+        "paused": true,
+        "auto": false
+      },
+      "before_scene_not_open_after_commit": true
+    }
+  ]
+}
