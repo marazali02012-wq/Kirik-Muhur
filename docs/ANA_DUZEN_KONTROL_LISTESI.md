@@ -1633,3 +1633,10 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
 - [ ] **P0 XP Arena devam bileşeni:** İki gerçek XP Arena kaydını kullanan ayrı IndexedDB prototipinde native kapanış, çakışma ve tek ödül makbuzu geçti. Oyun motoruna bağlanmadı; mevcut HTML ve ZIP aynı, aktif maç devamı ve fiziksel Android açık. [Bileşen kanıtı](../qa/FBX15-P0-XP-Kalici-Mucadele-Bilesen/RAPOR.md).
 
 - [ ] **P0 XP Arena ilk sahne köprüsü (izole QA):** 360/393 gerçek native sırada kapanış 2/2 ve abort 2/2 dünyayı/hakkı korudu; strict commit sonrası ekrana gelmeden kapanış 2/2 aynı ilk sahneyi tek hakla duraklatılmış olarak açtı. Savaş sürdürme, RNG, orta aşama, sonuç makbuzu ve Android açık; dağıtılan oyun/ZIP aynı. [Kanıt](../qa/FBX15-P0-XP-Ilk-Sahne-Kopru/RAPOR.md).
+
+### 05.12.2026 · Drive ↔ GitHub eşitleme
+- [x] V15 Drive parçaları geri indirildi, birleştirildi; ZIP SHA, CRC ve iç HTML SHA aynı.
+- [x] HUD `dcf04728`, Kayıt V4 `5b9a082d`, V2K `d0ffe573` hash kilitli yamalarla bayt bayt yeniden üretildi ve V15 ile kod ve test üzerinden karşılaştırıldı. **V15 en güncel ve en kapsamlı.** Bozuk niyet: V4'te kalıcı kilit, V15'te kahraman korunarak açılış (20/20 ×2). [Rapor](DRIVE_GITHUB_ESITLEME_2026-12-05.md).
+- [x] `kirik-muhur-3-224-superpowers-qa` (9) ve `g01-gorsel-varliklar` (6) commit'leri birleştirildi.
+- [x] Drive'daki 38 eksik özgün GLB kaynağı (21 animasyonlu kadro dahil) `assets/3d/drive-kaynak/` altına bayt bayt alındı. [Manifest](../assets/3d/drive-kaynak/MANIFEST.md).
+- [ ] P0 RED: XP girişinde sekme kapanış penceresinde 1 günlük hak kaybı. Tasarım kararı bekliyor (kabul / tek seferlik sürdürme / tam mücadele kaydı).
