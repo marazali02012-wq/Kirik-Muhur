@@ -93,3 +93,6 @@ Komut paketi `docs/KOMUT_BOSS_ZINDANI_06122026/` (00–05, paket SHA-256 `38554b
 
 ## 07.12.2026 — ChatGPT devir dalı
 Önce [Claude devir kaydı](docs/CLAUDE_DEVIR_2026-12-07.md) ve [güncel ana eksikler](docs/KFS_EKSIK_SISTEMLER_TAKIP_2026-12-07.md) okunur. Son kullanıcı füzyon kararları eski O23/O39/O41-a ve 4–5 yıldız doğrudan ganimet önerilerinden üstündür. Gerçek Node/PG/Android doğrulaması bekliyor; ana oyun/yayın değişmedi.
+
+## 07.12.2026 — Tek dosya merkezi
+Her oturumun giriş noktası [README.md](README.md) ve [00_GUNCEL_CALISMA.md](00_GUNCEL_CALISMA.md). Bunlar indeks ve güncel iş durumudur; kesin şartnameyi veya son kullanıcı kararını değiştirmez. Her doğrulanmış geliştirmeden sonra güncel çalışma dosyasını güncelle. Eski HTML/ZIP ve raporları silme, kod/test yollarını bozma. Drive güncel aday, eski sürümler, test kanıtları ve görsel/3D ayrı klasörlerde; ana klasör bağlantısı README'de. Main ve canlıya dokunulmaz.
