@@ -7,6 +7,7 @@ sys.argv = [sys.argv[0]]
 src = open(os.path.join(HERE, 'calib.py')).read().split('# Ortak en küçük kareler')[0]
 exec(compile(src, 'calib.py', 'exec'))          # aynı V28 kuralları (zindan tavanı, 20 tur, zorluk seçimi, cap28)
 E = json.load(open(os.path.join(HERE, 'v28_egri.json'))); need = E['need']
+def cap28(day): return 500 if day > 399 else E['cap'][str(max(1, day))]
 C = Curve('V28', need, cap28)
 R = {'egri': {l: need[l] for l in (1, 10, 50, 100, 150, 200, 250, 300, 350, 400, 450, 499)}, 'dugum': E['knots']}
 
@@ -22,6 +23,8 @@ ratio = [round(float(np.mean([need[l] / D[l] for l in range(a, min(a + 50, 500))
 R['ihtiyac_kapasite_200sonrasi'] = ratio
 R['oran_monoton'] = all(ratio[i] <= ratio[i + 1] for i in range(len(ratio) - 1))
 R['ihtiyac_monoton'] = all(need[l] >= need[l - 1] for l in range(2, 500))
+R['efor_25lik'] = [round(float(np.mean([need[l] / D[l] for l in range(a, a + 25)])), 3) for a in range(1, 476, 25)]
+R['efor_monoton_25lik'] = all(R['efor_25lik'][i] <= R['efor_25lik'][i + 1] + 1e-9 for i in range(len(R['efor_25lik']) - 1))
 R['en_buyuk_komsu_artis_Sv10+'] = round(max(need[l + 1] / need[l] for l in range(10, 499)) - 1, 4)
 R['tavan'] = {d: cap28(d) for d in (1, 7, 21, 51, 86, 131, 165, 191, 220)}
 
@@ -30,7 +33,8 @@ prof = {}
 for p in sim.PROFILES:
     H = simulate(p, C, n=1000, days=330)
     a, b = reach(H, 500), reach(H, 100, 'peri'); dd = np.where((a < 10 ** 6) & (b < 10 ** 6), b - a, 10 ** 6)
-    prof[p] = dict(ms={m: [pq(reach(H, m), q) for q in (10, 50, 90)] for m in MS}, peri100_gun=[pq(dd, 50), pq(dd, 90)],
+    _g = [pq(reach(H, m), 50) for m in range(25, 501, 25)]
+    prof[p] = dict(gun_25lik=[_g[i] - _g[i - 1] for i in range(1, len(_g))] if all(_g) else None, ms={m: [pq(reach(H, m), q) for q in (10, 50, 90)] for m in MS}, peri100_gun=[pq(dd, 50), pq(dd, 90)],
                    peri_seviye_gun330=[int(np.percentile(H['peri'][:, -1], q)) for q in (10, 50, 90)], tavanda_gun=round(float(H['capped'].mean()), 3))
 R['profiller'] = prof
 
@@ -56,7 +60,7 @@ for name, fn in ADAY.items():
 sim.SEAL_PRICE = ADAY['V26_40k']
 R['altin_mühür_adaylari'] = G
 json.dump(R, open(os.path.join(HERE, 'v28_sonuc.json'), 'w'), ensure_ascii=False, indent=1)
-print(json.dumps({k: R[k] for k in ('ihtiyac_kapasite_200sonrasi', 'oran_monoton', 'ihtiyac_monoton', 'en_buyuk_komsu_artis_Sv10+', 'tavan')}, ensure_ascii=False))
+print(json.dumps({k: R[k] for k in ('efor_25lik', 'efor_monoton_25lik', 'ihtiyac_kapasite_200sonrasi', 'oran_monoton', 'ihtiyac_monoton', 'en_buyuk_komsu_artis_Sv10+', 'tavan')}, ensure_ascii=False))
 for p, v in prof.items(): print(p, v)
 for n_, v in G.items():
     for p, b in v.items(): print(n_, p, {k: (x['p25'], x['eksi_gun_orani']) for k, x in b.items()})
