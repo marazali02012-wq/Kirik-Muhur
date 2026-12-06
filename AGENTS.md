@@ -89,3 +89,7 @@ Komut paketi `docs/KOMUT_BOSS_ZINDANI_06122026/` (00–05, paket SHA-256 `38554b
 - Açık kararlar O17–O22 olarak `docs/ONAY_BEKLEYENLER.md`'de.
 
 **Dal durumu:** `kirik-muhur-3-224-superpowers-qa` dalı ayrı bir QA prototipidir (XP Zindanı kapanma ve yeniden açılma kanıtları, son commit `e7c720e`). P0-01 gereği üretim kabulü sayılmaz ve bu dala birleştirilmedi.
+
+
+## 07.12.2026 — ChatGPT devir dalı
+Önce [Claude devir kaydı](docs/CLAUDE_DEVIR_2026-12-07.md) ve [güncel ana eksikler](docs/KFS_EKSIK_SISTEMLER_TAKIP_2026-12-07.md) okunur. Son kullanıcı füzyon kararları eski O23/O39/O41-a ve 4–5 yıldız doğrudan ganimet önerilerinden üstündür. Gerçek Node/PG/Android doğrulaması bekliyor; ana oyun/yayın değişmedi.
