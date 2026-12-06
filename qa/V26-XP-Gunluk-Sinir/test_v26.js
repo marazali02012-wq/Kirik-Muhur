@@ -173,6 +173,30 @@ const S = (o) => ({ ...base, ...o });
     check('3.9 ölüm: 0 XP, hak harcanmış', dead.s === 'lost' && dead.lv === pre.lv && dead.xp === pre.xp && dead.left === 0, { pre, dead });
   });
 
+  // ---------------------------------------------------------------- RED 2b: sınırda zindan zaferi (V25 regresyonunda bulundu)
+  // Sv30, sınır Sv30 (oyun günü = tday+1, born = tday → 2. gün), banka dolu: kazanılan XP'nin yalnız sığan kısmı verilir ve sonuç "sınırda birikti" der.
+  await session(br, S({ level: 30, xp: 0, autoBattle: false, cap106: { born: tday, bank: bankMax(30) } }), async (a) => {
+    const { t } = a; await a.boot();
+    await t.evaluate('(async()=>!!(await km388Start(KM3132_XPD)))()');
+    await t.waitForFunction("km388Run?.status==='active'&&state.enemies.length>0", null, { timeout: 30000 });
+    for (let i = 0; i < 40; i++) {
+      const k = await t.evaluate("(()=>{if(!km388Run||km388Run.status!=='active')return -1;state.paused=false;state.autoBattle=true;state.player.hp=state.player.maxHp;for(const e of state.enemies)if(!e.dead)e.hp=Math.min(e.hp,1);return km1106Kills(km388Run)})()");
+      if (k < 0 || k >= 12) break; await t.waitForTimeout(250);
+    }
+    await t.evaluate("(()=>{state.autoBattle=false;for(const e of state.enemies)e.attack=0;km388Run.left=0.3})()");
+    await t.waitForFunction("!km388Run||km388Run.status!=='active'", null, { timeout: 30000 });
+    await t.waitForTimeout(600);
+    const r = await t.evaluate("({s:km388Run&&km388Run.status,r:km388Run&&JSON.parse(JSON.stringify(km388Run.reward||{}))})");
+    await t.evaluate('km388Panel()'); await t.waitForTimeout(300);
+    const txt = await t.evaluate("document.querySelector('#km388Panel, .km388panel, .km3126screen')?.innerText||document.body.innerText");
+    await t.locator('#km388Exit, #km3132Exit').first().tap({ timeout: 8000 }); await t.waitForTimeout(800); await a.settle();
+    const w = await t.evaluate("({lv:state.level,xp:state.xp,bank:state.cap106.bank})");
+    check('3.10 sınırda zafer: verilen XP = 95·30−1, capped, sonuç "sınırda birikti", çıkışta Sv30 XP 2849 banka dolu',
+      r.s === 'won' && r.r.kills * 253 > r.r.xp && r.r.xp === 95 * 30 - 1 && r.r.capped === true && /sınırda birikti/.test(txt) &&
+      w.lv === 30 && w.xp === 95 * 30 - 1 && w.bank === bankMax(30),
+      { r, w, txt: (txt || '').slice(0, 300) });
+  });
+
   // ---------------------------------------------------------------- RED 3: altınla Sınav Mührü
   await session(br, S({ level: 30, coins: 5000, cap106: { born: tday - 100, bank: 0 } }), async (a) => {
     const { t } = a; await a.boot();

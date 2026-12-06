@@ -24,7 +24,13 @@ Onay gelene kadar mevcut davranış korunur.
 | O9 | "Test aşaması" / "Savaş beklemede" metinleri | Önceki turlardan. | Metin düzeltmesi. | Oyuncuya görünen metin |
 | O10 | P1 değerleri (günlük aktivite, kilometre taşları, Farm Kartı / EXP iksiri) | [KOMUT](KOMUT_EKSIK_SISTEMLER_05122026.md) P1 | Değer tablosu onayı. | Ekonomi |
 | O11 | 6'lı set bileşimi | KOMUT P2 | Onay gerekli (komutta belirtilmiş). | Ekipman |
+| O12 | V26 test adayının ana `index.html`'e alınması | [V26 raporu](../qa/V26-XP-Gunluk-Sinir/RAPOR.md), [paket](../releases/P0-V26-XP-Gunluk-Sinir/BIRLESTIRME.md): 4 genişlikte 34/34, V25 regresyonu | Onay ya da düzeltme isteği. | Tüm oyuncular |
+| O13 | Sunucu hasar tavanı (`combat_ceiling`, TASLAK) | [A0 raporu](../qa/A0-Cevrimici-Temel/RAPOR.md): `gear_mult 3`, `dmg_per_s_mult 4`, `crit 1.5`, `min_wave_ms 1500`, `tol_ms 1500` | Gerçek ekipman tablosuyla ölçüp kalibre etmek (X18). | Hile yakalama ↔ haksız red |
+| O14 | Kayıt aktarımı politikası (`import`, TASLAK) | A0 raporu, N07 | Doğrulanamayan altın kırpılır; görevler ödülsüz tamamlandı sayılır; tek sefer. Seçenekler: kırpma sınırı, eşya aktarımı. | Eski oyuncunun ilerlemesi |
+| O15 | Supabase bulut test projesi | A0 raporu "Engeller" | Ücretsiz katmanda ayrı `kirik-muhur-test` projesi + yalnız o projeye anahtar (ortam ayarına; depoya değil). | A0 kapanışı |
+| O16 | GitHub / Supabase / Context7 MCP kimlik doğrulaması | [ARAC_DURUMU](ARAC_DURUMU_06122026.md) | OAuth ya da belirteç, ortam ayarlarına. | Araçlar |
 
 Bekleyen dış koşullar:
 - **Fiziksel Android:** BEKLİYOR. Cihaz erişimi yok; emülasyon sonucu fiziksel test sayılmaz.
-- **Gerçek sunucu / iki cihaz senkronu:** yok; tamamlandı denmez.
+- **Gerçek sunucu / iki cihaz senkronu:** Yerel Supabase yığınında test edildi (iki istemci, tek yazıcı oturum). Bulut projesi ve iki fiziksel cihaz olmadan tamamlandı denmez.
+- **Drive yedeği (V26):** Yapılmadı. 53 MB'lık paket Drive bağlantı aracına içerik olarak geçirilemiyor. Paket GitHub dalında.

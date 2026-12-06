@@ -52,6 +52,8 @@ EDITS = [
   "const c106=km1106Cap(w,now),granted=Math.min(allowed,room,km1106Room(w,c106));if(!granted){km1106Note({capped:true,cap:c106.cap},now);return {xp:0,levels:0,capped:true};}"),
  ("w.xp+=granted;while(w.level<KM3132_CAP&&w.xp>=w.level*95){w.xp-=w.level*95;w.level++;}if(w.level===KM3132_CAP)w.xp=0;",
   "const r106=km1106Apply(w,granted,now);km1106Note(r106,now);"),
+ # Sınırda kırpılan ödül sonuç ekranında "sınırda birikti" olarak görünür (regresyon testinde bulundu: capped düşüyordu).
+ ("return {xp:granted,levels:w.level-old};", "return {xp:granted,levels:w.level-old,capped:r106.capped||granted<Math.min(allowed,room)};"),
  ("jade110:src.jade110?km1103San(src.jade110):null,", "jade110:src.jade110?km1103San(src.jade110):null,cap106:src.classId?km1106San(src.cap106,src):null,"),
  ("state.jade110=old.jade110?km1103San(old.jade110):null;", "state.jade110=old.jade110?km1103San(old.jade110):null;state.cap106=km1106San(old.cap106,old);"),
  ("state.jade110=null;state.entry1104=null;", "state.jade110=null;state.cap106=null;state.entry1104=null;"),

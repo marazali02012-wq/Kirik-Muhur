@@ -56,3 +56,26 @@ Tam ZIP saklama (kullanıcı isteği 05.12.2026, "GitHub'a at"): V10, V11, V12 t
 Replica v1.0 (Jakeschincariol/replica-skill, commit `77c9436`, MIT). 11 komutun tamamı `.claude/skills/` altında (Claude Code: `/replica-recon` … `/replica-deploy`). `.agents/skills/` altında eksik olan 8 komut da eklendi; önceki 3 komut kaynakla bayt bayt aynıydı. Kurulan her dosya kaynakla `cmp` ile doğrulandı. Proje sınırları `CLAUDE.md` içinde: yalnız sistem/akış referansı, özgün içerik, tek dosya HTML5, sunucu/ödeme yok, onaysız yayın/merge yok. Kaynağın kendi birim testleri bu oturumda çalıştırılmadı (izin denetimi engelledi). Çıktılar: `replica/`.
 ## 06.12.2026 — Yeni ana komut: çevrim içi öncelikli tüm sistemler
 Komut paketi `docs/KOMUT_TUM_SISTEMLER_ONLINE_06122026/` (00–08, takip matrisi 05). Eski "sunucu yok" önceliği değişti: A0 çevrim içi temel ilk iş, ayrı test ortamında. İlk dikey dilim `online/` (Supabase-uyumlu migration + RLS + yetkili RPC + istemci adaptörü, varsayılan kapalı): yerel PostgreSQL 16 üzerinde 21/21 test, [rapor](qa/A0-Cevrimici-Temel/RAPOR.md). Gerçek Supabase erişimi yok → A0 kapanmadı. Oyun HTML'i, V25 ve kayıt anahtarları değişmedi; yeni oyun sürümü/ZIP yok. Araç durumu: `docs/ARAC_DURUMU_06122026.md`.
+## 06.12.2026 — Devam ve kurulum onayı: API v1.2 + V26 test adayı
+Kullanıcı onayı ("DEVAM VE KURULUM ONAYI").
+
+**Araçlar** (ayrıntı: `docs/ARAC_DURUMU_06122026.md`):
+- Superpowers, GitHub, Supabase ve Context7 eklentileri resmî dizinden proje kapsamına kuruldu.
+- Chrome DevTools MCP `.mcp.json` içinde `@1.15.0` sürümüne sabit; duman testi `tools/mcp/chrome_devtools_smoke.js` geçti.
+- GitHub, Supabase ve Context7 MCP kimlik doğrulama bekliyor.
+
+**Sunucu (`online/`, API v1.2):**
+- Olay tabanlı savaş doğrulaması: istemcinin bildirdiği öldürme sayısına güvenilmez.
+- Haftalık sıfırlama, Peri, kayıt aktarımı, tek yazıcı oturum (iki cihaz) ve Sınav Mührü.
+- Testler: yerel PG16'da 33/33; gerçek yerel Supabase yığınında (Docker) e2e 7/7; lint ve advisors temiz.
+- Geri alma zinciri 0003→0002→0001 test edildi.
+- Supabase bulut projesi yok (hesap/anahtar yok, ücretli hizmet açılmadı); A0 kapanmadı.
+
+**Oyun:**
+- V26 test adayı `releases/P0-V26-XP-Gunluk-Sinir/`.
+  - HTML `a01dd0bf3e21ddefda3a79c8811223e983e985fe3c18c7aca9530772799febf5`
+  - ZIP `a60e3c424fe6dce93ca40377acd7f51bbbb8f1eb17c9fcfd2f431e6d802c5146`
+- Zincir: V25 → `qa/V26-XP-Gunluk-Sinir/patch_v26_xp.py`. Ters yama V25'e bayt bayt döner.
+- Testler: `test_v26.js` 4 genişlikte 34/34; V25 regresyonu ayrıca raporda.
+- Testlerin bulduğu 4 gerçek hata düzeltildi.
+- Ana `index.html` ve kayıt anahtarı değişmedi. Ana dala alınması kullanıcı onayı bekliyor (O12).

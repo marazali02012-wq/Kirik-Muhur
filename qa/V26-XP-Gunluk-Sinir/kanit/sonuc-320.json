@@ -102,6 +102,10 @@
    "ok": true
   },
   {
+   "n": "3.10 sınırda zafer: verilen XP = 95·30−1, capped, sonuç \"sınırda birikti\", çıkışta Sv30 XP 2849 banka dolu",
+   "ok": true
+  },
+  {
    "n": "5.1 ALTINLA AL düğmesi, fiyat Sv×40 = 1200, ≥44 px",
    "ok": true
   },
@@ -135,5 +139,5 @@
   }
  ],
  "errors": [],
- "summary": "33/33"
+ "summary": "34/34"
 }

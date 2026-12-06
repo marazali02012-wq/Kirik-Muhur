@@ -1,46 +1,84 @@
-# Kırık Mühür — A0 çevrim içi temel (API v1)
+# Kırık Mühür: A0 çevrim içi temel (API v1.2)
 
-Durum: **GELISTIRILIYOR / yerel KONTROLLU_TEST_GECTI**. Gerçek Supabase test projesi, iki fiziksel cihaz ve oyun HTML'ine bağlantı yok; bu yüzden A0 kapanmadı. Ayrıntı: [qa/A0-Cevrimici-Temel/RAPOR.md](../qa/A0-Cevrimici-Temel/RAPOR.md).
+**Durum:** GELISTIRILIYOR. Yerel testler geçti; gerçek bir Supabase test projesi yok.
 
-Bu klasör oyunu değiştirmez. `index.html`, V25 ve kayıt anahtarları dokunulmadan kalır; istemci adaptörü varsayılan olarak **kapalı**.
+- Birim ve DB testleri: 33/33, yerel PostgreSQL 16 üzerinde.
+- Uçtan uca testler: 7/7, **gerçek yerel Supabase yığını** üzerinde (GoTrue, PostgREST, Kong) ve HTTP ile.
+- Bulut test projesi, iki fiziksel cihaz ve oyun HTML'ine bağlantı henüz yok; bu yüzden A0 kapanmadı.
+
+Ayrıntı: [qa/A0-Cevrimici-Temel/RAPOR.md](../qa/A0-Cevrimici-Temel/RAPOR.md).
+
+Bu klasör oyunu değiştirmez. `index.html` ve kayıt anahtarları dokunulmadan kalır. İstemci adaptörü varsayılan olarak **kapalıdır**.
 
 ## Mimari
 
-- **Veritabanı:** Supabase PostgreSQL hedeflenir (`auth.uid()`, `anon`/`authenticated` rolleri). Yerelde Supabase davranışını taklit eden küçük bir saplama ile gerçek PostgreSQL 16 üzerinde test edilir.
-- **Yetki:** İstemci hiçbir tabloya yazamaz. Yalnız kendi satırlarını okuyabilir (RLS). Bütün mutasyonlar `SECURITY DEFINER` + `search_path=''` RPC'lerinden geçer; her biri sahipliği `auth.uid()` ile denetler, karakter satırını kilitler, idempotency makbuzu yazar.
-- **Ödül otoritesi:** Görev/koşu ödülü sunucunun içerik tablosundan okunur; istemci ödül miktarı göndermez. Altın `check (gold >= 0)`, tek seferlik görev `unique(character_id, once_key)` ile veritabanı düzeyinde de korunur.
-- **Saat:** TSİ gün numarası istemcideki `km3101Day` ile aynı formül (`floor((epoch+3h)/86400)`), sunucu saatinden.
-- **XP modeli:** Seviye için `95×Sv` XP (oyundaki formül). Günlük seviye sınırı ve 10 seviyelik XP bankası **V26 TASLAK değerleridir** (`km_private.config.level_cap`), onaylı değer değildir.
+- **Yetki:**
+  - İstemci hiçbir tabloya yazamaz; yalnız kendi satırlarını okur (RLS).
+  - Bütün mutasyonlar `SECURITY DEFINER` + `search_path=''` RPC'lerinden geçer. Her RPC sahipliği `auth.uid()` ile denetler, karakter satırını kilitler ve idempotency makbuzu yazar.
+- **Ödül otoritesi:** Ödül, sunucunun içerik tablosundan okunur; istemci ödül miktarı ya da öldürme sayısı göndermez.
+- **Savaş doğrulaması:** İstemci yalnız öldürme olaylarını `{w: dalga, i: düşman, t: ms}` olarak gönderir. Sunucu her olayı şu ölçütlerle denetler:
+  - sıra, tekrar ve var olan düşman;
+  - sunucu saatine göre geçen süre (+`tol_ms`);
+  - en kısa öldürme süresi `can / hasar_tavanı`;
+  - en kısa dalga süresi.
 
-## API v1 (Supabase RPC: `POST /rest/v1/rpc/<ad>`)
+  Düşman canı oyundaki formülle sunucuda hesaplanır: `(55+19w+13·Sv)·can_çarpanı`. Hasar tavanı sınıf saldırısı, Sv ve Peri değerlerinden çıkar. İlk geçersiz olayda doğrulama durur ve sayım kabul edilen olaylarla sınırlı kalır.
+- **XP:**
+  - Seviye başına `95×Sv` XP gerekir.
+  - Öldürme başına XP oyundaki V26 formülüyle aynıdır: `floor(L·95·0.8·zorluk/9)`. Sunucu çarpmayı bölmeden önce yapar.
+  - Günlük seviye sınırı: 1. gün Sv20, sonra her gün +10. XP bankası 10 seviyedir.
+  - Sv500'den sonra dönüşüm ile Peri XP'si başlar: `47500+(l−1)·950`, tavan 100.
+- **Saat:** TSİ gün numarası `floor((epoch+3h)/86400)`. Haftalık hak her pazartesi TSİ 00.00'da yenilenir.
+- **İki cihaz:** Tek yazıcı oturum kullanılır (`km_session_open` → epoch). Eski epoch ya da eski revizyonla yapılan yazım reddedilir.
+- **Kayıt aktarımı:** Önce yalnız okuyan bir önizleme yapılır, sonra tek seferlik aktarım. Doğrulanamayan altın kırpılır; görevler ödülsüz "tamamlandı" sayılır.
 
-| RPC | Girdi | Not |
-|---|---|---|
-| `km_server_time` | — | `{now, day, api}` |
-| `km_create_character` | `p_slot 1–3, p_name, p_class (savasci/okcu/buyucu), p_gender (erkek/kadin), p_idem` | Yuva başına bir karakter; doğum günü sunucu saatinden, değişmez |
-| `km_claim_mission` | `p_character, p_mission, p_idem` | Önceki görev + seviye kapısı; XP/altın/eşya tek makbuz; çanta doluysa eşya `mail` |
-| `km_run_reserve` | `p_character, p_code, p_difficulty, p_idem` | Günlük hak düşer, `run_id` + `seed`; aynı anda tek aktif koşu |
-| `km_run_finish` | `p_run, p_outcome (victory/defeat/abandoned), p_kills, p_idem` | Zafer yalnız süre dolunca; öldürme `kill_cap_per_min` ile sınırlı; yenilgi/çıkış 0 ödül |
-| `km_save_profile` | `p_character, p_expected_revision, p_profile` | Yalnız yetkisiz profil (ayar/görünüm); eski revizyon `KM_STALE` |
-| `km_receipt_lookup` | `p_idem` | Sonucu bilinmeyen işlem için makbuz (`KM_UNKNOWN` = sunucuya ulaşmadı) |
+**TASLAK değerler** (onay bekliyor: `docs/ONAY_BEKLEYENLER.md`): `combat_ceiling` (`gear_mult` 3, `min_wave_ms` 1500, vb.) ve `import` politikası.
 
-`p_idem`: 8–80 karakter `[A-Za-z0-9_.:-]`. Aynı anahtar + aynı argüman = aynı makbuz (`replayed: true`); aynı anahtar + farklı argüman = `KM_IDEM_CONFLICT`.
+## API v1.2 (Supabase RPC: `POST /rest/v1/rpc/<ad>`)
 
-Hata kodları mesajın başında: `KM_AUTH, KM_FORBIDDEN, KM_INPUT, KM_LOCKED, KM_ALREADY, KM_CONFLICT, KM_NO_ENTRY, KM_EARLY, KM_EXPIRED, KM_RATE, KM_IDEM_CONFLICT, KM_STALE, KM_UNKNOWN, KM_OFFLINE`.
+| RPC | Not |
+|---|---|
+| `km_server_time()` | `{now, day, week, api}` döner. |
+| `km_create_character(p_slot, p_name, p_class guardian/scout/weaver, p_gender m/f, p_idem)` | Her yuvada bir karakter. Doğum günü sunucu saatinden alınır ve değişmez. |
+| `km_claim_mission(p_character, p_mission, p_idem)` | Önceki görev ve seviye kapısı denetlenir. XP, altın ve eşya tek makbuzda verilir. |
+| `km_run_reserve(p_character, p_code, p_difficulty, p_idem)` | Günlük ve haftalık hak düşer; `run_id`, `seed` ve kurallar döner. Sv500'de dönüşüm yoksa XP içeriği kapalıdır. |
+| `km_run_reserve_ticket(...)` | Sınav Mührü ile giriş. Yalnız ücretsiz haklar bitince kullanılabilir; günde en çok 2. |
+| `km_run_checkpoint(p_run, p_events)` | Ara kayıt; öldürme olayları doğrulanır. |
+| `km_run_state(p_run)` | Devam için sunucudaki durum: dalga, sayılan öldürme. |
+| `km_run_finish(p_run, p_outcome, p_events, p_idem)` | Zindanda zafer yalnız süre dolunca verilir. Arenada zafer için rakibin doğrulanmış ölümü gerekir. Yenilgi ya da çıkış 0 verir. |
+| `km_seal_buy(p_character, p_idem)` | Altınla mühür alımı: günde 2; fiyat Sv×40, sonra Sv×80. |
+| `km_peri_ascend(p_character, p_idem)` | Sv500'de bir kez yapılır. |
+| `km_import_preview(p_save)` / `km_import_commit(p_slot, p_save, p_idem)` | Yerel kaydın aktarımı. |
+| `km_session_open(p_device)` | Yeni tek yazıcı epoch'u. |
+| `km_save_profile(p_character, p_expected_revision, p_profile, p_session_epoch)` | Yalnız yetkisiz profil alanları yazılır. Eski revizyonda `KM_STALE`, eski oturumda `KM_SESSION` döner. |
+| `km_receipt_lookup(p_idem)` | Sonucu bilinmeyen işlemin makbuzunu döner. |
+
+**İdempotency anahtarı (`p_idem`):** 8–80 karakter, `[A-Za-z0-9_.:-]`.
+- Aynı anahtar ve aynı argümanla gelen istek aynı makbuzu döner.
+- Aynı anahtar farklı argümanla gelirse `KM_IDEM_CONFLICT` döner.
+
+**Hata kodları:** `KM_AUTH, KM_FORBIDDEN, KM_INPUT, KM_LOCKED, KM_ALREADY, KM_CONFLICT, KM_CONTENT, KM_NO_ENTRY, KM_EARLY, KM_EXPIRED, KM_NOT_WON, KM_RATE, KM_IDEM_CONFLICT, KM_STALE, KM_SESSION, KM_LIMIT, KM_GOLD, KM_NO_TICKET, KM_FREE_LEFT`.
+
+İstemci tarafında ayrıca iki kod var: `KM_UNKNOWN` (sonuç bilinmiyor) ve `KM_OFFLINE` (adaptör kapalı).
 
 ## Çalıştırma
 
 ```bash
 cd online
 npm ci
-npm test                       # geçici yerel Postgres kurar, migration + test tohumu, 21 test
-node test/bench-local.js       # N14 yerel ölçüm (önce npm test ya da test/local-db.sh reset)
-test/local-db.sh stop
+npm test              # geçici yerel PG16 (port 54329) + migration + seed, 33 test
+npx supabase start    # Docker gerekir; gerçek yerel Supabase yığını (API 54321)
+npx supabase db reset # migration + seed.sql
+npm run test:e2e      # yalnız publishable anahtar ile HTTP testleri, 7 test
+npx supabase db lint && npx supabase db advisors
+node test/bench-local.js
 ```
 
-Supabase test projesine uygulama (yetki verildiğinde): yalnız `db/migrations/0001_foundation.sql`. `db/local/*` dosyaları yalnız yerel emülasyon/test tohumudur; canlıya uygulanmaz. Test içerik satırları (`test-v1`) gerçek oyun içeriği değildir.
+- Migration'lar `supabase/migrations/` altındadır. Bir test projesine yalnız bunlar uygulanır.
+- `supabase/seed.sql` ve `db/local/*` yalnız testte kullanılır; canlıya uygulanmaz.
+- `test-v1` içerik satırları gerçek oyun içeriği değildir.
 
 ## Geri dönüş
 
-- İstemci: `KMOnline.create({ enabled:false })` (varsayılan) → hiçbir ağ çağrısı yok, yerel oyun aynen.
-- Test/staging veritabanı: `db/migrations/0001_foundation.down.sql` (oyuncu verisini siler; canlıda çalıştırılmaz).
+- **İstemci:** `KMOnline.create({ enabled:false })` varsayılandır. Bu durumda hiçbir ağ çağrısı yapılmaz ve yerel oyun aynen çalışır.
+- **Test veritabanı:** sırasıyla `db/0002_down.sql`, ardından `db/0001_foundation.down.sql`. İkisi de oyuncu verisini siler; canlıda çalıştırılmaz.

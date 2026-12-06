@@ -1,20 +1,46 @@
-# Claude Code araç envanteri — 06.12.2026 (bulut oturumu)
+# Claude Code araç envanteri: 06.12.2026 (bulut oturumu, güncelleme 2)
 
-Komut: `docs/KOMUT_TUM_SISTEMLER_ONLINE_06122026/07_CLAUDE_ARAC_KURULUM_KOMUTU.md`.
-Ortam: Claude Code 2.1.337, uzak (bulut) kapsayıcı; `/plugin` menüsü yok, `claude plugin` CLI var. Kapsayıcı geçicidir: kullanıcı kapsamına kurulan eklenti oturum bitince kaybolur.
+Bu güncelleme, kullanıcının "DEVAM VE KURULUM ONAYI" talimatından sonra yapıldı. Talimatın ilgili maddesi: "Superpowers, GitHub MCP, Supabase MCP, Context7 ve Chrome DevTools araçlarının güvenilir kaynaklarını kontrol ederek kur. Çalıştıklarını test et."
 
-| Araç | Durum | Kanıt / not |
+**Ortam:**
+- Claude Code uzak (bulut) kapsayıcısında çalışıyor.
+- `claude plugin` ve `claude mcp` CLI'leri var.
+- Kapsayıcı geçici. Proje kapsamındaki ayarlar (`.claude/settings.json`, `.mcp.json`) depoda kalıcıdır; eklenti dosyaları her yeni oturumda yeniden indirilir.
+
+## Kaynak denetimi
+
+| Araç | Kaynak | Sürüm sabitleme |
 |---|---|---|
-| Replica v1.0 (11 komut) | KURULU | `.claude/skills/replica-*` bu oturumda yüklendi (oturum skill listesinde 11 komut). Yeniden kurulmadı. |
-| claude-code-setup | ÇALIŞIR (yüklü) | `claude plugin list`: claude.ai'den eşitlenmiş, `√ loaded`. |
-| claude-security (Security Guidance karşılığı değil; tarama/inceleme) | ÇALIŞIR (yüklü) | `claude plugin list`, 0.13.1. Bu turda tarama çalıştırılmadı. |
-| claude-md-management | ÇALIŞIR (yüklü) | eşitlenmiş. |
-| Playwright | ÇALIŞIR (eklenti değil) | Kapsayıcıda Playwright 1.63 + Chromium hazır (`npx playwright --version`). Bu turda oyun UI testi çalıştırılmadı. |
-| Superpowers, GitHub, Supabase, Security Guidance, Code Review (eklenti), Context7, Chrome DevTools MCP | KURULMADI | Proje kapsamına kurulum, `.claude/settings.json` ile üçüncü taraf kodunu gelecekteki her oturumda otomatik yükler; komut "kaynağı incele, sürüme sabitle" diyor. Bu turda öncelik A0 oyun altyapısıydı; inceleme + sürüm sabitleme ayrı turda. Supabase MCP için ayrıca erişim/anahtar gerekir (yok). |
-| GitHub erişimi | ÇALIŞIR | `git push` ile yalnız `claude/new-session-5q0boy` dalı. Ana dal/merge/force push yok. |
-| Supabase | ENGELLI | Proje erişimi ve anahtar yok. Yerine yerel PostgreSQL 16 + Supabase rol emülasyonu (bkz. `online/`). |
-| Fiziksel Android | ENGELLI | Cihaz erişimi yok → FIZIKSEL_ONAY_BEKLIYOR. |
-| Claude Code modları (blast-radius vb.) | KURULMADI | İsteğe bağlı; gerek görülmedi. |
-| /km-red-team, /km-qa, /km-online, /km-checkpoint | KURULMADI | Özel skill; mevcut skill'ler ve `online/` testleri yeterli görüldü. |
+| Superpowers, GitHub, Supabase, Context7 | `anthropic-plugin-directory`: Anthropic'in resmî eklenti dizini | Dizinin işlem kimliği (`claude plugin list`'te görünür) |
+| Chrome DevTools MCP | npm `chrome-devtools-mcp`, Chrome DevTools ekibi (ChromeDevTools/chrome-devtools-mcp) | `.mcp.json` içinde `@1.15.0` olarak sabit |
 
-Not: Dosyanın bulunması çalıştığını kanıtlamaz; "ÇALIŞIR (yüklü)" yalnız CLI'nin `loaded` bildirdiği anlamına gelir.
+**Superpowers kancası incelendi:**
+- SessionStart, yalnız kendi `using-superpowers` beceri metnini bağlama ekliyor.
+- Ağ çağrısı ya da dosya yazımı yok.
+
+## Durum (kanıtlı)
+
+| Araç | Kurulum | Çalışma testi | Sonuç |
+|---|---|---|---|
+| **Superpowers** 7.0.2 | Proje kapsamı (`.claude/settings.json`) | `claude plugin list`: `√ enabled`. Beceriler oturum listesinde. | **ÇALIŞIR** |
+| **GitHub MCP** (eklenti) | Proje kapsamı | `claude mcp list`: `HTTP 400 … Authorization header is badly formatted` | **ENGELLI: kimlik doğrulama yok.** Depo işlemleri `gh` ve `git` ile çalışıyor; yalnız bu daldaki push yapıldı. |
+| **Supabase MCP** 0.1.17 | Proje kapsamı | `claude mcp list`: `! Needs authentication` | **ENGELLI: Supabase hesabı ya da erişim anahtarı yok.** Yerine Supabase CLI 3.5.0 ve gerçek yerel Supabase yığını kullanıldı (`online/`): e2e 7/7, lint ve advisors temiz. |
+| **Context7** | Proje kapsamı | `claude mcp list`: `! Needs authentication` | **ENGELLI: OAuth gerekiyor.** |
+| **Chrome DevTools MCP** 1.15.0 | Proje kapsamı (`.mcp.json`): headless, isolated, kullanım istatistiği kapalı, kapsayıcıdaki Chromium | [tools/mcp/chrome_devtools_smoke.js](../tools/mcp/chrome_devtools_smoke.js). Testin adımları: stdio `initialize`, 33 araç, `navigate_page`, `evaluate_script` → `"KM \| Kirik Muhur MCP"`. Sonuç: `SONUC GECTI`. | **ÇALIŞIR** (doğrudan stdio testi). Oturuma yüklenmesi için `.mcp.json` onayı gerekir. `claude mcp list` bunu `Pending approval` olarak gösteriyor; onay kullanıcı arayüzünden verilir. |
+| Playwright (Node ve Python) | Kapsayıcıda hazır; Python `playwright` pip ile kuruldu | V26 test seti 4 genişlikte 34/34; 16 V25 regresyon testi | **ÇALIŞIR** |
+| Supabase CLI 3.5.0 | `online/` devDependency olarak | `supabase start`, `db reset`, `db lint`, `db advisors` | **ÇALIŞIR** |
+| Docker | Kapsayıcıda `dockerd` elle başlatıldı | Yerel Supabase imajları: [listesi](../qa/A0-Cevrimici-Temel/supabase-yerel-imajlar.txt) | **ÇALIŞIR** (yalnız bu oturumda) |
+| claude-code-setup, claude-security, claude-md-management | claude.ai'den eşitlenmiş | `√ loaded` | ÇALIŞIR (yüklü) |
+| Fiziksel Android | — | Cihaz erişimi yok | **BEKLİYOR** |
+
+## Engelleri kaldırmak için (kullanıcı kararı)
+
+1. **GitHub, Supabase ve Context7 MCP:** OAuth ya da belirteç gerekir. Bulut oturumunda en güvenli yol:
+   - Anahtarlar ortamın "network secrets" ayarına girer.
+   - Depoya, HTML'e, ZIP'e ya da günlüklere girmez.
+2. **Supabase MCP:**
+   - Önce ücretsiz katmanda **ayrı** bir "kirik-muhur-test" projesi açılmalı.
+   - MCP yalnız o projeye ve tercihen salt okunur (`read_only=true`, `project_ref=<test>`) bağlanmalı.
+   - Arena Forge Pro ve Forge Studio projelerine bu oturumda hiç dokunulmadı.
+
+Not: Bir dosyanın bulunması, aracın çalıştığını kanıtlamaz. "ÇALIŞIR" yalnız yukarıdaki test komutu geçtiyse yazıldı.

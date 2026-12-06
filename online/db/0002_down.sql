@@ -13,5 +13,11 @@ alter table public.km_content_run drop column if exists kind, drop column if exi
 alter table public.km_account drop column if exists imported_at, drop column if exists import_receipt;
 alter table public.km_character drop column if exists peri_xp;
 delete from km_private.config where key in ('xpdungeon','xparena','class_attack','combat_ceiling','peri','import');
+-- km_server_time 0002'de km_private.week'i çağırıyordu; 0001 tanımına dön.
+create or replace function public.km_server_time()
+returns jsonb
+language sql stable security definer set search_path = '' as $$
+  select jsonb_build_object('now', km_private.now(), 'day', km_private.day(km_private.now()), 'api', 1)
+$$;
 commit;
 -- Not: 0001 RPC'lerini (eski imzalar) geri yüklemek için 0001 dosyasındaki fonksiyon tanımları yeniden çalıştırılır.
