@@ -10,7 +10,7 @@ S04,Atomik admission/altın/hak/bilet/VIP,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunuc
 S05,RLS ve RPC sahiplik/secret denetimi,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; BZ-S05 + N05 21 tablo,gerçek Supabase projesinde tekrar
 S06,Yetkili savaş simülasyonu ve sahte kill RED,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; BZ-S06; RED çok hızlı zafer,tavan tabanlı; online_loot_production=false
 S07,Tek loot ve transaction rollback,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; BZ-S07 tetikleyici ile geri alma,
-S08,Ağ kopması/oturum devri/iki cihaz,BEKLIYOR,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; yeniden bağlanma BZ-B108 geçti,iki cihaz/oturum devri yok
+S08,Ağ kopması/oturum devri/iki cihaz,YEREL_TEST_GECTI,58bf7f6,qa/BOSS-Sunucu/RAPOR.md §S08; online/test/boss_two_device.test.js 5/5 (eşzamanlı iki bağlantı),gerçek iki fiziksel cihaz Q04 ile BLOKE
 S09,Gece yarısı ve eski kayıt göçü,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; BZ-S09 gece yarısı,eski kayıt göçü istemcide yok
 S10,Boss kartı tek spawn atomik,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; BZ-S06 kart bölümü,
 B101,Tek Boss menüsü üç ayrı giriş,YEREL_TEST_GECTI,dff7f5d,qa/V27-Boss-Zindanlari/RAPOR.md; test_v27.js 1.1–1.5 (4 genişlik 44/44),fiziksel Android BEKLİYOR
