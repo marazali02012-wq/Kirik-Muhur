@@ -2,7 +2,7 @@
 
 | ID | sürüm | durum | test | Android | oyun kodu |
 |---|---|---|---|---|---|
-| P0-27-REG | V25 (`9625eaef…`) | Chromium'da GEÇTİ | 4 eski Q02/Q03 testi (393×852), göç 4×16/16, ölüm penceresi 4×6/6 | BEKLİYOR (fiziksel cihaz yok) | **değişmedi** (yalnız test eklendi) |
+| P0-27-REG | V25 (`9625eaef…`) | Chromium'da GEÇTİ | 4 eski Q02/Q03 testi (393×852), göç 4×16/16, T01 kayıt doğrulama 4×14/14, ölüm penceresi 4×6/6 | BEKLİYOR (fiziksel cihaz yok) | **değişmedi** (yalnız test eklendi) |
 
 Bu turda oyun kodu değiştirilmedi. Amaç, önceki sürümlerde kapatılmış görev/kayıt güvenliğinin V25'te bozulmadığını kanıtlamak ve göç için eksik olan testi eklemekti.
 
@@ -44,6 +44,28 @@ Denenen yollar:
 
 Sonuç: hiçbir yol pencereyi kapatmıyor. HUD düğmeleri `state.mode==='game'` şartına, geri işleyicisi de `mode==='dead'` korumasına bağlı. Kapatıp açınca kahraman köyde ve canlı başlıyor. **Kök neden:** Doğal zincirdeki "ölü takılı kalma", testin kendi `closeModal()` çağrısından çıkan bir yapaydı; oyun hatası değil. Test aracı düzeltildi ve artık gerçek "Fener Köyü'nde yeniden doğ" düğmesine basıyor.
 
+## Yeni: T01 kayıt tipi / teslim zinciri doğrulaması (`test_t01_kayit_dogrulama.py`, KOMUT satır 28)
+Oyunun gerçek açılış yoluyla (`restore` → `km203AuditSave` / `km3177Block`) bozuk kayıt varyantları denendi.
+
+**Reddedilen 8 varyant:**
+- görev sayacı metin (`"16"`) veya boolean;
+- seviye `1e999` (Infinity) veya negatif;
+- altın negatif veya metin;
+- görev sayacı makbuzlardan ileride (9999);
+- teslim zincirinde boşluk (`mission-3` eksik).
+
+Her birinde dünyaya girilmez: Başla düğmesi "KAYIT KONTROLÜ GEREKLİ" olarak kapalı kalır. Ham kayıt bayt bayt aynı kalır. İlerleme ve ödül uydurulmaz.
+- Tip hatalarında `_eksikYedek` yedeği alınır. "YENİ MACERA OLUŞTUR"dan sonra da yedek korunur.
+- Teslim zinciri hatalarında yedek anahtarı oluşmaz, ama "Yeni macera" seçeneği de sunulmaz. Yalnız kayıtsız inceleme var. Bu incelemede altın değiştirilip kayıt denense bile ham kayıt değişmez.
+
+**Temizlenerek yüklenen 2 zararsız varyant:** kesirli seviye (3.5 → 3) ve tekrar eden makbuz (tekilleştirilir).
+
+**Bölge kimliği:** Bilinmeyen ve prototip bölge kimlikleri (`unknown`, `__proto__`, `constructor`, `toString`, boş) reddedilir. 3.202 denetimindeki "bilinmeyen bölge açık dönüyor" kusuru V25'te yok.
+
+**RED:** `km203AuditSave` devre dışı bırakılınca test 11/14'e düşer ([log](red_t01-393.log)). Görev 9999 veya eksik zincirle oyun açılıyor ve ham kayıt eziliyor.
+
+**Gözlem (onay gerektirir, değiştirilmedi):** Açılış ekranının alt satırı hâlâ "Yerel kayıt · 3.231-P0.8-FBX10 TEST" yazıyor; çalışan sürüm V25. Oyuncuya görünen metin olduğu için onaysız değiştirilmedi.
+
 ## Eski testleri çalıştırma (`run_legacy.py`)
 Test gövdeleri değiştirilmedi. Sarmalayıcı yalnız şunları yapar:
 1. Taze kalıcı profile seed kaydını yazar.
@@ -68,5 +90,9 @@ Bunların V25'teki karşılığı: niyet V15 testi (reg25), göç M3 ve dokunmat
 
 ## Açık
 - Fiziksel Android: BEKLİYOR.
-- T01–T08: ayrı madde.
+- T01–T08: T01 açılış doğrulaması ve bölge reddi burada kanıtlandı. Açık kalanlar:
+  - kalıcı içerik/ödül kimlikleri (characterId, rewardId);
+  - T03 hikâye/kaynak grafiği;
+  - T05 gerçek sunucu;
+  - iki cihaz senkronu: gerçek sunucu yok, **tamamlandı denmez**.
 - Q01 doğal zincir raporu: [../P0-Q01-Dogal-Zincir/RAPOR.md](../P0-Q01-Dogal-Zincir/RAPOR.md).

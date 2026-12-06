@@ -1,0 +1,203 @@
+{
+ "width": 360,
+ "checks": [
+  [
+   "ret-gorev-metin",
+   true,
+   {
+    "issue": "Kayıt eksik; otomatik yükleme durduruldu. Ham kayıt korunuyor.",
+    "mode": "select",
+    "mi": 0,
+    "lv": 1,
+    "c": 45,
+    "rc": 0,
+    "dup": 0,
+    "start": false,
+    "raw": true,
+    "yedek": true,
+    "yeniMaceraDugmesi": true
+   }
+  ],
+  [
+   "yeni-macera-sonrasi-yedek-korunur",
+   true,
+   {
+    "yedek": true,
+    "mode": "select"
+   }
+  ],
+  [
+   "ret-gorev-bool",
+   true,
+   {
+    "issue": "Kayıt eksik; otomatik yükleme durduruldu. Ham kayıt korunuyor.",
+    "mode": "select",
+    "mi": 0,
+    "lv": 1,
+    "c": 45,
+    "rc": 0,
+    "dup": 0,
+    "start": false,
+    "raw": true,
+    "yedek": true,
+    "yeniMaceraDugmesi": true
+   }
+  ],
+  [
+   "ret-seviye-sonsuz",
+   true,
+   {
+    "issue": "Kayıt eksik; otomatik yükleme durduruldu. Ham kayıt korunuyor.",
+    "mode": "select",
+    "mi": 0,
+    "lv": 1,
+    "c": 45,
+    "rc": 0,
+    "dup": 0,
+    "start": false,
+    "raw": true,
+    "yedek": true,
+    "yeniMaceraDugmesi": true
+   }
+  ],
+  [
+   "ret-seviye-negatif",
+   true,
+   {
+    "issue": "Kayıt eksik; otomatik yükleme durduruldu. Ham kayıt korunuyor.",
+    "mode": "select",
+    "mi": 0,
+    "lv": 1,
+    "c": 45,
+    "rc": 0,
+    "dup": 0,
+    "start": false,
+    "raw": true,
+    "yedek": true,
+    "yeniMaceraDugmesi": true
+   }
+  ],
+  [
+   "ret-altin-negatif",
+   true,
+   {
+    "issue": "Kayıt eksik; otomatik yükleme durduruldu. Ham kayıt korunuyor.",
+    "mode": "select",
+    "mi": 0,
+    "lv": 1,
+    "c": 45,
+    "rc": 0,
+    "dup": 0,
+    "start": false,
+    "raw": true,
+    "yedek": true,
+    "yeniMaceraDugmesi": true
+   }
+  ],
+  [
+   "ret-altin-metin",
+   true,
+   {
+    "issue": "Kayıt eksik; otomatik yükleme durduruldu. Ham kayıt korunuyor.",
+    "mode": "select",
+    "mi": 0,
+    "lv": 1,
+    "c": 45,
+    "rc": 0,
+    "dup": 0,
+    "start": false,
+    "raw": true,
+    "yedek": true,
+    "yeniMaceraDugmesi": true
+   }
+  ],
+  [
+   "ret-gorev-ileri",
+   true,
+   {
+    "issue": "Görev teslim zincirinde 17. görev kaydı eksik. Ham kayıt korunuyor; kurtarma denetimi gerekli.",
+    "mode": "select",
+    "mi": 0,
+    "lv": 1,
+    "c": 45,
+    "rc": 0,
+    "dup": 0,
+    "start": false,
+    "raw": true,
+    "yedek": false,
+    "yeniMaceraDugmesi": false
+   }
+  ],
+  [
+   "ret-teslim-boslugu",
+   true,
+   {
+    "issue": "Görev teslim zincirinde 4. görev kaydı eksik. Ham kayıt korunuyor; kurtarma denetimi gerekli.",
+    "mode": "select",
+    "mi": 0,
+    "lv": 1,
+    "c": 45,
+    "rc": 0,
+    "dup": 0,
+    "start": false,
+    "raw": true,
+    "yedek": false,
+    "yeniMaceraDugmesi": false
+   }
+  ],
+  [
+   "kayitsiz-inceleme-ham-kaydi-ezmez",
+   true,
+   {
+    "raw": true,
+    "issue": "Görev teslim zincirinde 4. görev kaydı eksik. Ham kayıt korunuyor; kurtarma denetimi gerekli."
+   }
+  ],
+  [
+   "temizle-yukle-seviye-kesirli",
+   true,
+   {
+    "issue": "",
+    "mode": "game",
+    "mi": 16,
+    "lv": 3,
+    "c": 4509,
+    "rc": 16,
+    "dup": 0,
+    "start": true
+   }
+  ],
+  [
+   "temizle-yukle-makbuz-tekrar",
+   true,
+   {
+    "issue": "",
+    "mode": "game",
+    "mi": 16,
+    "lv": 1,
+    "c": 4509,
+    "rc": 16,
+    "dup": 0,
+    "start": true
+   }
+  ],
+  [
+   "bilinmeyen-bolge-reddi",
+   true,
+   [
+    false,
+    false,
+    false,
+    false,
+    false
+   ]
+  ],
+  [
+   "js-hata-yok",
+   true,
+   []
+  ]
+ ],
+ "errors": [],
+ "passed": true
+}
