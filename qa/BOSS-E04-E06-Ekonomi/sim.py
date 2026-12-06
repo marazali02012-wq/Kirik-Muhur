@@ -49,6 +49,10 @@ RUNCAP = np.array([0] + [0 if l < 4 else math.floor(max(1, math.floor(tier_lv(l,
 def dungeon_xp(Lc, kills):
     x = kills * PERKILL[Lc]
     return np.minimum(x, RUNCAP[Lc]) if DUNGEON_MODE == 'v25cap' else x
+# Sınav Mührü altın fiyatı: k. alım (k=1,2). V26: 40·k·Sv. V28 bunu değiştirebilir.
+SEAL_PRICE = lambda k, L: 40 * k * L
+# Peri'de sayılmayan içerik XP'si (V28: günlük 20 tur Peri'de XP değil altın/malzeme verir).
+PERI_EXCLUDE = np.zeros(501)
 PERI_NEED = np.array([0] + [47500 + 950 * (p - 1) for p in range(1, 100)] + [0])
 
 # ------------------------------------------------------------------ profiller
@@ -60,6 +64,7 @@ PROFILES = {
     'DUZENSIZ': dict(minutes=(30, 60), days=3, vip=0, seals=0, gear='v14'),
     'VIP4':     dict(minutes=(30, 60), days=7, vip=4, seals=0, gear='v14'),
     'VIP6':     dict(minutes=(30, 60), days=7, vip=6, seals=0, gear='v14'),
+    'DUZENLI_MUHUR': dict(minutes=(30, 60), days=7, vip=0, seals=1, gear='v14'),   # düzenli + günde 1 altın mühür
     'DUSUK_EKIP': dict(minutes=(30, 60), days=7, vip=0, seals=0, gear='low'),  # duyarlılık: hiç gelişmeyen ekipman
 }
 B2_RIGHTS = [2, 2, 2, 2, 3, 3, 4, 4]
@@ -98,7 +103,8 @@ def simulate(profile, curve, n=1000, days=300, seed=20261206, fee=None, b1_entri
         field = np.maximum(0, mins - OVERHEAD_MIN)
         kills = KPM[Lc] * eff * field
         hunt = np.where(L < 500, np.minimum(kills * XP_KILL, np.maximum(95, base * 0.75)), 0)
-        sealable = (P['seals'] > 0) & (gold >= Lc * 120)
+        seal_cost = sum(SEAL_PRICE(k, Lc) for k in range(1, P['seals'] + 1)) if P['seals'] else np.zeros(n)
+        sealable = (P['seals'] > 0) & (gold >= seal_cost)
         runs = 2 + np.where(sealable, P['seals'], 0)
         dung = runs * dungeon_xp(Lc, DKILLS[P['gear']][Lc] * eff)
         offl = np.where(L >= 10, off * np.maximum(1, np.floor(Lc * 95 / 800)), 0)
@@ -109,14 +115,14 @@ def simulate(profile, curve, n=1000, days=300, seed=20261206, fee=None, b1_entri
         inc = (760 + COIN_KILL * kills + 360 + np.where(L >= 25, 2 * (150 + 8 * Lc), 0) + np.where(L >= 60, 480, 0)
                + 2 * boss_gold(Lc, 2.0) + np.array(B2_RIGHTS)[P['vip']] * boss_gold(Lc, 0.5))
         inc = np.where(active, inc, 0)
-        seal = np.where(active & sealable, Lc * 120, 0)
+        seal = np.where(active & sealable, seal_cost, 0)
         f = np.zeros(n) if fee is None else np.where(active, b1_entries * fee(Lc, P['vip']), 0)
         gold = gold + inc - seal - f
         H['inc'][:, d], H['seal'][:, d], H['fee'][:, d] = inc, seal, f
         # Peri (Sv500 sonrası, tavansız; av XP'si yok)
         isP = L >= 500
         if isP.any():
-            padd = np.where(isP & active, np.floor(content), 0).astype(np.int64)
+            padd = np.where(isP & active, np.floor(content - PERI_EXCLUDE[Lc]), 0).astype(np.int64)
             px = px + padd; peri = np.where(isP & (peri == 0), 1, peri)
             for _ in range(10):
                 need = PERI_NEED[np.clip(peri, 0, 100)]
