@@ -1,6 +1,12 @@
 # E08: 46 görev sonrası özgün içerik ve günlük 20 tur ödül görevi — plan (06.12.2026)
 
 **Durum: KODLANDI (plan + veri sözleşmesi).** Oyuna uygulanmadı; bölge/hikâye adları ve ödül sayıları kullanıcı onayı ister.
+**V29 güncellemesi (06.12.2026):**
+- Günlük seviye tavanı, koşu tavanı ve ALT1/V28 eğrisi iptal edildi (`qa/V28-XP-Ekonomi/IPTAL.md`).
+- Görev XP'si V29 eğrisine (`qa/V29-XP-Siralama/v29_egri.json`) göre kalibre edilecek.
+- Aşağıdaki "tavan" ifadeleri geçersizdir. Kural şudur: hikâye günlük XP'nin bir payıdır, XP kazanımına sınır yoktur.
+- Uygulama O29 onayını bekliyor (adlar, ödüller). Ödül miktarları ekonomi simülasyonu olmadan kesinleşmez.
+
 Referans oyundan yalnız döngü mantığı alınır (günlük 20 tur, aktiflik, hızlı bitirme); ad, karakter, harita, metin ve görsel özgündür.
 
 ## 1. Bugünkü durum (V26/V27 koddan)
@@ -9,7 +15,7 @@ Referans oyundan yalnız döngü mantığı alınır (günlük 20 tur, aktiflik,
 - Görev motoru zaten veri güdümlü (`kind/zone/count/points/returnNpc/coin/xp/material`): yeni içerik yeni kod değil, yeni veri + az sayıda yeni `kind`.
 
 ## 2. İlke
-1. Görev XP'si tek ledger/tavan yolundan geçer (`km3132Award`, kaynak `main`/`side`); E05 eğrisiyle (ALT1 + koşu tavanı) kalibre: **hikâye günlük XP'nin %15–25'i**, kalanı av/zindan/arena/çevrimdışı. Hikâye tek başına seviye atlatmaz, tavanı aşamaz.
+1. Görev XP'si tek ledger yolundan geçer (`km3132Award`, kaynak `main`/`side`). V29 eğrisiyle kalibre edilir: **hikâye günlük XP'nin %15–25'i**, kalanı av, zindan, arena ve çevrim dışı. V29'da günlük tavan yoktur; hikâye payı yalnız denge hedefidir.
 2. Görev ödülü seviyeye ölçeklenir: `xp = round(95·Sv·k_kind)`, `coin = round(Sv·c_kind)`; k/c tablo verisi (aşağıda), tam sayı, istemci+sunucu aynı.
 3. Her bölge = ana zincir + 2 yan zincir + bölge bossu bağlantısı (B1/B2 bölgesiyle aynı Sv bandı) + 1 yeni mekanik (aşağıda). Aynı av emrinin kopyası yasak: bir zincirde ardışık iki görev aynı `kind`+`id` olamaz (doğrulayıcı kuralı).
 4. Bölge 3–7'nin boss ailesi (E04 bulgu 7) hikâye zinciriyle birlikte açılır: zincirin son görevi bölge bossunu "tanıtır", boss menüdeki "YAKINDA" kalkar.
@@ -52,7 +58,7 @@ Bölge ana zinciri toplamı ≈ bölgeye düşen günlerin hikâye payı (%15–
 1. Veri doğrulayıcı: her görevin bölgesi/NPC'si/noktaları var; ardışık aynı av yok; ödül formülle aynı (tam sayı).
 2. Gerçek oyun 4 genişlik: Sv36 köprüsünden bölge 2 zincirine geçiş, eşlik görevi, günlük 20 turun 4 sandığı, gece yarısı sıfırlama, yeniden açılışta kalıcılık.
 3. Sunucu: tur sayımı makbuzdan, aynı makbuz iki tura sayılmaz; RED: istemci "tur bitti" yazamaz.
-4. E06 yeniden: hikâye + 20 tur eklenince P50 eğrisi hedefte, YOGUN tavanı aşamıyor.
+4. `sim29.py` yeniden çalıştırılır: hikâye + 20 tur eklenince 1 saatlik profilin P50 değeri 180–210 gün referansına yakın kalır (zorunlu sınır değil).
 
 ## 7. Açık kararlar (kullanıcı)
 - Bölge/harita/boss adları ve görsel yönü (özgün; referans görseli kullanılmaz).
