@@ -46,6 +46,23 @@ def power(t, r, s):
     return (6 * t + 2) * RAR_M[r] * STAR_M[s]
 
 
+def fusion_affordable(c, gold, unit):
+    """Allocate each player's shared wallet once, in stable slot order."""
+    unit = np.maximum(1, unit).astype(np.int64)
+    left = np.maximum(0, np.floor(gold)).astype(np.int64)
+    afford = np.zeros_like(c, dtype=np.int64)
+    for slot in range(c.shape[1]):
+        afford[:, slot] = np.minimum(c[:, slot], left // unit)
+        left -= afford[:, slot] * unit
+    return afford
+
+
+def dust_upgrade_limit(enh, dust):
+    """Inverse of 10 * (triangular(new) - triangular(old))."""
+    capacity = enh * (enh + 1) / 2 + np.maximum(dust, 0) / 10
+    return np.floor((-1 + np.sqrt(1 + 8 * capacity)) / 2)
+
+
 def level_curve(prof):
     """P50 Sv–gün eğrisi (V29 simülasyonu) → gün başına Sv; düzensiz = 1s × 3/7 oyun günü."""
     p = V29['profiller']['1s' if prof == 'duzensiz' else prof]['sv_gun_P10_P50_P90']
@@ -176,9 +193,7 @@ def run(prof, vip, sc, n=10000, seed=20261206):
         for k in range(0, 5):
             legal = (MAXSTAR[spare_t] >= k + 1)[:, None]
             c = np.where(legal, spare[:, :, k] // NEED[k + 1], 0)
-            cost = c * 40 * spare_t[:, None] * (k + 5)
-            afford = np.minimum(c, np.floor(np.maximum(gold, 0)[:, None] / np.maximum(1, 40 * spare_t[:, None] * (k + 5)))).astype(np.int64)
-            afford = np.minimum(afford, c)
+            afford = fusion_affordable(c, gold, 40 * spare_t * (k + 5))
             spare[:, :, k] -= afford * NEED[k + 1]; spare[:, :, k + 1] += afford
             spent = (afford * 40 * spare_t[:, None] * (k + 5)).sum(1); gold -= spent; sinks['fuzyon'] += spent.sum()
         best = np.where(spare > 0, np.arange(6)[None, None, :], -1).max(2)
@@ -215,7 +230,7 @@ def run(prof, vip, sc, n=10000, seed=20261206):
         budget = np.maximum(0, gold - P['guclendirme_rezerv'])
         # 10 yuva e → e': 10·10R·(e'(e'+1) − e(e+1)) altın ; toz 10·Σ(1+i)
         target = np.floor((-1 + np.sqrt(1 + 4 * (enh * (enh + 1) + budget / (100 * R)))) / 2)
-        dmax = np.floor((-1 + np.sqrt(1 + 4 * (enh * (enh + 1) / 2 + enh + dust / 10) * 2)) / 2)
+        dmax = dust_upgrade_limit(enh, dust)
         newe = np.minimum(np.minimum(target, capE), np.maximum(enh, dmax))
         newe = np.maximum(newe, enh)
         gcost = 100 * R * (newe * (newe + 1) - enh * (enh + 1)); dcost = 10 * ((newe - enh) + (newe * (newe - 1) - enh * (enh - 1)) / 2)
