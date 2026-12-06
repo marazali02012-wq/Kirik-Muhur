@@ -11,7 +11,7 @@ with sync_playwright() as w:
  try:
   p.goto(html.resolve().as_uri());p.locator('#km3114Start').click()
   spare=p.evaluate("""()=>{const n=KM326_NPCS.village.find(x=>x.id==='elder');enterZone('village',n.x,n.y);state.player.x=n.x;state.player.y=n.y;
-   state.level=9;state.xp=850;state.coins=2500;state.km3125Side=null;state.km3130Train=false;state.autoPath=false;state.autoBattle=false;state.manual156=true;
+   state.level=9;state.xp=typeof km29Need==='function'?km29Need(9)-5:850;state.coins=2500;state.km3125Side=null;state.km3130Train=false;state.autoPath=false;state.autoBattle=false;state.manual156=true;
    state.questRewards=state.questRewards.filter(x=>!['side327-lamp','lv335-10'].includes(x));state.sq.lamp={st:'active',n:2};
    const cap=km200Cap(),limit=84;let id=null;for(let i=0;i<limit&&km332Count()<cap;i++){id=km332Make('gloves',1,1);state.inv.push(id);}
    baseStats();if(!id||km332Count()!==cap||!save(false,null,true))throw Error('Full bag fixture invalid');

@@ -14,7 +14,7 @@ with sync_playwright() as w:
  try:
   p.goto(html.resolve().as_uri());p.locator('#km3114Start').click()
   p.evaluate("""()=>{const n=KM326_NPCS.village.find(x=>x.id==='elder');enterZone('village',n.x,n.y);
-     state.player.x=n.x;state.player.y=n.y;state.level=9;state.xp=850;state.coins=2500;
+     state.player.x=n.x;state.player.y=n.y;state.level=9;state.xp=typeof km29Need==='function'?km29Need(9)-5:850;state.coins=2500;
      state.km3125Side=null;state.km3130Train=false;state.autoPath=false;state.autoBattle=false;state.manual156=true;
      state.questRewards=state.questRewards.filter(x=>!['side327-lamp','lv335-10'].includes(x));state.sq.lamp={st:'active',n:2};
      baseStats();if(!save(false,null,true))throw Error('cannot write isolated fixture');}""")
