@@ -70,7 +70,18 @@ Fark gösteren testler ayrıca `scratchpad` kopyalarıyla yeniden çalıştırı
 
 Yukarıdaki sonuçlar düzeltme öncesi yapıya (`a6243aac…`) aittir. Düzeltilmiş yapı (`a01dd0bf…`) için tam regresyon aşağıda.
 
-DUZELTILMIS_REGRESYON
+### Düzeltilmiş yapı (`a01dd0bf…`, paketteki sürüm)
+
+16 testin tamamı yeniden çalıştırıldı.
+
+- **Aynen geçen 13 test:** material_ledger 35/35, star_colour 32/32, companion_wing 32/32, tower_peri 19/19, resource_vault 13/13, xp_arena_difficulty 19/19, daily_hunt 22/22, flying_shoes 21/21, calendar 13/13, reward_centre 18/18, reward_centre_v21 11/11, sweep 13/13, personal_boss 15/15.
+- **Fark gösteren 3 test:** dungeon_ticket, offline_training ve xp_difficulty, yukarıdaki beklenen farklarla aynı. Kopyalarla alınan sonuçlar:
+  - dungeon_ticket: 19/19
+  - offline_training: 20/20
+  - xp_difficulty: 17/19
+- **P0 test_resume:** 15/17. Kalan R1/R2 farkı, V26'da zaferin süre sonunda gelmesinden kaynaklanıyor.
+
+**Yeni hata yok.** Kalan farkların hepsi V26 tasarımından (süreli dalga, öldürme başı XP, günlük sınır) ya da test kısayolundan kaynaklanıyor.
 
 ## Bekleyenler
 
