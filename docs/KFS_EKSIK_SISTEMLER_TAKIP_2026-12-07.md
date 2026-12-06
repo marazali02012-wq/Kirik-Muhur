@@ -16,7 +16,7 @@ Kaynaklar:
 - [ ] EQ01: 10 yuva mevcut: silah, kask, kıyafet, pantolon, eldiven, ayakkabı, kolye, tılsım, yüzük, küpe. 1–500 ve Peri100 boyunca kademe, görsel aile, kuşanma şartı ve düşüş kaynağı eşleştir.
 - [ ] EQ02: Rastgele üstün nitelikler; eşya karşılaştırması, kritik/zırh kırma ve diğer statların gerçek savaş motoruna etkisi. Kaydet/yükle doğrulaması.
 - [ ] EQ03: Mücevherlerde çoklu yuva, kademe kilidi, saldırı/savunma taşları, yükseltme/birleştirme/çıkarma; kaynak ve tüketim.
-- [ ] EQ04: İleri yıldız füzyonu, aynı yuva parçaları, özel geçiş taşları, set taşı kutuları, set bonusu ve 4–5 yıldız boss edinim yolu. Kullanıcı yıldız renkleri 1 beyaz, 2 turuncu, 3 kırmızı, 4 yeşil, 5 çok renkli.
+- [ ] EQ04: İleri yıldız füzyonu, aynı yuva parçaları, özel geçiş taşları, set taşı kutuları, set bonusu ve yalnız 2★ yıldızlı boss ganimeti; 3–5★ yalnız füzyon. Önceki renk tablosu son kullanıcı kararı ile çakışıyor: kırmızı 2★ ve 3★, pembe ileri kalite için Rün Taşı; renk/yıldız/kademe ayrı. Tam renk ve tarif matrisi [füzyon belgesinde](KFS_FUZYON_KURALLARI_2026-12-07.md).
 - [ ] EQ05: İç zırh ayrı katmanı; referans altı ana parça ve dört aksesuar, ayrı sandıklar, ruh boncuğu ve soğuk dövme malzemesi, ileri füzyon. Kırık Mühür yuva sayısı ayrıca tasarlanacak.
 - [ ] EQ06: Kader taşı ek yuvaları, ayrı çanta, eritme, yükseltme, çıkarma, ikili/üçlü nitelikli füzyon ve özel taş. Kule katlarıyla açılım.
 - [ ] EQ07: Meridyen halkaları, ruh donanımı ileri kademeleri, ilahi/kadim silah dört parçalı koleksiyon, gizli silah, enstrüman, savaş ruhları, büyü ve kutsal asker koleksiyonları.
@@ -36,12 +36,12 @@ Kaynaklar:
 
 ## C. Boss, zindan, kule, dünya, XP (S06, S27, S35–42, S67)
 - [ ] B01: Dünya/elit, gelişim, kişisel boss ve diğer planlı boss türleri; toplam sekiz boss sistemi hedefi. Her aile için seviye, HP/güç, harita, giriş, hak, yeniden doğma, garantili/olasılıklı ganimet ve günlük kayıt.
-- [ ] B02: Boss ekipman kaynağı mevcut Sv150 sınırını aşmalı; V30 boss-v2 22 yeni aile Sv160–500 ve 3 Peri taslak. Set parçaları, nadir kanat, geliştirme taşı, evrim malzemeleri, 4–5 yıldız yolları test edilip onayla entegre edilecek.
+- [ ] B02: Boss ekipman kaynağı mevcut Sv150 sınırını aşmalı; V30 boss-v2 22 yeni aile Sv160–500 ve 3 Peri taslak. Set parçaları, nadir kanat, geliştirme taşı, evrim malzemeleri, 2★ boss ganimeti ve 3–5★ yalnız füzyon yolları test edilip entegre edilecek; eski doğrudan üst yıldız V30 önerisi geçersiz.
 - [ ] B03: Önceki kullanıcı şartı Sv50 boss 10 dk, Sv100 30 dk; diğer süreler ve altın maliyetleri ölçüme bağlı. Acemi zindan ve seviye bantları (1–50, 50–150 vb.) ayrı; VIP4 gelişim zindanı ücretsiz/3 hak, VIP6 4 hak; standart 2 hak; kişisel boss 2 hak ve daha yüksek ekipman olasılığı. Diğer VIP değerleri kararlaştırılmadan uydurulmayacak.
 - [ ] D01: Hikâye zindanı süreli dalga+boss, kaynak zindanları zorluk ve tekrar ödülü, pet malzemesi zindanı, çok katmanlı uçurum, kesintisiz mücadele. Altın zindanı mevcut, ekipman zindanı Sv100 sınırını aşmalı.
 - [ ] D02: XP zindanı bilet/ilham, iksir etkisi, gerçek dalga zorluğu, akın/çıkış/ödül ve yeniden giriş güvenliği. XP 200 sonrası ağırlaşacak; V29 tavansız XP test adayı. Yeni günlük XP tavanı onaysız eklenmez.
 - [ ] D03: Takım zindanı giriş ve ödül hakkı ayrımı, ortalama seviye, kişisel ganimet; sunuculu lonca/çapraz sunucu bossları, PvP ve takım etkinlikleri.
-- [ ] T01: 500 kat, her 5 katta boss mevcut; kader yuvası ve ilk/tekrar ödüller, sıralama, kule ganimet ekonomisi. V30 kule yıldızı -2 önerisi onay bekler; mevcut boss ganimeti kule tarafından anlamsızlaştırılmamalı.
+- [ ] T01: 500 kat, her 5 katta boss mevcut; kader yuvası ve ilk/tekrar ödüller, sıralama, kule ganimet ekonomisi. V30 kule yıldızı -2 önerisi yeni doğrudan üst yıldız yasağına göre yeniden değerlendirilecek; mevcut boss ganimeti kule tarafından anlamsızlaştırılmamalı.
 - [ ] Q01: 46 ana görev yaklaşık Sv50'de bitiyor; 50–500 bölge görevleri, yaratık çeşitleri, NPC ve harita açılımları, Peri100 zinciri.
 - [ ] XP01: 500 normal seviye + 100 Peri hedefi; 200 sonrası ihtiyaç/kazanım eğrisi, farklı günlük oynama profilleriyle ölçüm.
 
@@ -62,3 +62,12 @@ Kaynaklar:
 
 ## Kabul ve takip kuralı
 Her iş için referans ekran/kanıt, mevcut sürüm ve kod konumu, açılış şartı, malzeme kaynağı ve tüketici, gerçek savaş etkisi, kayıt/göç, arayüz, test (normal/kenar/istismar) ve commit SHA kaydedilecek. Durumlar: AÇIK / KISMİ / TEST ADAYI / ONAY BEKLİYOR / ANA OYUNDA DOĞRULANDI. Yalnız kabul testi geçen ve ana oyunda doğrulanan iş kapatılır. Mevcut çalışan sistemler korunur; önceki şartname ve 3A–3E kabul kilitleri değiştirilmez. Bu belge yeni denge kararı veya kod değişikliği değildir.
+
+
+## Ek ayrıntılı şartnameler — 07.12.2026
+- [Füzyon ve son kullanıcı kuralları](KFS_FUZYON_KURALLARI_2026-12-07.md)
+- [MMO çapraz referans](MMO_CAPRAZ_REFERANS_SISTEMLERI_2026-12-07.md)
+- [Lonca ve ortak depo](LONCA_SISTEMI_VE_DEPO_2026-12-07.md)
+- [İleri savaş ve iç zırh](LONCA_ILERI_SAVAS_VE_IC_ZIRH_2026-12-07.md)
+- [İleri MMO sistemleri, 51 açık alt iş](MMO_ILERI_SISTEMLER_TAMAMLAMA_2026-12-07.md)
+Alt maddeler ana listenin ayrıntılarıdır; tamamlanma sayısı olarak toplanmaz. Bütün işaretler gerçek kod, test ve kabul kanıtı gelene kadar açık kalır.
