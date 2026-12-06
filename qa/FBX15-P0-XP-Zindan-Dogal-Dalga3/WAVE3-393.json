@@ -1,0 +1,34 @@
+{
+  "width": 393,
+  "closeFrame": 163,
+  "closeClock": 143.4800000000013,
+  "closeSeed": 3320102150,
+  "pending": [
+    "km3132-2-1",
+    "km3132-2-0"
+  ],
+  "attackAnim": 0.64,
+  "targetBefore": 145,
+  "targetAfter": {
+    "hp": 115,
+    "frame": 169
+  },
+  "final": {
+    "wave": 3,
+    "frame": 378,
+    "clock": 134.880000000003,
+    "seed": 1302902485
+  },
+  "foes": [
+    164,
+    164,
+    164,
+    164
+  ],
+  "hp": 162,
+  "mp": 86,
+  "xp": 17,
+  "used": 1,
+  "hud": "MENÜ • 2:15",
+  "errors": []
+}
