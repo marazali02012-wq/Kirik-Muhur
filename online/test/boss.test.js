@@ -60,10 +60,10 @@ test('BZ-B102/B106 B1 bölgeleri: Sv50 bölge1, Sv51/150 bölge2, Sv151 bölge3;
   await rejects(admit(u, c, 'b1', 2), /KM_CONFLICT/);                 // açık giriş (bölge 1) varken başka bölge
   await rpc(u, 'km_boss_leave', [open]);
   const a2 = await admit(u, c, 'b1', 2);
-  assert.equal(a2.fee_gold, 500); assert.equal(await gold(c), 9500);
+  assert.equal(a2.fee_gold, 550); assert.equal(await gold(c), 9450);
   await rpc(u, 'km_boss_leave', [a2.admission]);
   await vip(u, 4);
-  assert.equal((await admit(u, c, 'b1', 2)).fee_gold, 0); assert.equal(await gold(c), 9500);
+  assert.equal((await admit(u, c, 'b1', 2)).fee_gold, 0); assert.equal(await gold(c), 9450);
   await level(c, 150); await rejects(admit(u, c, 'b2', 3), /KM_LOCKED: bölge seviyesi yetersiz \(151\)/);
   await level(c, 151); await rejects(admit(u, c, 'b2', 3), /KM_CONTENT/); // bölge 3 erişilebilir; boss içeriği henüz yok
   await level(c, 500); await rejects(admit(u, c, 'b2', 7), /KM_LOCKED/);  // Peri bölgesi dönüşüm ister
@@ -77,10 +77,10 @@ test('BZ-B102/B106 B1 bölgeleri: Sv50 bölge1, Sv51/150 bölge2, Sv151 bölge3;
 test('BZ-B104/B105/B108 B1: Sv50 600 sn ve Sv100 1800 sn yeniden doğma; tek girişte çok boss; 100+ öldürme sınırı yok; yeniden bağlanma ücretsiz', async () => {
   const { u, c } = await setup(150, 100000);
   const a = await admit(u, c, 'b1', 2);
-  assert.equal(a.fee_gold, 500);
+  assert.equal(a.fee_gold, 550);
   // Yeniden bağlanma: aynı bölge, yeni anahtar → aynı giriş, ücret yok
   const re = await admit(u, c, 'b1', 2);
-  assert.equal(re.admission, a.admission); assert.equal(re.reconnected, true); assert.equal(await gold(c), 99500);
+  assert.equal(re.admission, a.admission); assert.equal(re.reconnected, true); assert.equal(await gold(c), 99450);
   const k1 = await kill(u, a.admission, 'KM-B100');
   assert.equal(k1.r.respawn_s, 1800);
   await rejects(rpc(u, 'km_boss_fight_start', [a.admission, 'KM-B100']), /KM_NOT_READY/);
@@ -102,12 +102,12 @@ test('BZ-B104/B105/B108 B1: Sv50 600 sn ve Sv100 1800 sn yeniden doğma; tek gir
   assert.equal(n, 105);
   const gen = (await owner(`select generation from public.km_boss_spawn where character_id=$1 and dungeon='b1' and boss_id='KM-B020'`, [c])).rows[0].generation;
   assert.equal(gen, 105);
-  assert.equal(await gold(c) >= 99500, true);                         // giriş ücreti bir kez alındı
+  assert.equal(await gold(c) >= 99450, true);                         // giriş ücreti bir kez alındı
   const fees = (await owner(`select count(*)::int n from public.km_ledger where character_id=$1 and note like 'boss_fee:%'`, [c])).rows[0].n;
   assert.equal(fees, 1);
   // Bilinçli çıkış + yeni giriş = yeni ücret
   await rpc(u, 'km_boss_leave', [a1.admission]);
-  const a3 = await admit(u, c, 'b1', 2); assert.equal(a3.fee_gold, 500);
+  const a3 = await admit(u, c, 'b1', 2); assert.equal(a3.fee_gold, 550);
   // Farklı zindan ayrı sayaç: B1'de ölü Sv100 bossu B2'de hazır
   await rpc(u, 'km_boss_leave', [a3.admission]);
   const b2 = await admit(u, c, 'b2', 2);
@@ -199,7 +199,7 @@ test('BZ-B301/B302/B303/B306 B3: 2 hak (VIP7 dahil 3. red), 2 bilet + 1 hak, gir
   await rejects(admit(u2, c2, 'b3', 'KM-B100'), /KM_LOCKED/);
   // Bilet: eski biletler silinmez, günlük 4'e tamamlanır; bilet yoksa giriş yok, hak harcanmaz
   await owner('update public.km_character set boss_tickets = 7, boss_ticket_day = 0 where id=$1', [c2]);
-  assert.equal((await admit(u2, c2, 'b3', 'KM-B020')).tickets, 5);
+  assert.equal((await admit(u2, c2, 'b3', 'KM-B020')).tickets, 4);   // 7 → en çok 6 (oyun cüzdan doğrulaması) − 2
   const { u: u3, c: c3 } = await setup(60);
   await owner('update public.km_character set boss_tickets = 1, boss_ticket_day = 999999 where id=$1', [c3]);
   await rejects(admit(u3, c3, 'b3', 'KM-B020'), /KM_NO_TICKET/);

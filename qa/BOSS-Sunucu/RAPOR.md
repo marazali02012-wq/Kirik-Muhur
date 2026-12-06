@@ -19,11 +19,11 @@ Mevcut çevrim içi şema genişletildi; ikinci bir cüzdan, ledger veya makbuz 
 | B3 | Günde 2 hak (VIP ek hak yok), giriş 2 bilet. Mevcut bilet sayısı azaltılmaz (`greatest`). Giriş başına tek savaş. Günün ilk zaferi 1 yenileme kartı verir. |
 | Kart (S10) | `km_boss_card_use`: yalnız ölü B1/B2 spawn'ı hemen doğurur; kart düşme ve doğma tek işlem. |
 
-**TASLAK sayılar** (kullanıcı kuralı olmayan, `config.boss.status = TASLAK`): bölge ücretleri 500/1250/3000/6000/10000/20000 altın, boss canı çarpanı, ganimet oranları, B3 günlük 4 bilet / tavan 12, B2 ücret modu "free". Bunlar E04/E06 simülasyonu ve kullanıcı onayı (ONAY O17–O24) ile kesinleşir. `online_loot_production = false`: savaş doğrulaması tavan tabanlı olduğundan ganimet canlıya açılmaz.
+**TASLAK sayılar** (kullanıcı kuralı olmayan, `config.boss.status = TASLAK`): bölge ücretleri 550/700/800/900/950/950 altın (E04 önerisi, [ekonomi raporu](../BOSS-E04-E06-Ekonomi/RAPOR.md); eski taslak 500/1250/3000/6000/10000/20000), boss canı çarpanı, ganimet oranları, B3 günlük 4 bilet / tavan 6 (oyunun cüzdan doğrulaması `tickets ≤ 6` ile aynı; eski 12 oyunda geçersiz kayıt üretirdi), B2 ücret modu "free". Bunlar E04/E06 simülasyonu ve kullanıcı onayı (ONAY O17–O24) ile kesinleşir. `online_loot_production = false`: savaş doğrulaması tavan tabanlı olduğundan ganimet canlıya açılmaz.
 
 ## Testler
 
-`npm test`: **45/45 geçti** (boss 10, temel ve sistemler 35). Günlük: `npm_test.log`, SHA-256 `adc4165fb2777f8006c7409e9cc41b68174b3d9c218ff8d06c896d8dcf9c2092`. Özet: `npm_test_ozet.txt`.
+`npm test`: **45/45 geçti** (boss 10, temel ve sistemler 35). Günlük: `npm_test.log`, SHA-256 `3f91a6b4dcb4635efb34b54fc4e7cbdcae9b1ac071886b79a4fddf691ce0d3db`. Özet: `npm_test_ozet.txt`.
 
 | Test | Kapsam |
 |---|---|
@@ -64,9 +64,9 @@ Her korumayı tek tek kaldırıp ilgili testi çalıştırdım; sonra dosyayı g
 
 | Dosya | SHA-256 |
 |---|---|
-| `online/supabase/migrations/20261206000004_boss.sql` | `6bc3ffdfaa4f371bb65ac0b51896340a46c99d421978516020c0516eb60177be` |
+| `online/supabase/migrations/20261206000004_boss.sql` | `89db9f93161189439089fe0a89ae780e1385a41e5070087f8c1c96352c6eafb4` |
 | `online/db/0004_down.sql` | `0979b66d19058bf96625a1ab073fd99bfff8d4059eeb46e2f3e50eba08e02da2` |
-| `online/test/boss.test.js` | `7c908922808fb0b535adff8b91e6168ee5905f7cab39ae12ca9e78152a230de4` |
+| `online/test/boss.test.js` | `d427bc42df41ca3544260738bb7da3246112a1b66a31d39c5978bf94655a9006` |
 
 Gizli anahtar yok: günlükte `service_role`, `secret` ya da JWT izi aranmış, bulunmamıştır.
 

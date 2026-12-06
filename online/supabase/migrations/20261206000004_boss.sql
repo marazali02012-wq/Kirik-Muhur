@@ -27,7 +27,7 @@ insert into km_private.config(key, value) values
      "catalog_version":"boss-v1","loot_version":"loot-v1",
      "b2_rights_by_vip":[2,2,2,2,3,3,4,4],
      "b2_vip_max_defined":7,
-     "b3_rights":2,"b3_ticket_cost":2,"b3_daily_tickets":4,"b3_ticket_cap":12,
+     "b3_rights":2,"b3_ticket_cost":2,"b3_daily_tickets":4,"b3_ticket_cap":6,
      "b2_fee_mode":"free","b2_fee_gold":[0,0,0,0,0,0,0],
      "inactivity_s":1800,"fight_tol_ms":1500,
      "fight_time_s":{"b1":300,"b2":300,"b3":300},
@@ -82,12 +82,15 @@ create table public.km_boss_loot (
 
 insert into public.km_boss_region values
   (1, 'Acemi Ovası',      1,  50, false,     0, 0),
-  (2, 'Demir Sınır',     51, 150, false,   500, 4),
-  (3, 'Kül Yaylası',    151, 200, false,  1250, 5),
-  (4, 'Kristal Derin',  201, 300, false,  3000, 6),
-  (5, 'Sis Kalesi',     301, 400, false,  6000, 7),
-  (6, 'Son Mühür',      401, 500, false, 10000, 8),
-  (7, 'Peri Diyarı',    500, 500, true,  20000, 9);
+  (2, 'Demir Sınır',     51, 150, false,   550, 4),
+  (3, 'Kül Yaylası',    151, 200, false,   700, 5),
+  (4, 'Kristal Derin',  201, 300, false,   800, 6),
+  (5, 'Sis Kalesi',     301, 400, false,   900, 7),
+  (6, 'Son Mühür',      401, 500, false,   950, 8),
+  (7, 'Peri Diyarı',    500, 500, true,    950, 9);
+-- B1 ücretleri E04 (qa/BOSS-E04-E06-Ekonomi/sonuc_v26.json b1_ucret_onerisi_bolge): bölgenin P25 günlük net altınının
+-- %5'i ≈ 3 giriş/gün P25 oyuncunun gelirinin ≤ %31'i. Hâlâ TASLAK (kullanıcı onayı).
+
 
 -- 8 aile (Sv1–150). Sv50 = 600 sn ve Sv100 = 1800 sn kesin kullanıcı kuralı; diğer süreler TASLAK (01 §5).
 insert into public.km_boss_catalog(catalog_version, boss_id, family, name, level, respawn_s, region_id, b2_extras) values

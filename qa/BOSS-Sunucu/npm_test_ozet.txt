@@ -43,6 +43,5 @@ ok 42 - N07 kayıt aktarımı: dry-run değiştirmez; doğrulanamayan altın kı
 ok 43 - N08 iki cihaz: tek yazıcı oturum devri + eski revizyon reddi + yetkili alan reddi
 ok 44 - X07 Sınav Mührü: günde 2 altın alımı (Sv×40, Sv×80), yetersiz altın, bilet girişi yalnız ücretsiz haklar bitince, günde 2
 ok 45 - Sv500 Peri dönüşümü olmadan XP içeriği kapalı (oyundaki km3165CanXP)
-# tests 45
 # pass 45
 # fail 0
