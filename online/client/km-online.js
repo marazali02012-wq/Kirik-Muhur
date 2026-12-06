@@ -10,6 +10,19 @@
   const PENDING_KEY = 'kirikMuhurOnlinePendingV1'; // oyun kayıt anahtarlarından ayrı
   const MUTATING = new Set(['km_create_character', 'km_claim_mission', 'km_run_reserve', 'km_run_finish', 'km_peri_ascend', 'km_import_commit', 'km_seal_buy', 'km_run_reserve_ticket']);
 
+  // JWT subject is only a local queue guard. Signature/authorization remain server-side.
+  const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+  function tokenSubject(token) {
+    try {
+      const parts = typeof token === 'string' ? token.split('.') : [];
+      if (parts.length !== 3 || !/^[A-Za-z0-9_-]+$/.test(parts[1])) return null;
+      const alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
+      let bits=0, acc=0, bytes='';
+      for (const ch of parts[1]) { acc=(acc<<6)|alphabet.indexOf(ch); bits+=6; if(bits>=8){bits-=8;bytes+=String.fromCharCode((acc>>bits)&255);} }
+      const claims=JSON.parse(bytes);
+      return typeof claims.sub === 'string' && UUID_RE.test(claims.sub) ? claims.sub.toLowerCase() : null;
+    } catch (_) { return null; }
+  }
   function uuid() {
     if (typeof crypto !== 'undefined' && crypto.randomUUID) return crypto.randomUUID();
     return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, (c) => {
@@ -22,34 +35,54 @@
     const o = Object.assign({ enabled: false, timeoutMs: 8000, retries: 2, storage: null, fetch: null }, opts || {});
     const store = o.storage || (typeof localStorage !== 'undefined' ? localStorage : memStore());
     const doFetch = o.fetch || (typeof fetch !== 'undefined' ? fetch.bind(globalThis) : null);
+    const owner = typeof o.accountId === 'string' && UUID_RE.test(o.accountId) ? o.accountId.toLowerCase() : null;
+    const project = typeof o.url === 'string' ? o.url.replace(/\/+$/, '') : '';
+    const queueKey = owner && project ? PENDING_KEY + ':' + encodeURIComponent(project) + ':' + owner : null;
     let status = 'offline'; // offline | online | unknown (sonucu bilinmeyen işlem var → çevrim içi ödül dondurulur)
 
-    const pending = () => {
-      try {
-        const p = JSON.parse(store.getItem(PENDING_KEY) || '{}');
+    function requireScope() {
+      if (!queueKey) { status='unknown'; throw Object.assign(new Error('KM_ACCOUNT: hesap ve sunucu kapsamı gerekli'), {code:'KM_ACCOUNT'}); }
+    }
+    function parseQueue(key) {
+        const p = JSON.parse(store.getItem(key) || '{}');
         if (!p || typeof p !== 'object' || Array.isArray(p)) throw new Error('invalid queue');
         for (const [k,v] of Object.entries(p)) {
           if (!v || !MUTATING.has(v.fn) || !v.args || v.args.p_idem !== k) throw new Error('invalid entry');
         }
         return p;
+    }
+    const pending = () => {
+      requireScope();
+      try {
+        const legacy = parseQueue(PENDING_KEY);
+        if (Object.keys(legacy).length) {
+          throw Object.assign(new Error('KM_LEGACY_PENDING: eski işlemin sahibi doğrulanmalı; kayıt korunuyor'), {code:'KM_LEGACY_PENDING'});
+        }
+        return parseQueue(queueKey);
       } catch (cause) {
+        if (cause && cause.code === 'KM_LEGACY_PENDING') { status='unknown'; throw cause; }
         status = 'unknown';
         throw Object.assign(new Error('KM_STORAGE: bekleyen işlemler okunamadı; kayıt korunuyor'), {code:'KM_STORAGE', cause});
       }
     };
     const savePending = (p) => {
-      try { store.setItem(PENDING_KEY, JSON.stringify(p)); }
+      try { store.setItem(queueKey, JSON.stringify(p)); }
       catch (cause) { status = 'unknown'; throw Object.assign(new Error('KM_STORAGE: bekleyen işlem kaydedilemedi'), {code:'KM_STORAGE', cause}); }
     };
 
     async function raw(fn, args) {
       if (!o.enabled) throw Object.assign(new Error('KM_OFFLINE: çevrim içi kapalı'), { code: 'KM_OFFLINE' });
+      requireScope();
       const token = await o.getAccessToken();
       if (!token) throw Object.assign(new Error('KM_AUTH: oturum yok'), { code: 'KM_AUTH', definitive: false });
+      if (tokenSubject(token) !== owner) {
+        status='unknown';
+        throw Object.assign(new Error('KM_ACCOUNT: erişim belirteci farklı hesaba ait'), {code:'KM_ACCOUNT', definitive:false});
+      }
       const ctl = typeof AbortController !== 'undefined' ? new AbortController() : null;
       const timer = ctl && setTimeout(() => ctl.abort(), o.timeoutMs);
       try {
-        const res = await doFetch(`${o.url}/rest/v1/rpc/${fn}`, {
+        const res = await doFetch(`${project}/rest/v1/rpc/${fn}`, {
           method: 'POST', signal: ctl && ctl.signal,
           headers: { 'content-type': 'application/json', apikey: o.publishableKey, authorization: `Bearer ${token}` },
           body: JSON.stringify(args),
@@ -67,6 +100,11 @@
         }
         if (MUTATING.has(fn) && (!body || typeof body !== 'object' || Array.isArray(body) || body.ok !== true)) {
           throw Object.assign(new Error('KM_HTTP: geçersiz işlem yanıtı'), { code: 'KM_HTTP', definitive: false });
+        }
+        // A logout/account switch while fetch was in flight must not deliver the old account's result.
+        if (tokenSubject(await o.getAccessToken()) !== owner) {
+          status='unknown';
+          throw Object.assign(new Error('KM_ACCOUNT: yanıt alınırken hesap değişti'), {code:'KM_ACCOUNT', definitive:false});
         }
         return body;
       } finally { if (timer) clearTimeout(timer); }
@@ -198,8 +236,8 @@
       get sessionEpoch() { return sessionEpoch; },
       saveProfile: (characterId, expectedRevision, profile) => raw('km_save_profile', { p_character: characterId, p_expected_revision: expectedRevision, p_profile: profile, p_session_epoch: sessionEpoch }),
       resolvePending,
-      pendingCount: () => Object.keys(pending()).length,
+      pendingCount: () => o.enabled ? Object.keys(pending()).length : 0,
     };
   }
-  return { create, PENDING_KEY, version: '1.2' };
+  return { create, PENDING_KEY, version: '1.3' };
 });
