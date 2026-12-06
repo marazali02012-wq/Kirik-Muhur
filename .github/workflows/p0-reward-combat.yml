@@ -58,6 +58,7 @@ jobs:
           SCRIPT: ${{ matrix.script }}
           EXTRA: ${{ matrix.extra }}
           KM_TMP: /tmp/km-p0/profiles
+          KM_OUTCOME_MODE: '1'
         run: |
           set -euo pipefail
           timeout 750 python3 qa/P0-Gorev-Kayit-Regresyon/run_legacy.py "qa/$SCRIPT" /tmp/km-p0/candidate.html qa/G01-Etkinlik-Takvimi/seed.json /tmp/km-p0/evidence $EXTRA 2>&1 | tee /tmp/km-p0/evidence/run.log

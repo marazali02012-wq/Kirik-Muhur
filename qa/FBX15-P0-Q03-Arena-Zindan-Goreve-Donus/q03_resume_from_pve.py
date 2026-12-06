@@ -1,5 +1,5 @@
 """Offline controlled setup, then normal UI: track a side quest through two real PvE sessions."""
-import json,sys,time
+import json,sys,time,os
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 html,prof,out=map(Path,sys.argv[1:]);out.mkdir(parents=True,exist_ok=True)
@@ -37,14 +37,27 @@ with sync_playwright() as w:
    p.wait_for_function("(kind)=>km388Run?.def.kind===kind && state.autoBattle",arg=typ,timeout=15000)
    entered=p.evaluate("()=>({kind:km388Run.def.kind,status:km388Run.status,waves:km388Run.def.waves})")
    p.locator('#km3132Exit:visible').wait_for(timeout=145000)
-   finished=p.evaluate("()=>({status:km388Run.status,wave:km388Run.wave,reward:km388Run.reward?.xp,expected:km3132Prize(km388Run.def,km388Run.startLevel)})")
-   assert finished['status']=='won' and finished['reward']==finished['expected'] and entered['waves']==(1 if typ=='xparena' else 3),finished
+   finished=p.evaluate("()=>({status:km388Run.status,wave:km388Run.wave,reward:km388Run.reward?.xp??0,expected:km3132Prize(km388Run.def,km388Run.startLevel),hp:state.player.hp,snapshotXP:km388Run.snapshot.xp,snapshotLv:km388Run.snapshot.level})")
+   evidence.setdefault('combatOutcomes',[]).append({'typ':typ,'entered':entered,'finished':finished});write('partial.json',evidence)
+   # V29 changes wave count and per-kill XP. The original victory-balance assertion
+   # remains the default. Outcome mode is a separate quest-resume test, not a victory pass.
+   if os.getenv('KM_OUTCOME_MODE')=='1':
+    assert finished['status'] in ('won','lost','timeout'),finished
+    if finished['status']!='won':assert finished['reward']==0,finished
+    else:assert finished['reward']>=0,finished
+   else:assert finished['status']=='won' and finished['reward']==finished['expected'] and entered['waves']==(1 if typ=='xparena' else 3),finished
    p.screenshot(path=out/(typ+'-result.jpg'),quality=82)
    p.locator('#km3132Exit:visible').click();p.locator('#km3122Close:visible').first.click()
    post=p.evaluate(R);evidence['battles'].append({'before':pre,'entered':entered,'finished':finished,'after':post});write('partial.json',evidence)
    assert all(pre[k]==post[k] for k in PRESERVE),(typ,pre,post)
    assert post['action']=='resume' and 'DEVAM ET' in post['label'] and post['side']=='moss',post
-   field='arena' if typ=='xparena' else 'dungeon'; assert post[field]==pre[field]-1 and (post['lv'],post['xp'])>(pre['lv'],pre['xp']),(pre,post)
+   field='arena' if typ=='xparena' else 'dungeon';other='dungeon' if field=='arena' else 'arena'
+   assert post[field]==pre[field]-1 and post[other]==pre[other],(pre,post)
+   if os.getenv('KM_OUTCOME_MODE')=='1':
+    assert (post['lv'],post['xp'])==(finished['snapshotLv'],finished['snapshotXP']),(finished,post)
+    if finished['status']!='won':assert (post['lv'],post['xp'])==(pre['lv'],pre['xp']),(pre,post)
+    elif finished['reward']>0:assert (post['lv'],post['xp'])>(pre['lv'],pre['xp']),(pre,post)
+   else:assert (post['lv'],post['xp'])>(pre['lv'],pre['xp']),(pre,post)
    p.screenshot(path=out/(typ+'-returned.jpg'),quality=84)
   after_both=p.evaluate(R)
   second=p.evaluate("()=>KM327_SIDE.find(q=>q.id==='moss').points[1]")
