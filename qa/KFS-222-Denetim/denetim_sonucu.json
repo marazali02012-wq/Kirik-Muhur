@@ -1,0 +1,24 @@
+{
+ "kontrol": 178,
+ "hata": [],
+ "sistem_durum": {
+  "SUNUCU": 8,
+  "KISMİ": 31,
+  "TAM": 12,
+  "YOK": 13,
+  "EKSİK": 2,
+  "KAPSAM_DISI": 1
+ },
+ "bayrak": {
+  "ILERI": 13,
+  "EKONOMI": 3
+ },
+ "ekran_durum_en_kotu": {
+  "SUNUCU": 32,
+  "TAM": 34,
+  "KISMİ": 107,
+  "YOK": 36,
+  "KAPSAM_DISI": 5,
+  "EKSİK": 8
+ }
+}

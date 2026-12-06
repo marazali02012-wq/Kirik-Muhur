@@ -1,0 +1,1321 @@
+{
+ "hudButtons": [
+  {
+   "id": "mapBtn",
+   "txt": "⌖ HARİTA"
+  },
+  {
+   "id": "bagBtn",
+   "txt": "▤ ÇANTA"
+  },
+  {
+   "id": "characterBtn",
+   "txt": "♟ KARAKTER"
+  },
+  {
+   "id": "skillsBtn",
+   "txt": "✦ BECERİ"
+  },
+  {
+   "id": "questsBtn",
+   "txt": "▣ GÖREV"
+  },
+  {
+   "id": "km3118QuestFold",
+   "txt": "‹"
+  },
+  {
+   "id": "trackBtn",
+   "txt": "GELİŞİM ŞARTLARI ›"
+  },
+  {
+   "id": "km188More",
+   "txt": "Yan görev + eğitim ›"
+  },
+  {
+   "id": "km3106BossBtn",
+   "txt": "⚔ BOSS"
+  },
+  {
+   "id": "km3106DungeonBtn",
+   "txt": "▣ ZİNDAN"
+  },
+  {
+   "id": "km3124ArenaBtn",
+   "txt": "⚒ ARENA"
+  },
+  {
+   "id": "km3124EventBtn",
+   "txt": "◷ ETKİNLİK"
+  },
+  {
+   "id": "flowerMenu",
+   "txt": "✿ MENÜ"
+  }
+ ],
+ "screens": {
+  "mapBtn": {
+   "main": {
+    "cls": "panel worldpanel",
+    "text": "⌖ DÜNYA HARİTASI 7 bölge • Her işarete dokun, hedefi seç, istersen yürüyüş başlat. 01 · Fener Köyü ● BURADASIN 02 · Ruh Ormanı GEÇİTLE ULAŞ 03 · Kırık Tapınak GEÇİTLE ULAŞ 04 · Kül Geçidi GEÇİTLE ULAŞ 05 · Sisli Vadi 🔒 KİLİTLİ 06 · Kristal Harabeler 🔒 KİLİTLİ 07 · Demir Teras 🔒 KİLİTLİ ✦ ⟡ ✦ ● ● Oyuncu ✦ NPC ⚔ Düşman ⟡ Geçit ◆ Boss ◇ Takip edilen görev Fener Köyü → Bilge Işın Görev merkezi, Bilge Işın ve Ruh Ormanı geçidi. Görev teslimi ve ödül konuşması. Bulunduğun bölge Mesafe: 326 oyun birimi. ↝ HEDEFE YÜRÜ OYUNA DÖN Rota: Fener Köyü ⇄ Ruh Ormanı ⇄ Kırık Tapınak ⇄ Kül Geçidi ⇄ Sisli Vadi ⇄ Kristal Harabeler (tapınaktan köye doğrudan kapı). Kilitli bölgeler hikâye ilerledikçe açılır. Ana görev kendi otomatik rotasını kullanır; manuel harita rotası görevi silmez.",
+    "buttons": [
+     "01 · Fener Köyü ● BURADASIN",
+     "02 · Ruh Ormanı GEÇİTLE ULAŞ",
+     "03 · Kırık Tapınak GEÇİTLE ULAŞ",
+     "04 · Kül Geçidi GEÇİTLE ULAŞ",
+     "05 · Sisli Vadi 🔒 KİLİTLİ",
+     "06 · Kristal Harabeler 🔒 KİLİTLİ",
+     "07 · Demir Teras 🔒 KİLİTLİ",
+     "✦",
+     "⟡",
+     "✦",
+     "↝ HEDEFE YÜRÜ",
+     "OYUNA DÖN"
+    ]
+   },
+   "subs": {
+    "⟡": {
+     "cls": "panel worldpanel",
+     "text": "⌖ DÜNYA HARİTASI 7 bölge • Her işarete dokun, hedefi seç, istersen yürüyüş başlat. 01 · Fener Köyü ● BURADASIN 02 · Ruh Ormanı GEÇİTLE ULAŞ 03 · Kırık Tapınak GEÇİTLE ULAŞ 04 · Kül Geçidi GEÇİTLE ULAŞ 05 · Sisli Vadi 🔒 KİLİTLİ 06 · Kristal Harabeler 🔒 KİLİTLİ 07 · Demir Teras 🔒 KİLİTLİ ✦ ⟡ ✦ ● ● Oyuncu ✦ NPC ⚔ Düşman ⟡ Geçit ◆ Boss ◇ Takip edilen görev Fener Köyü → Ruh Ormanı geçidi Görev merkezi, Bilge Işın ve Ruh Ormanı geçidi. Ormana açılan geçit. Bulunduğun bölge Mesafe: 724 oyun birimi. ↝ HEDEFE YÜRÜ OYUNA DÖN Rota: Fener Köyü ⇄ Ruh Ormanı ⇄ Kırık Tapınak ⇄ Kül Geçidi ⇄ Sisli Vadi ⇄ Kristal Harabeler (tapınaktan köye doğrudan kapı). Kilitli bölgeler hikâye ilerledikçe açılır. Ana görev kendi otomatik rotasını kullanır; manuel harita rotası görevi silmez.",
+     "buttons": [
+      "01 · Fener Köyü ● BURADASIN",
+      "02 · Ruh Ormanı GEÇİTLE ULAŞ",
+      "03 · Kırık Tapınak GEÇİTLE ULAŞ",
+      "04 · Kül Geçidi GEÇİTLE ULAŞ",
+      "05 · Sisli Vadi 🔒 KİLİTLİ",
+      "06 · Kristal Harabeler 🔒 KİLİTLİ",
+      "07 · Demir Teras 🔒 KİLİTLİ",
+      "✦",
+      "⟡",
+      "✦",
+      "↝ HEDEFE YÜRÜ",
+      "OYUNA DÖN"
+     ]
+    }
+   }
+  },
+  "bagBtn": {
+   "main": {
+    "cls": "panel km364 km3143bag km231inventory",
+    "text": "Çanta × Sv 1 • Sentetik Savaş Gücü 100 Altın 4509 · Ruh tozu 3 Silah Kask Zırh Eldiven Bacaklık SAL 22 • SAV 8 • CAN 180 Tılsım Kolye Yüzük Küpe Çizme Kritik %0 Zırh kırma %0 Eşya Görev Malzeme Fener Köyü emanet sandığı: Sv 3 · 3. ana görev ödülü → +6 yuva R1 ✓ R1 ↑ R1 ↑ Sv3 Sv3 Sv3 Sv3 Sv3 Sv3 Sv5 Sv5 Sv5 Sv5 Sv5 Sv5 Sv12 Sv12 Sv12 Sv12 Sv12 Sv12 Sv16 Sv16 Sv16 Sv16 Sv16 Sv16 Sv20 Sv20 Sv20 Sv20 Sv20 Sv20 Sv30 Sv30 Sv30 Sv30 Sv30 Sv30 Sv36 Sv36 Sv36 Sv36 Sv36 Sv36 Çanta: 3/42 açık • 84 toplam Düzenle Erit Çanta Depo Posta Demirci İlahi",
+    "buttons": [
+     "×",
+     "Silah",
+     "Kask",
+     "Zırh",
+     "Eldiven",
+     "Bacaklık",
+     "Tılsım",
+     "Kolye",
+     "Yüzük",
+     "Küpe",
+     "Çizme",
+     "Eşya",
+     "Görev",
+     "Malzeme",
+     "R1 ✓",
+     "R1 ↑",
+     "R1 ↑",
+     "Düzenle",
+     "Erit",
+     "Çanta",
+     "Depo",
+     "Posta",
+     "Demirci",
+     "İlahi"
+    ]
+   },
+   "subs": {
+    "Silah": {
+     "cls": "panel km231inventory km364 km3143bag",
+     "text": "Çanta × Sv 1 • Sentetik Savaş Gücü 100 Altın 4509 · Ruh tozu 3 Silah Kask Zırh Eldiven Bacaklık SAL 22 • SAV 8 • CAN 180 Tılsım Kolye Yüzük Küpe Çizme Kritik %0 Zırh kırma %0 Eşya Görev Malzeme Fener Köyü emanet sandığı: Sv 3 · 3. ana görev ödülü → +6 yuva R1 ✓ R1 ↑ R1 ↑ Sv3 Sv3 Sv3 Sv3 Sv3 Sv3 Sv5 Sv5 Sv5 Sv5 Sv5 Sv5 Sv12 Sv12 Sv12 Sv12 Sv12 Sv12 Sv16 Sv16 Sv16 Sv16 Sv16 Sv16 Sv20 Sv20 Sv20 Sv20 Sv20 Sv20 Sv30 Sv30 Sv30 Sv30 Sv30 Sv30 Sv36 Sv36 Sv36 Sv36 Sv36 Sv36 Çanta: 3/42 açık • 84 toplam Düzenle Erit Çanta Depo Posta Demirci İlahi Mühür Kılıcı Ekipman değerlendirme: 110 Kuşanma seviyesi: 1 Yuva: Silah Uygun mücevher: Yakut / Zümrüt Güçlendirme sınırı: +10 Kademe: 1 Nadirlik: Sıradan Yıldız: 0★ Özellikler Saldırı: 4 Savunma: 0 Kritik olasılığı: %0 Yuva seviyesi: +0 (etkin +0) Çıkar Kapat",
+     "buttons": [
+      "×",
+      "Silah",
+      "Kask",
+      "Zırh",
+      "Eldiven",
+      "Bacaklık",
+      "Tılsım",
+      "Kolye",
+      "Yüzük",
+      "Küpe",
+      "Çizme",
+      "Eşya",
+      "Görev",
+      "Malzeme",
+      "R1 ✓",
+      "R1 ↑",
+      "R1 ↑",
+      "Düzenle",
+      "Erit",
+      "Çanta",
+      "Depo",
+      "Posta",
+      "Demirci",
+      "İlahi",
+      "Çıkar",
+      "Kapat"
+     ]
+    },
+    "Görev": {
+     "cls": "panel km231inventory km364 km3143bag",
+     "text": "Çanta × Sv 1 • Sentetik Savaş Gücü 100 Altın 4509 · Ruh tozu 3 Silah Kask Zırh Eldiven Bacaklık SAL 22 • SAV 8 • CAN 180 Tılsım Kolye Yüzük Küpe Çizme Kritik %0 Zırh kırma %0 Eşya Görev Malzeme Çanta · 3/42 açık • 84 toplam Fener Köyü emanet sandığı: Sv 3 · 3. ana görev ödülü → +6 yuva Çanta: 3/42 açık • 84 toplam Düzenle Erit Çanta Depo Posta Demirci İlahi",
+     "buttons": [
+      "×",
+      "Silah",
+      "Kask",
+      "Zırh",
+      "Eldiven",
+      "Bacaklık",
+      "Tılsım",
+      "Kolye",
+      "Yüzük",
+      "Küpe",
+      "Çizme",
+      "Eşya",
+      "Görev",
+      "Malzeme",
+      "Düzenle",
+      "Erit",
+      "Çanta",
+      "Depo",
+      "Posta",
+      "Demirci",
+      "İlahi"
+     ]
+    },
+    "Malzeme": {
+     "cls": "panel km231inventory km364 km3143bag",
+     "text": "Çanta × Sv 1 • Sentetik Savaş Gücü 100 Altın 4509 · Ruh tozu 3 Silah Kask Zırh Eldiven Bacaklık SAL 22 • SAV 8 • CAN 180 Tılsım Kolye Yüzük Küpe Çizme Kritik %0 Zırh kırma %0 Eşya Görev Malzeme Mevcut malzeme ve kaynaklar ◆ Altın ×4509 Para birimi Kaynak: Görev ödülü · Av · Boss ve kule zaferi · Zindan ilk zaferi · Arena ilk zaferi · Eşya eritme · Etkinlik ve gelişim ödülü Kullanım: Demirci, mücevher üretimi, füzyon, beceri, pet/binek, kostüm/kanat, kader, İlahi Mühür ve Ruh Donanımı ❖ Ruh tozu ×3 Geliştirme malzemesi Kaynak: Görev ödülü · Dünya ganimeti · Boss ve kule zaferi · Zindan ilk zaferi · Arena ilk zaferi · Eşya eritme · Etkinlik ve gelişim ödülü Kullanım: Demirci, mücevher üretimi, füzyon, beceri, pet/binek, kostüm/kanat, kader, İlahi Mühür ve Ruh Donanımı ▤ Kişisel boss bileti ×6 Giriş bileti Kaynak: Her gün 4 bilete tamamlanır (birikmiş bilet en çok 6) Kullanım: Kişisel boss girişinde 2 adet tüketilir; giriş hakkı ayrıca kontrol edilir ↻ Yenileme kartı ×0 Yenileme eşyası Kaynak: Kişisel boss günlük ilk ödülü Kullanım: Uygun elit boss bekleme süresini sıfırlar Miktarlar mevcut kayıttan okunur. Boss bileti, mücevher ve kader malzemeleri ilgili panellerde kullanılır. Çanta Depo Posta Demirci İlahi",
+     "buttons": [
+      "×",
+      "Silah",
+      "Kask",
+      "Zırh",
+      "Eldiven",
+      "Bacaklık",
+      "Tılsım",
+      "Kolye",
+      "Yüzük",
+      "Küpe",
+      "Çizme",
+      "Eşya",
+      "Görev",
+      "Malzeme",
+      "Çanta",
+      "Depo",
+      "Posta",
+      "Demirci",
+      "İlahi"
+     ]
+    },
+    "R1 ✓": {
+     "cls": "panel km231inventory km364 km3143bag",
+     "text": "Çanta × Sv 1 • Sentetik Savaş Gücü 100 Altın 4509 · Ruh tozu 3 Silah Kask Zırh Eldiven Bacaklık SAL 22 • SAV 8 • CAN 180 Tılsım Kolye Yüzük Küpe Çizme Kritik %0 Zırh kırma %0 Eşya Görev Malzeme Fener Köyü emanet sandığı: Sv 3 · 3. ana görev ödülü → +6 yuva R1 ✓ R1 ↑ R1 ↑ Sv3 Sv3 Sv3 Sv3 Sv3 Sv3 Sv5 Sv5 Sv5 Sv5 Sv5 Sv5 Sv12 Sv12 Sv12 Sv12 Sv12 Sv12 Sv16 Sv16 Sv16 Sv16 Sv16 Sv16 Sv20 Sv20 Sv20 Sv20 Sv20 Sv20 Sv30 Sv30 Sv30 Sv30 Sv30 Sv30 Sv36 Sv36 Sv36 Sv36 Sv36 Sv36 Çanta: 3/42 açık • 84 toplam Düzenle Erit Çanta Depo Posta Demirci İlahi Mühür Kılıcı Ekipman değerlendirme: 110 Kuşanma seviyesi: 1 Yuva: Silah Uygun mücevher: Yakut / Zümrüt Güçlendirme sınırı: +10 Kademe: 1 Nadirlik: Sıradan Yıldız: 0★ Özellikler Saldırı: 4 Savunma: 0 Kritik olasılığı: %0 Yuva seviyesi: +0 (etkin +0) Çıkar Kapat",
+     "buttons": [
+      "×",
+      "Silah",
+      "Kask",
+      "Zırh",
+      "Eldiven",
+      "Bacaklık",
+      "Tılsım",
+      "Kolye",
+      "Yüzük",
+      "Küpe",
+      "Çizme",
+      "Eşya",
+      "Görev",
+      "Malzeme",
+      "R1 ✓",
+      "R1 ↑",
+      "R1 ↑",
+      "Düzenle",
+      "Erit",
+      "Çanta",
+      "Depo",
+      "Posta",
+      "Demirci",
+      "İlahi",
+      "Çıkar",
+      "Kapat"
+     ]
+    },
+    "R1 ↑": {
+     "cls": "panel km231inventory km364 km3143bag",
+     "text": "Çanta × Sv 1 • Sentetik Savaş Gücü 100 Altın 4509 · Ruh tozu 3 Silah Kask Zırh Eldiven Bacaklık SAL 22 • SAV 8 • CAN 180 Tılsım Kolye Yüzük Küpe Çizme Kritik %0 Zırh kırma %0 Eşya Görev Malzeme Fener Köyü emanet sandığı: Sv 3 · 3. ana görev ödülü → +6 yuva R1 ✓ R1 ↑ R1 ↑ Sv3 Sv3 Sv3 Sv3 Sv3 Sv3 Sv5 Sv5 Sv5 Sv5 Sv5 Sv5 Sv12 Sv12 Sv12 Sv12 Sv12 Sv12 Sv16 Sv16 Sv16 Sv16 Sv16 Sv16 Sv20 Sv20 Sv20 Sv20 Sv20 Sv20 Sv30 Sv30 Sv30 Sv30 Sv30 Sv30 Sv36 Sv36 Sv36 Sv36 Sv36 Sv36 Çanta: 3/42 açık • 84 toplam Düzenle Erit Çanta Depo Posta Demirci İlahi Kehribar Zırh Ekipman değerlendirme: 75 Kuşanma seviyesi: 1 Yuva: Zırh Uygun mücevher: Safir / Zümrüt Güçlendirme sınırı: +10 Kademe: 1 Nadirlik: Sıradan Yıldız: 0★ Özellikler Saldırı: 0 Savunma: 3 Kritik olasılığı: %0 Boş yuva Saldırı 0 · Savunma +3 · Can 0 Yuva, mücevher ve set bonusları dahil. Kritik olasılığı: 0 yüzde puan Zırh kırma: 0 yüzde puan Kuşan Depoya koy Erit Kapat Yutma: +5 altın, +1 ruh tozu.",
+     "buttons": [
+      "×",
+      "Silah",
+      "Kask",
+      "Zırh",
+      "Eldiven",
+      "Bacaklık",
+      "Tılsım",
+      "Kolye",
+      "Yüzük",
+      "Küpe",
+      "Çizme",
+      "Eşya",
+      "Görev",
+      "Malzeme",
+      "R1 ✓",
+      "R1 ↑",
+      "R1 ↑",
+      "Düzenle",
+      "Erit",
+      "Çanta",
+      "Depo",
+      "Posta",
+      "Demirci",
+      "İlahi",
+      "Kuşan",
+      "Depoya koy",
+      "Erit",
+      "Kapat"
+     ]
+    },
+    "Depo": {
+     "cls": "panel km231inventory km364 km3143bag",
+     "text": "Depo × Depo · 0/42 açık • 72 toplam Gözcünün ambarı: Sv 3 · 4. ana görev ödülü → +6 yuva Sv3 Sv3 Sv3 Sv3 Sv3 Sv3 Sv8 Sv8 Sv8 Sv8 Sv8 Sv8 Sv16 Sv16 Sv16 Sv16 Sv16 Sv16 Sv25 Sv25 Sv25 Sv25 Sv25 Sv25 Sv30 Sv30 Sv30 Sv30 Sv30 Sv30 Çanta: 3/42 açık • 84 toplam Eşya Görev Çanta · 3/42 açık • 84 toplam Fener Köyü emanet sandığı: Sv 3 · 3. ana görev ödülü → +6 yuva R1 ✓ R1 ↑ R1 ↑ Sv3 Sv3 Sv3 Sv3 Sv3 Sv3 Sv5 Sv5 Sv5 Sv5 Sv5 Sv5 Sv12 Sv12 Sv12 Sv12 Sv12 Sv12 Sv16 Sv16 Sv16 Sv16 Sv16 Sv16 Sv20 Sv20 Sv20 Sv20 Sv20 Sv20 Sv30 Sv30 Sv30 Sv30 Sv30 Sv30 Sv36 Sv36 Sv36 Sv36 Sv36 Sv36 Eşyaya dokunarak depoya koy veya çantaya al. Kuşanılmış ve görev eşyaları taşınmaz. Çanta Depo Posta Demirci İlahi",
+     "buttons": [
+      "×",
+      "Eşya",
+      "Görev",
+      "R1 ✓",
+      "R1 ↑",
+      "R1 ↑",
+      "Çanta",
+      "Depo",
+      "Posta",
+      "Demirci",
+      "İlahi"
+     ]
+    },
+    "Posta": {
+     "cls": "panel km231inventory km364",
+     "text": "Ödül postası × Ödül postası · 0 eşya Çanta doluyken kazanılan ekipmanlar burada saklanır. Yer açıp alabilirsin. 3/42 açık • 84 toplam Bekleyen ödül yok. Çanta Depo Posta Demirci İlahi",
+     "buttons": [
+      "×",
+      "Çanta",
+      "Depo",
+      "Posta",
+      "Demirci",
+      "İlahi"
+     ]
+    },
+    "Demirci": {
+     "cls": "panel km364 km3143forge",
+     "text": "Yükselt × Çanta Demirci İlahi donanım ◆ Mücevher ⛨ Setler Mühür Kılıcı Silah yuvası • 1. Aşama ↑ Sıradaki +1 Mevcut +0 ◆ 20 altın 1 ruh tozu Özellik bonusu SAL +0 → +1 SAV +0 → +0 Yuva +0 • Etkin +0 / sınır +10 • Altın 4509 • Ruh tozu 3 2 kademe: 60 altın · 3 ruh tozu Yükselt 2 Sv. yükselt Güçlendirme Yolu I · 0/2 ekipman +10 Yükseltilebilir ekipmanlar Mühür Kılıcı +0 Güçlendirme yuvaya işlenir. Ekipman değişse de yuva seviyesi korunur. Oyuna dön Yükselt",
+     "buttons": [
+      "×",
+      "Çanta",
+      "Demirci",
+      "İlahi donanım",
+      "◆ Mücevher",
+      "⛨ Setler",
+      "Yükselt",
+      "2 Sv. yükselt",
+      "Mühür Kılıcı +0",
+      "Eşya üretimi Kilitli · Sv12 · 10. ana gö",
+      "Oyuna dön",
+      "Yükselt"
+     ]
+    },
+    "İlahi": {
+     "cls": "panel km3143bag km231inventory",
+     "text": "DONANIM ATÖLYESİ EKİPMAN × Çanta Demirci İlahi donanım Altın 4509 Ruh tozu 3 Çanta 3/42 ⚔ İlahi silah İlahi Mühür · kalıcı nitelikler Kilitli · 28. ana görev ödülü › ✷ Gizli silah Özel donanım Mekanik hazırlanıyor › ♫ Enstrüman İleri donanım Mekanik hazırlanıyor › OYUNA DÖN",
+     "buttons": [
+      "×",
+      "Çanta",
+      "Demirci",
+      "İlahi donanım",
+      "⚔ İlahi silah İlahi Mühür · kalıcı nitel",
+      "✷ Gizli silah Özel donanım Mekanik hazır",
+      "♫ Enstrüman İleri donanım Mekanik hazırl",
+      "OYUNA DÖN"
+     ]
+    }
+   }
+  },
+  "characterBtn": {
+   "main": {
+    "cls": "panel km231inventory",
+    "text": "KAHRAMAN DEFTERİ KAHRAMAN × Karakter Beceri Kader Mühür Muhafızı · SV 1 Sentetik 100SAVAŞ GÜCÜ Terfiler Kostüm Kanat Sv 1 0 / 95 XP ✧ Peri dönüşümü · Sv500 Saldırı 22 Savunma 8 Can 180 Mana 68 Hız 156 Altın 4509 EKİPMAN BECERİLER SINIF VE KİMLİK ✶ Unvanlar Başarı ve statü bonusları Mekanik hazırlanıyor › ◈ Dönüşüm Özel biçim, beceri ve set Mekanik hazırlanıyor › OYUNA DÖN",
+    "buttons": [
+     "×",
+     "Karakter",
+     "Beceri",
+     "Kader",
+     "Terfiler",
+     "Kostüm",
+     "Kanat",
+     "✧ Peri dönüşümü · Sv500",
+     "EKİPMAN",
+     "BECERİLER",
+     "✶ Unvanlar Başarı ve statü bonusları Mek",
+     "◈ Dönüşüm Özel biçim, beceri ve set Meka",
+     "OYUNA DÖN"
+    ]
+   },
+   "subs": {
+    "Beceri": {
+     "cls": "panel km231inventory km3141skills",
+     "text": "✦ BECERİLER ‹ Oyuna dön Karakter Beceri Kader Sv 1 • Ruh 68/68 • 4509 altın • 3 toz Normal saldırı · 22 ATK · 2 hedef (ikinci %40) · 76 menzil · 0,76 sn ✦ Keskin Mühür Sv 1 🔒 Mühür Savuruşu Sv 3 gerekir ✚ Şifa Sv 1 🔒 Tapınak Çöküşü Sv 8 gerekir Otomatik beceri sırası Simgeye dokun: öne al. Alt düğmeler: aç/kapat. ✹ 1 ✦ 2 ❖ 3 Keskin Mühür · Açık Mühür Savuruşu · Açık Tapınak Çöküşü · Açık ✦ Keskin Mühür • Sv1/10 Önündeki en fazla 3 düşmana mühürlü kılıç darbesi. 20 ruh • 5 sn bekleme Etki: Hasar ×2.60 saldırı → Sv2: Hasar ×2.86 saldırı En fazla 3 hedef · 106 menzil YÜKSELT (30a+1t) ✦ Yetenek ağacı · 0 puan › Pasif beceriler · 0 / 12 Mühür Disiplinleri · 0/8 Şifa oto savaşta canın %60 altına inince kullanılır. Beceri seviyesi karakter seviyesini geçemez.",
+     "buttons": [
+      "‹ Oyuna dön",
+      "Karakter",
+      "Beceri",
+      "Kader",
+      "✦ Keskin Mühür Sv 1",
+      "🔒 Mühür Savuruşu Sv 3 gerekir",
+      "✚ Şifa Sv 1",
+      "🔒 Tapınak Çöküşü Sv 8 gerekir",
+      "✹ 1",
+      "✦ 2",
+      "❖ 3",
+      "Keskin Mühür · Açık",
+      "Mühür Savuruşu · Açık",
+      "Tapınak Çöküşü · Açık",
+      "YÜKSELT (30a+1t)",
+      "YÜKSELT (30a+1t)",
+      "✦ Yetenek ağacı · 0 puan ›",
+      "Pasif beceriler · 0 / 12",
+      "Mühür Disiplinleri · 0/8"
+     ]
+    },
+    "Kader": {
+     "cls": "panel km231inventory",
+     "text": "KAHRAMAN DEFTERİ KAHRAMAN × Karakter Beceri Kader KADER ❖ Kader taşları Kader taşları · 0/3 yuva Kilitli · Mühür Kulesi 1. kat zaferi › ◇ Meridyen Boss zaferleri · ruh özü Kilitli · 28. ana görev ödülü › OYUNA DÖN",
+     "buttons": [
+      "×",
+      "Karakter",
+      "Beceri",
+      "Kader",
+      "❖ Kader taşları Kader taşları · 0/3 yuva",
+      "◇ Meridyen Boss zaferleri · ruh özü Kili",
+      "OYUNA DÖN"
+     ]
+    },
+    "Terfiler": {
+     "cls": "panel km231inventory",
+     "text": "KAHRAMAN / GELİŞİM SINIF TERFİLERİ × Karakter Beceri Kader Terfiler Yetenekler Mühür Muhafızı Terfi 0 / 9 Sv 1 · Güç 100 ⚔ +0 ⛨ +0 ♥ +0 SONRAKİ TERFİ Çıraklıktan çıkış ○ Seviye 1/15 ✓ Ana görev 6/6 +6 saldırı · +4 savunma · +30 can KOŞULLAR EKSİK 1 Çıraklıktan çıkış Sv 15 · 6 ana görev Sırada 2 Usta adayı Sv 30 · 10 ana görev Kilitli 3 Mühür ustası Sv 60 · 16 ana görev Kilitli 4 Kadim yol Sv 100 · 16 ana görev Kilitli 5 Ruh ustalığı Sv 150 · 16 ana görev Kilitli 6 Yüce muhafız Sv 200 · 16 ana görev Kilitli 7 Efsane yolu Sv 300 · 16 ana görev Kilitli 8 İlahi ustalık Sv 400 · 16 ana görev Kilitli 9 Son mühür Sv 500 · 16 ana görev Kilitli KARAKTERE DÖN",
+     "buttons": [
+      "×",
+      "Karakter",
+      "Beceri",
+      "Kader",
+      "Terfiler",
+      "Yetenekler",
+      "KOŞULLAR EKSİK",
+      "KARAKTERE DÖN"
+     ]
+    },
+    "Kostüm": {
+     "cls": "panel km231inventory",
+     "text": "GELİŞİM / KOLEKSİYON KOSTÜMLER × Gelişim yolu Pet Binek Kostüm Kanat ‹ ÖNİZLEME · 0° › Altın 4509 · Ruh tozu 3 ◆ Gezgin Pelerini Sv 3 açılır ◆ Gölge Pelerini Sv 8 açılır Gezgin Pelerini Yalnız görünüm; zırh ve silah değerleri değişmez. Seviye 3 gerekli AÇ İlk koleksiyon: pelerin katmanları. Önizleme sahiplik kazandırmaz. Karakter XP verilmez. GELİŞİME DÖN",
+     "buttons": [
+      "×",
+      "Gelişim yolu",
+      "Pet",
+      "Binek",
+      "Kostüm",
+      "Kanat",
+      "‹",
+      "›",
+      "◆ Gezgin Pelerini Sv 3 açılır",
+      "◆ Gölge Pelerini Sv 8 açılır",
+      "AÇ",
+      "GELİŞİME DÖN"
+     ]
+    },
+    "Kanat": {
+     "cls": "panel km231inventory",
+     "text": "GELİŞİM / KOLEKSİYON KANATLAR × Kahraman Kanatlar Gelişim ‹ ÖNİZLEME · 0° › Kanat modeli Karakter üzerinde Takılı kanat yok Gizle Altın 4509 · Ruh tozu 3 ✧ Şafak Kanatları Sv 5 · 10. ana görev ✧ Kristal Kanatlar Sv 10 · 10. ana görev ✧ Kor Kanatları Sv 18 · 10. ana görev Şafak Kanatları Saldırı +0 → +2 Savunma +0 → +1 Can +0 → +8 Sahip değil · açıldığında Sv1 Sv 5 · 10. ana görev AÇ Gök Muhafızları · Set İki kanat Sv3 · 0/2 KİLİTLİ Takılı kanatla +3 ATK / +2 DEF / +16 HP Şekil Sv3 ile açılır · yalnız görünüm Temel Taçlı ✦ Mühür Darbesi Takılı kanat Sv5 · Boss saldırı hasarı +%5 KİLİTLİ Kanat uçuş vermez; bonus sadece takılı kanattan gelir. Önizleme sahiplik kazandırmaz. Karakter XP verilmez.",
+     "buttons": [
+      "×",
+      "Gelişim yolu",
+      "Pet",
+      "Binek",
+      "Kostüm",
+      "Kanat",
+      "Kahraman",
+      "Kanatlar",
+      "Gelişim",
+      "‹",
+      "›",
+      "Kanat modeli",
+      "Karakter üzerinde",
+      "Gizle",
+      "✧ Şafak Kanatları Sv 5 · 10. ana görev",
+      "✧ Kristal Kanatlar Sv 10 · 10. ana görev",
+      "✧ Kor Kanatları Sv 18 · 10. ana görev",
+      "AÇ",
+      "Temel",
+      "Taçlı",
+      "GELİŞİME DÖN"
+     ]
+    },
+    "✧ Peri dönüşümü · Sv500": {
+     "cls": "panel km231inventory",
+     "text": "PERİ DÖNÜŞÜMÜ × Normal seviye 1 / 500 Normal seviye 500 gerekli. Kalıcı dönüşüm özellikleri Saldırı +0 → +4 Savunma +0 → +2 Can +0 → +25 Mana +0 → +8 PERİ DÖNÜŞÜMÜ Peri XP: deneyim zindanı, deneyim arenası, ana ve yan görevler. Normal av XP vermez. Normal ekipman şartları Sv500 üzerinden korunur. ‹ Kahraman",
+     "buttons": [
+      "×",
+      "PERİ DÖNÜŞÜMÜ",
+      "‹ Kahraman"
+     ]
+    },
+    "EKİPMAN": {
+     "cls": "panel km231inventory km364 km3143bag",
+     "text": "Çanta × Sv 1 • Sentetik Savaş Gücü 100 Altın 4509 · Ruh tozu 3 Silah Kask Zırh Eldiven Bacaklık SAL 22 • SAV 8 • CAN 180 Tılsım Kolye Yüzük Küpe Çizme Kritik %0 Zırh kırma %0 Eşya Görev Malzeme Fener Köyü emanet sandığı: Sv 3 · 3. ana görev ödülü → +6 yuva R1 ✓ R1 ↑ R1 ↑ Sv3 Sv3 Sv3 Sv3 Sv3 Sv3 Sv5 Sv5 Sv5 Sv5 Sv5 Sv5 Sv12 Sv12 Sv12 Sv12 Sv12 Sv12 Sv16 Sv16 Sv16 Sv16 Sv16 Sv16 Sv20 Sv20 Sv20 Sv20 Sv20 Sv20 Sv30 Sv30 Sv30 Sv30 Sv30 Sv30 Sv36 Sv36 Sv36 Sv36 Sv36 Sv36 Çanta: 3/42 açık • 84 toplam Düzenle Erit Çanta Depo Posta Demirci İlahi",
+     "buttons": [
+      "×",
+      "Silah",
+      "Kask",
+      "Zırh",
+      "Eldiven",
+      "Bacaklık",
+      "Tılsım",
+      "Kolye",
+      "Yüzük",
+      "Küpe",
+      "Çizme",
+      "Eşya",
+      "Görev",
+      "Malzeme",
+      "R1 ✓",
+      "R1 ↑",
+      "R1 ↑",
+      "Düzenle",
+      "Erit",
+      "Çanta",
+      "Depo",
+      "Posta",
+      "Demirci",
+      "İlahi"
+     ]
+    },
+    "BECERİLER": {
+     "cls": "panel km231inventory km3141skills",
+     "text": "✦ BECERİLER ‹ Oyuna dön Karakter Beceri Kader Sv 1 • Ruh 68/68 • 4509 altın • 3 toz Normal saldırı · 22 ATK · 2 hedef (ikinci %40) · 76 menzil · 0,76 sn ✦ Keskin Mühür Sv 1 🔒 Mühür Savuruşu Sv 3 gerekir ✚ Şifa Sv 1 🔒 Tapınak Çöküşü Sv 8 gerekir Otomatik beceri sırası Simgeye dokun: öne al. Alt düğmeler: aç/kapat. ✹ 1 ✦ 2 ❖ 3 Keskin Mühür · Açık Mühür Savuruşu · Açık Tapınak Çöküşü · Açık ✦ Keskin Mühür • Sv1/10 Önündeki en fazla 3 düşmana mühürlü kılıç darbesi. 20 ruh • 5 sn bekleme Etki: Hasar ×2.60 saldırı → Sv2: Hasar ×2.86 saldırı En fazla 3 hedef · 106 menzil YÜKSELT (30a+1t) ✦ Yetenek ağacı · 0 puan › Pasif beceriler · 0 / 12 Mühür Disiplinleri · 0/8 Şifa oto savaşta canın %60 altına inince kullanılır. Beceri seviyesi karakter seviyesini geçemez.",
+     "buttons": [
+      "‹ Oyuna dön",
+      "Karakter",
+      "Beceri",
+      "Kader",
+      "✦ Keskin Mühür Sv 1",
+      "🔒 Mühür Savuruşu Sv 3 gerekir",
+      "✚ Şifa Sv 1",
+      "🔒 Tapınak Çöküşü Sv 8 gerekir",
+      "✹ 1",
+      "✦ 2",
+      "❖ 3",
+      "Keskin Mühür · Açık",
+      "Mühür Savuruşu · Açık",
+      "Tapınak Çöküşü · Açık",
+      "YÜKSELT (30a+1t)",
+      "YÜKSELT (30a+1t)",
+      "✦ Yetenek ağacı · 0 puan ›",
+      "Pasif beceriler · 0 / 12",
+      "Mühür Disiplinleri · 0/8"
+     ]
+    }
+   }
+  },
+  "skillsBtn": {
+   "main": {
+    "cls": "panel km231inventory km3141skills",
+    "text": "✦ BECERİLER ‹ Oyuna dön Karakter Beceri Kader Sv 1 • Ruh 68/68 • 4509 altın • 3 toz Normal saldırı · 22 ATK · 2 hedef (ikinci %40) · 76 menzil · 0,76 sn ✦ Keskin Mühür Sv 1 🔒 Mühür Savuruşu Sv 3 gerekir ✚ Şifa Sv 1 🔒 Tapınak Çöküşü Sv 8 gerekir Otomatik beceri sırası Simgeye dokun: öne al. Alt düğmeler: aç/kapat. ✹ 1 ✦ 2 ❖ 3 Keskin Mühür · Açık Mühür Savuruşu · Açık Tapınak Çöküşü · Açık ✦ Keskin Mühür • Sv1/10 Önündeki en fazla 3 düşmana mühürlü kılıç darbesi. 20 ruh • 5 sn bekleme Etki: Hasar ×2.60 saldırı → Sv2: Hasar ×2.86 saldırı En fazla 3 hedef · 106 menzil YÜKSELT (30a+1t) ✦ Yetenek ağacı · 0 puan › Pasif beceriler · 0 / 12 Mühür Disiplinleri · 0/8 Şifa oto savaşta canın %60 altına inince kullanılır. Beceri seviyesi karakter seviyesini geçemez.",
+    "buttons": [
+     "‹ Oyuna dön",
+     "Karakter",
+     "Beceri",
+     "Kader",
+     "✦ Keskin Mühür Sv 1",
+     "🔒 Mühür Savuruşu Sv 3 gerekir",
+     "✚ Şifa Sv 1",
+     "🔒 Tapınak Çöküşü Sv 8 gerekir",
+     "✹ 1",
+     "✦ 2",
+     "❖ 3",
+     "Keskin Mühür · Açık",
+     "Mühür Savuruşu · Açık",
+     "Tapınak Çöküşü · Açık",
+     "YÜKSELT (30a+1t)",
+     "YÜKSELT (30a+1t)",
+     "✦ Yetenek ağacı · 0 puan ›",
+     "Pasif beceriler · 0 / 12",
+     "Mühür Disiplinleri · 0/8"
+    ]
+   },
+   "subs": {
+    "Karakter": {
+     "cls": "panel km231inventory",
+     "text": "KAHRAMAN DEFTERİ KAHRAMAN × Karakter Beceri Kader Mühür Muhafızı · SV 1 Sentetik 100SAVAŞ GÜCÜ Terfiler Kostüm Kanat Sv 1 0 / 95 XP ✧ Peri dönüşümü · Sv500 Saldırı 22 Savunma 8 Can 180 Mana 68 Hız 156 Altın 4509 EKİPMAN BECERİLER SINIF VE KİMLİK ✶ Unvanlar Başarı ve statü bonusları Mekanik hazırlanıyor › ◈ Dönüşüm Özel biçim, beceri ve set Mekanik hazırlanıyor › OYUNA DÖN",
+     "buttons": [
+      "×",
+      "Karakter",
+      "Beceri",
+      "Kader",
+      "Terfiler",
+      "Kostüm",
+      "Kanat",
+      "✧ Peri dönüşümü · Sv500",
+      "EKİPMAN",
+      "BECERİLER",
+      "✶ Unvanlar Başarı ve statü bonusları Mek",
+      "◈ Dönüşüm Özel biçim, beceri ve set Meka",
+      "OYUNA DÖN"
+     ]
+    },
+    "Kader": {
+     "cls": "panel km231inventory",
+     "text": "KAHRAMAN DEFTERİ KAHRAMAN × Karakter Beceri Kader KADER ❖ Kader taşları Kader taşları · 0/3 yuva Kilitli · Mühür Kulesi 1. kat zaferi › ◇ Meridyen Boss zaferleri · ruh özü Kilitli · 28. ana görev ödülü › OYUNA DÖN",
+     "buttons": [
+      "×",
+      "Karakter",
+      "Beceri",
+      "Kader",
+      "❖ Kader taşları Kader taşları · 0/3 yuva",
+      "◇ Meridyen Boss zaferleri · ruh özü Kili",
+      "OYUNA DÖN"
+     ]
+    },
+    "✦ Keskin Mühür Sv 1": {
+     "cls": "panel km231inventory km3141skills",
+     "text": "✦ BECERİLER ‹ Oyuna dön Karakter Beceri Kader Sv 1 • Ruh 68/68 • 4509 altın • 3 toz Normal saldırı · 22 ATK · 2 hedef (ikinci %40) · 76 menzil · 0,76 sn ✦ Keskin Mühür Sv 1 🔒 Mühür Savuruşu Sv 3 gerekir ✚ Şifa Sv 1 🔒 Tapınak Çöküşü Sv 8 gerekir Otomatik beceri sırası Simgeye dokun: öne al. Alt düğmeler: aç/kapat. ✹ 1 ✦ 2 ❖ 3 Keskin Mühür · Açık Mühür Savuruşu · Açık Tapınak Çöküşü · Açık ✦ Keskin Mühür • Sv1/10 Önündeki en fazla 3 düşmana mühürlü kılıç darbesi. 20 ruh • 5 sn bekleme Etki: Hasar ×2.60 saldırı → Sv2: Hasar ×2.86 saldırı En fazla 3 hedef · 106 menzil YÜKSELT (30a+1t) ✦ Yetenek ağacı · 0 puan › Pasif beceriler · 0 / 12 Şifa oto savaşta canın %60 altına inince kullanılır. Beceri seviyesi karakter seviyesini geçemez.",
+     "buttons": [
+      "‹ Oyuna dön",
+      "Karakter",
+      "Beceri",
+      "Kader",
+      "✦ Keskin Mühür Sv 1",
+      "🔒 Mühür Savuruşu Sv 3 gerekir",
+      "✚ Şifa Sv 1",
+      "🔒 Tapınak Çöküşü Sv 8 gerekir",
+      "✹ 1",
+      "✦ 2",
+      "❖ 3",
+      "Keskin Mühür · Açık",
+      "Mühür Savuruşu · Açık",
+      "Tapınak Çöküşü · Açık",
+      "YÜKSELT (30a+1t)",
+      "YÜKSELT (30a+1t)",
+      "✦ Yetenek ağacı · 0 puan ›",
+      "Pasif beceriler · 0 / 12"
+     ]
+    },
+    "✚ Şifa Sv 1": {
+     "cls": "panel km231inventory km3141skills",
+     "text": "✦ BECERİLER ‹ Oyuna dön Karakter Beceri Kader Sv 1 • Ruh 68/68 • 4509 altın • 3 toz Normal saldırı · 22 ATK · 2 hedef (ikinci %40) · 76 menzil · 0,76 sn ✦ Keskin Mühür Sv 1 🔒 Mühür Savuruşu Sv 3 gerekir ✚ Şifa Sv 1 🔒 Tapınak Çöküşü Sv 8 gerekir Otomatik beceri sırası Simgeye dokun: öne al. Alt düğmeler: aç/kapat. ✹ 1 ✦ 2 ❖ 3 Keskin Mühür · Açık Mühür Savuruşu · Açık Tapınak Çöküşü · Açık ✚ Şifa • Sv1/10 Canının bir kısmını yeniler. 15 ruh • 8 sn bekleme Etki: Can yenileme %24 → Sv2: Can yenileme %26 Yalnız eksik canı yeniler. Otomatik şifa: %60 altında. YÜKSELT (30a+1t) ✦ Yetenek ağacı · 0 puan › Pasif beceriler · 0 / 12 Şifa oto savaşta canın %60 altına inince kullanılır. Beceri seviyesi karakter seviyesini geçemez.",
+     "buttons": [
+      "‹ Oyuna dön",
+      "Karakter",
+      "Beceri",
+      "Kader",
+      "✦ Keskin Mühür Sv 1",
+      "🔒 Mühür Savuruşu Sv 3 gerekir",
+      "✚ Şifa Sv 1",
+      "🔒 Tapınak Çöküşü Sv 8 gerekir",
+      "✹ 1",
+      "✦ 2",
+      "❖ 3",
+      "Keskin Mühür · Açık",
+      "Mühür Savuruşu · Açık",
+      "Tapınak Çöküşü · Açık",
+      "YÜKSELT (30a+1t)",
+      "YÜKSELT (30a+1t)",
+      "✦ Yetenek ağacı · 0 puan ›",
+      "Pasif beceriler · 0 / 12"
+     ]
+    },
+    "✹ 1": {
+     "cls": "panel km231inventory km3141skills",
+     "text": "✦ BECERİLER ‹ Oyuna dön Karakter Beceri Kader Sv 1 • Ruh 68/68 • 4509 altın • 3 toz Normal saldırı · 22 ATK · 2 hedef (ikinci %40) · 76 menzil · 0,76 sn ✦ Keskin Mühür Sv 1 🔒 Mühür Savuruşu Sv 3 gerekir ✚ Şifa Sv 1 🔒 Tapınak Çöküşü Sv 8 gerekir Otomatik beceri sırası Simgeye dokun: öne al. Alt düğmeler: aç/kapat. ✹ 1 ✦ 2 ❖ 3 Keskin Mühür · Açık Mühür Savuruşu · Açık Tapınak Çöküşü · Açık ✚ Şifa • Sv1/10 Canının bir kısmını yeniler. 15 ruh • 8 sn bekleme Etki: Can yenileme %24 → Sv2: Can yenileme %26 Yalnız eksik canı yeniler. Otomatik şifa: %60 altında. YÜKSELT (30a+1t) ✦ Yetenek ağacı · 0 puan › Pasif beceriler · 0 / 12 Şifa oto savaşta canın %60 altına inince kullanılır. Beceri seviyesi karakter seviyesini geçemez.",
+     "buttons": [
+      "‹ Oyuna dön",
+      "Karakter",
+      "Beceri",
+      "Kader",
+      "✦ Keskin Mühür Sv 1",
+      "🔒 Mühür Savuruşu Sv 3 gerekir",
+      "✚ Şifa Sv 1",
+      "🔒 Tapınak Çöküşü Sv 8 gerekir",
+      "✹ 1",
+      "✦ 2",
+      "❖ 3",
+      "Keskin Mühür · Açık",
+      "Mühür Savuruşu · Açık",
+      "Tapınak Çöküşü · Açık",
+      "YÜKSELT (30a+1t)",
+      "YÜKSELT (30a+1t)",
+      "✦ Yetenek ağacı · 0 puan ›",
+      "Pasif beceriler · 0 / 12"
+     ]
+    },
+    "✦ 2": {
+     "cls": "panel km231inventory km3141skills",
+     "text": "✦ BECERİLER ‹ Oyuna dön Karakter Beceri Kader Sv 1 • Ruh 68/68 • 4509 altın • 3 toz Normal saldırı · 22 ATK · 2 hedef (ikinci %40) · 76 menzil · 0,76 sn ✦ Keskin Mühür Sv 1 🔒 Mühür Savuruşu Sv 3 gerekir ✚ Şifa Sv 1 🔒 Tapınak Çöküşü Sv 8 gerekir Otomatik beceri sırası Simgeye dokun: öne al. Alt düğmeler: aç/kapat. ✦ 1 ✹ 2 ❖ 3 Keskin Mühür · Açık Mühür Savuruşu · Açık Tapınak Çöküşü · Açık ✚ Şifa • Sv1/10 Canının bir kısmını yeniler. 15 ruh • 8 sn bekleme Etki: Can yenileme %24 → Sv2: Can yenileme %26 Yalnız eksik canı yeniler. Otomatik şifa: %60 altında. YÜKSELT (30a+1t) ✦ Yetenek ağacı · 0 puan › Pasif beceriler · 0 / 12 Şifa oto savaşta canın %60 altına inince kullanılır. Beceri seviyesi karakter seviyesini geçemez.",
+     "buttons": [
+      "‹ Oyuna dön",
+      "Karakter",
+      "Beceri",
+      "Kader",
+      "✦ Keskin Mühür Sv 1",
+      "🔒 Mühür Savuruşu Sv 3 gerekir",
+      "✚ Şifa Sv 1",
+      "🔒 Tapınak Çöküşü Sv 8 gerekir",
+      "✦ 1",
+      "✹ 2",
+      "❖ 3",
+      "Keskin Mühür · Açık",
+      "Mühür Savuruşu · Açık",
+      "Tapınak Çöküşü · Açık",
+      "YÜKSELT (30a+1t)",
+      "YÜKSELT (30a+1t)",
+      "✦ Yetenek ağacı · 0 puan ›",
+      "Pasif beceriler · 0 / 12"
+     ]
+    },
+    "❖ 3": {
+     "cls": "panel km231inventory km3141skills",
+     "text": "✦ BECERİLER ‹ Oyuna dön Karakter Beceri Kader Sv 1 • Ruh 68/68 • 4509 altın • 3 toz Normal saldırı · 22 ATK · 2 hedef (ikinci %40) · 76 menzil · 0,76 sn ✦ Keskin Mühür Sv 1 🔒 Mühür Savuruşu Sv 3 gerekir ✚ Şifa Sv 1 🔒 Tapınak Çöküşü Sv 8 gerekir Otomatik beceri sırası Simgeye dokun: öne al. Alt düğmeler: aç/kapat. ❖ 1 ✦ 2 ✹ 3 Keskin Mühür · Açık Mühür Savuruşu · Açık Tapınak Çöküşü · Açık ✚ Şifa • Sv1/10 Canının bir kısmını yeniler. 15 ruh • 8 sn bekleme Etki: Can yenileme %24 → Sv2: Can yenileme %26 Yalnız eksik canı yeniler. Otomatik şifa: %60 altında. YÜKSELT (30a+1t) ✦ Yetenek ağacı · 0 puan › Pasif beceriler · 0 / 12 Şifa oto savaşta canın %60 altına inince kullanılır. Beceri seviyesi karakter seviyesini geçemez.",
+     "buttons": [
+      "‹ Oyuna dön",
+      "Karakter",
+      "Beceri",
+      "Kader",
+      "✦ Keskin Mühür Sv 1",
+      "🔒 Mühür Savuruşu Sv 3 gerekir",
+      "✚ Şifa Sv 1",
+      "🔒 Tapınak Çöküşü Sv 8 gerekir",
+      "❖ 1",
+      "✦ 2",
+      "✹ 3",
+      "Keskin Mühür · Açık",
+      "Mühür Savuruşu · Açık",
+      "Tapınak Çöküşü · Açık",
+      "YÜKSELT (30a+1t)",
+      "YÜKSELT (30a+1t)",
+      "✦ Yetenek ağacı · 0 puan ›",
+      "Pasif beceriler · 0 / 12"
+     ]
+    },
+    "Keskin Mühür · Açık": {
+     "cls": "panel km231inventory km3141skills",
+     "text": "✦ BECERİLER ‹ Oyuna dön Karakter Beceri Kader Sv 1 • Ruh 68/68 • 4509 altın • 3 toz Normal saldırı · 22 ATK · 2 hedef (ikinci %40) · 76 menzil · 0,76 sn ✦ Keskin Mühür Sv 1 🔒 Mühür Savuruşu Sv 3 gerekir ✚ Şifa Sv 1 🔒 Tapınak Çöküşü Sv 8 gerekir Otomatik beceri sırası Simgeye dokun: öne al. Alt düğmeler: aç/kapat. ❖ 1 ✹ 2 ✦ Keskin Mühür · Kapalı Mühür Savuruşu · Açık Tapınak Çöküşü · Açık ✚ Şifa • Sv1/10 Canının bir kısmını yeniler. 15 ruh • 8 sn bekleme Etki: Can yenileme %24 → Sv2: Can yenileme %26 Yalnız eksik canı yeniler. Otomatik şifa: %60 altında. YÜKSELT (30a+1t) ✦ Yetenek ağacı · 0 puan › Pasif beceriler · 0 / 12 Şifa oto savaşta canın %60 altına inince kullanılır. Beceri seviyesi karakter seviyesini geçemez.",
+     "buttons": [
+      "‹ Oyuna dön",
+      "Karakter",
+      "Beceri",
+      "Kader",
+      "✦ Keskin Mühür Sv 1",
+      "🔒 Mühür Savuruşu Sv 3 gerekir",
+      "✚ Şifa Sv 1",
+      "🔒 Tapınak Çöküşü Sv 8 gerekir",
+      "❖ 1",
+      "✹ 2",
+      "✦",
+      "Keskin Mühür · Kapalı",
+      "Mühür Savuruşu · Açık",
+      "Tapınak Çöküşü · Açık",
+      "YÜKSELT (30a+1t)",
+      "YÜKSELT (30a+1t)",
+      "✦ Yetenek ağacı · 0 puan ›",
+      "Pasif beceriler · 0 / 12"
+     ]
+    },
+    "Mühür Savuruşu · Açık": {
+     "cls": "panel km231inventory km3141skills",
+     "text": "✦ BECERİLER ‹ Oyuna dön Karakter Beceri Kader Sv 1 • Ruh 68/68 • 4509 altın • 3 toz Normal saldırı · 22 ATK · 2 hedef (ikinci %40) · 76 menzil · 0,76 sn ✦ Keskin Mühür Sv 1 🔒 Mühür Savuruşu Sv 3 gerekir ✚ Şifa Sv 1 🔒 Tapınak Çöküşü Sv 8 gerekir Otomatik beceri sırası Simgeye dokun: öne al. Alt düğmeler: aç/kapat. ✹ 1 ✦ ❖ Keskin Mühür · Kapalı Mühür Savuruşu · Kapalı Tapınak Çöküşü · Açık ✚ Şifa • Sv1/10 Canının bir kısmını yeniler. 15 ruh • 8 sn bekleme Etki: Can yenileme %24 → Sv2: Can yenileme %26 Yalnız eksik canı yeniler. Otomatik şifa: %60 altında. YÜKSELT (30a+1t) ✦ Yetenek ağacı · 0 puan › Pasif beceriler · 0 / 12 Şifa oto savaşta canın %60 altına inince kullanılır. Beceri seviyesi karakter seviyesini geçemez.",
+     "buttons": [
+      "‹ Oyuna dön",
+      "Karakter",
+      "Beceri",
+      "Kader",
+      "✦ Keskin Mühür Sv 1",
+      "🔒 Mühür Savuruşu Sv 3 gerekir",
+      "✚ Şifa Sv 1",
+      "🔒 Tapınak Çöküşü Sv 8 gerekir",
+      "✹ 1",
+      "✦",
+      "❖",
+      "Keskin Mühür · Kapalı",
+      "Mühür Savuruşu · Kapalı",
+      "Tapınak Çöküşü · Açık",
+      "YÜKSELT (30a+1t)",
+      "YÜKSELT (30a+1t)",
+      "✦ Yetenek ağacı · 0 puan ›",
+      "Pasif beceriler · 0 / 12"
+     ]
+    },
+    "Tapınak Çöküşü · Açık": {
+     "cls": "panel km231inventory km3141skills",
+     "text": "✦ BECERİLER ‹ Oyuna dön Karakter Beceri Kader Sv 1 • Ruh 68/68 • 4509 altın • 3 toz Normal saldırı · 22 ATK · 2 hedef (ikinci %40) · 76 menzil · 0,76 sn ✦ Keskin Mühür Sv 1 🔒 Mühür Savuruşu Sv 3 gerekir ✚ Şifa Sv 1 🔒 Tapınak Çöküşü Sv 8 gerekir Otomatik beceri sırası Simgeye dokun: öne al. Alt düğmeler: aç/kapat. ✦ ❖ ✹ Keskin Mühür · Kapalı Mühür Savuruşu · Kapalı Tapınak Çöküşü · Kapalı ✚ Şifa • Sv1/10 Canının bir kısmını yeniler. 15 ruh • 8 sn bekleme Etki: Can yenileme %24 → Sv2: Can yenileme %26 Yalnız eksik canı yeniler. Otomatik şifa: %60 altında. YÜKSELT (30a+1t) ✦ Yetenek ağacı · 0 puan › Pasif beceriler · 0 / 12 Şifa oto savaşta canın %60 altına inince kullanılır. Beceri seviyesi karakter seviyesini geçemez.",
+     "buttons": [
+      "‹ Oyuna dön",
+      "Karakter",
+      "Beceri",
+      "Kader",
+      "✦ Keskin Mühür Sv 1",
+      "🔒 Mühür Savuruşu Sv 3 gerekir",
+      "✚ Şifa Sv 1",
+      "🔒 Tapınak Çöküşü Sv 8 gerekir",
+      "✦",
+      "❖",
+      "✹",
+      "Keskin Mühür · Kapalı",
+      "Mühür Savuruşu · Kapalı",
+      "Tapınak Çöküşü · Kapalı",
+      "YÜKSELT (30a+1t)",
+      "YÜKSELT (30a+1t)",
+      "✦ Yetenek ağacı · 0 puan ›",
+      "Pasif beceriler · 0 / 12"
+     ]
+    }
+   }
+  },
+  "questsBtn": {
+   "main": {
+    "cls": "panel km231inventory",
+    "text": "▣ GÖREV × Hikâye ve keşif Seviye 1 · Güç 100 Görev ▣ Görevler Ana ve yan görevler Açık › ⌖ Dünya haritası Bölge ve rota seç Açık › OYUNA DÖN",
+    "buttons": [
+     "×",
+     "Görev",
+     "▣ Görevler Ana ve yan görevler Açık ›",
+     "⌖ Dünya haritası Bölge ve rota seç Açık ",
+     "OYUNA DÖN"
+    ]
+   },
+   "subs": {}
+  },
+  "trackBtn": {
+   "main": {
+    "cls": "panel km231inventory",
+    "text": "✦ KIRIK MÜHÜR • GELİŞİM Mühür Muhafızı • Seviye 1 • Gerçek oyun verileri 100 GÜÇ 1 SEVİYE 16/46 HİKÂYE AÇILIŞ YOLU · Sistemler ve şartlar › ◇ KADER · 1. kat zaferi gerekli ✦ İLAHİ MÜHÜR · 28. ana görev ✧ MERİDYEN · 28. ana görev ◇ RUH DONANIMI · 34. ana görev GELİŞİM HEDEFLERİ › Deneyim: 0/95 • Saldırı 22 • Savunma 8 • Can 180 Normal av XP bugün: 0 · Yan görev: 12 Uygun gelişim yolunu seç. GELİŞİM AVI Karakter gelişimi Normal av XP bugün: 0 · günlük sınır yok Sv 1/14 GELİŞİM AVI BAŞLATDEMİRCİ ›XP ZİNDANI · Sv 4 · 3 görev gerekli ›XP ARENA · Sv 2 · 1 görev gerekli › ANA HİKÂYE KÜLÜN ARDINDAN • Fener Köyü → Bilge Işın Yaklaşan ekipman: Bu bölümdeki 3 hikâye ekipmanı açılabilir YAN HEDEFLER — GERÇEKTEN ÇALIŞIYOR Gölge Avcısı Toplam 5 orman gölgesi yen 0/5 · +55 altın · +65 XP · +1 toz Üç Bölgeyi Keşfet Köy, orman ve tapınağa uğra 1/3 · +45 altın · +55 XP · +2 toz Ekipman Ustası Silahını bir kere geliştir 0/1 · +65 altın · +50 XP · +1 toz Yuva Ustası 2 ekipman yuvasını +5’e çıkar 0/2 · +240 altın · +160 XP · +6 toz Güçlendirme Yolu I 2 farklı kuşanılmış ekipmanı etkin +10’a çıkar 0/2 · +240 altın · +160 XP · +6 toz Güçlendirme Yolu II 4 farklı kuşanılmış ekipmanı etkin +10’a çıkar 0/4 · Önce Güçlendirme Yolu I GÖREV ÇANTA BECERİ HARİTA XP Arena ve XP Zindanı kendi mücadele menülerinde. Canlı PvP ve lonca sunucu gerektirir. Oyuna dön",
+    "buttons": [
+     "AÇILIŞ YOLU · Sistemler ve şartlar ›",
+     "◇ KADER · 1. kat zaferi gerekli",
+     "✦ İLAHİ MÜHÜR · 28. ana görev",
+     "✧ MERİDYEN · 28. ana görev",
+     "◇ RUH DONANIMI · 34. ana görev",
+     "GELİŞİM HEDEFLERİ ›",
+     "GELİŞİM AVI BAŞLAT",
+     "DEMİRCİ ›",
+     "XP ZİNDANI · Sv 4 · 3 görev gerekli ›",
+     "XP ARENA · Sv 2 · 1 görev gerekli ›",
+     "GÖREV",
+     "ÇANTA",
+     "BECERİ",
+     "HARİTA",
+     "Oyuna dön"
+    ]
+   },
+   "subs": {
+    "GELİŞİM HEDEFLERİ ›": {
+     "cls": "panel km231inventory",
+     "text": "GELİŞİM HEDEFLERİ İsteğe bağlı · gerçek donanım ve savunma · karakter XP vermez ‹ Gelişime dön Oyuna dön Donanım temeli 0/2 Kuşanılmış iki ekipman yuvasını +3 seviyeye çıkar. ◆ 90 Altın ❖ 8 Ruh tozu Demirciye git Donanım ustalığı 0/2 Kuşanılmış iki ekipman yuvasını +10 seviyeye çıkar. ◆ 300 Altın ❖ 20 Ruh tozu Demirciye git Donanım bütünlüğü 0/4 Kuşanılmış dört ekipman yuvasını +10 seviyeye çıkar. ◆ 300 Altın ❖ 20 Ruh tozu Demirciye git Sağlam savunma 8/100 Gerçek karakter savunmasını 100 değerine ulaştır. ◆ 150 Altın ❖ 12 Ruh tozu Demirciye git",
+     "buttons": [
+      "‹ Gelişime dön",
+      "Oyuna dön",
+      "Demirciye git",
+      "Demirciye git",
+      "Demirciye git",
+      "Demirciye git"
+     ]
+    },
+    "DEMİRCİ ›": {
+     "cls": "panel km364 km3143forge",
+     "text": "Yükselt × Çanta Demirci İlahi donanım ◆ Mücevher ⛨ Setler Mühür Kılıcı Silah yuvası • 1. Aşama ↑ Sıradaki +1 Mevcut +0 ◆ 20 altın 1 ruh tozu Özellik bonusu SAL +0 → +1 SAV +0 → +0 Yuva +0 • Etkin +0 / sınır +10 • Altın 4509 • Ruh tozu 3 2 kademe: 60 altın · 3 ruh tozu Yükselt 2 Sv. yükselt Güçlendirme Yolu I · 0/2 ekipman +10 Yükseltilebilir ekipmanlar Mühür Kılıcı +0 Güçlendirme yuvaya işlenir. Ekipman değişse de yuva seviyesi korunur. Oyuna dön Yükselt",
+     "buttons": [
+      "×",
+      "Çanta",
+      "Demirci",
+      "İlahi donanım",
+      "◆ Mücevher",
+      "⛨ Setler",
+      "Yükselt",
+      "2 Sv. yükselt",
+      "Mühür Kılıcı +0",
+      "Eşya üretimi Kilitli · Sv12 · 10. ana gö",
+      "Oyuna dön",
+      "Yükselt"
+     ]
+    },
+    "GÖREV": {
+     "cls": "panel",
+     "text": "HİKÂYE VE NPC GÖREVLERİ GÖREVLER × Ana görev Yan görev (12) ANA HİKÂYE 16 / 46 tamamlandı ANA • 17. GÖREV KÜLÜN ARDINDAN Sv 1/14 GÖREV HEDEFİ Hedef Konuş: Bilge Işın Bölge Fener Köyü Teslim Bilge Işın · Fener Köyü Durum Kilitli · Sv 1/14 İlerleme 0/1 GELİŞİM ŞARTLARINI GÖR GÖREV ÖDÜLÜ ✦ 320 Deneyim ◆ 180 Altın ❖ 3 Ruh tozu Hikâye bölümleri · 16/46 OYUNA DÖN",
+     "buttons": [
+      "×",
+      "Ana görev",
+      "Yan görev (12)",
+      "GELİŞİM ŞARTLARINI GÖR",
+      "OYUNA DÖN"
+     ]
+    },
+    "ÇANTA": {
+     "cls": "panel km364 km3143bag km231inventory",
+     "text": "Çanta × Sv 1 • Sentetik Savaş Gücü 100 Altın 4509 · Ruh tozu 3 Silah Kask Zırh Eldiven Bacaklık SAL 22 • SAV 8 • CAN 180 Tılsım Kolye Yüzük Küpe Çizme Kritik %0 Zırh kırma %0 Eşya Görev Malzeme Fener Köyü emanet sandığı: Sv 3 · 3. ana görev ödülü → +6 yuva R1 ✓ R1 ↑ R1 ↑ Sv3 Sv3 Sv3 Sv3 Sv3 Sv3 Sv5 Sv5 Sv5 Sv5 Sv5 Sv5 Sv12 Sv12 Sv12 Sv12 Sv12 Sv12 Sv16 Sv16 Sv16 Sv16 Sv16 Sv16 Sv20 Sv20 Sv20 Sv20 Sv20 Sv20 Sv30 Sv30 Sv30 Sv30 Sv30 Sv30 Sv36 Sv36 Sv36 Sv36 Sv36 Sv36 Çanta: 3/42 açık • 84 toplam Düzenle Erit Çanta Depo Posta Demirci İlahi",
+     "buttons": [
+      "×",
+      "Silah",
+      "Kask",
+      "Zırh",
+      "Eldiven",
+      "Bacaklık",
+      "Tılsım",
+      "Kolye",
+      "Yüzük",
+      "Küpe",
+      "Çizme",
+      "Eşya",
+      "Görev",
+      "Malzeme",
+      "R1 ✓",
+      "R1 ↑",
+      "R1 ↑",
+      "Düzenle",
+      "Erit",
+      "Çanta",
+      "Depo",
+      "Posta",
+      "Demirci",
+      "İlahi"
+     ]
+    },
+    "BECERİ": {
+     "cls": "panel km231inventory km3141skills",
+     "text": "✦ BECERİLER ‹ Oyuna dön Karakter Beceri Kader Sv 1 • Ruh 68/68 • 4509 altın • 3 toz Normal saldırı · 22 ATK · 2 hedef (ikinci %40) · 76 menzil · 0,76 sn ✦ Keskin Mühür Sv 1 🔒 Mühür Savuruşu Sv 3 gerekir ✚ Şifa Sv 1 🔒 Tapınak Çöküşü Sv 8 gerekir Otomatik beceri sırası Simgeye dokun: öne al. Alt düğmeler: aç/kapat. ✦ ❖ ✹ Keskin Mühür · Kapalı Mühür Savuruşu · Kapalı Tapınak Çöküşü · Kapalı ✚ Şifa • Sv1/10 Canının bir kısmını yeniler. 15 ruh • 8 sn bekleme Etki: Can yenileme %24 → Sv2: Can yenileme %26 Yalnız eksik canı yeniler. Otomatik şifa: %60 altında. YÜKSELT (30a+1t) ✦ Yetenek ağacı · 0 puan › Pasif beceriler · 0 / 12 Mühür Disiplinleri · 0/8 Şifa oto savaşta canın %60 altına inince kullanılır. Beceri seviyesi karakter seviyesini geçemez.",
+     "buttons": [
+      "‹ Oyuna dön",
+      "Karakter",
+      "Beceri",
+      "Kader",
+      "✦ Keskin Mühür Sv 1",
+      "🔒 Mühür Savuruşu Sv 3 gerekir",
+      "✚ Şifa Sv 1",
+      "🔒 Tapınak Çöküşü Sv 8 gerekir",
+      "✦",
+      "❖",
+      "✹",
+      "Keskin Mühür · Kapalı",
+      "Mühür Savuruşu · Kapalı",
+      "Tapınak Çöküşü · Kapalı",
+      "YÜKSELT (30a+1t)",
+      "YÜKSELT (30a+1t)",
+      "✦ Yetenek ağacı · 0 puan ›",
+      "Pasif beceriler · 0 / 12",
+      "Mühür Disiplinleri · 0/8"
+     ]
+    },
+    "HARİTA": {
+     "cls": "panel km231inventory worldpanel",
+     "text": "⌖ DÜNYA HARİTASI 7 bölge • Her işarete dokun, hedefi seç, istersen yürüyüş başlat. 01 · Fener Köyü ● BURADASIN 02 · Ruh Ormanı GEÇİTLE ULAŞ 03 · Kırık Tapınak GEÇİTLE ULAŞ 04 · Kül Geçidi GEÇİTLE ULAŞ 05 · Sisli Vadi 🔒 KİLİTLİ 06 · Kristal Harabeler 🔒 KİLİTLİ 07 · Demir Teras 🔒 KİLİTLİ ✦ ⟡ ✦ ● ● Oyuncu ✦ NPC ⚔ Düşman ⟡ Geçit ◆ Boss ◇ Takip edilen görev Fener Köyü → Bilge Işın Görev merkezi, Bilge Işın ve Ruh Ormanı geçidi. Görev teslimi ve ödül konuşması. Bulunduğun bölge Mesafe: 39 oyun birimi. ↝ HEDEFE YÜRÜ OYUNA DÖN Rota: Fener Köyü ⇄ Ruh Ormanı ⇄ Kırık Tapınak ⇄ Kül Geçidi ⇄ Sisli Vadi ⇄ Kristal Harabeler (tapınaktan köye doğrudan kapı). Kilitli bölgeler hikâye ilerledikçe açılır. Ana görev kendi otomatik rotasını kullanır; manuel harita rotası görevi silmez.",
+     "buttons": [
+      "01 · Fener Köyü ● BURADASIN",
+      "02 · Ruh Ormanı GEÇİTLE ULAŞ",
+      "03 · Kırık Tapınak GEÇİTLE ULAŞ",
+      "04 · Kül Geçidi GEÇİTLE ULAŞ",
+      "05 · Sisli Vadi 🔒 KİLİTLİ",
+      "06 · Kristal Harabeler 🔒 KİLİTLİ",
+      "07 · Demir Teras 🔒 KİLİTLİ",
+      "✦",
+      "⟡",
+      "✦",
+      "↝ HEDEFE YÜRÜ",
+      "OYUNA DÖN"
+     ]
+    }
+   }
+  },
+  "km3106BossBtn": {
+   "main": {
+    "cls": "panel km231inventory",
+    "text": "MÜCADELE MERKEZİ BOSS × Tek oyuncu Ortak savaş BİLET 6/6 YENİLEME 0 BİREYSEL · SV 3 Mühür Denemesi 05:00 savaş Günlük hak: 2/2 ◆ 35 altın · ❖ 3 toz › ELİT · SV 15 Kül Lordu 08:00 savaş Canlı • giriş açık ◆ 90 altın · ❖ 8 toz › DÜNYA · YEREL · SV 18 Kadim Kolos 10:00 savaş Canlı • giriş açık ◆ 130 altın · ❖ 12 toz › Bir boss seç; koşulları ve ödülleri incele. Giriş yalnızca mücadele düğmesiyle yapılır. OYUNA DÖN",
+    "buttons": [
+     "×",
+     "Tek oyuncu",
+     "Ortak savaş",
+     "BİREYSEL · SV 3 Mühür Denemesi 05:00 sav",
+     "ELİT · SV 15 Kül Lordu 08:00 savaş Canlı",
+     "DÜNYA · YEREL · SV 18 Kadim Kolos 10:00 ",
+     "OYUNA DÖN"
+    ]
+   },
+   "subs": {
+    "Ortak savaş": {
+     "cls": "panel km231inventory",
+     "text": "MÜCADELE MERKEZİ BOSS × Tek oyuncu Ortak savaş Ortak boss mücadeleleri gerçek sunucu bağlantısı gerektirir. ◉ Ortak dünya bossu Ortak can ve ödül Sunucu gerekli ⚑ Lonca bossu Ortak savaş ve ödül Sunucu gerekli OYUNA DÖN",
+     "buttons": [
+      "×",
+      "Tek oyuncu",
+      "Ortak savaş",
+      "◉ Ortak dünya bossu Ortak can ve ödül Su",
+      "⚑ Lonca bossu Ortak savaş ve ödül Sunucu",
+      "OYUNA DÖN"
+     ]
+    }
+   }
+  },
+  "km3106DungeonBtn": {
+   "main": {
+    "cls": "panel km231inventory",
+    "text": "MÜCADELE MERKEZİ ZİNDAN × Tek oyuncu Kule / dalga Takım Bir içerik seç, giriş koşulunu ve ödülünü incele. ✦ Hikâye zindanları Görev ve dalgalar Mekanik hazırlanıyor ↑ XP Zindanı Sv 4 · 3 ana görev Kilitli · Sv 4 · 3 görev gerekli ⛨ Demir Mahzen Sv 50 · 46 ana görev · Güç 950 Kilitli · 46. ana görev · Sv 50 · Güç 950 ◆ Hazine Mahzeni Sv25 · 12 ana görev · 2 günlük hak · altın ve ruh tozu Kilitli · Sv 25 OYUNA DÖN",
+    "buttons": [
+     "×",
+     "Tek oyuncu",
+     "Kule / dalga",
+     "Takım",
+     "✦ Hikâye zindanları Görev ve dalgalar Me",
+     "↑ XP Zindanı Sv 4 · 3 ana görev Kilitli ",
+     "⛨ Demir Mahzen Sv 50 · 46 ana görev · Gü",
+     "◆ Hazine Mahzeni Sv25 · 12 ana görev · 2",
+     "OYUNA DÖN"
+    ]
+   },
+   "subs": {
+    "Kule / dalga": {
+     "cls": "panel km231inventory",
+     "text": "MÜCADELE MERKEZİ ZİNDAN × Tek oyuncu Kule / dalga Takım Bir içerik seç, giriş koşulunu ve ödülünü incele. ♜ Mühür Kulesi Kat 1/500 Oynanabilir ◈ Katmanlı uçurum Kat ve zorluk Mekanik hazırlanıyor ∞ Kesintisiz mücadele Dalga ve ilk zafer Mekanik hazırlanıyor OYUNA DÖN",
+     "buttons": [
+      "×",
+      "Tek oyuncu",
+      "Kule / dalga",
+      "Takım",
+      "♜ Mühür Kulesi Kat 1/500 Oynanabilir",
+      "◈ Katmanlı uçurum Kat ve zorluk Mekanik ",
+      "∞ Kesintisiz mücadele Dalga ve ilk zafer",
+      "OYUNA DÖN"
+     ]
+    },
+    "Takım": {
+     "cls": "panel km231inventory",
+     "text": "MÜCADELE MERKEZİ ZİNDAN × Tek oyuncu Kule / dalga Takım Bir içerik seç, giriş koşulunu ve ödülünü incele. ⚑ Takım zindanı Ortak oda ve savaş Sunucu gerekli ✧ Sunucular arası zindan Sunucu grubu ve hak Sunucu gerekli OYUNA DÖN",
+     "buttons": [
+      "×",
+      "Tek oyuncu",
+      "Kule / dalga",
+      "Takım",
+      "⚑ Takım zindanı Ortak oda ve savaş Sunuc",
+      "✧ Sunucular arası zindan Sunucu grubu ve",
+      "OYUNA DÖN"
+     ]
+    }
+   }
+  },
+  "km3124ArenaBtn": {
+   "main": {
+    "cls": "panel km231inventory",
+    "text": "MÜCADELE MERKEZİ ARENA × Solo XP PvP Sıralama ⚔ BİREYSEL MÜCADELE Solo Arena Tek oyunculu rakip mücadeleleri; kurallar henüz uygulanmadı. Mekanik hazırlanıyor · Ayrıntıları incele › OYUNA DÖN",
+    "buttons": [
+     "×",
+     "Solo",
+     "XP",
+     "PvP",
+     "Sıralama",
+     "⚔ BİREYSEL MÜCADELE Solo Arena Tek oyunc",
+     "OYUNA DÖN"
+    ]
+   },
+   "subs": {
+    "XP": {
+     "cls": "panel km231inventory",
+     "text": "MÜCADELE MERKEZİ ARENA × Solo XP PvP Sıralama ✦ DENEYİM ARENASI XP Arena Sv 2 · 1 ana görev Kilitli · Sv 2 · 1 görev gerekli OYUNA DÖN",
+     "buttons": [
+      "×",
+      "Solo",
+      "XP",
+      "PvP",
+      "Sıralama",
+      "✦ DENEYİM ARENASI XP Arena Sv 2 · 1 ana ",
+      "OYUNA DÖN"
+     ]
+    },
+    "PvP": {
+     "cls": "panel km231inventory",
+     "text": "MÜCADELE MERKEZİ ARENA × Solo XP PvP Sıralama ⚔ ÇEVRİM İÇİ REKABET Rakip arenaları Gerçek oyuncularla mücadele · sunucu gerekli ⚒ PvP arenası Gerçek oyuncu ve eşleşme Sunucu gerekli ⚑ Sunucular arası savaş Eşleşme ve sonuç Sunucu gerekli OYUNA DÖN",
+     "buttons": [
+      "×",
+      "Solo",
+      "XP",
+      "PvP",
+      "Sıralama",
+      "⚒ PvP arenası Gerçek oyuncu ve eşleşme S",
+      "⚑ Sunucular arası savaş Eşleşme ve sonuç",
+      "OYUNA DÖN"
+     ]
+    },
+    "Sıralama": {
+     "cls": "panel km231inventory",
+     "text": "MÜCADELE MERKEZİ ARENA × Solo XP PvP Sıralama ♛ REKABET SONUÇLARI Sıralama Sunucu sonuçları Sunucu gerekli · Ayrıntıları incele › OYUNA DÖN",
+     "buttons": [
+      "×",
+      "Solo",
+      "XP",
+      "PvP",
+      "Sıralama",
+      "♛ REKABET SONUÇLARI Sıralama Sunucu sonu",
+      "OYUNA DÖN"
+     ]
+    }
+   }
+  },
+  "km3124EventBtn": {
+   "main": {
+    "cls": "panel km231inventory",
+    "text": "GÜNLÜK PLAN · 1 hazır ödül ETKİNLİK × Günlük Takvim Ödüller Sefer Günlük yenilenme 01:07:25 Haftalık 01:07:25 GÜNLÜK ETKİNLİK PUANI 0/100 Haftalık toplam 0/700 Günlük görevler Günlük av ◆ 40 altın · ❖ 4 ruh tozu 0/12 · 40 puan Kilitli Görev teslimi ◆ 50 altın · ❖ 5 ruh tozu 0/2 · 40 puan Kilitli Mücadele zaferi ◆ 60 altın · ❖ 6 ruh tozu 0/1 · 20 puan Kilitli Görevlere git Boss menüsü Günlük av emirleri Taş Nöbetçi avı · Kırık Tapınak ◆ 120 altın · ❖ 2 ruh tozu · ✦ 153 XP 0/6 av Avla Diken Kurdu avı · Ruh Ormanı ◆ 128 altın · ❖ 4 ruh tozu · ✦ 174 XP 0/8 av Avla Kül Kıvılcımı avı · Kül Geçidi ◆ 180 altın · ❖ 6 ruh tozu · ✦ 239 XP 0/10 av Avla Emirler Türkiye saatiyle 00.00'da yenilenir. Avla: kahraman bölgeye yürür ve otomatik avlanır; görev düğmesi avı durdurur. Yalnız yazılı bölgedeki av sayılır; yeni açılan bölgeler ertesi günün emirlerine katılır. Çevrim dışı eğitim 0:00 / 20:00 birikti Sv 10 ile açılır İncele Normal av, gerçek görev teslimi ve kazanılan boss/kule mücadeleleri sayılır. OYUNA DÖN",
+    "buttons": [
+     "×",
+     "Günlük",
+     "Takvim",
+     "Ödüller",
+     "Sefer",
+     "Kilitli",
+     "Kilitli",
+     "Kilitli",
+     "Görevlere git",
+     "Boss menüsü",
+     "Avla",
+     "Avla",
+     "Avla",
+     "İncele",
+     "OYUNA DÖN"
+    ]
+   },
+   "subs": {
+    "Günlük": {
+     "cls": "panel km231inventory",
+     "text": "GÜNLÜK PLAN · 1 hazır ödül ETKİNLİK × Günlük Takvim Ödüller Sefer Günlük yenilenme 01:07:23 Haftalık 01:07:23 GÜNLÜK ETKİNLİK PUANI 0/100 Haftalık toplam 0/700 Günlük görevler Günlük av ◆ 40 altın · ❖ 4 ruh tozu 0/12 · 40 puan Kilitli Görev teslimi ◆ 50 altın · ❖ 5 ruh tozu 0/2 · 40 puan Kilitli Mücadele zaferi ◆ 60 altın · ❖ 6 ruh tozu 0/1 · 20 puan Kilitli Görevlere git Boss menüsü Günlük av emirleri Taş Nöbetçi avı · Kırık Tapınak ◆ 120 altın · ❖ 2 ruh tozu · ✦ 153 XP 0/6 av Avla Diken Kurdu avı · Ruh Ormanı ◆ 128 altın · ❖ 4 ruh tozu · ✦ 174 XP 0/8 av Avla Kül Kıvılcımı avı · Kül Geçidi ◆ 180 altın · ❖ 6 ruh tozu · ✦ 239 XP 0/10 av Avla Emirler Türkiye saatiyle 00.00'da yenilenir. Avla: kahraman bölgeye yürür ve otomatik avlanır; görev düğmesi avı durdurur. Yalnız yazılı bölgedeki av sayılır; yeni açılan bölgeler ertesi günün emirlerine katılır. Çevrim dışı eğitim 0:00 / 20:00 birikti Sv 10 ile açılır İncele Normal av, gerçek görev teslimi ve kazanılan boss/kule mücadeleleri sayılır. OYUNA DÖN",
+     "buttons": [
+      "×",
+      "Günlük",
+      "Takvim",
+      "Ödüller",
+      "Sefer",
+      "Kilitli",
+      "Kilitli",
+      "Kilitli",
+      "Görevlere git",
+      "Boss menüsü",
+      "Avla",
+      "Avla",
+      "Avla",
+      "İncele",
+      "OYUNA DÖN"
+     ]
+    },
+    "Takvim": {
+     "cls": "panel km231inventory",
+     "text": "GÜNLÜK PLAN · 1 hazır ödül ETKİNLİK × Günlük Takvim Ödüller Sefer Günlük yenilenme 01:07:22 Haftalık 01:07:22 Haftalık giriş takvimi Pt — 30 Kas Sa — 1 Ara Ça — 2 Ara Pe — 3 Ara Cu — 4 Ara Ct — 5 Ara Pa ● 6 Ara Kaçırılan günler geriye dönük alınamaz. Pazartesi 00.00'da haftalık haklar yenilenir. Günlük giriş ◆ 30 altın · ❖ 3 ruh tozu · ⇪ 1 Uçan Ayakkabı Al Türkiye saati 22:52 Cihaz saati · UTC+3 · sunucu saati yok Aktif Mühür Denemesi Hak 2/2 · Bilet 6 · giriş 2 bilet Git Kül Lordu Hazır · zaferden sonra 60 dk yeniden doğuş Git Kadim Kolos Hazır · zaferden sonra 30 dk yeniden doğuş Git Günlük av emirleri Kalan emir 3/3 Git Yaklaşan Günlük yenilenme Haklar, biletler, av emirleri · 00.00 01:07:22 Haftalık yenilenme Haftalık giriş ve puan · Pazartesi 00.00 01:07:22 Bugün biten Bugün biten yok. Kilitli XP Arena Sv 2 · 1 görev gerekli İncele XP Zindanı Sv 4 · 3 görev gerekli İncele Hazine Mahzeni Gerekli: Sv 25 İncele Demir Mahzen Hikâye görevi 46 gerekli İncele Takvim gerçek hak ve sayaçlardan okunur. Saatli canlı etkinlik tanımlanmadı; ödül ve süre değerleri onay bekliyor. OYUNA DÖN",
+     "buttons": [
+      "×",
+      "Günlük",
+      "Takvim",
+      "Ödüller",
+      "Sefer",
+      "Al",
+      "Git",
+      "Git",
+      "Git",
+      "Git",
+      "İncele",
+      "İncele",
+      "İncele",
+      "İncele",
+      "OYUNA DÖN"
+     ]
+    },
+    "Ödüller": {
+     "cls": "panel km231inventory",
+     "text": "GÜNLÜK PLAN · 1 hazır ödül ETKİNLİK × Günlük Takvim Ödüller Sefer Günlük yenilenme 01:07:22 Haftalık 01:07:22 Hazır 1 Alındı 0 Süresi geçti 1 HEPSİNİ AL (1) Günlük ödüller Günlük giriş ◆ 30 altın · ❖ 3 ruh tozu · ⇪ 1 Uçan Ayakkabı Al 40 etkinlik puanı ◆ 40 altın · ❖ 4 ruh tozu Kilitli 80 etkinlik puanı ◆ 80 altın · ❖ 8 ruh tozu Kilitli 100 etkinlik puanı ◆ 100 altın · ❖ 10 ruh tozu Kilitli Haftalık ödüller Giriş 0/7 · Puan 0/700 Haftalık 3 giriş ◆ 120 altın · ❖ 12 ruh tozu Kilitli Haftalık 5 giriş ◆ 200 altın · ❖ 20 ruh tozu Kilitli Haftalık 240 etkinlik puanı ◆ 160 altın · ❖ 16 ruh tozu Kilitli Görev ödülleri Günlük av ◆ 40 altın · ❖ 4 ruh tozu 0/12 · 40 puan Kilitli Görev teslimi ◆ 50 altın · ❖ 5 ruh tozu 0/2 · 40 puan Kilitli Mücadele zaferi ◆ 60 altın · ❖ 6 ruh tozu 0/1 · 20 puan Kilitli Seviye ödülleri Seviye 5 ödülü ◆ 150 altın · ❖ 4 ruh tozu Sv 5 Seviye 10 ödülü ◆ 300 altın · ❖ 8 ruh tozu · ✦ 1 ekipman Sv 10 Seviye 15 ödülü ◆ 500 altın · ❖ 12 ruh tozu · ✦ 1 ekipman Sv 15 Seviye ödülleri otomatik verilir; çanta doluysa ekipman ödül postasına gider. Süresi geçen ödüller Günlük giriş 5 Ara · ◆ 30 altın · ❖ 3 ruh tozu Süresi geçti Hikâye ve boss zafer ödülleri burada tekrar alınmaz. Alınmamış günlük/haftalık ödüller dönem sonunda sona erer. OYUNA DÖN",
+     "buttons": [
+      "×",
+      "Günlük",
+      "Takvim",
+      "Ödüller",
+      "Sefer",
+      "HEPSİNİ AL (1)",
+      "Al",
+      "Kilitli",
+      "Kilitli",
+      "Kilitli",
+      "Kilitli",
+      "Kilitli",
+      "Kilitli",
+      "Kilitli",
+      "Kilitli",
+      "Kilitli",
+      "Süresi geçti",
+      "OYUNA DÖN"
+     ]
+    },
+    "Sefer": {
+     "cls": "panel km231inventory",
+     "text": "GÜNLÜK PLAN · 1 hazır ödül ETKİNLİK × Günlük Takvim Ödüller Sefer Günlük yenilenme 01:07:21 Haftalık 01:07:21 HİKÂYE SONRASI Günlük sefer 46 ana hikâye görevi tamamlanınca açılır. KİLİTLİ OYUNA DÖN",
+     "buttons": [
+      "×",
+      "Günlük",
+      "Takvim",
+      "Ödüller",
+      "Sefer",
+      "KİLİTLİ",
+      "OYUNA DÖN"
+     ]
+    },
+    "Görevlere git": {
+     "cls": "panel km231inventory",
+     "text": "HİKÂYE VE NPC GÖREVLERİ GÖREVLER × Ana görev Yan görev (12) ANA HİKÂYE 16 / 46 tamamlandı ANA • 17. GÖREV KÜLÜN ARDINDAN Sv 1/14 GÖREV HEDEFİ Hedef Konuş: Bilge Işın Bölge Fener Köyü Teslim Bilge Işın · Fener Köyü Durum Kilitli · Sv 1/14 İlerleme 0/1 GELİŞİM ŞARTLARINI GÖR GÖREV ÖDÜLÜ ✦ 320 Deneyim ◆ 180 Altın ❖ 3 Ruh tozu Hikâye bölümleri · 16/46 OYUNA DÖN",
+     "buttons": [
+      "×",
+      "Ana görev",
+      "Yan görev (12)",
+      "GELİŞİM ŞARTLARINI GÖR",
+      "OYUNA DÖN"
+     ]
+    },
+    "Boss menüsü": {
+     "cls": "panel km231inventory",
+     "text": "MÜCADELE MERKEZİ BOSS × Tek oyuncu Ortak savaş BİLET 6/6 YENİLEME 0 BİREYSEL · SV 3 Mühür Denemesi 05:00 savaş Günlük hak: 2/2 ◆ 35 altın · ❖ 3 toz › ELİT · SV 15 Kül Lordu 08:00 savaş Canlı • giriş açık ◆ 90 altın · ❖ 8 toz › DÜNYA · YEREL · SV 18 Kadim Kolos 10:00 savaş Canlı • giriş açık ◆ 130 altın · ❖ 12 toz › Bir boss seç; koşulları ve ödülleri incele. Giriş yalnızca mücadele düğmesiyle yapılır. OYUNA DÖN",
+     "buttons": [
+      "×",
+      "Tek oyuncu",
+      "Ortak savaş",
+      "BİREYSEL · SV 3 Mühür Denemesi 05:00 sav",
+      "ELİT · SV 15 Kül Lordu 08:00 savaş Canlı",
+      "DÜNYA · YEREL · SV 18 Kadim Kolos 10:00 ",
+      "OYUNA DÖN"
+     ]
+    },
+    "İncele": {
+     "cls": "panel km231inventory",
+     "text": "ETKİNLİK / GÜNLÜK Çevrim Dışı Eğitim × ◷ 0:00 / 20:00 Birikmiş eğitim süresi Sv 10 gerekli Açılış Sv 10 Dakika başı XP 0 Saatlik XP 0 Toplanacak XP 0 XP · tavanla sınırlı Azami süre 20 saat Oyun kapalıyken veya arka plandayken en az 5 dakika geçince süre birikir; oyun açıkken birikmez. Cihaz saati geri alınırsa süre birikmez ve ödül toplanamaz. EĞİTİMİ TOPLA‹ ETKİNLİK MENÜSÜ",
+     "buttons": [
+      "×",
+      "EĞİTİMİ TOPLA",
+      "‹ ETKİNLİK MENÜSÜ"
+     ]
+    }
+   }
+  }
+ },
+ "stateKeys": {
+  "mode": "string",
+  "classId": "string",
+  "zone": "string",
+  "quest": "number",
+  "missionIndex": "number",
+  "questPhase": "string",
+  "missionKills": "number",
+  "kills": "number",
+  "bossDead": "boolean",
+  "bossReward": "boolean",
+  "pet": "boolean",
+  "mount": "boolean",
+  "targetId": "object",
+  "autoPath": "boolean",
+  "autoBattle": "boolean",
+  "coins": "number",
+  "materials": "number",
+  "level": "number",
+  "xp": "number",
+  "player": "{x,y,hp,mp,maxHp,maxMp,attack,def,speed,cd,skillCd,healCd,attackRange,spring194T,km215Combat,skill2Cd,skill3Cd,echo193Cd,attackAnim,hurtAnim,healAnim}",
+  "inv": "array3",
+  "equipment": "{weapon,helm,armor,gloves,boots,talisman,necklace,ring,earring,legs}",
+  "gear": "{}",
+  "gearSeq": "number",
+  "skillLv": "{s1,s2,heal,s3}",
+  "skillAuto": "array0",
+  "petLv": "number",
+  "mountLv": "number",
+  "slotEn": "{weapon,helm,armor,gloves,boots,talisman,necklace,ring,earring,legs}",
+  "enemies": "array0",
+  "drops": "array0",
+  "particles": "array0",
+  "camera": "{x,y,shake}",
+  "npcs": "array3",
+  "portalCd": "number",
+  "paused": "boolean",
+  "questRewards": "array16",
+  "upgradeAtk": "number",
+  "walkPhase": "number",
+  "moving": "boolean",
+  "facing": "string",
+  "heading": "number",
+  "turnLean": "number",
+  "lastTick": "number",
+  "navDelay": "number",
+  "mapRoute": "{zone,x,y,id}",
+  "bossLife": "{}",
+  "bossWallet": "{day,lastAt,tickets,cards,giftDay}",
+  "book193": "boolean",
+  "book194": "array0",
+  "questDaily": "{day,used}",
+  "event131": "{day,week,lastAt,counts,claimed,weekClaimed,loginDays,weekPoints,expired}",
+  "xp132": "{day,lastAt,budget,used}",
+  "off121": "{at,min}",
+  "hunt122": "object",
+  "jade110": "object",
+  "cap106": "{born,bank,v}",
+  "bz27": "{b1,b2,b2d,log}",
+  "mat29": "{upgrade_stone,wing_essence,pet_evo,mount_evo}",
+  "refund1104": "{day,ids}",
+  "entry1104": "object",
+  "resume1105": "object",
+  "fly1010": "number",
+  "gem133": "{bag,slots}",
+  "gemJournal217": "{seq,entries}",
+  "look134": "{costumes,wings,costume,wing,wingHidden,wingShape}",
+  "master135": "{rank,tal}",
+  "km3130Train": "boolean",
+  "introStage": "number",
+  "introGuide185": "boolean",
+  "guide186": "array0",
+  "introRouting": "boolean",
+  "peri165": "{lv,xp,legacyLevel}",
+  "trial166": "{cleared}",
+  "fate146": "{lv,slots,craft}",
+  "divine148": "{lv}",
+  "meridian149": "{n}",
+  "spirit151": "{wins,lv,worn}",
+  "sideStats": "{shadows,regions,forge}",
+  "sq": "{}",
+  "km3125Side": "object",
+  "gender": "string",
+  "hair": "number",
+  "heroName": "string",
+  "depot": "array0",
+  "mail200": "array0",
+  "manual156": "boolean",
+  "petOpen": "boolean",
+  "mountOpen": "boolean",
+  "tutMount": "boolean",
+  "stuckT": "number",
+  "lastPX": "number",
+  "lastPY": "number"
+ },
+ "player": {
+  "x": "1052.1304395519523",
+  "y": "590.7762989086673",
+  "hp": "180",
+  "mp": "68",
+  "maxHp": "180",
+  "maxMp": "68",
+  "attack": "22",
+  "def": "8",
+  "speed": "156",
+  "cd": "0",
+  "skillCd": "0",
+  "healCd": "0",
+  "attackRange": "76",
+  "spring194T": "0",
+  "km215Combat": "{crit,pierce}",
+  "skill2Cd": "0",
+  "skill3Cd": "0",
+  "echo193Cd": "0",
+  "attackAnim": "0",
+  "hurtAnim": "0",
+  "healAnim": "0"
+ },
+ "errors": []
+}

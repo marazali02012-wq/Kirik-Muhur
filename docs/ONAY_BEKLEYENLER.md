@@ -48,6 +48,9 @@ Onay gelene kadar mevcut davranış korunur.
 | O33 | Sıralama ekranının oyuna eklenmesi | SIRALAMA.md | 3A–3E aşama kabulünden sonra | Arayüz |
 | O34 | V29b: B2 zar başarısı ruh tozu yerine türlü malzeme (taş/kanat özü/evrim özü/mücevher) | [V29b raporu](../qa/V29b-B2-Malzeme/RAPOR.md), [paket](../releases/P0-V29b-B2-Malzeme/BIRLESTIRME.md): 4 genişlik 19/19, boss 44/44, XP 25/25 | Onay; malzeme değeri ekonomi simülasyonu açık | B2 ekonomisi |
 | O35 | V29c/V29d: Kung Fu Saga arayüz dili. Bütün iç menüler parşömen, boss menüsünde bölge renkleri; yalnız CSS | [GORSEL_ICERIK.md](../qa/V29-Gorsel-Icerik/GORSEL_ICERIK.md) §3–3b, [V29d paketi](../releases/P0-V29d-KFS-Tum-Arayuz/BIRLESTIRME.md): 34 ekran × 4 genişlik kontrast 0; B2 19/19 ×4, XP 25/25, boss 44/44; HUD 0 piksel fark | Onay ya da renk/ölçü düzeltmesi | Arayüz |
+| O36 | Demirci altın formülü (20·(l+1)·kademe → azalan çarpan) ve günlük/seviye ödüllerinin Sv bandıyla ölçeklenmesi | [DENETIM_222 §5](../qa/KFS-222-Denetim/DENETIM_222.md): sabit gelirle Sv300 kademeli yol ~1204 gün, Sv400 ~1837 gün; açığı yalnız B1 öldürme altını kapatıyor | Hedef Sv300 ≤365 gün; `ekonomi_500.py` ile ölçülür | Altın ekonomisi |
+| O37 | S57 hazine avı / anahtar / puan takası (şans mekaniği) açılsın mı? | DENETIM_222 S57, Y09: ref 121/179/184/213–215 | Şans oranı açık yazılır, ücretsiz kaynak; ödeme yok (T06) | Kapsam |
+| O38 | S61 sosyal kapsamı: arkadaş/hediye var, ilişki/evlilik/casus dahil mi? | DENETIM_222 S61: ref 054/110–112/159/162/164/180 | Sunucu (A6) ve kişisel veri kuralları sonrası | Kapsam |
 
 Bekleyen dış koşullar:
 - **Fiziksel Android:** BEKLİYOR. Cihaz erişimi yok; emülasyon sonucu fiziksel test sayılmaz.

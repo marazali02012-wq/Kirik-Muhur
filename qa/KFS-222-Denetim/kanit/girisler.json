@@ -1,0 +1,592 @@
+[
+ {
+  "id": "character",
+  "title": "Karakter",
+  "group": "Kahraman",
+  "tab": "",
+  "mode": "character",
+  "open": true,
+  "status": "Oynanabilir",
+  "detail": "İstatistik ve güç"
+ },
+ {
+  "id": "skills",
+  "title": "Beceriler",
+  "group": "Kahraman",
+  "tab": "",
+  "mode": "skills",
+  "open": true,
+  "status": "Oynanabilir",
+  "detail": "Aktif becerileri geliştir"
+ },
+ {
+  "id": "bag",
+  "title": "Çanta ve ekipman",
+  "group": "Ekipman",
+  "tab": "",
+  "mode": "inventory",
+  "open": true,
+  "status": "Oynanabilir",
+  "detail": "Kuşan ve karşılaştır"
+ },
+ {
+  "id": "forge",
+  "title": "Demirci",
+  "group": "Ekipman",
+  "tab": "",
+  "mode": "equipmentUpgrade",
+  "open": true,
+  "status": "Oynanabilir",
+  "detail": "Ekipman yükselt"
+ },
+ {
+  "id": "pet",
+  "title": "Ruh Tilkisi",
+  "group": "Yoldaşlar",
+  "tab": "",
+  "mode": "companion",
+  "open": false,
+  "status": "Kilitli · 4. Ana Görevi Bitir",
+  "detail": "Hikâye ödülü · yoldaş"
+ },
+ {
+  "id": "mount",
+  "title": "Binek",
+  "group": "Yoldaşlar",
+  "tab": "",
+  "mode": "companion",
+  "open": false,
+  "status": "Kilitli · 8. Ana Görevi Bitir",
+  "detail": "Hikâye ödülü · yoldaş"
+ },
+ {
+  "id": "boss",
+  "title": "Boss",
+  "group": "Mücadele",
+  "tab": "",
+  "mode": "boss",
+  "open": true,
+  "status": "Oynanabilir",
+  "detail": "Bireysel / elit / yerel dünya"
+ },
+ {
+  "id": "tower",
+  "title": "Mühür Kulesi",
+  "group": "Mücadele",
+  "tab": "",
+  "mode": "tower",
+  "open": true,
+  "status": "Oynanabilir",
+  "detail": "Kat 1/500"
+ },
+ {
+  "id": "quests",
+  "title": "Görevler",
+  "group": "Hikâye ve keşif",
+  "tab": "",
+  "mode": "quests",
+  "open": true,
+  "status": "Oynanabilir",
+  "detail": "Ana ve yan görevler"
+ },
+ {
+  "id": "map",
+  "title": "Dünya haritası",
+  "group": "Hikâye ve keşif",
+  "tab": "",
+  "mode": "map",
+  "open": true,
+  "status": "Oynanabilir",
+  "detail": "Bölge ve rota seç"
+ },
+ {
+  "id": "progress",
+  "title": "Gelişim hedefleri",
+  "group": "Hikâye ve keşif",
+  "tab": "",
+  "mode": "progress",
+  "open": true,
+  "status": "Oynanabilir",
+  "detail": "Yan hedefler ve ödüller"
+ },
+ {
+  "id": "class2",
+  "title": "İkinci sınıf ve terfi",
+  "group": "Karakter",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Mekanik hazırlanıyor",
+  "detail": "Sınıf geçişi, ön görev ve beceriler"
+ },
+ {
+  "id": "talent",
+  "title": "Yetenek ağacı",
+  "group": "Karakter",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Mekanik hazırlanıyor",
+  "detail": "Aktif/pasif puanlar ve sıfırlama"
+ },
+ {
+  "id": "fate",
+  "title": "Kader taşları",
+  "group": "Karakter",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Kilitli · Mühür Kulesi 1. kat zaferi",
+  "detail": "Kader taşları · 0/3 yuva"
+ },
+ {
+  "id": "title",
+  "title": "Unvanlar",
+  "group": "Karakter",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Mekanik hazırlanıyor",
+  "detail": "Başarı ve statü bonusları"
+ },
+ {
+  "id": "transform",
+  "title": "Dönüşüm",
+  "group": "Karakter",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Mekanik hazırlanıyor",
+  "detail": "Özel biçim, beceri ve set"
+ },
+ {
+  "id": "gems",
+  "title": "Mücevherler",
+  "group": "Ekipman",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Kilitli · Sv 4",
+  "detail": "Gerçek ekipman geliştirme"
+ },
+ {
+  "id": "sets",
+  "title": "Ekipman setleri",
+  "group": "Ekipman",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Kilitli · Sv 4",
+  "detail": "Gerçek ekipman geliştirme"
+ },
+ {
+  "id": "craft",
+  "title": "Eşya üretimi",
+  "group": "Ekipman",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Kilitli · Sv12 · 10. ana görevi bitir",
+  "detail": "Ekipman füzyonu"
+ },
+ {
+  "id": "wings",
+  "title": "Kanatlar",
+  "group": "Ekipman",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Kilitli · Sv 5 · 10. ana görev",
+  "detail": "Kanat koleksiyonu"
+ },
+ {
+  "id": "divine",
+  "title": "İlahi silah",
+  "group": "Ekipman",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Kilitli · 28. ana görev ödülü",
+  "detail": "İlahi Mühür · kalıcı nitelikler"
+ },
+ {
+  "id": "hiddenweapon",
+  "title": "Gizli silah",
+  "group": "Ekipman",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Mekanik hazırlanıyor",
+  "detail": "Özel donanım"
+ },
+ {
+  "id": "instrument",
+  "title": "Enstrüman",
+  "group": "Ekipman",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Mekanik hazırlanıyor",
+  "detail": "İleri donanım"
+ },
+ {
+  "id": "spirit",
+  "title": "Ruh geliştirme",
+  "group": "Ruh ve yoldaş",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Kilitli · 34. ana görev ödülü · İlahi Mühür",
+  "detail": "Boss ganimeti · dört yuva"
+ },
+ {
+  "id": "meridian",
+  "title": "Meridyen",
+  "group": "Ruh ve yoldaş",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Kilitli · 28. ana görev ödülü",
+  "detail": "Boss zaferleri · ruh özü"
+ },
+ {
+  "id": "warspirit",
+  "title": "Savaş ruhları",
+  "group": "Ruh ve yoldaş",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Mekanik hazırlanıyor",
+  "detail": "Savaş etkileri"
+ },
+ {
+  "id": "beast",
+  "title": "İlahi yaratıklar",
+  "group": "Ruh ve yoldaş",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Mekanik hazırlanıyor",
+  "detail": "Toplama ve evrim"
+ },
+ {
+  "id": "petevo",
+  "title": "Pet evrimi ve ekipmanı",
+  "group": "Ruh ve yoldaş",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Mekanik hazırlanıyor",
+  "detail": "Gelişim ve pasif etkiler"
+ },
+ {
+  "id": "mountevo",
+  "title": "Binek evrimi",
+  "group": "Ruh ve yoldaş",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Mekanik hazırlanıyor",
+  "detail": "Gelişim ve görünüm"
+ },
+ {
+  "id": "storydungeon",
+  "title": "Hikâye zindanları",
+  "group": "Mücadele",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Mekanik hazırlanıyor",
+  "detail": "Görev ve dalgalar"
+ },
+ {
+  "id": "xpdungeon",
+  "title": "XP Zindanı",
+  "group": "Zindan",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Kilitli · Sv 4 · 3 görev gerekli",
+  "detail": "Sv 4 · 3 ana görev"
+ },
+ {
+  "id": "geardungeon",
+  "title": "Demir Mahzen",
+  "group": "Mücadele",
+  "tab": "advanced",
+  "mode": "gearvault",
+  "open": false,
+  "status": "Kilitli · 46. ana görev · Sv 50 · Güç 950",
+  "detail": "Sv 50 · 46 ana görev · Güç 950"
+ },
+ {
+  "id": "resdungeon",
+  "title": "Hazine Mahzeni",
+  "group": "Mücadele",
+  "tab": "advanced",
+  "mode": "resvault",
+  "open": false,
+  "status": "Kilitli · Sv 25",
+  "detail": "Sv25 · 12 ana görev · 2 günlük hak · altın ve ruh tozu"
+ },
+ {
+  "id": "abyss",
+  "title": "Katmanlı uçurum",
+  "group": "Mücadele",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Mekanik hazırlanıyor",
+  "detail": "Kat ve zorluk"
+ },
+ {
+  "id": "endless",
+  "title": "Kesintisiz mücadele",
+  "group": "Mücadele",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Mekanik hazırlanıyor",
+  "detail": "Dalga ve ilk zafer"
+ },
+ {
+  "id": "daily",
+  "title": "Günlük av ve görevler",
+  "group": "Günlük ve ekonomi",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Açık · İncele",
+  "detail": "Av emirleri 0/3 · 00.00 yenilenir"
+ },
+ {
+  "id": "calendar",
+  "title": "Etkinlik takvimi",
+  "group": "Günlük ve ekonomi",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Açık · İncele",
+  "detail": "Haftalık giriş 0/7 · Pazartesi 00.00 yenilenir"
+ },
+ {
+  "id": "offline",
+  "title": "Çevrim dışı eğitim",
+  "group": "Günlük ve ekonomi",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Kilitli · Sv 10",
+  "detail": "Birikmiş 0:00 / 20:00 · en çok 20 saat"
+ },
+ {
+  "id": "rewards",
+  "title": "Ödül merkezi",
+  "group": "Günlük ve ekonomi",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Açık · İncele",
+  "detail": "1 hazır ödül · 1 süresi geçti"
+ },
+ {
+  "id": "shop",
+  "title": "Dükkan",
+  "group": "Günlük ve ekonomi",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Mekanik hazırlanıyor",
+  "detail": "Gerçek yerel kaynaklarla alışveriş"
+ },
+ {
+  "id": "account",
+  "title": "Hesap ve sunucu",
+  "group": "Hesap ve iletişim",
+  "tab": "online",
+  "mode": null,
+  "open": false,
+  "status": "Sunucu gerekli",
+  "detail": "Kimlik, karakter kaydı ve eşitleme"
+ },
+ {
+  "id": "friends",
+  "title": "Arkadaşlar",
+  "group": "Hesap ve iletişim",
+  "tab": "online",
+  "mode": null,
+  "open": false,
+  "status": "Sunucu gerekli",
+  "detail": "İstek, kabul ve durum"
+ },
+ {
+  "id": "chat",
+  "title": "Dünya sohbeti",
+  "group": "Hesap ve iletişim",
+  "tab": "online",
+  "mode": null,
+  "open": false,
+  "status": "Sunucu gerekli",
+  "detail": "Mesaj ve denetim"
+ },
+ {
+  "id": "mail",
+  "title": "Posta",
+  "group": "Hesap ve iletişim",
+  "tab": "online",
+  "mode": null,
+  "open": false,
+  "status": "Sunucu gerekli",
+  "detail": "Sunucu ödülü ve mesaj"
+ },
+ {
+  "id": "team",
+  "title": "Takım",
+  "group": "Hesap ve iletişim",
+  "tab": "online",
+  "mode": null,
+  "open": false,
+  "status": "Sunucu gerekli",
+  "detail": "Davet ve ortak mücadele"
+ },
+ {
+  "id": "guild",
+  "title": "Lonca",
+  "group": "Lonca",
+  "tab": "online",
+  "mode": null,
+  "open": false,
+  "status": "Sunucu gerekli",
+  "detail": "Üyeler, roller ve bağış"
+ },
+ {
+  "id": "guildboss",
+  "title": "Lonca bossu",
+  "group": "Lonca",
+  "tab": "online",
+  "mode": null,
+  "open": false,
+  "status": "Sunucu gerekli",
+  "detail": "Ortak savaş ve ödül"
+ },
+ {
+  "id": "guildwar",
+  "title": "Lonca savaşı",
+  "group": "Lonca",
+  "tab": "online",
+  "mode": null,
+  "open": false,
+  "status": "Sunucu gerekli",
+  "detail": "Takvim ve eşleşme"
+ },
+ {
+  "id": "arena",
+  "title": "PvP arenası",
+  "group": "Rekabet",
+  "tab": "online",
+  "mode": null,
+  "open": false,
+  "status": "Sunucu gerekli",
+  "detail": "Gerçek oyuncu ve eşleşme"
+ },
+ {
+  "id": "rank",
+  "title": "Sıralama",
+  "group": "Rekabet",
+  "tab": "online",
+  "mode": null,
+  "open": false,
+  "status": "Sunucu gerekli",
+  "detail": "Sunucu sonuçları"
+ },
+ {
+  "id": "worldboss",
+  "title": "Ortak dünya bossu",
+  "group": "Rekabet",
+  "tab": "online",
+  "mode": null,
+  "open": false,
+  "status": "Sunucu gerekli",
+  "detail": "Ortak can ve ödül"
+ },
+ {
+  "id": "coopdungeon",
+  "title": "Takım zindanı",
+  "group": "Rekabet",
+  "tab": "online",
+  "mode": null,
+  "open": false,
+  "status": "Sunucu gerekli",
+  "detail": "Ortak oda ve savaş"
+ },
+ {
+  "id": "crossdungeon",
+  "title": "Sunucular arası zindan",
+  "group": "Rekabet",
+  "tab": "online",
+  "mode": null,
+  "open": false,
+  "status": "Sunucu gerekli",
+  "detail": "Sunucu grubu ve hak"
+ },
+ {
+  "id": "crosswar",
+  "title": "Sunucular arası savaş",
+  "group": "Rekabet",
+  "tab": "online",
+  "mode": null,
+  "open": false,
+  "status": "Sunucu gerekli",
+  "detail": "Eşleşme ve sonuç"
+ },
+ {
+  "id": "market",
+  "title": "Pazar ve müzayede",
+  "group": "Ekonomi",
+  "tab": "online",
+  "mode": null,
+  "open": false,
+  "status": "Sunucu gerekli",
+  "detail": "İlan ve sunucu işlemi"
+ },
+ {
+  "id": "premium",
+  "title": "Premium / VIP",
+  "group": "Ekonomi",
+  "tab": "online",
+  "mode": null,
+  "open": false,
+  "status": "Sunucu gerekli",
+  "detail": "Ayrı onay ve gerçek ödeme altyapısı"
+ },
+ {
+  "id": "costumes",
+  "title": "Kostümler",
+  "group": "Gelişim",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Mekanik hazırlanıyor",
+  "detail": "Pelerin koleksiyonu ve görünüm"
+ },
+ {
+  "id": "soloarena",
+  "title": "Solo Arena",
+  "group": "",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Mekanik hazırlanıyor",
+  "detail": "Tek oyunculu rakip mücadeleleri; kurallar henüz uygulanmadı."
+ },
+ {
+  "id": "xparena",
+  "title": "XP Arena",
+  "group": "",
+  "tab": "advanced",
+  "mode": null,
+  "open": false,
+  "status": "Kilitli · Sv 2 · 1 görev gerekli",
+  "detail": "Sv 2 · 1 ana görev"
+ }
+]
