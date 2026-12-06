@@ -34,7 +34,7 @@ setInterval(()=>{try{km1106Lift()}catch(e){}},15000);document.addEventListener('
 function km1106Tier(lv,i){const nx=KM3132_DIFF[(Number.isInteger(i)?i:0)+1];return nx?Math.min(lv,nx.lv):lv;}
 function km1106Count(wave){return Math.min(4,wave+1);}
 function km1106Kills(run){if(!run||run.def?.kind!=='xpdungeon')return 0;let k=0;for(let w=1;w<run.wave;w++)k+=km1106Count(w);return k+state.enemies.filter(e=>e.dead&&String(e.id).startsWith('km3132-'+run.wave+'-')).length;}
-function km1106PerKill(def,lv,i){const dm=KM3132_DIFF[i]||KM3132_DIFF[0];return Math.max(1,Math.floor(km1106Tier(lv,i)*95*0.8/9*dm.xp));}
+function km1106PerKill(def,lv,i){const dm=KM3132_DIFF[i]||KM3132_DIFF[0];return Math.max(1,Math.floor(km1106Tier(lv,i)*95*8*Math.round(dm.xp*100)/9000));}
 function km1106RunPrize(run,di){return run.def.kind==='xpdungeon'?km1106Kills(run)*km1106PerKill(run.def,run.startLevel,di):km3132DiffPrize(run.def,run.startLevel,di);}
 function km1106Price(w=state,j=km1103San(w.jade110)){return j.buy<KM1106.buy?Math.max(1,w.level)*KM1106.mul[j.buy]:0;}
 function km1106Buy(now=Date.now()){
@@ -80,6 +80,7 @@ EDITS = [
   "notify(resume?def.name+' • kaldığın yerden devam · Dalga '+km388Run.wave+(def.kind==='xpdungeon'?'':'/'+def.waves):def.name+' başladı')"),
  ("Dalga ${L.wave}/${d.waves}", "Dalga ${L.wave}${d.kind==='xpdungeon'?'':'/'+d.waves}"),
  ("`+${r.reward?.xp||0} XP`", "`+${r.reward?.xp||0} XP${d.kind==='xpdungeon'?' · '+(r.reward?.kills||0)+' öldürme':''}${r.reward?.capped?' · sınırda birikti':''}`"),
+ (".km1103box p{margin:0;font-size:12.5px}", ".km1103box p{margin:0;font-size:12.5px}.km1103box button{min-height:44px}"),
  ("<button class=\"outlined\" id=\"km1103Craft\">BİLET ÜRET ›</button></div>`;}", "${km1106BuyBtn()}<button class=\"outlined\" id=\"km1103Craft\">BİLET ÜRET ›</button></div>`;}"),
  ("$('km1103Craft').onclick=()=>km1103UI('xpd');}return v;};",
   "$('km1103Craft').onclick=()=>km1103UI('xpd');if($('km1106Buy'))$('km1106Buy').onclick=()=>{const r=km1106Buy();notify(r.ok?'+1 Sınav Mührü • -'+r.price+' altın':{gold:'Altın yetmiyor',limit:'Bugünkü altın alımı doldu',clock:'Cihaz saatini kontrol et',save:'Kayıt başarısız • alım geri alındı',full:'Sınav Mührü sınırı dolu'}[r.why]||'Alım şu an kapalı');km3132Detail(def);};}return v;};"),

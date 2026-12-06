@@ -122,3 +122,13 @@ test('N07 gerçek HTTP: kayıt aktarımı önizleme + tek seferlik aktarım', as
   assert.equal(r.ok, true);
   await assert.rejects(c.importCommit(2, save), (e) => e.code === 'KM_ALREADY');
 });
+
+test('X07 gerçek HTTP: Sınav Mührü alımı altın yetmezse reddedilir, bakiye değişmez', async () => {
+  const A = await signup(); const c = client(A);
+  const ca = (await c.createCharacter(1, 'Sena', 'scout', 'f')).character_id;
+  await assert.rejects(c.sealBuy(ca), (e) => e.code === 'KM_GOLD');
+  await c.claimMission(ca, 1);                         // 100 altın; Sv3 → fiyat 120
+  await assert.rejects(c.sealBuy(ca), (e) => e.code === 'KM_GOLD');
+  const w = await (await rest(`km_wallet?character_id=eq.${ca}&select=gold`, A.token)).json();
+  assert.equal(Number(w[0].gold), 100);
+});

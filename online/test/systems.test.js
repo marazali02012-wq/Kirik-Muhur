@@ -250,3 +250,41 @@ test('N08 iki cihaz: tek yazıcı oturum devri + eski revizyon reddi + yetkili a
   assert.equal(bs.epoch, 1); // B'nin oturumu A'yı etkilemez
   assert.equal((await rpc(A, 'km_save_profile', [ca, 3, { ses: 2 }, d2.epoch])).ok, true);
 });
+
+test('X07 Sınav Mührü: günde 2 altın alımı (Sv×40, Sv×80), yetersiz altın, bilet girişi yalnız ücretsiz haklar bitince, günde 2', async () => {
+  await setClock(0);
+  const A = await newUser(); const ca = await newChar(A);
+  await owner('update public.km_character set level = 30 where id = $1', [ca]);           // test kurulumu
+  await owner('update public.km_wallet set gold = 3000 where character_id = $1', [ca]);
+  const b1 = await rpc(A, 'km_seal_buy', [ca, idem()]);
+  assert.deepEqual([Number(b1.price), Number(b1.gold), b1.seal_tickets, Number(b1.next_price)], [1200, 1800, 1, 2400]);
+  await rejects(rpc(A, 'km_seal_buy', [ca, idem()]), /KM_GOLD/);                         // 2400 > 1800
+  await owner('update public.km_wallet set gold = gold + 10000 where character_id = $1', [ca]);
+  const par = await Promise.allSettled([rpc(A, 'km_seal_buy', [ca, idem()]), rpc(A, 'km_seal_buy', [ca, idem()])]);
+  assert.equal(par.filter((r) => r.status === 'fulfilled').length, 1);                     // çift dokunma: yalnız 2. alım
+  assert.match(par.find((r) => r.status === 'rejected').reason.message, /KM_LIMIT/);
+  assert.equal(Number((await owner('select gold from public.km_wallet where character_id = $1', [ca])).rows[0].gold), 1800 + 10000 - 2400);
+  // Bilet girişi: önce ücretsiz haklar
+  await rejects(rpc(A, 'km_run_reserve_ticket', [ca, 'xp_zindan', 1, idem()]), /KM_FREE_LEFT/);
+  for (let i = 0; i < 2; i++) { const r = await rpc(A, 'km_run_reserve', [ca, 'xp_zindan', 1, idem()]); await rpc(A, 'km_run_finish', [r.run_id, 'abandoned', null, idem()]); }
+  const t1 = await rpc(A, 'km_run_reserve_ticket', [ca, 'xp_zindan', 1, idem()]);
+  assert.deepEqual([t1.seal_tickets, t1.ticket_entries_left], [1, 1]);
+  await rpc(A, 'km_run_finish', [t1.run_id, 'abandoned', null, idem()]);
+  const t2 = await rpc(A, 'km_run_reserve_ticket', [ca, 'xp_zindan', 1, idem()]);
+  await rpc(A, 'km_run_finish', [t2.run_id, 'abandoned', null, idem()]);
+  await rejects(rpc(A, 'km_run_reserve_ticket', [ca, 'xp_zindan', 1, idem()]), /bilet girişi doldu|KM_NO_TICKET/);
+  await rejects(rpc(A, 'km_run_reserve_ticket', [ca, 'xp_arena', 1, idem()]), /biletle açılmaz/);
+  // Ertesi gün alım hakkı yenilenir
+  await setClock(86400);
+  assert.equal(Number((await rpc(A, 'km_seal_buy', [ca, idem()])).price), 1200);
+  await setClock(0);
+});
+
+test('Sv500 Peri dönüşümü olmadan XP içeriği kapalı (oyundaki km3165CanXP)', async () => {
+  await setClock(0);
+  const A = await newUser(); const ca = await newChar(A);
+  await owner('update public.km_character set level = 500 where id = $1', [ca]);
+  await rejects(rpc(A, 'km_run_reserve', [ca, 'xp_zindan', 1, idem()]), /Peri dönüşümü gerekir/);
+  await rpc(A, 'km_peri_ascend', [ca, idem()]);
+  assert.ok((await rpc(A, 'km_run_reserve', [ca, 'xp_zindan', 4, idem()])).run_id);
+});

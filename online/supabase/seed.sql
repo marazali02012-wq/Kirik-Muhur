@@ -14,7 +14,7 @@ insert into public.km_content_run(content_version, code, difficulty, req_level, 
   ('test-v1', 'xp_zindan', 2,  30, 2, 150, 0, 0,  400, 'xpdungeon', '{"hp_mul":1.6,"xp_mul":1.25,"tier_lv":80}'),
   ('test-v1', 'xp_zindan', 3,  80, 2, 150, 0, 0, 1500, 'xpdungeon', '{"hp_mul":2.4,"xp_mul":1.5,"tier_lv":150}'),
   ('test-v1', 'xp_zindan', 4, 150, 2, 150, 0, 0, 4000, 'xpdungeon', '{"hp_mul":3.5,"xp_mul":1.8}'),
-  ('test-v1', 'xp_arena',  1,   1, 2,  90, 0, 0,    0, 'xparena',   '{"hp_mul":1,"xp_mul":1,"tier_lv":30}')
+  ('test-v1', 'xp_arena',  1,   1, 3,  90, 0, 0,    0, 'xparena',   '{"hp_mul":1,"xp_mul":1,"tier_lv":30}')   -- oyunda KM3132_XPA.daily = 3
 on conflict do nothing;
 -- Haftalık sınır testi için (gerçek içerik değil): günde 5, haftada 3.
 insert into public.km_content_run(content_version, code, difficulty, req_level, daily_free, weekly_free, duration_s, xp_per_kill, kill_cap_per_min, victory_gold, kind, rules) values

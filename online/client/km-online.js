@@ -8,7 +8,7 @@
 })(typeof self !== 'undefined' ? self : this, function () {
   'use strict';
   const PENDING_KEY = 'kirikMuhurOnlinePendingV1'; // oyun kayıt anahtarlarından ayrı
-  const MUTATING = new Set(['km_create_character', 'km_claim_mission', 'km_run_reserve', 'km_run_finish', 'km_peri_ascend', 'km_import_commit']);
+  const MUTATING = new Set(['km_create_character', 'km_claim_mission', 'km_run_reserve', 'km_run_finish', 'km_peri_ascend', 'km_import_commit', 'km_seal_buy', 'km_run_reserve_ticket']);
 
   function uuid() {
     if (typeof crypto !== 'undefined' && crypto.randomUUID) return crypto.randomUUID();
@@ -128,6 +128,8 @@
       runCheckpoint: (runId, events) => raw('km_run_checkpoint', { p_run: runId, p_events: events }),
       runState: (runId) => raw('km_run_state', { p_run: runId }),
       runTracker,
+      sealBuy: (characterId) => call('km_seal_buy', { p_character: characterId }),
+      runReserveTicket: (characterId, code, difficulty) => call('km_run_reserve_ticket', { p_character: characterId, p_code: code, p_difficulty: difficulty }),
       periAscend: (characterId) => call('km_peri_ascend', { p_character: characterId }),
       importPreview: (save) => raw('km_import_preview', { p_save: save }),
       importCommit: (slot, save) => call('km_import_commit', { p_slot: slot, p_save: save }),
@@ -138,5 +140,5 @@
       pendingCount: () => Object.keys(pending()).length,
     };
   }
-  return { create, PENDING_KEY, version: '1.1' };
+  return { create, PENDING_KEY, version: '1.2' };
 });
