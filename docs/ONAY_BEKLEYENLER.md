@@ -37,8 +37,13 @@ Onay gelene kadar mevcut davranış korunur.
 | O22 | V26 günlük seviye sınırının 180–210 gün hedefine göre yeniden ayarlanması | Boss komutu 02 §C: V26 sınırı Sv500'e 49. günde izin veriyor | Simülasyon + ALT3 eğri önerisi; mevcut kayıt seviyesi düşürülmez. | İlerleme temposu |
 | O23 | Yıldız renkleri ve yıldızın hangi nadirliklere açılacağı | [K04 envanter](../qa/BOSS-K04-Envanter/RAPOR.md) §4: mevcut 1 Altın / 2–3 Kızıl / 4 Pembe / 5 Prizmatik, yalnız nadirlik 5; kullanıcı kuralı 1★ beyaz / 2★ turuncu / 3★ kırmızı / 4★ yeşil / 5★ çok renkli | Kullanıcının renk kuralına geçiş, mevcut eşyaların yıldızı korunarak. Füzyon kuralı değişmez. | Eşya görünümü |
 | O24 | KM-B035 "Orman Gölgesi" modeli | K04: bu adla varlık yok, `shade` (Gölge) var | `shade` boss varyantı ya da yeni varlık işi | Görsel |
+| O25 | B1 bölge ücretleri 0/550/700/800/900/950/950 altın (eski taslak 0/500/1250/3000/6000/10000/20000) | [E04–E06 raporu](../qa/BOSS-E04-E06-Ekonomi/RAPOR.md): DUZENLI P50 günlük net altının %5'i; P25 oyuncu 3 girişi gelirinin %20–31'iyle öder | Sunucu 0004 ve V27 bu değerlerle (TASLAK) | B1 ekonomisi |
+| O26 | XP eğrisi: XP Zindanı koşu tavanı (`floor(Lt·95·0.8)·zXP`) + ALT1 ihtiyaç (a=1.656, k=0.772) + %15 önde günlük tavan; eşdeğer seviye grandfather | Aynı rapor §E05/E06: DUZENLI P50 Sv500 191. gün, 200 sonrası oran monoton | Oyuna uygulanmadı; onaydan sonra V28 yaması + sunucu aynası | İlerleme temposu (O22'nin cevabı) |
+| O27 | Sınav Mührü altın fiyatı Sv×40/Sv×80 yüksek Sv'de geliri aşıyor (YOGUN 401–500 net eksi) | Aynı rapor bulgu 5 | Bant tavanı önerisi | Altın ekonomisi |
+| O28 | V27 test adayının ana `index.html`'e alınması | [V27 raporu](../qa/V27-Boss-Zindanlari/RAPOR.md), [paket](../releases/P0-V27-Boss-Zindanlari/BIRLESTIRME.md): 4 genişlik 44/44, regresyon | Kişisel boss hakkı 3→2, bilet 6→4 oyuncuya görünür değişiklik | Sürüm |
+| O29 | E08 içerik planı: bölge/harita/boss adları, günlük 20 tur ödülleri, Peri hedef süresi | [E08 planı](../qa/BOSS-E08-Icerik/PLAN.md) | Plan; uygulama onaydan sonra | İçerik |
 
 Bekleyen dış koşullar:
 - **Fiziksel Android:** BEKLİYOR. Cihaz erişimi yok; emülasyon sonucu fiziksel test sayılmaz.
 - **Gerçek sunucu / iki cihaz senkronu:** Yerel Supabase yığınında test edildi (iki istemci, tek yazıcı oturum). Bulut projesi ve iki fiziksel cihaz olmadan tamamlandı denmez.
-- **Drive yedeği (V26):** Yapılmadı. 53 MB'lık paket Drive bağlantı aracına içerik olarak geçirilemiyor. Paket GitHub dalında.
+- **Drive yedeği (V26, V27):** Yapılmadı. 53 MB'lık paket Drive bağlantı aracına içerik olarak geçirilemiyor. Paket GitHub dalında.
