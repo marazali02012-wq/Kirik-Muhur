@@ -1,0 +1,62 @@
+{
+  "w": 393,
+  "mode": "done",
+  "same_save_after_native_close": true,
+  "same_after_natural_terminal": true,
+  "frame": 378,
+  "endFrame": 720,
+  "terminalSignal": "won",
+  "terminalDidNotWriteXP": true,
+  "scene": {
+    "id": "91196f3a-5622-4a34-8751-5f35a5550823",
+    "seed": 846730016,
+    "zone": "arena",
+    "clock": 134.880000000003,
+    "wave": 3,
+    "actor": [
+      859.9053803189504,
+      456.82222993517115,
+      157,
+      86,
+      0.5199999999999998,
+      0,
+      0,
+      0,
+      0
+    ],
+    "foe": [
+      [
+        "km3132-3-0",
+        930,
+        445,
+        164,
+        0
+      ],
+      [
+        "km3132-3-1",
+        850,
+        445,
+        164,
+        0
+      ],
+      [
+        "km3132-3-2",
+        1000,
+        490,
+        164,
+        0
+      ],
+      [
+        "km3132-3-3",
+        850,
+        520,
+        164,
+        0
+      ]
+    ],
+    "xp": 17,
+    "used": 1,
+    "paused": true,
+    "auto": true
+  }
+}
