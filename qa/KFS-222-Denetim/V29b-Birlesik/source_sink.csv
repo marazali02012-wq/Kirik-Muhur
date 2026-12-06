@@ -1,0 +1,36 @@
+﻿resource_id,source_or_sink,system_id,quantity,frequency,level_band,vip_condition,evidence
+gold,source,S43 günlük görev,40,günlük,tüm,—,KM3131_TASKS.hunt
+gold,source,S43 günlük görev,50,günlük,tüm,—,KM3131_TASKS.quest
+gold,source,S43 günlük görev,60,günlük,tüm,—,KM3131_TASKS.boss
+gold,source,S43 etkinlik ödülü,30,günlük,tüm,—,KM3131_REWARDS.login
+gold,source,S43 etkinlik ödülü,40,günlük,tüm,—,KM3131_REWARDS.d40
+gold,source,S43 etkinlik ödülü,80,günlük,tüm,—,KM3131_REWARDS.d80
+gold,source,S43 etkinlik ödülü,100,günlük,tüm,—,KM3131_REWARDS.d100
+gold,source,S43 etkinlik ödülü,120,haftalık,tüm,—,KM3131_REWARDS.w3
+gold,source,S43 etkinlik ödülü,200,haftalık,tüm,—,KM3131_REWARDS.w5
+gold,source,S43 etkinlik ödülü,160,haftalık,tüm,—,KM3131_REWARDS.w240
+gold,source,S47 seviye ödülü,150,bir kez,Sv5,—,KM335_LVREW
+gold,source,S47 seviye ödülü,300,bir kez,Sv10,—,KM335_LVREW
+gold,source,S47 seviye ödülü,500,bir kez,Sv15,—,KM335_LVREW
+gold,source,B1 dünya bossu,floor(Sv·1),"öldürme başı, günlük sınırsız",Sv20–150 aile,VIP yalnız ücret muafiyeti,KM27_LOOT.1
+gold,sink,B1 giriş ücreti,0/550/700/800/900/950/950,giriş,bölge 1–7,VIP4+ muaf (KM27.free),KM27.fee
+gold,source,B2,floor(Sv·0.5),günlük 2–4 hak,Sv20–150,VIP hak artışı,KM27_LOOT.2/KM27.b2
+gold,source,B3,floor(Sv·2),günlük 2 hak + 2 bilet,Sv20–150,VIP yok,KM27_LOOT.3
+gold,source,Hazine Mahzeni,150+8·Sv,günlük 2,Sv25+,—,km3107Loot resvault
+gold,source,Demir Mahzen,240,günlük 2,Sv50+,—,km3107Loot gearvault
+gold,source,XP içeriği ilk zafer,400/1500/4000,zorluk başına bir kez,Sv30/80/150,—,KM3132_DIFF
+gold,sink,Güçlendirme,20·(l+1)·R,her seviye,R1–24,—,km335Cost
+gold,sink,Füzyon,40·R·r,tarif,R1–24,—,km3162Recipe
+gold,sink,Pet/binek,40·l,seviye,l<10,—,km334Cost
+gold,sink,Sınav Mührü altın,KM1103.gold=200,günlük 2,—,—,KM1103
+upgrade_stone,source,B2 aile havuzu,%35 zar,öldürme,Sv20–150,—,KM29_B2X
+upgrade_stone,sink,Güçlendirme toz yerine,1 taş = 1 adımın tozu,her seviye,R1–24,—,km29Take upgrade_stone
+wing_essence,source,B2 aile havuzu,%35 zar,öldürme,B050/B100/B150,—,KM29_B2X
+wing_essence,sink,Kanat yükseltme,1,seviye,kanat <10,—,km29Take wing_essence
+pet_evo,source,B2,%35 zar,öldürme,B020/B080/B150,—,KM29_B2X
+pet_evo,sink,Pet seviye (toz yerine),1,seviye,pet <10 — sonrasında tüketici YOK,—,km334CanUp
+mount_evo,source,B2,%35 zar,öldürme,B065/B125,—,KM29_B2X
+mount_evo,sink,Binek seviye (toz yerine),1,seviye,binek <10 — sonrasında tüketici YOK,—,km334CanUp
+gem,source,B2,%35 zar → rastgele tür Sv1,öldürme,B035/B080/B125,—,km29MatGrant
+gear_R11+,source,Kule günlük ekipman,1 parça,günlük,"R=min(Sv, en yüksek kat Sv)",—,km3163DailyGear
+gear_R11+,source,Boss,0,—,boss aileleri R≤10,—,KM27_FAM (Sv≤150)

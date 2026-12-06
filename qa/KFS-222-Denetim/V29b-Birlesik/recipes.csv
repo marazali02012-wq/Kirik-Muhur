@@ -1,0 +1,13 @@
+﻿recipe_id,input_ids,input_counts,gold,materials,success_probability,failure_policy,output_id,evidence
+fuse_star1,Kadim aynı yuva/kademe (0★),3 (kolye/tılsım 2★: 3; R7 yüzük/küpe 2★: 2),40·R·(4+yıldız),2·R·(4+yıldız) toz,1.0,başarısızlık yok (deterministik),"1★, stat ×1.12","KM3164_STARS, R≥3"
+fuse_star2,Kadim aynı yuva/kademe (1★),5 (kolye/tılsım 2★: 3; R7 yüzük/küpe 2★: 2),40·R·(4+yıldız),2·R·(4+yıldız) toz,1.0,başarısızlık yok (deterministik),"2★, stat ×1.28","KM3164_STARS, R≥4"
+fuse_star3,Kadim aynı yuva/kademe (2★),5 (kolye/tılsım 2★: 3; R7 yüzük/küpe 2★: 2),40·R·(4+yıldız),2·R·(4+yıldız) toz,1.0,başarısızlık yok (deterministik),"3★, stat ×1.48","KM3164_STARS, R≥5"
+fuse_star4,Kadim aynı yuva/kademe (3★),5 (kolye/tılsım 2★: 3; R7 yüzük/küpe 2★: 2),40·R·(4+yıldız),2·R·(4+yıldız) toz,1.0,başarısızlık yok (deterministik),"4★, stat ×1.75","KM3164_STARS, R≥12"
+fuse_star5,Kadim aynı yuva/kademe (4★),5 (kolye/tılsım 2★: 3; R7 yüzük/küpe 2★: 2),40·R·(4+yıldız),2·R·(4+yıldız) toz,1.0,başarısızlık yok (deterministik),"5★, stat ×2.1","KM3164_STARS, R≥20"
+fuse_rar1,Sıradan aynı yuva/kademe,3,40·R·1,2·R·1 toz,1.0,deterministik,Nadir,km3162Recipe
+fuse_rar2,Nadir aynı yuva/kademe,3,40·R·2,2·R·2 toz,1.0,deterministik,Destansı,km3162Recipe
+fuse_rar3,Destansı aynı yuva/kademe,5,40·R·3,2·R·3 toz,1.0,deterministik,Efsanevi,km3162Recipe
+fuse_rar4,Efsanevi aynı yuva/kademe,5,40·R·4,2·R·4 toz,1.0,deterministik,Kadim,km3162Recipe
+forge_level,takılı eşya,1,20·(l+1)·R,1+l toz (Geliştirme Taşı toz yerine),1.0,"deterministik; tavan min(100,5R)",+1 güçlendirme,km335Cost/km3163Cap
+seal_ticket,Mühür Yeşimi Kırığı,10,200,—,1.0,"kırık %10 düşer (KM1103.drop), günde 2 üretim",Sınav Mührü (XP Zindanı bileti),KM1103 (sabit; Sv×40 formülü V29d kodunda yok)
+companion_level,pet/binek,1,40·l,2·l toz (ya da 1 pet_evo/mount_evo),1.0,tavan Sv10 (KM334_CMAX),+1 seviye,km334Cost/km334CanUp

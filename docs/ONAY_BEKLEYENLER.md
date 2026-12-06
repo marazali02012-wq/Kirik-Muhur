@@ -51,6 +51,7 @@ Onay gelene kadar mevcut davranış korunur.
 | O36 | Demirci altın formülü (20·(l+1)·kademe → azalan çarpan) ve günlük/seviye ödüllerinin Sv bandıyla ölçeklenmesi | [DENETIM_222 §5](../qa/KFS-222-Denetim/DENETIM_222.md): sabit gelirle Sv300 kademeli yol ~1204 gün, Sv400 ~1837 gün; açığı yalnız B1 öldürme altını kapatıyor | Hedef Sv300 ≤365 gün; `ekonomi_500.py` ile ölçülür | Altın ekonomisi |
 | O37 | S57 hazine avı / anahtar / puan takası (şans mekaniği) açılsın mı? | DENETIM_222 S57, Y09: ref 121/179/184/213–215 | Şans oranı açık yazılır, ücretsiz kaynak; ödeme yok (T06) | Kapsam |
 | O38 | S61 sosyal kapsamı: arkadaş/hediye var, ilişki/evlilik/casus dahil mi? | DENETIM_222 S61: ref 054/110–112/159/162/164/180 | Sunucu (A6) ve kişisel veri kuralları sonrası | Kapsam |
+| O39 | Ganimet modeli: A (mevcut bağımsız) / B (tekrar Kadim → mühür parçası, N=3–5) / C (kişisel garanti eşiği) | [BIRLESIK_RAPOR §3–4](../qa/KFS-222-Denetim/V29b-Birlesik/BIRLESIK_RAPOR.md): B3 belirli yuva Kadim 1★ A'da P90 591 gün; 4★/5★ bosstan hiç düşmüyor, R11+ yalnız kule günlük 1 parça | Önerilen B + C (eşik ≥120); sunucu doğrulamalı | Ganimet/ekonomi |
 
 Bekleyen dış koşullar:
 - **Fiziksel Android:** BEKLİYOR. Cihaz erişimi yok; emülasyon sonucu fiziksel test sayılmaz.

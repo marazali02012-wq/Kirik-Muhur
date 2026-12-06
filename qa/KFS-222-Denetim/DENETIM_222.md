@@ -4,6 +4,8 @@ Tarih: 06.12.2026 · Denetlenen yapı: V29d test adayı (sha `3bdb8a39…752f1e`
 
 Sistem bazında tam liste ve her boşluğun alanları — referans ekran, kod konumu, çözüm ve kabul testi — üretilmiş [DENETIM_222_TABLOLAR.md](DENETIM_222_TABLOLAR.md) dosyasındadır. Aynı içerik [SISTEM_MATRISI.csv](SISTEM_MATRISI.csv) ve ekran bazında [KATALOG_222.csv](KATALOG_222.csv) dosyalarında da var.
 
+> **Birleştirme (06.12.2026):** V29b derin denetim paketi bu denetimle birleştirildi. Ayrıntılar, doldurulmuş veri şablonları ve düzeltmeler: [V29b-Birlesik/BIRLESIK_RAPOR.md](V29b-Birlesik/BIRLESIK_RAPOR.md).
+
 ## 1. Kaynaklar ve sınır
 
 `referans/kung-fu-saga` dalındaki `referanslar/kung-fu-saga/` klasörü okundu:
@@ -97,7 +99,7 @@ Merkezin iç durum işlevi `km3126Status`, yetenek ağacını (`talent`) ve kost
 | Y01 | S22–S24: malzeme → demirci/mücevher. Var; ekonomi bulgusu §5. |
 | Y02 | S36, S40: yeşim → bilet → XP zindanı; kişisel boss bileti. Var (KM1103 10 parça → 1 bilet). |
 | Y03 | S53 (YOK), S54 (TAM): EXP iksiri yok, çevrim dışı var. |
-| Y04 | S14, S15: pet/binek malzemesi var. Evrim yok; `mount_evo` malzemesinin tüketicisi yok. |
+| Y04 | S14, S15: pet/binek malzemesi var. Evrim yok. `pet_evo`/`mount_evo` yalnız 1–10 seviye yükseltmesinde toz yerine harcanır; 10. seviyede kullanım yeri biter. |
 | Y05 | S16, S25, S39: B2 kanat malzemesi ve set taşı kısmen var. |
 | Y06 | S41, S42, S31: arena, onur ve iç zırh yok ya da sunucu gerekli. |
 | Y07 | S32: canavar ekipmanı YOK. |
@@ -138,7 +140,9 @@ Merkezin iç durum işlevi `km3126Status`, yetenek ağacını (`talent`) ve kost
    - Sonuç: Sv15 sonrası yeni hedef yok. **İLERİ bayrakları.**
 3. **Günlük görev ödülleri sabit** (30–100 altın) ve seviyeyle ölçeklenmiyor. **S43.**
 4. **Demir Mahzen kademesi Sv100'de sabitleniyor** (`KM3167_GEAR`). Sv100–500 arası yeni ekipman kaynağı yok.
-5. **`mount_evo` malzemesi düşüyor ama tüketen sistem yok.** Ölü kaynak.
+5. **B2 evrim özleri (`pet_evo`, `mount_evo`) yalnız pet/binek 1–10 seviye yükseltmesinde ruh tozunun yerine geçer** (`km334CanUp`). Pet/binek Sv10'a ulaşınca bu malzemeler birikir ve değeri sıfırlanır. *(Düzeltme: bu raporun ilk sürümü "tüketicisi yok" diyordu; V29b paketiyle birleştirmede kodda tüketici bulundu, iddia düzeltildi.)*
+
+6. **Ekipman kaynağı R10'da kesiliyor.** Boss aileleri en çok Sv150'ye (R10) kadar çıkıyor; 4★/5★ hiçbir bossdan düşmüyor (24 × 10 000 örnek). R11–R24 için tek kaynak kule günlük 1 parça. Belirli yuva Kadim 1★, B3'te P90 591 gün. Ayrıntı ve ALT3 ganimet modelleri: V29b-Birlesik/BIRLESIK_RAPOR.md, karar O39.
 
 ### Önerilen çözüm (uygulanmadı, KARAR)
 
@@ -157,8 +161,8 @@ Hedef: Sv300 kademeli yol en çok ~365 gün, düzenli oyuncu profiliyle. **Kabul
 | 2 | S50–S52 mağaza, defter, sandık | Y11; kaynakların harcanacağı yer yok | A2 |
 | 3 | S53 EXP iksiri / dünya seviyesi | Geride kalan oyuncu için yakalama yok | A1 |
 | 4 | S35 hikâye zindanı | Merkezde görünen yer tutucu | A4 |
-| 5 | S37 kaynak zindanı zorlukları | Zorluk yalnız XP veriyor (`KM3132_DIFF`) | A4 |
-| 6 | S14–S16 pet, binek, kanat evrimi | 10. seviye sonrası hedef yok; `mount_evo` ölü | A3 |
+| 5 | S37 kaynak zindanı zorlukları | Zorluk yalnız XP çarpanı ve bir kerelik ilk zafer ödülü veriyor (`KM3132_DIFF`) | A4 |
+| 6 | S14–S16 pet, binek, kanat evrimi | 10. seviye sonrası hedef yok; evrim özleri Sv10'dan sonra değersiz | A3 |
 | 7 | S26 kader taşı füzyonu | 3 yuvadan sonra ilerleme yok | A5 |
 | 8 | S48 başarılar | Uzun vadeli hedef yok | A5 |
 | 9 | S41 arena | Görünen yer tutucu; sunucu doğrulamalı olmalı | A6 |
@@ -177,7 +181,7 @@ Hedef: Sv300 kademeli yol en çok ~365 gün, düzenli oyuncu profiliyle. **Kabul
 
 1. **Merkez kayıt tablosu ile kural tablosu ayrı** (`KM3124_GROUPS` ve `km196Rule`). Yeni sistem eklenince kural eklemek unutuluyor (H01). Çözüm: tek tablo, ya da her giriş için kural zorunlu kılan test (`denetle.py` ters denetimi).
 2. **Tavanlar ilk 15–100 seviye düşünülerek konmuş.** 500+100 hedefi sonradan geldi. Bütün `*_MAX` sabitleri Sv500'e göre yeniden ölçülmeli.
-3. **Malzeme kaynağı ile tüketicisi ayrı yazılıyor** (`mount_evo`). Çözüm: her malzemenin en az bir tüketicisini doğrulayan test.
+3. **Malzeme tüketicisi kaynaktan daha kısa ömürlü** (evrim özleri B2'den süresiz düşer, tüketici pet/binek Sv10'da biter). Çözüm: her malzeme için tüketicinin seviye aralığını kaynağın aralığıyla karşılaştıran test (`V29b-Birlesik/source_sink.csv`).
 
 ## 9. ALT3 — üç seçenek
 

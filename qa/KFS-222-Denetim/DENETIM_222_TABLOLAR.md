@@ -211,9 +211,9 @@ Kaynak: `SISTEM_MATRISI.csv`, `kanit/ekonomi_500.json`, `denetim_sonucu.json`. K
 - **Referans ekran:** 048 050 051 052 105 188 · önceki: KFS-E08
 - **Kod konumu:** Ay Işığı Geyiği (8. görev), sürüş hız çarpanı (km334MountMul), Sv1–10.
 - **Doğrulanan işaret:** km334MountMul ; KM3169_RIDE_ART · oyun içi: mountevo=Mekanik hazırlanıyor
-- **Eksik:** Tavan 10; binek ekipmanı ve evrim yok; "Geyik Evrim Özü" düşüyor ama tüketicisi yok (EKONOMİ: tüketicisiz malzeme).
-- **Çözüm:** Binek evrimi: Geyik Evrim Özü tüketen aşama sistemi (S14 ile aynı motor).
-- **Kabul testi:** mount_evo > 0 iken evrim mümkün; tüketim sonrası mat29.mount_evo doğru azalır.
+- **Eksik:** Tavan 10; binek ekipmanı ve evrim yok. "Geyik Evrim Özü" (B2 düşüşü) yalnız binek seviye yükseltmesinde ruh tozunun yerine 1 adet harcanır (km334CanUp/km334PetUp); binek Sv10 olunca malzemenin kullanım yeri biter → İLERİ+EKONOMİ.
+- **Çözüm:** Binek evrimi: Geyik Evrim Özü tüketen aşama sistemi (S14 ile aynı motor); 10. seviye sonrası özün yeni tüketicisi.
+- **Kabul testi:** Binek Sv10 iken mount_evo > 0 → evrim aşaması mümkün ve mat29.mount_evo doğru azalır; Sv<10 iken mevcut toz ikamesi değişmez.
 - **Aşama:** A3
 
 ### S16 — Kanat: kazanım, yükseltme, gizle, şekil, beceri, boss şekilleri  `[ILERI]`
@@ -341,7 +341,7 @@ Kaynak: `SISTEM_MATRISI.csv`, `kanit/ekonomi_500.json`, `denetim_sonucu.json`. K
 - **Referans ekran:** 191 192 · önceki: KFS-E16
 - **Kod konumu:** Hazine Mahzeni (KM1101_RES, Sv25, 2/gün, altın 150+8×Sv), Demir Mahzen (KM3167_GEAR).
 - **Doğrulanan işaret:** KM1101_RES ; KM3167_GEAR
-- **Eksik:** Kaynak zindanlarında zorluk seçimi yok (yalnız XP'de var); pet malzemesi zindanı yok; Demir Mahzen kademesi Sv100'de sabitleniyor (km3107Loot) → İLERİ.
+- **Eksik:** Kaynak zindanlarında zorluk seçimi yok (yalnız XP içeriğinde var; zorluk XP çarpanı ×1–1,8 ve yalnız bir kerelik ilk zafer altın/toz verir, tekrar ödülü değişmez); pet malzemesi zindanı yok; Demir Mahzen kademesi Sv100'de sabitleniyor (km3107Loot) → İLERİ.
 - **Çözüm:** KM3132_DIFF zorluklarını kaynak zindanlarına da uygula; Demir Mahzen kademe sınırını kaldır.
 - **Kabul testi:** Sv300 oyuncu Demir Mahzen'den kademe>9 eşya alır; zorluk Sv şartı uygulanır.
 - **Aşama:** A4

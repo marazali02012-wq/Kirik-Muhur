@@ -96,9 +96,9 @@ sistem(id='S14', ad='Pet (yoldaş): seviye, yıldız, beceri, şekil, evrim/ekip
 sistem(id='S15', ad='Binek: kazanım, sürüş, seviye, ekipman, evrim', refs=[48,50,51,52,105,188], e='KFS-E08',
   durum='KISMİ', bayrak=['ILERI'], kod='Ay Işığı Geyiği (8. görev), sürüş hız çarpanı (km334MountMul), Sv1–10.',
   var=['km334MountMul', 'KM3169_RIDE_ART'], giris={'mountevo': 'Mekanik hazırlanıyor'},
-  eksik='Tavan 10; binek ekipmanı ve evrim yok; "Geyik Evrim Özü" düşüyor ama tüketicisi yok (EKONOMİ: tüketicisiz malzeme).',
-  cozum='Binek evrimi: Geyik Evrim Özü tüketen aşama sistemi (S14 ile aynı motor).',
-  kabul='mount_evo > 0 iken evrim mümkün; tüketim sonrası mat29.mount_evo doğru azalır.', asama='A3')
+  eksik='Tavan 10; binek ekipmanı ve evrim yok. "Geyik Evrim Özü" (B2 düşüşü) yalnız binek seviye yükseltmesinde ruh tozunun yerine 1 adet harcanır (km334CanUp/km334PetUp); binek Sv10 olunca malzemenin kullanım yeri biter → İLERİ+EKONOMİ.',
+  cozum='Binek evrimi: Geyik Evrim Özü tüketen aşama sistemi (S14 ile aynı motor); 10. seviye sonrası özün yeni tüketicisi.',
+  kabul='Binek Sv10 iken mount_evo > 0 → evrim aşaması mümkün ve mat29.mount_evo doğru azalır; Sv<10 iken mevcut toz ikamesi değişmez.', asama='A3')
 sistem(id='S16', ad='Kanat: kazanım, yükseltme, gizle, şekil, beceri, boss şekilleri', refs=[72,78,151,196,197,198,209], e='KFS-E09',
   durum='KISMİ', bayrak=['ILERI'], kod='3 kanat (KM3134_W) Sv5/10/18 + 10. görev, tavan 10 (KM3134_MAX), gizle, şekil (km3157 yalnız görünüm). Kanat Özü B2 düşüşü.',
   var=['KM3134_W', 'KM3134_MAX', 'KM207_WING_MISSION'],
@@ -206,7 +206,7 @@ sistem(id='S36', ad='XP zindanı (deneme alanı), bilet, ilham', refs=[122,123,1
 sistem(id='S37', ad='Kaynak zindanları ve zorluk kademeleri', refs=[191,192], e='KFS-E16',
   durum='KISMİ', kod='Hazine Mahzeni (KM1101_RES, Sv25, 2/gün, altın 150+8×Sv), Demir Mahzen (KM3167_GEAR).',
   var=['KM1101_RES', 'KM3167_GEAR'],
-  eksik='Kaynak zindanlarında zorluk seçimi yok (yalnız XP\'de var); pet malzemesi zindanı yok; Demir Mahzen kademesi Sv100\'de sabitleniyor (km3107Loot) → İLERİ.',
+  eksik='Kaynak zindanlarında zorluk seçimi yok (yalnız XP içeriğinde var; zorluk XP çarpanı ×1–1,8 ve yalnız bir kerelik ilk zafer altın/toz verir, tekrar ödülü değişmez); pet malzemesi zindanı yok; Demir Mahzen kademesi Sv100\'de sabitleniyor (km3107Loot) → İLERİ.',
   cozum='KM3132_DIFF zorluklarını kaynak zindanlarına da uygula; Demir Mahzen kademe sınırını kaldır.',
   kabul='Sv300 oyuncu Demir Mahzen\'den kademe>9 eşya alır; zorluk Sv şartı uygulanır.', asama='A4', bayrak=['ILERI'])
 sistem(id='S38', ad='Takım zindanları (2 kişilik, ortalama seviye)', refs=[100,193,194,195], e='KFS-E21,E22',
