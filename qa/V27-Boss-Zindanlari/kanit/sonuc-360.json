@@ -1,0 +1,175 @@
+{
+ "width": 360,
+ "results": [
+  {
+   "n": "1.1 zindan merkezinde BOSS ZİNDANLARI kartı",
+   "ok": true
+  },
+  {
+   "n": "1.2 üç sekme (EKİPMAN/GELİŞİM/KİŞİSEL) ≥44 px",
+   "ok": true
+  },
+  {
+   "n": "1.3 Sv60: 1–2 açık; 3–7 kapalı (seviye/Peri)",
+   "ok": true
+  },
+  {
+   "n": "1.4 yatay taşma yok, görünür düğmeler ≥44 px",
+   "ok": true
+  },
+  {
+   "n": "1.5 ücret metni: 1. bölge Ücretsiz, 2. bölge 550 altın",
+   "ok": true
+  },
+  {
+   "n": "1.6 boss olmayan bölge (3) para almaz",
+   "ok": true
+  },
+  {
+   "n": "2.1 açık giriş olmadan B1 bossu başlamaz",
+   "ok": true
+  },
+  {
+   "n": "2.2 2. bölge girişi −550 altın, açık giriş kaydı",
+   "ok": true
+  },
+  {
+   "n": "2.3 bölge 2: beş boss (Sv65/80/100/125/150)",
+   "ok": true
+  },
+  {
+   "n": "2.4 aynı bölgeye dönüş ücretsiz",
+   "ok": true
+  },
+  {
+   "n": "2.5 başka bölge açıkken çakışma",
+   "ok": true
+  },
+  {
+   "n": "2.6 başka bölgenin bossu (Sv50, bölge 1) kapalı",
+   "ok": true
+  },
+  {
+   "n": "2.7 Sv65 zafer: +65 altın, +2 toz (1+1·1), günlük satırı",
+   "ok": true
+  },
+  {
+   "n": "2.8 ekipman düştüyse envantere girdi (R kademesi = km3163Tier(65))",
+   "ok": true
+  },
+  {
+   "n": "2.9 yeniden doğma 900 sn",
+   "ok": true
+  },
+  {
+   "n": "2.10 bekleme sırasında aynı boss başlamaz",
+   "ok": true
+  },
+  {
+   "n": "2.11 KART düğmesi görünür",
+   "ok": true
+  },
+  {
+   "n": "2.12 kart: boss hemen hazır, kart −1",
+   "ok": true
+  },
+  {
+   "n": "2.13 yeniden açılış: açık giriş + ganimet günlüğü korunur",
+   "ok": true
+  },
+  {
+   "n": "2.14 30 dk hareketsizlik: giriş kapanır, yeni giriş yeni ücret",
+   "ok": true
+  },
+  {
+   "n": "2.15 bilinçli çıkış sonrası giriş yeni ücret",
+   "ok": true
+  },
+  {
+   "n": "2.16 yetersiz altın: red, bakiye ve kayıt aynı",
+   "ok": true
+  },
+  {
+   "n": "2.17 1. bölge ücretsiz",
+   "ok": true
+  },
+  {
+   "n": "3.1 Gelişim hakkı 2/2 (VIP0)",
+   "ok": true
+  },
+  {
+   "n": "3.2 iki giriş, üçüncüsü red; altın harcanmaz; B1 etkilenmez",
+   "ok": true
+  },
+  {
+   "n": "3.3 kalan 1 hakla giriş",
+   "ok": true
+  },
+  {
+   "n": "3.4 B2 Sv50 zafer: toz ≥ 2+1 (taban) ve ≤ taban+ek",
+   "ok": true
+  },
+  {
+   "n": "3.5 Sv50 yeniden doğma 600 sn, B1 sayacından ayrı",
+   "ok": true
+  },
+  {
+   "n": "3.6 ertesi gün hak 2",
+   "ok": true
+  },
+  {
+   "n": "4.1 yeni oyuncu: günlük bilet 4, kişisel hak 2",
+   "ok": true
+  },
+  {
+   "n": "4.1b eski kişisel boss ekranı yeni kuralı yazar (2 hak, günlük 4 bilet)",
+   "ok": true
+  },
+  {
+   "n": "4.2 Mühür Denemesi + Sv≤60 kişisel bosslar açık, üstü kapalı",
+   "ok": true
+  },
+  {
+   "n": "4.3 B3 zafer: 2 bilet, ortak havuz seal_trial 1 hak düştü",
+   "ok": true
+  },
+  {
+   "n": "4.4 Mühür Denemesi aynı havuzdan: hak 0, bilet 0",
+   "ok": true
+  },
+  {
+   "n": "4.5 hak bitince kişisel boss başlamaz",
+   "ok": true
+  },
+  {
+   "n": "4.6 ertesi gün: bilet 4, hak 2",
+   "ok": true
+  },
+  {
+   "n": "4.7 kazanılmış bilet silinmez: eski 6 bilet yeni günde 6 kalır",
+   "ok": true
+  },
+  {
+   "n": "5.1 kurcalanmış bz27: geçersiz giriş silinir, eksi/aşırı değerler kırpılır",
+   "ok": true
+  },
+  {
+   "n": "5.2 günlükteki metin HTML olarak işlenmez",
+   "ok": true
+  },
+  {
+   "n": "5.3 ekipman oranı ≈ %30/%40/%70 (20000 deneme, ±2)",
+   "ok": true
+  },
+  {
+   "n": "5.4 yasal olmayan yıldız çıkmaz (düşük kademe)",
+   "ok": true
+  },
+  {
+   "n": "sayfa hatası yok",
+   "ok": true
+  }
+ ],
+ "errors": [],
+ "summary": "42/42"
+}
