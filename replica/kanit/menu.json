@@ -1,0 +1,722 @@
+{
+ "entries": [
+  {
+   "id": "character",
+   "title": "Karakter",
+   "mode": "character",
+   "open": true,
+   "tab": null,
+   "detail": "İstatistik ve güç"
+  },
+  {
+   "id": "skills",
+   "title": "Beceriler",
+   "mode": "skills",
+   "open": true,
+   "tab": null,
+   "detail": "Aktif becerileri geliştir"
+  },
+  {
+   "id": "bag",
+   "title": "Çanta ve ekipman",
+   "mode": "inventory",
+   "open": true,
+   "tab": null,
+   "detail": "Kuşan ve karşılaştır"
+  },
+  {
+   "id": "forge",
+   "title": "Demirci",
+   "mode": "equipmentUpgrade",
+   "open": true,
+   "tab": null,
+   "detail": "Ekipman yükselt"
+  },
+  {
+   "id": "pet",
+   "title": "Ruh Tilkisi",
+   "mode": "companion",
+   "open": false,
+   "tab": null,
+   "detail": "Hikâye ödülü · yoldaş"
+  },
+  {
+   "id": "mount",
+   "title": "Binek",
+   "mode": "companion",
+   "open": false,
+   "tab": null,
+   "detail": "Hikâye ödülü · yoldaş"
+  },
+  {
+   "id": "boss",
+   "title": "Boss",
+   "mode": "boss",
+   "open": true,
+   "tab": null,
+   "detail": "Bireysel / elit / yerel dünya"
+  },
+  {
+   "id": "tower",
+   "title": "Mühür Kulesi",
+   "mode": "tower",
+   "open": true,
+   "tab": null,
+   "detail": "Kat 1/500"
+  },
+  {
+   "id": "quests",
+   "title": "Görevler",
+   "mode": "quests",
+   "open": true,
+   "tab": null,
+   "detail": "Ana ve yan görevler"
+  },
+  {
+   "id": "map",
+   "title": "Dünya haritası",
+   "mode": "map",
+   "open": true,
+   "tab": null,
+   "detail": "Bölge ve rota seç"
+  },
+  {
+   "id": "progress",
+   "title": "Gelişim hedefleri",
+   "mode": "progress",
+   "open": true,
+   "tab": null,
+   "detail": "Yan hedefler ve ödüller"
+  },
+  {
+   "id": "class2",
+   "title": "İkinci sınıf ve terfi",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "Sınıf geçişi, ön görev ve beceriler"
+  },
+  {
+   "id": "talent",
+   "title": "Yetenek ağacı",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "Aktif/pasif puanlar ve sıfırlama"
+  },
+  {
+   "id": "fate",
+   "title": "Kader taşları",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "Kader taşları · 0/3 yuva"
+  },
+  {
+   "id": "title",
+   "title": "Unvanlar",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "Başarı ve statü bonusları"
+  },
+  {
+   "id": "transform",
+   "title": "Dönüşüm",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "Özel biçim, beceri ve set"
+  },
+  {
+   "id": "gems",
+   "title": "Mücevherler",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "Gerçek ekipman geliştirme"
+  },
+  {
+   "id": "sets",
+   "title": "Ekipman setleri",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "Gerçek ekipman geliştirme"
+  },
+  {
+   "id": "craft",
+   "title": "Eşya üretimi",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "Ekipman füzyonu"
+  },
+  {
+   "id": "wings",
+   "title": "Kanatlar",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "Kanat koleksiyonu"
+  },
+  {
+   "id": "divine",
+   "title": "İlahi silah",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "İlahi Mühür · kalıcı nitelikler"
+  },
+  {
+   "id": "hiddenweapon",
+   "title": "Gizli silah",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "Özel donanım"
+  },
+  {
+   "id": "instrument",
+   "title": "Enstrüman",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "İleri donanım"
+  },
+  {
+   "id": "spirit",
+   "title": "Ruh geliştirme",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "Boss ganimeti · dört yuva"
+  },
+  {
+   "id": "meridian",
+   "title": "Meridyen",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "Boss zaferleri · ruh özü"
+  },
+  {
+   "id": "warspirit",
+   "title": "Savaş ruhları",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "Savaş etkileri"
+  },
+  {
+   "id": "beast",
+   "title": "İlahi yaratıklar",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "Toplama ve evrim"
+  },
+  {
+   "id": "petevo",
+   "title": "Pet evrimi ve ekipmanı",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "Gelişim ve pasif etkiler"
+  },
+  {
+   "id": "mountevo",
+   "title": "Binek evrimi",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "Gelişim ve görünüm"
+  },
+  {
+   "id": "storydungeon",
+   "title": "Hikâye zindanları",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "Görev ve dalgalar"
+  },
+  {
+   "id": "xpdungeon",
+   "title": "XP Zindanı",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "Sv 4 · 3 ana görev"
+  },
+  {
+   "id": "geardungeon",
+   "title": "Demir Mahzen",
+   "mode": "gearvault",
+   "open": false,
+   "tab": "advanced",
+   "detail": "Sv 50 · 46 ana görev · Güç 950"
+  },
+  {
+   "id": "resdungeon",
+   "title": "Hazine Mahzeni",
+   "mode": "resvault",
+   "open": false,
+   "tab": "advanced",
+   "detail": "Sv25 · 12 ana görev · 2 günlük hak · altın ve ruh tozu"
+  },
+  {
+   "id": "abyss",
+   "title": "Katmanlı uçurum",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "Kat ve zorluk"
+  },
+  {
+   "id": "endless",
+   "title": "Kesintisiz mücadele",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "Dalga ve ilk zafer"
+  },
+  {
+   "id": "daily",
+   "title": "Günlük av ve görevler",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "Av emirleri 0/3 · 00.00 yenilenir"
+  },
+  {
+   "id": "calendar",
+   "title": "Etkinlik takvimi",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "Haftalık giriş 0/7 · Pazartesi 00.00 yenilenir"
+  },
+  {
+   "id": "offline",
+   "title": "Çevrim dışı eğitim",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "Birikmiş 0:00 / 20:00 · en çok 20 saat"
+  },
+  {
+   "id": "rewards",
+   "title": "Ödül merkezi",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "1 hazır ödül · 1 süresi geçti"
+  },
+  {
+   "id": "shop",
+   "title": "Dükkan",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "Gerçek yerel kaynaklarla alışveriş"
+  },
+  {
+   "id": "account",
+   "title": "Hesap ve sunucu",
+   "mode": null,
+   "open": false,
+   "tab": "online",
+   "detail": "Kimlik, karakter kaydı ve eşitleme"
+  },
+  {
+   "id": "friends",
+   "title": "Arkadaşlar",
+   "mode": null,
+   "open": false,
+   "tab": "online",
+   "detail": "İstek, kabul ve durum"
+  },
+  {
+   "id": "chat",
+   "title": "Dünya sohbeti",
+   "mode": null,
+   "open": false,
+   "tab": "online",
+   "detail": "Mesaj ve denetim"
+  },
+  {
+   "id": "mail",
+   "title": "Posta",
+   "mode": null,
+   "open": false,
+   "tab": "online",
+   "detail": "Sunucu ödülü ve mesaj"
+  },
+  {
+   "id": "team",
+   "title": "Takım",
+   "mode": null,
+   "open": false,
+   "tab": "online",
+   "detail": "Davet ve ortak mücadele"
+  },
+  {
+   "id": "guild",
+   "title": "Lonca",
+   "mode": null,
+   "open": false,
+   "tab": "online",
+   "detail": "Üyeler, roller ve bağış"
+  },
+  {
+   "id": "guildboss",
+   "title": "Lonca bossu",
+   "mode": null,
+   "open": false,
+   "tab": "online",
+   "detail": "Ortak savaş ve ödül"
+  },
+  {
+   "id": "guildwar",
+   "title": "Lonca savaşı",
+   "mode": null,
+   "open": false,
+   "tab": "online",
+   "detail": "Takvim ve eşleşme"
+  },
+  {
+   "id": "arena",
+   "title": "PvP arenası",
+   "mode": null,
+   "open": false,
+   "tab": "online",
+   "detail": "Gerçek oyuncu ve eşleşme"
+  },
+  {
+   "id": "rank",
+   "title": "Sıralama",
+   "mode": null,
+   "open": false,
+   "tab": "online",
+   "detail": "Sunucu sonuçları"
+  },
+  {
+   "id": "worldboss",
+   "title": "Ortak dünya bossu",
+   "mode": null,
+   "open": false,
+   "tab": "online",
+   "detail": "Ortak can ve ödül"
+  },
+  {
+   "id": "coopdungeon",
+   "title": "Takım zindanı",
+   "mode": null,
+   "open": false,
+   "tab": "online",
+   "detail": "Ortak oda ve savaş"
+  },
+  {
+   "id": "crossdungeon",
+   "title": "Sunucular arası zindan",
+   "mode": null,
+   "open": false,
+   "tab": "online",
+   "detail": "Sunucu grubu ve hak"
+  },
+  {
+   "id": "crosswar",
+   "title": "Sunucular arası savaş",
+   "mode": null,
+   "open": false,
+   "tab": "online",
+   "detail": "Eşleşme ve sonuç"
+  },
+  {
+   "id": "market",
+   "title": "Pazar ve müzayede",
+   "mode": null,
+   "open": false,
+   "tab": "online",
+   "detail": "İlan ve sunucu işlemi"
+  },
+  {
+   "id": "premium",
+   "title": "Premium / VIP",
+   "mode": null,
+   "open": false,
+   "tab": "online",
+   "detail": "Ayrı onay ve gerçek ödeme altyapısı"
+  },
+  {
+   "id": "costumes",
+   "title": "Kostümler",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "Pelerin koleksiyonu ve görünüm"
+  },
+  {
+   "id": "soloarena",
+   "title": "Solo Arena",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "Tek oyunculu rakip mücadeleleri; kurallar henüz uygulanmadı."
+  },
+  {
+   "id": "xparena",
+   "title": "XP Arena",
+   "mode": null,
+   "open": false,
+   "tab": "advanced",
+   "detail": "Sv 2 · 1 ana görev"
+  }
+ ],
+ "groups": {
+  "hero": [
+   [
+    "Karakter",
+    [
+     "character",
+     "class2",
+     "title",
+     "transform"
+    ]
+   ],
+   [
+    "Beceri",
+    [
+     "skills",
+     "talent"
+    ]
+   ],
+   [
+    "Kader",
+    [
+     "fate",
+     "meridian"
+    ]
+   ]
+  ],
+  "gear": [
+   [
+    "Çanta",
+    [
+     "bag"
+    ]
+   ],
+   [
+    "Demirci",
+    [
+     "forge",
+     "craft",
+     "gems",
+     "sets"
+    ]
+   ],
+   [
+    "İlahi donanım",
+    [
+     "divine",
+     "hiddenweapon",
+     "instrument"
+    ]
+   ]
+  ],
+  "growth": [
+   [
+    "Gelişim yolu",
+    [
+     "progress",
+     "spirit",
+     "warspirit"
+    ]
+   ],
+   [
+    "Pet",
+    [
+     "pet",
+     "petevo",
+     "beast"
+    ]
+   ],
+   [
+    "Binek",
+    [
+     "mount",
+     "mountevo"
+    ]
+   ],
+   [
+    "Kostüm",
+    [
+     "costumes"
+    ]
+   ],
+   [
+    "Kanat",
+    [
+     "wings"
+    ]
+   ]
+  ],
+  "boss": [
+   [
+    "Tek oyuncu",
+    [
+     "boss"
+    ]
+   ],
+   [
+    "Ortak savaş",
+    [
+     "worldboss",
+     "guildboss"
+    ]
+   ]
+  ],
+  "dungeon": [
+   [
+    "Tek oyuncu",
+    [
+     "storydungeon",
+     "xpdungeon",
+     "geardungeon",
+     "resdungeon"
+    ]
+   ],
+   [
+    "Kule / dalga",
+    [
+     "tower",
+     "abyss",
+     "endless"
+    ]
+   ],
+   [
+    "Takım",
+    [
+     "coopdungeon",
+     "crossdungeon"
+    ]
+   ]
+  ],
+  "arena": [
+   [
+    "Solo",
+    [
+     "soloarena"
+    ]
+   ],
+   [
+    "XP",
+    [
+     "xparena"
+    ]
+   ],
+   [
+    "PvP",
+    [
+     "arena",
+     "crosswar"
+    ]
+   ],
+   [
+    "Sıralama",
+    [
+     "rank"
+    ]
+   ]
+  ],
+  "event": [
+   [
+    "Günlük",
+    [
+     "daily",
+     "offline"
+    ]
+   ],
+   [
+    "Takvim",
+    [
+     "calendar"
+    ]
+   ],
+   [
+    "Ödüller",
+    [
+     "rewards"
+    ]
+   ]
+  ],
+  "social": [
+   [
+    "Arkadaşlar",
+    [
+     "friends",
+     "chat",
+     "mail"
+    ]
+   ],
+   [
+    "Takım",
+    [
+     "team"
+    ]
+   ]
+  ],
+  "guild": [
+   [
+    "Lonca",
+    [
+     "guild"
+    ]
+   ],
+   [
+    "Savaş",
+    [
+     "guildwar"
+    ]
+   ]
+  ],
+  "market": [
+   [
+    "Dükkan",
+    [
+     "shop"
+    ]
+   ],
+   [
+    "Müzayede",
+    [
+     "market"
+    ]
+   ],
+   [
+    "Üyelik",
+    [
+     "premium"
+    ]
+   ]
+  ],
+  "account": [
+   [
+    "Bağlantı",
+    [
+     "account"
+    ]
+   ]
+  ],
+  "quest": [
+   [
+    "Görev",
+    [
+     "quests",
+     "map"
+    ]
+   ]
+  ]
+ },
+ "errors": []
+}

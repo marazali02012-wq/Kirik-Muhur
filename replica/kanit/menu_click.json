@@ -1,0 +1,593 @@
+{
+ "items": [
+  {
+   "card": false,
+   "group": "hero",
+   "tab": "Karakter",
+   "id": "character"
+  },
+  {
+   "card": false,
+   "group": "hero",
+   "tab": "Karakter",
+   "id": "class2"
+  },
+  {
+   "card": true,
+   "cardStatus": "Mekanik hazırlanıyor",
+   "disabled": false,
+   "placeholder": null,
+   "title": "Unvanlar",
+   "text": "KAHRAMAN / Karakter Unvanlar × Mekanik hazırlanıyor Başarı ve statü bonusları Mekanik henüz bağlı değil; maliyet veya ödül uygulanmıyor. ŞİMDİLİK KAPALI‹ KAHRAM",
+   "run": false,
+   "group": "hero",
+   "tab": "Karakter",
+   "id": "title"
+  },
+  {
+   "card": true,
+   "cardStatus": "Mekanik hazırlanıyor",
+   "disabled": false,
+   "placeholder": null,
+   "title": "Dönüşüm",
+   "text": "KAHRAMAN / Karakter Dönüşüm × Mekanik hazırlanıyor Özel biçim, beceri ve set Mekanik henüz bağlı değil; maliyet veya ödül uygulanmıyor. ŞİMDİLİK KAPALI‹ KAHRAMA",
+   "run": false,
+   "group": "hero",
+   "tab": "Karakter",
+   "id": "transform"
+  },
+  {
+   "card": false,
+   "group": "hero",
+   "tab": "Beceri",
+   "id": "skills"
+  },
+  {
+   "card": false,
+   "group": "hero",
+   "tab": "Beceri",
+   "id": "talent"
+  },
+  {
+   "card": true,
+   "cardStatus": "Kilitli · Mühür Kulesi 1. kat zaferi",
+   "disabled": false,
+   "placeholder": null,
+   "title": "◇ KADER",
+   "text": "◇ KADER × ‹ Mühür Kulesi ‹ KAHRAMAN İşle Erit Füzyon ✧ 0/3 yuva 0/500 kat 🔒 Kat 1 🔒 Kat 3 🔒 Kat 5 Sonraki yuva: 1. kat zaferi Saldırı +0 Savunma +0 Azami can",
+   "run": false,
+   "group": "hero",
+   "tab": "Kader",
+   "id": "fate"
+  },
+  {
+   "card": true,
+   "cardStatus": "Açık",
+   "disabled": false,
+   "placeholder": null,
+   "title": "MERİDYEN YOLU",
+   "text": "‹ KAHRAMAN × Kapat MERİDYEN YOLU ✧ 1. düğüm ◇ 2. düğüm ◇ 3. düğüm ◇ 4. düğüm ◇ 5. düğüm ◇ 6. düğüm 0/6 düğüm · Ruh özü 0 Kül Lordu veya Kadim Kolos zaferi: +1 r",
+   "run": false,
+   "group": "hero",
+   "tab": "Kader",
+   "id": "meridian"
+  },
+  {
+   "card": false,
+   "group": "gear",
+   "tab": "Çanta",
+   "id": "bag"
+  },
+  {
+   "card": false,
+   "group": "gear",
+   "tab": "Demirci",
+   "id": "forge"
+  },
+  {
+   "card": false,
+   "group": "gear",
+   "tab": "Demirci",
+   "id": "craft"
+  },
+  {
+   "card": false,
+   "group": "gear",
+   "tab": "Demirci",
+   "id": "gems"
+  },
+  {
+   "card": false,
+   "group": "gear",
+   "tab": "Demirci",
+   "id": "sets"
+  },
+  {
+   "card": true,
+   "cardStatus": "Açık",
+   "disabled": false,
+   "placeholder": null,
+   "title": "İLAHİ MÜHÜR",
+   "text": "‹ EKİPMAN × Kapat İLAHİ MÜHÜR ✦ İlahi Mühür · Kademe 1 Kalıcı ilahi donanım Kazanıldı · otomatik etkin Hikâye 28/28 Gerçek özellik bonusu Saldırı +10 → +13 Savu",
+   "run": false,
+   "group": "gear",
+   "tab": "İlahi donanım",
+   "id": "divine"
+  },
+  {
+   "card": true,
+   "cardStatus": "Mekanik hazırlanıyor",
+   "disabled": false,
+   "placeholder": null,
+   "title": "Gizli silah",
+   "text": "EKİPMAN / İlahi donanım Gizli silah × Mekanik hazırlanıyor Özel donanım Mekanik henüz bağlı değil; maliyet veya ödül uygulanmıyor. ŞİMDİLİK KAPALI‹ EKİPMAN MENÜ",
+   "run": false,
+   "group": "gear",
+   "tab": "İlahi donanım",
+   "id": "hiddenweapon"
+  },
+  {
+   "card": true,
+   "cardStatus": "Mekanik hazırlanıyor",
+   "disabled": false,
+   "placeholder": null,
+   "title": "Enstrüman",
+   "text": "EKİPMAN / İlahi donanım Enstrüman × Mekanik hazırlanıyor İleri donanım Mekanik henüz bağlı değil; maliyet veya ödül uygulanmıyor. ŞİMDİLİK KAPALI‹ EKİPMAN MENÜS",
+   "run": false,
+   "group": "gear",
+   "tab": "İlahi donanım",
+   "id": "instrument"
+  },
+  {
+   "card": true,
+   "cardStatus": "Oynanabilir",
+   "disabled": false,
+   "placeholder": null,
+   "title": "✦ KIRIK MÜHÜR • GELİŞİM",
+   "text": "✦ KIRIK MÜHÜR • GELİŞİM Mühür Muhafızı • Seviye 160 • Gerçek oyun verileri 2497 GÜÇ 160 SEVİYE 46/46 HİKÂYE AÇILIŞ YOLU · Sistemler ve şartlar › ◇ KADER · 1. ka",
+   "run": false,
+   "group": "growth",
+   "tab": "Gelişim yolu",
+   "id": "progress"
+  },
+  {
+   "card": true,
+   "cardStatus": "Açık",
+   "disabled": false,
+   "placeholder": null,
+   "title": "RUH DONANIMI",
+   "text": "‹ Geri × Kapat RUH DONANIMI KUŞANILAN 0/4 RUH PARÇASI 0 SAVAŞ GÜCÜ 2497 Kor Pençesi Kilitli Kül Siperi Kilitli Ruh yuvaları Kolos Kalbi Kilitli Kadim Mühür Kili",
+   "run": false,
+   "group": "growth",
+   "tab": "Gelişim yolu",
+   "id": "spirit"
+  },
+  {
+   "card": true,
+   "cardStatus": "Mekanik hazırlanıyor",
+   "disabled": false,
+   "placeholder": null,
+   "title": "Savaş ruhları",
+   "text": "GELİŞİM / Gelişim yolu Savaş ruhları × Mekanik hazırlanıyor Savaş etkileri Mekanik henüz bağlı değil; maliyet veya ödül uygulanmıyor. ŞİMDİLİK KAPALI‹ GELİŞİM M",
+   "run": false,
+   "group": "growth",
+   "tab": "Gelişim yolu",
+   "id": "warspirit"
+  },
+  {
+   "card": false,
+   "group": "growth",
+   "tab": "Pet",
+   "id": "pet"
+  },
+  {
+   "card": false,
+   "group": "growth",
+   "tab": "Pet",
+   "id": "petevo"
+  },
+  {
+   "card": false,
+   "group": "growth",
+   "tab": "Pet",
+   "id": "beast"
+  },
+  {
+   "card": false,
+   "group": "growth",
+   "tab": "Binek",
+   "id": "mount"
+  },
+  {
+   "card": false,
+   "group": "growth",
+   "tab": "Binek",
+   "id": "mountevo"
+  },
+  {
+   "card": false,
+   "group": "growth",
+   "tab": "Kostüm",
+   "id": "costumes"
+  },
+  {
+   "card": false,
+   "group": "growth",
+   "tab": "Kanat",
+   "id": "wings"
+  },
+  {
+   "card": false,
+   "group": "boss",
+   "tab": "Tek oyuncu",
+   "id": "boss"
+  },
+  {
+   "card": true,
+   "cardStatus": "Sunucu gerekli",
+   "disabled": false,
+   "placeholder": null,
+   "title": "Ortak dünya bossu",
+   "text": "BOSS / Ortak savaş Ortak dünya bossu × ◉ Sunucu gerekli Ortak can ve ödül Giriş koşulu Gerçek sunucu ve bağlantı Savaş / ödül Henüz uygulanmadı GİRİŞ KAPALI Bağ",
+   "run": false,
+   "group": "boss",
+   "tab": "Ortak savaş",
+   "id": "worldboss"
+  },
+  {
+   "card": true,
+   "cardStatus": "Sunucu gerekli",
+   "disabled": false,
+   "placeholder": null,
+   "title": "Lonca bossu",
+   "text": "BOSS / Ortak savaş Lonca bossu × ⚑ Sunucu gerekli Ortak savaş ve ödül Giriş koşulu Gerçek sunucu ve bağlantı Savaş / ödül Henüz uygulanmadı GİRİŞ KAPALI Bağlant",
+   "run": false,
+   "group": "boss",
+   "tab": "Ortak savaş",
+   "id": "guildboss"
+  },
+  {
+   "card": true,
+   "cardStatus": "Mekanik hazırlanıyor",
+   "disabled": false,
+   "placeholder": null,
+   "title": "Hikâye zindanları",
+   "text": "ZİNDAN / Tek oyuncu Hikâye zindanları × ✦ Mekanik hazırlanıyor Görev ve dalgalar Giriş koşulu Henüz belirlenmedi Savaş / ödül Henüz uygulanmadı GİRİŞ KAPALI‹ Zİ",
+   "run": false,
+   "group": "dungeon",
+   "tab": "Tek oyuncu",
+   "id": "storydungeon"
+  },
+  {
+   "card": true,
+   "cardStatus": "Açık · Günlük hak: 2/2",
+   "disabled": false,
+   "placeholder": null,
+   "title": "XP Zindanı",
+   "text": "ZİNDAN / DENEYİM XP Zindanı × ✦ 3 dalga · PvE Otomatik savaş · Gerçek oyuncu yok Günlük hak: 2/2 Normal XP ×1 Zor İlk zafer ödülü Kâbus İlk zafer ödülü Cehennem",
+   "run": false,
+   "group": "dungeon",
+   "tab": "Tek oyuncu",
+   "id": "xpdungeon"
+  },
+  {
+   "card": true,
+   "cardStatus": "Açık · Günlük hak: 2/2",
+   "disabled": false,
+   "placeholder": null,
+   "title": "DEMİR MAHZEN",
+   "text": "DEMİR MAHZEN × Mahzen Muhafızı Tek oyuncu · 180 sn · Günlük 2/2 hak Seviye 160 / 50 Ana görev 46 / 46 Savaş gücü 2497 / 950 ZAFER ÖDÜLLERİ ◆ 240 Altın ❖ 22 Ruh ",
+   "run": false,
+   "group": "dungeon",
+   "tab": "Tek oyuncu",
+   "id": "geardungeon"
+  },
+  {
+   "card": true,
+   "cardStatus": "Açık",
+   "disabled": false,
+   "placeholder": null,
+   "title": "HAZİNE MAHZENİ",
+   "text": "HAZİNE MAHZENİ × Hazine Bekçisi Tek oyuncu · 180 sn · Günlük 2/2 hak Seviye 160 / 25 Ana görev 46 / 12 ZAFER ÖDÜLLERİ ◆ 1430 Altın ❖ 52 Ruh tozu MÜCADELEYE GİR ",
+   "run": false,
+   "group": "dungeon",
+   "tab": "Tek oyuncu",
+   "id": "resdungeon"
+  },
+  {
+   "card": true,
+   "cardStatus": "Oynanabilir",
+   "disabled": false,
+   "placeholder": null,
+   "title": "MÜHÜR KULESİ",
+   "text": "MÜHÜR KULESİ ‹ × Kat 1/500 • 01:00 Asker boss · Kemik Nöbetçisi | Sv 160 / 10 · Güç 2.497 / 250 MÜCADELE ET ‹ Taş Eşik · 1–10 › Kat 1–10 Kat 11–20 Kat 21–30 Kat",
+   "run": false,
+   "group": "dungeon",
+   "tab": "Kule / dalga",
+   "id": "tower"
+  },
+  {
+   "card": true,
+   "cardStatus": "Mekanik hazırlanıyor",
+   "disabled": false,
+   "placeholder": null,
+   "title": "Katmanlı uçurum",
+   "text": "ZİNDAN / Kule / dalga Katmanlı uçurum × ◈ Mekanik hazırlanıyor Kat ve zorluk Giriş koşulu Henüz belirlenmedi Savaş / ödül Henüz uygulanmadı GİRİŞ KAPALI‹ ZİNDAN",
+   "run": false,
+   "group": "dungeon",
+   "tab": "Kule / dalga",
+   "id": "abyss"
+  },
+  {
+   "card": true,
+   "cardStatus": "Mekanik hazırlanıyor",
+   "disabled": false,
+   "placeholder": null,
+   "title": "Kesintisiz mücadele",
+   "text": "ZİNDAN / Kule / dalga Kesintisiz mücadele × ∞ Mekanik hazırlanıyor Dalga ve ilk zafer Giriş koşulu Henüz belirlenmedi Savaş / ödül Henüz uygulanmadı GİRİŞ KAPAL",
+   "run": false,
+   "group": "dungeon",
+   "tab": "Kule / dalga",
+   "id": "endless"
+  },
+  {
+   "card": true,
+   "cardStatus": "Sunucu gerekli",
+   "disabled": false,
+   "placeholder": null,
+   "title": "Takım zindanı",
+   "text": "ZİNDAN / Takım Takım zindanı × ⚑ Sunucu gerekli Ortak oda ve savaş Giriş koşulu Gerçek sunucu ve bağlantı Savaş / ödül Henüz uygulanmadı GİRİŞ KAPALI Bağlantı a",
+   "run": false,
+   "group": "dungeon",
+   "tab": "Takım",
+   "id": "coopdungeon"
+  },
+  {
+   "card": true,
+   "cardStatus": "Sunucu gerekli",
+   "disabled": false,
+   "placeholder": null,
+   "title": "Sunucular arası zindan",
+   "text": "ZİNDAN / Takım Sunucular arası zindan × ✧ Sunucu gerekli Sunucu grubu ve hak Giriş koşulu Gerçek sunucu ve bağlantı Savaş / ödül Henüz uygulanmadı GİRİŞ KAPALI ",
+   "run": false,
+   "group": "dungeon",
+   "tab": "Takım",
+   "id": "crossdungeon"
+  },
+  {
+   "card": true,
+   "cardStatus": "Mekanik hazırlanıyor · Ayrıntıları incele ›",
+   "disabled": false,
+   "placeholder": null,
+   "title": "Solo Arena",
+   "text": "ARENA / Solo Solo Arena × ⚔ Mekanik hazırlanıyor Tek oyunculu rakip mücadeleleri; kurallar henüz uygulanmadı. Giriş koşulu Henüz belirlenmedi Savaş / ödül Henüz",
+   "run": false,
+   "group": "arena",
+   "tab": "Solo",
+   "id": "soloarena"
+  },
+  {
+   "card": true,
+   "cardStatus": "Açık · Günlük hak: 3/3",
+   "disabled": false,
+   "placeholder": null,
+   "title": "XP Arena",
+   "text": "ARENA / DENEYİM XP Arena × ✦ Tek rakip · PvE Otomatik savaş · Gerçek oyuncu yok Günlük hak: 3/3 Normal XP ×1 Zor İlk zafer ödülü Kâbus İlk zafer ödülü Cehennem ",
+   "run": false,
+   "group": "arena",
+   "tab": "XP",
+   "id": "xparena"
+  },
+  {
+   "card": true,
+   "cardStatus": "Sunucu gerekli",
+   "disabled": false,
+   "placeholder": null,
+   "title": "PvP arenası",
+   "text": "ARENA / PvP PvP arenası × ⚒ Sunucu gerekli Gerçek oyuncu ve eşleşme Giriş koşulu Gerçek sunucu ve bağlantı Savaş / ödül Henüz uygulanmadı GİRİŞ KAPALI Bağlantı ",
+   "run": false,
+   "group": "arena",
+   "tab": "PvP",
+   "id": "arena"
+  },
+  {
+   "card": true,
+   "cardStatus": "Sunucu gerekli",
+   "disabled": false,
+   "placeholder": null,
+   "title": "Sunucular arası savaş",
+   "text": "ARENA / PvP Sunucular arası savaş × ⚑ Sunucu gerekli Eşleşme ve sonuç Giriş koşulu Gerçek sunucu ve bağlantı Savaş / ödül Henüz uygulanmadı GİRİŞ KAPALI Bağlant",
+   "run": false,
+   "group": "arena",
+   "tab": "PvP",
+   "id": "crosswar"
+  },
+  {
+   "card": true,
+   "cardStatus": "Sunucu gerekli · Ayrıntıları incele ›",
+   "disabled": false,
+   "placeholder": null,
+   "title": "Sıralama",
+   "text": "ARENA / Sıralama Sıralama × ♛ Sunucu gerekli Sunucu sonuçları Giriş koşulu Gerçek sunucu ve bağlantı Savaş / ödül Henüz uygulanmadı GİRİŞ KAPALI Bağlantı altyap",
+   "run": false,
+   "group": "arena",
+   "tab": "Sıralama",
+   "id": "rank"
+  },
+  {
+   "card": false,
+   "group": "event",
+   "tab": "Günlük",
+   "id": "daily"
+  },
+  {
+   "card": true,
+   "cardStatus": "",
+   "disabled": false,
+   "placeholder": null,
+   "title": "Çevrim Dışı Eğitim",
+   "text": "ETKİNLİK / GÜNLÜK Çevrim Dışı Eğitim × ◷ 0:00 / 20:00 Birikmiş eğitim süresi Birikmiş süre yok Açılış Sv 10 Dakika başı XP 19 Saatlik XP 1140 Toplanacak XP 0 XP",
+   "run": false,
+   "group": "event",
+   "tab": "Günlük",
+   "id": "offline"
+  },
+  {
+   "card": false,
+   "group": "event",
+   "tab": "Takvim",
+   "id": "calendar"
+  },
+  {
+   "card": false,
+   "group": "event",
+   "tab": "Ödüller",
+   "id": "rewards"
+  },
+  {
+   "card": true,
+   "cardStatus": "Sunucu gerekli",
+   "disabled": false,
+   "placeholder": null,
+   "title": "Arkadaşlar",
+   "text": "Arkadaşlar ‹ × Bağlantı altyapısı Yerel API hazır · canlı yayın yok İstek, kabul, engel Çevrim içi durum yayını daha sonra. SOSYAL MENÜSÜNE DÖN",
+   "run": false,
+   "group": "social",
+   "tab": "Arkadaşlar",
+   "id": "friends"
+  },
+  {
+   "card": true,
+   "cardStatus": "Sunucu gerekli",
+   "disabled": false,
+   "placeholder": null,
+   "title": "Dünya sohbeti",
+   "text": "Dünya sohbeti ‹ × Bağlantı altyapısı Yerel API hazır · canlı yayın yok Mesaj, hız sınırı, engel Moderatör/rapor/kanal ve canlı yayın açık. SOSYAL MENÜSÜNE DÖN",
+   "run": false,
+   "group": "social",
+   "tab": "Arkadaşlar",
+   "id": "chat"
+  },
+  {
+   "card": true,
+   "cardStatus": "Sunucu gerekli",
+   "disabled": false,
+   "placeholder": null,
+   "title": "Posta",
+   "text": "Posta ‹ × Bağlantı altyapısı Sunucu sözleşmesi · oynanabilir değil Teslim kimliği, kaynak, alıcı, alındı, ödül işlemi Yerel taşma postası ayrı; sunucu ödülü yok",
+   "run": false,
+   "group": "social",
+   "tab": "Arkadaşlar",
+   "id": "mail"
+  },
+  {
+   "card": true,
+   "cardStatus": "Sunucu gerekli",
+   "disabled": false,
+   "placeholder": null,
+   "title": "Takım",
+   "text": "Takım ‹ × Bağlantı altyapısı Yerel API hazır · canlı yayın yok Davet, üyelik, lider, çıkış Ortak savaş ve eşleşme açık. SOSYAL MENÜSÜNE DÖN",
+   "run": false,
+   "group": "social",
+   "tab": "Takım",
+   "id": "team"
+  },
+  {
+   "card": true,
+   "cardStatus": "Sunucu gerekli",
+   "disabled": false,
+   "placeholder": null,
+   "title": "Lonca",
+   "text": "Lonca ‹ × Bağlantı altyapısı Sunucu sözleşmesi · oynanabilir değil Üyelik, rol, yetki, bağış Gerçek lonca defteri. LONCA MENÜSÜNE DÖN",
+   "run": false,
+   "group": "guild",
+   "tab": "Lonca",
+   "id": "guild"
+  },
+  {
+   "card": true,
+   "cardStatus": "Sunucu gerekli",
+   "disabled": false,
+   "placeholder": null,
+   "title": "Lonca savaşı",
+   "text": "Lonca savaşı ‹ × Bağlantı altyapısı Sunucu sözleşmesi · oynanabilir değil Lonca yetkisi, takvim, eşleşme Sonuç ve sezon ödülü sunucudan. LONCA MENÜSÜNE DÖN",
+   "run": false,
+   "group": "guild",
+   "tab": "Savaş",
+   "id": "guildwar"
+  },
+  {
+   "card": true,
+   "cardStatus": "Geliştirilecek",
+   "disabled": false,
+   "placeholder": "GELİŞTİRİLECEK",
+   "title": "Dükkan",
+   "text": "Dükkan ‹ × GELİŞTİRİLECEK Gerçek yerel kaynaklarla alışveriş Oyun mekanikleri henüz bağlı değil. PAZAR MENÜSÜNE DÖN",
+   "run": false,
+   "group": "market",
+   "tab": "Dükkan",
+   "id": "shop"
+  },
+  {
+   "card": true,
+   "cardStatus": "Sunucu gerekli",
+   "disabled": false,
+   "placeholder": null,
+   "title": "Pazar ve müzayede",
+   "text": "Pazar ve müzayede ‹ × Bağlantı altyapısı Sunucu sözleşmesi · oynanabilir değil Eşya sahipliği, emanet, atomik para/eşya Sadece gerçek ilan ve gerçek bakiye. PAZ",
+   "run": false,
+   "group": "market",
+   "tab": "Müzayede",
+   "id": "market"
+  },
+  {
+   "card": true,
+   "cardStatus": "Sunucu gerekli",
+   "disabled": false,
+   "placeholder": null,
+   "title": "Premium / VIP",
+   "text": "Premium / VIP ‹ × Bağlantı altyapısı Sunucu sözleşmesi · oynanabilir değil Ürün, doğrulanmış ödeme, tek teslim Sürekli ödeme yok; ürün/fiyat/eşik kararı açık. P",
+   "run": false,
+   "group": "market",
+   "tab": "Üyelik",
+   "id": "premium"
+  },
+  {
+   "card": true,
+   "cardStatus": "Sunucu gerekli",
+   "disabled": false,
+   "placeholder": null,
+   "title": "Hesap ve sunucu",
+   "text": "Hesap ve sunucu ‹ × Bağlantı altyapısı Yerel API hazır · canlı yayın yok Kimlik, karakter sahipliği, sürümlü kayıt Oyun ilerlemesi henüz eşitlenmez. Yerel dosya",
+   "run": false,
+   "group": "account",
+   "tab": "Bağlantı",
+   "id": "account"
+  },
+  {
+   "card": true,
+   "cardStatus": "Açık",
+   "disabled": false,
+   "placeholder": null,
+   "title": "GÖREVLER",
+   "text": "HİKÂYE VE NPC GÖREVLERİ GÖREVLER × Ana görev Yan görev (12) ANA HİKÂYE 46 / 46 tamamlandı I · Orman 10/10 · Bitti II · Kül Geçidi 6/6 · Bitti III · Külün Ardınd",
+   "run": false,
+   "group": "quest",
+   "tab": "Görev",
+   "id": "quests"
+  },
+  {
+   "card": true,
+   "cardStatus": "Açık",
+   "disabled": false,
+   "placeholder": null,
+   "title": "⌖ DÜNYA HARİTASI",
+   "text": "⌖ DÜNYA HARİTASI 7 bölge • Her işarete dokun, hedefi seç, istersen yürüyüş başlat. 01 · Fener Köyü ● BURADASIN 02 · Ruh Ormanı GEÇİTLE ULAŞ 03 · Kırık Tapınak G",
+   "run": false,
+   "group": "quest",
+   "tab": "Görev",
+   "id": "map"
+  }
+ ],
+ "errors": []
+}
