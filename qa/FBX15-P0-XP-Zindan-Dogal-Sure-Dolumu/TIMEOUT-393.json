@@ -1,0 +1,32 @@
+{
+  "width": 393,
+  "case": "before-ui",
+  "midFrame": 5,
+  "used": 1,
+  "before": 17,
+  "after": 17,
+  "worldHP": [
+    180,
+    180
+  ],
+  "award": 0,
+  "fromFrame": 3749,
+  "observed": {
+    "status": "timeout",
+    "wave": 1,
+    "frame": 3750,
+    "left": 0,
+    "seed": 18383141,
+    "hp": 237,
+    "alive": 2
+  },
+  "wall_seconds": 197.38,
+  "twoReopens": true,
+  "crossFixtureRejected": true,
+  "mutationsRejected": 4,
+  "diff": [
+    "dungeonInterrupted",
+    "savedAt"
+  ],
+  "errors": []
+}
