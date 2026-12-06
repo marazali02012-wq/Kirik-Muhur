@@ -1,42 +1,42 @@
 ﻿ID,Gorev,Durum,Commit,Test_kaniti,Acik_risk
-K01,Güncel dal ve eski 106 görevle birleştir,BEKLIYOR,,,
-K02,Çelişen VIP ve XP kurallarını şartnameye işle,BEKLIYOR,,,
+K01,Güncel dal ve eski 106 görevle birleştir,KODLANDI,a9d0efa,05_TAKIP_MATRISI.csv BZ- satırları,kullanıcı kabulü
+K02,Çelişen VIP ve XP kurallarını şartnameye işle,KODLANDI,a9d0efa,şartname + CLAUDE.md VIP dar kural,O17–O22 onay bekler
 K03,Replica alt mekanik kanıt matrisi,BEKLIYOR,,,
-K04,Mevcut boss ve varlık kimliklerini envanterle,BEKLIYOR,,,
-S01,Boss/region/loot katalog sürümü,BEKLIYOR,,,
-S02,Mevcut cüzdan/hak/receipt ile ortak şema,BEKLIYOR,,,
-S03,Server zamanlı spawn ve generation,BEKLIYOR,,,
-S04,Atomik admission/altın/hak/bilet/VIP,BEKLIYOR,,,
-S05,RLS ve RPC sahiplik/secret denetimi,BEKLIYOR,,,
-S06,Yetkili savaş simülasyonu ve sahte kill RED,BEKLIYOR,,,
-S07,Tek loot ve transaction rollback,BEKLIYOR,,,
-S08,Ağ kopması/oturum devri/iki cihaz,BEKLIYOR,,,
-S09,Gece yarısı ve eski kayıt göçü,BEKLIYOR,,,
-S10,Boss kartı tek spawn atomik,BEKLIYOR,,,
+K04,Mevcut boss ve varlık kimliklerini envanterle,YEREL_TEST_GECTI,1864117,qa/BOSS-K04-Envanter/RAPOR.md (çalışma anı dökümü),O23/O24
+S01,Boss/region/loot katalog sürümü,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; qa/BOSS-Sunucu/npm_test.log (45/45),sayılar TASLAK
+S02,Mevcut cüzdan/hak/receipt ile ortak şema,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; qa/BOSS-Sunucu/npm_test.log (45/45); ortak add_gold/grant_item/daily_usage/receipt,
+S03,Server zamanlı spawn ve generation,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; BZ-B104/B202; RED ready_at,kişisel instance; ortak dünya yok
+S04,Atomik admission/altın/hak/bilet/VIP,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; BZ-B102/B106/B203/B301; RED ücret/hak/bilet,
+S05,RLS ve RPC sahiplik/secret denetimi,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; BZ-S05 + N05 21 tablo,gerçek Supabase projesinde tekrar
+S06,Yetkili savaş simülasyonu ve sahte kill RED,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; BZ-S06; RED çok hızlı zafer,tavan tabanlı; online_loot_production=false
+S07,Tek loot ve transaction rollback,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; BZ-S07 tetikleyici ile geri alma,
+S08,Ağ kopması/oturum devri/iki cihaz,BEKLIYOR,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; yeniden bağlanma BZ-B108 geçti,iki cihaz/oturum devri yok
+S09,Gece yarısı ve eski kayıt göçü,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; BZ-S09 gece yarısı,eski kayıt göçü istemcide yok
+S10,Boss kartı tek spawn atomik,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; BZ-S06 kart bölümü,
 B101,Tek Boss menüsü üç ayrı giriş,BEKLIYOR,,,
-B102,B1 yedi seviye bölgesi ve haritalar,BEKLIYOR,,,
-B103,İlk 8 boss ve seviye açılışı,BEKLIYOR,,,
-B104,50/100 süreleri 600/1800 sn,BEKLIYOR,,,
-B105,Sınırsız giriş ve kill,BEKLIYOR,,,
-B106,"Acemi ücretsiz, VIP altın muafiyeti",BEKLIYOR,,,
+B102,B1 yedi seviye bölgesi ve haritalar,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; BZ-B102/B106,harita/arayüz yok
+B103,İlk 8 boss ve seviye açılışı,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; 8 boss katalogu; bölge ve B3 seviye kilidi testte,B1/B2 bossları bölge kilidiyle açılır; arayüz yok
+B104,50/100 süreleri 600/1800 sn,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; BZ-B104 600/1800 sn,
+B105,Sınırsız giriş ve kill,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; BZ-B105 105 öldürme,
+B106,"Acemi ücretsiz, VIP altın muafiyeti",YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; BZ-B106; RED ücret,ücretler TASLAK
 B107,F2P altın maliyetini net gelirle hesapla,BEKLIYOR,,,
-B108,Aynı admission içinde çok boss ve reconnect,BEKLIYOR,,,
-B109,Boss bazlı ekipman/set loot ve log,BEKLIYOR,,,
-B201,Ayrı gelişim haritaları ve spawn,BEKLIYOR,,,
-B202,B1 ile aynı seviyede aynı respawn,BEKLIYOR,,,
-B203,2/3/4 günlük hak ve VIP eşikleri,BEKLIYOR,,,
-B204,"Ortak günlük havuz, bağımsız B1/B3",BEKLIYOR,,,
-B205,Ekipman + taş + kanat + yoldaş materyali,BEKLIYOR,,,
-B206,Oturum/ücret açık kararını test ve raporla,BEKLIYOR,,,
+B108,Aynı admission içinde çok boss ve reconnect,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; BZ-B108,
+B109,Boss bazlı ekipman/set loot ve log,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; BZ-E01 + km_loot_log,set ganimeti yok (E03)
+B201,Ayrı gelişim haritaları ve spawn,KODLANDI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; ayrı B2 spawn ad alanı BZ-B202,harita/arayüz yok
+B202,B1 ile aynı seviyede aynı respawn,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; BZ-B202,
+B203,2/3/4 günlük hak ve VIP eşikleri,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; BZ-B203; RED hak,
+B204,"Ortak günlük havuz, bağımsız B1/B3",YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; BZ-B204,
+B205,Ekipman + taş + kanat + yoldaş materyali,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; BZ-B205 malzeme envantere,
+B206,Oturum/ücret açık kararını test ve raporla,KODLANDI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; b2_fee_mode=free (TASLAK),kullanıcı kararı
 B207,Gerçek malzeme kullanımını doğrula,BEKLIYOR,,,
-B301,V24 üç hakkı ikiye göç ettir,BEKLIYOR,,,
-B302,2 bilet koşulu ve mevcut biletleri koru,BEKLIYOR,,,
-B303,Tek kişilik instance ve boss listesi,BEKLIYOR,,,
-B304,Garanti/olası ganimet ayrımı,BEKLIYOR,,,
-B305,En yüksek ekipman düşme ihtimali,BEKLIYOR,,,
-B306,Ölüm/çıkış/kopuş/tek ödül,BEKLIYOR,,,
-E01,Loot tier/slot/yıldız/rarity ayrımı,BEKLIYOR,,,
-E02,100k RNG dağılım testi,BEKLIYOR,,,
+B301,V24 üç hakkı ikiye göç ettir,KODLANDI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; sunucu 2 hak BZ-B301,oyun içi V24 3→2 göçü yapılmadı
+B302,2 bilet koşulu ve mevcut biletleri koru,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; BZ-B302; RED bilet,mevcut bilet azaltılmaz
+B303,Tek kişilik instance ve boss listesi,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; BZ-B303 kişisel instance,liste arayüzü yok
+B304,Garanti/olası ganimet ayrımı,KODLANDI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; garanti altın/malzeme + olasılıklı ekipman,arayüzde ayrım yok
+B305,En yüksek ekipman düşme ihtimali,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; BZ-E01 B3>B2>B1,
+B306,Ölüm/çıkış/kopuş/tek ödül,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; BZ-B306,
+E01,Loot tier/slot/yıldız/rarity ayrımı,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; BZ-E01; RED yıldız süzgeci,
+E02,100k RNG dağılım testi,YEREL_TEST_GECTI,f79c0e9,"qa/BOSS-Sunucu/RAPOR.md; BZ-E02 100k, 4σ",
 E03,Set/füzyon/eritme/upgrade transferi kontrolü,BEKLIYOR,,,
 E04,Altın kaynak/gider P25/P50/P90,BEKLIYOR,,,
 E05,Sv200 sonrası XP eğrisi ALT3,BEKLIYOR,,,
@@ -45,7 +45,7 @@ E07,500+100 Peri ve kule regresyonu,BEKLIYOR,,,
 E08,46 görev sonrası özgün içerik ve günlük 20 tur,BEKLIYOR,,,
 Q01,Gerçek tarayıcı 4 genişlik,BEKLIYOR,,,
 Q02,B1/B2/B3 doğal savaş ve RED,BEKLIYOR,,,
-Q03,Yerel Supabase ve uzak ayrı kabul,BEKLIYOR,,,
-Q04,Fiziksel Android ve iki cihaz,BEKLIYOR,,,
+Q03,Yerel Supabase ve uzak ayrı kabul,BEKLIYOR,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; yerel PG + boss 10/10,uzak Supabase yok
+Q04,Fiziksel Android ve iki cihaz,BLOKE,,,fiziksel Android yok
 Q05,Tam V25/V26 regresyon,BEKLIYOR,,,
 Q06,GitHub commit/SHA/ZIP/CRC/Drive ve rollback,BEKLIYOR,,,
