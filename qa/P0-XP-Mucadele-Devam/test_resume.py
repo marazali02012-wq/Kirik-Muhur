@@ -66,18 +66,25 @@ with sync_playwright() as p:
             t.wait_for_timeout(250)
         return None
     def win():
-        for _ in range(8):
+        # V30a XP dungeon is time-based (up to 999 waves), not the old three-wave fight.
+        # Controlled terminal fixture: after actual kills, shorten only the remaining
+        # time; the game's own tick must settle the XP. No direct finish/reward call.
+        timed = t.evaluate("km388Run?.def.kind==='xpdungeon'&&KM1106.maxWave>8")
+        for _ in range(2 if timed else 8):
             st = kill_wave()
             if st == 'end': break
+        if timed:
+            t.evaluate("()=>{if(km388Run?.status==='active'){state.player.hp=state.player.maxHp;state.autoBattle=false;state.paused=false;km388Run.left=Math.min(km388Run.left,1.2)}}")
         t.wait_for_function("!km388Run||km388Run.status!=='active'", timeout=30000); t.wait_for_timeout(1500)
         st = t.evaluate("km388Run?.status||null"); rw = t.evaluate("km388Run?.reward?JSON.parse(JSON.stringify(km388Run.reward)):null")
+        expected = t.evaluate("""()=>{const r=km388Run;if(!r)return null;if(r.def.kind!=='xpdungeon')return km3132DiffPrize(r.def,r.startLevel,km3132DiffOf(r));let kills=0;for(let w=1;w<r.wave;w++)kills+=km1106Count(w);kills+=state.enemies.filter(e=>e.dead&&String(e.id).startsWith('km3132-'+r.wave+'-')).length;return kills*km1106PerKill(r.def,r.startLevel,km3132DiffOf(r));}""")
         t.evaluate("km388Panel()"); t.wait_for_timeout(300)
         try: t.locator('#km388Exit, #km3132Exit').first.tap(timeout=8000)
         except Exception:
             t.screenshot(path=f'{out}/cikis-hata.jpg', quality=70)
             print('EXIT-DEBUG', st, json.dumps(t.evaluate("({run:km388Run&&{s:km388Run.status,d:km388Run.deathShowing},modal:!$('modal').classList.contains('hidden'),body:(($('modalBody')||{}).innerText||'').slice(0,300),ids:[...document.querySelectorAll('#km388Exit,#km3132Exit')].map(x=>[x.id,x.getBoundingClientRect().height,getComputedStyle(x).display])})"), ensure_ascii=False)); raise
         t.wait_for_timeout(800); settle()
-        return st, rw
+        return st, rw, expected
     def after_resume():
         return t.evaluate("""()=>(async()=>{const ok=await km1105Go();return {ok,wave:km388Run?.wave,left:km388Run?.left,diff:km388Run?.diff,hp:Math.round(state.player.hp),
           en:state.enemies.map(e=>({hp:Math.round(e.hp),max:e.maxHp,dead:!!e.dead})),status:km388Run?.status}})()""")
@@ -105,8 +112,8 @@ with sync_playwright() as p:
     r = s['resume'] = after_resume(); s['bRes'] = w(XPD)
     check('R1 DEVAM: aynı dalga, kayıttaki süre/can/düşman canı, yeni hak yok', live and r['ok'] and r['wave'] == live['wave'] and abs(r['left'] - live['left']) < 0.01 and r['hp'] == live['hp']
           and [e['hp'] for e in r['en']] == [e['hp'] for e in live['en']] and s['bRes']['used'] == b0['used'] + 1 and s['bRes']['pend'] is None, [live, r, s['bRes']])
-    st, rw = win(); s['won'] = st; s['reward'] = rw; b1 = s['b1'] = w(XPD)
-    check('R1 zafer: ödül tam bir kez (oyun formülü)', st == 'won' and rw and rw.get('xp') == prize and b1['wins'] == b0['wins'] + 1 and b1['used'] == b0['used'] + 1, [prize, rw, b0, b1])
+    st, rw, expected = win(); s['won'] = st; s['reward'] = rw; s['expectedXP']=expected; b1 = s['b1'] = w(XPD)
+    check('R1 zafer: ödül tam bir kez (oyun formülü)', st == 'won' and rw and rw.get('xp') == expected and expected>0 and (b1['lv'],b1['xp'])>(b0['lv'],b0['xp']) and b1['wins'] == b0['wins'] + 1 and b1['used'] == b0['used'] + 1, [expected, rw, b0, b1])
     reload(); s['offerAgain'] = offer(4000); b2 = s['b2'] = w(XPD)
     check('R1 yeniden açılış: teklif yok, XP/seviye aynı (çift ödül yok)', not s['offerAgain'] and b2['xp'] == b1['xp'] and b2['lv'] == b1['lv'] and b2['wins'] == b1['wins'] and b2['pend'] is None, [b1, b2])
     # ---- R2 dungeon second right: resume, close again, resume again, win once
@@ -116,8 +123,8 @@ with sync_playwright() as p:
     t.evaluate("()=>{state.autoBattle=false;state.paused=false}"); t.wait_for_timeout(2600)
     s['mid'] = t.evaluate("km388Run&&{s:km388Run.status,w:km388Run.wave,left:km388Run.left,hp:state.player.hp}")
     reload(); s['offer2'] = offer(); s['live2'] = t.evaluate("state.resume1105&&state.resume1105.live"); r2 = s['resume2'] = after_resume()
-    st, rw = win(); c1 = s['c1'] = w(XPD)
-    check('R2 iki kez kapanış/devam: aynı koşu sürer, tek hak, tek ödül', s['offer1'] and s['offer2'] and r2['ok'] and r2['wave'] == (s['live2'] or {}).get('wave') and s['mid'] and s['mid']['s'] == 'active' and abs(r2['left'] - s['live2']['left']) < 0.01 and st == 'won' and rw.get('xp') == t.evaluate("km3132DiffPrize(KM3132_XPD,%d,0)" % c0['lv'])
+    st, rw, expected = win(); s['reward']=rw; s['expectedXP']=expected; c1 = s['c1'] = w(XPD)
+    check('R2 iki kez kapanış/devam: aynı koşu sürer, tek hak, tek ödül', s['offer1'] and s['offer2'] and r2['ok'] and r2['wave'] == (s['live2'] or {}).get('wave') and s['mid'] and s['mid']['s'] == 'active' and abs(r2['left'] - s['live2']['left']) < 0.01 and st == 'won' and rw and rw.get('xp') == expected and expected>0 and (c1['lv'],c1['xp'])>(c0['lv'],c0['xp'])
           and c1['used'] == c0['used'] + 1 and c1['wins'] == c0['wins'] + 1, [c0, c1, rw, r2])
     # ---- R3 arena: drop
     s = S['R3'] = {}; a0 = s['a0'] = w(XPA)
