@@ -35,6 +35,8 @@ Onay gelene kadar mevcut davranış korunur.
 | O20 | Boss süreleri (Sv50 10 dk ve Sv100 30 dk dışındakiler), giriş altını, drop/yıldız oranları | Boss komutu 01 §5, 02 §A–B | Simülasyon raporuyla öneri. | Ekonomi |
 | O21 | Kişisel boss eksik kuponu altınla karşılama | Boss komutu 01 §4 | Ayrı config olarak test; onay gerekli. | B3 ekonomisi |
 | O22 | V26 günlük seviye sınırının 180–210 gün hedefine göre yeniden ayarlanması | Boss komutu 02 §C: V26 sınırı Sv500'e 49. günde izin veriyor | Simülasyon + ALT3 eğri önerisi; mevcut kayıt seviyesi düşürülmez. | İlerleme temposu |
+| O23 | Yıldız renkleri ve yıldızın hangi nadirliklere açılacağı | [K04 envanter](../qa/BOSS-K04-Envanter/RAPOR.md) §4: mevcut 1 Altın / 2–3 Kızıl / 4 Pembe / 5 Prizmatik, yalnız nadirlik 5; kullanıcı kuralı 1★ beyaz / 2★ turuncu / 3★ kırmızı / 4★ yeşil / 5★ çok renkli | Kullanıcının renk kuralına geçiş, mevcut eşyaların yıldızı korunarak. Füzyon kuralı değişmez. | Eşya görünümü |
+| O24 | KM-B035 "Orman Gölgesi" modeli | K04: bu adla varlık yok, `shade` (Gölge) var | `shade` boss varyantı ya da yeni varlık işi | Görsel |
 
 Bekleyen dış koşullar:
 - **Fiziksel Android:** BEKLİYOR. Cihaz erişimi yok; emülasyon sonucu fiziksel test sayılmaz.

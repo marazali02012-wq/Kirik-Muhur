@@ -1,0 +1,234 @@
+{
+ "bosses": [
+  {
+   "id": "iron_vault",
+   "name": "Demir Mahzen",
+   "kind": "gearvault",
+   "type": "boss",
+   "level": 50,
+   "unlock": 46,
+   "power": 950,
+   "time": 180,
+   "daily": 2,
+   "respawn": 0,
+   "hpMul": 8,
+   "atkMul": 2.6,
+   "visual": "elite",
+   "zone": "arena"
+  },
+  {
+   "id": "res_vault",
+   "name": "Hazine Mahzeni",
+   "kind": "resvault",
+   "type": "boss",
+   "level": 25,
+   "unlock": 12,
+   "time": 180,
+   "daily": 2,
+   "respawn": 0,
+   "hpMul": 5,
+   "atkMul": 1.8,
+   "visual": "elite",
+   "zone": "arena"
+  },
+  {
+   "id": "seal_trial",
+   "name": "Mühür Denemesi",
+   "kind": "individual",
+   "type": "boss",
+   "level": 3,
+   "unlock": 0,
+   "time": 300,
+   "daily": 3,
+   "respawn": 0,
+   "zone": "arena"
+  },
+  {
+   "id": "ash_elite",
+   "name": "Kül Lordu",
+   "kind": "elite",
+   "type": "ashlord",
+   "level": 15,
+   "unlock": 10,
+   "time": 480,
+   "daily": null,
+   "respawn": 3600,
+   "zone": "ashpass"
+  },
+  {
+   "id": "world_colossus",
+   "name": "Kadim Kolos",
+   "kind": "world",
+   "type": "boss",
+   "level": 18,
+   "unlock": 10,
+   "time": 600,
+   "daily": null,
+   "respawn": 1800,
+   "hpMul": 3,
+   "atkMul": 1.5,
+   "zone": "arena"
+  },
+  {
+   "id": "xp_arena",
+   "name": "XP Arena",
+   "kind": "xparena",
+   "type": "boss",
+   "level": 2,
+   "unlock": 1,
+   "time": 90,
+   "daily": 3,
+   "respawn": 0,
+   "zone": "arena"
+  },
+  {
+   "id": "xp_dungeon",
+   "name": "XP Zindanı",
+   "kind": "xpdungeon",
+   "type": "boss",
+   "level": 4,
+   "unlock": 3,
+   "time": 150,
+   "daily": 2,
+   "respawn": 0,
+   "zone": "arena"
+  }
+ ],
+ "tower": {
+  "count": 500,
+  "large": 100,
+  "sample": [
+   {
+    "id": "tower_5",
+    "name": "Mühür Kulesi • Kat 5",
+    "kind": "tower",
+    "type": "boss",
+    "level": 18,
+    "unlock": 10,
+    "power": 377,
+    "time": 180,
+    "daily": null,
+    "respawn": 0,
+    "hpMul": 2.65,
+    "atkMul": 1.6,
+    "visual": "tower",
+    "zone": "arena"
+   },
+   {
+    "id": "tower_500",
+    "name": "Mühür Kulesi • Kat 500",
+    "kind": "tower",
+    "type": "boss",
+    "level": 500,
+    "unlock": 40,
+    "power": 8500,
+    "time": 180,
+    "daily": null,
+    "respawn": 0,
+    "hpMul": 115.66650000000001,
+    "atkMul": 21.4252,
+    "visual": "world",
+    "zone": "arena"
+   }
+  ]
+ },
+ "creatures": {
+  "shade": {
+   "name": "Gölge",
+   "coin": 6,
+   "xp": 15
+  },
+  "thorn": {
+   "name": "Diken Kurdu",
+   "coin": 8,
+   "xp": 20
+  },
+  "sentinel": {
+   "name": "Taş Nöbetçi",
+   "coin": 10,
+   "xp": 24
+  },
+  "wisp": {
+   "name": "Kül Kıvılcımı",
+   "coin": 9,
+   "xp": 22
+  },
+  "boss": {
+   "name": "Mühür Kolosu",
+   "coin": 30,
+   "xp": 60
+  },
+  "ashlord": {
+   "name": "Kül Lordu",
+   "coin": 60,
+   "xp": 140
+  },
+  "echoGuard": {
+   "name": "Yankı Muhafızı",
+   "coin": 12,
+   "xp": 27
+  },
+  "crystalGolem": {
+   "name": "Kristal Bekçisi",
+   "coin": 14,
+   "xp": 30
+  },
+  "terraceBlade": {
+   "name": "Demir Nöbetçisi",
+   "coin": 18,
+   "xp": 36
+  },
+  "terraceRune": {
+   "name": "Rün Bekçisi",
+   "coin": 21,
+   "xp": 40
+  }
+ },
+ "cast": [
+  "muhur-kolosu",
+  "kul-lordu",
+  "kadim-kolos"
+ ],
+ "stateKeys": [
+  "bossDead",
+  "bossReward",
+  "pet",
+  "mount",
+  "coins",
+  "materials",
+  "equipment",
+  "gear",
+  "gearSeq",
+  "petLv",
+  "mountLv",
+  "lastTick",
+  "bossLife",
+  "bossWallet",
+  "jade110",
+  "mail200",
+  "petOpen",
+  "mountOpen",
+  "tutMount"
+ ],
+ "sample": {
+  "bossDead": false,
+  "bossReward": false,
+  "pet": false,
+  "mount": false,
+  "coins": 4509,
+  "materials": 3,
+  "equipment": "{\"weapon\":\"sword\",\"helm\":null,\"armor\":null,\"gloves\":null,\"boots\":null,\"talisman\":null,\"necklace\":null,\"ring\":null,\"earring\":null,\"legs\":null}",
+  "gear": "{}",
+  "gearSeq": 0,
+  "petLv": 1,
+  "mountLv": 1,
+  "lastTick": 2250.6,
+  "bossLife": "{}",
+  "bossWallet": "{\"day\":20793,\"lastAt\":0,\"tickets\":6,\"cards\":0,\"giftDay\":-1}",
+  "jade110": "null",
+  "mail200": "[]",
+  "petOpen": false,
+  "mountOpen": false,
+  "tutMount": false
+ }
+}
