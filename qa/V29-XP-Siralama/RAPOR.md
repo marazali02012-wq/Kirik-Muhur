@@ -101,7 +101,7 @@ Ekran görüntüleri `kanit/`: `zindan-ayrinti`, `zindan-sonuc`, `xp-cubugu` × 
 5. **Hileci (istemci):** Yerel ilerleme yerel kalır. Sunucu sıralaması yalnız doğrulanmış içerikten beslenir (R03, R04).
 6. **Hileci (çok cihaz):** Ödül kilit + PK + once_key ile tek sefer (R06).
 7. **Ekonomi:** Ödül miktarları TASLAK. EXP iksiri eklenmedi.
-8. **Sunucu:** Sıralama sorgusu tüm karakterleri tarar. Büyük ölçekte ayrı tablo ya da önbellek gerekir (açık iş).
+8. **Sunucu ölçeği:** 0005'te sıralama tam tarama yapıyordu: 50k karakterde ilk 100 377 ms, kendi sıra 590 ms. Migration 0006 (`rank_key` + hesap başına `rank_best` + kısmi dizin) ile 1,9 ms / 19 ms oldu. Ölçüm yerel PG'de yapıldı (`bench-rank.jsonl`). Bulutta ölçülmedi.
 9. **Erişilebilirlik:** Düğmeler ≥ 44 px; metin 320 px'te taşmıyor.
 10. **Geri alınabilirlik:** `patch_v29_xp.py --revert` V27 SHA'sını birebir verir. `db/0005_down.sql` sınandı.
 
