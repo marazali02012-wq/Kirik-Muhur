@@ -1,0 +1,23 @@
+# Kırık Mühür — Claude Code oturum notu
+
+Önce `AGENTS.md`'yi oku ve uygula. Onay bekleyen kararlar: `docs/ONAY_BEKLEYENLER.md`.
+
+## /replica-* komutları
+
+**Kaynak:** Replica paketi v1.0 (Jakeschincariol/replica-skill, commit `77c9436`, MIT).
+- Kurulum yeri: `.claude/skills/`; aynı kopya `.agents/skills/` altında.
+- Sıra: recon → architect → design → build → backend → test → diff → entrepreneur → brand → launch → deploy.
+- Çıktılar depo kökündeki `replica/` klasörüne yazılır.
+
+**Bu projedeki sınırlar** (paketin kendi kurallarına ek):
+- **Referansın kullanımı:** Kung Fu Saga yalnız sistem, akış ve denge mantığı için kullanılır. Oyundaki adlar, karakterler, çizimler, müzik, harita/bölümler ve görünüm özgün kalır. Referans görselleri oyuna girmez.
+  - `imgdiff.py`'ı referansa karşı puan kovalamak için kullanma.
+  - Piksel modu yalnız kendi önce/sonra karşılaştırmamız içindir.
+- **Teknoloji:** Tek dosya HTML5 ve yerel kayıt (localStorage + IndexedDB). Onaysız çatı ya da yığın değişikliği yapılmaz; architect'in Next.js/Supabase varsayılanları uygulanmaz.
+- **Sunucu ve ödeme:** Gerçek sunucu ve ödeme yok (T05/T06).
+  - VIP, ödeme sistemi gelene kadar kapalı.
+  - Arena Forge sunucusu ayrı projedir; karıştırma.
+- **Korunanlar:** Ana `index.html`, kayıt anahtarları ve canlı sürüm onaysız değişmez. Merge ve yayın yok. launch/deploy yalnız hazırlıktır; "yayınla" kararı kullanıcınındır.
+- **Test:** Sahte sonuç yok. Fiziksel Android erişimi yoksa durum BEKLİYOR kalır.
+  - Her sürüm: tam HTML + tek index ZIP + SHA-256/CRC, commit ve Drive yedeği.
+- **Kullanıcı yorumları (entrepreneur):** Yalnız gerçek, bağlantılı, birebir alıntı. Kişisel veri yok.
