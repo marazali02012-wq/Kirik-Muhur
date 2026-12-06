@@ -1,0 +1,141 @@
+
+> kirik-muhur-online@1.0.0 test
+> test/local-db.sh reset && node --test --test-concurrency=1 test/*.test.js
+
+PGHOST=/tmp PGPORT=54329 PGDATABASE=km_test PGUSER=postgres
+TAP version 13
+# Subtest: kapalı bayrak: hiçbir ağ çağrısı yapılmaz (yerel oyun varsayılanı)
+ok 1 - kapalı bayrak: hiçbir ağ çağrısı yapılmaz (yerel oyun varsayılanı)
+  ---
+  duration_ms: 1.2338
+  type: 'test'
+  ...
+# Subtest: N11 yanıt kayboldu (sunucu işledi): ödül dondurulur, makbuzla aynı sonuç, altın bir kez
+ok 2 - N11 yanıt kayboldu (sunucu işledi): ödül dondurulur, makbuzla aynı sonuç, altın bir kez
+  ---
+  duration_ms: 24.135701
+  type: 'test'
+  ...
+# Subtest: N11 istek ulaşmadı: makbuz yok → aynı anahtarla yeniden gönderilir, tek ödül
+ok 3 - N11 istek ulaşmadı: makbuz yok → aynı anahtarla yeniden gönderilir, tek ödül
+  ---
+  duration_ms: 8.304699
+  type: 'test'
+  ...
+# Subtest: otomatik yeniden deneme aynı idempotency anahtarını kullanır
+ok 4 - otomatik yeniden deneme aynı idempotency anahtarını kullanır
+  ---
+  duration_ms: 7.865533
+  type: 'test'
+  ...
+# Subtest: kesin sunucu reddi yeniden denenmez ve bekleyen kuyruğa kalmaz
+ok 5 - kesin sunucu reddi yeniden denenmez ve bekleyen kuyruğa kalmaz
+  ---
+  duration_ms: 4.147891
+  type: 'test'
+  ...
+# Subtest: N13 aynı hesap iki cihaz: aynı görevi eşzamanlı teslim → tek ödül, diğeri KM_ALREADY
+ok 6 - N13 aynı hesap iki cihaz: aynı görevi eşzamanlı teslim → tek ödül, diğeri KM_ALREADY
+  ---
+  duration_ms: 15.573549
+  type: 'test'
+  ...
+# Subtest: N05 yetki denetimi: tüm km tablolarında RLS açık, istemciye yazma yetkisi yok, definer fonksiyonlarda sabit search_path
+ok 7 - N05 yetki denetimi: tüm km tablolarında RLS açık, istemciye yazma yetkisi yok, definer fonksiyonlarda sabit search_path
+  ---
+  duration_ms: 15.700218
+  type: 'test'
+  ...
+# Subtest: N03/N05 oturumsuz ve anon erişim reddedilir
+ok 8 - N03/N05 oturumsuz ve anon erişim reddedilir
+  ---
+  duration_ms: 4.47676
+  type: 'test'
+  ...
+# Subtest: N05 kullanıcı A/B izolasyonu (RLS + RPC sahiplik)
+ok 9 - N05 kullanıcı A/B izolasyonu (RLS + RPC sahiplik)
+  ---
+  duration_ms: 21.239123
+  type: 'test'
+  ...
+# Subtest: N05/K09 doğrudan wallet/XP/eşya yazma ve özel fonksiyon çağrısı reddedilir
+ok 10 - N05/K09 doğrudan wallet/XP/eşya yazma ve özel fonksiyon çağrısı reddedilir
+  ---
+  duration_ms: 11.473555
+  type: 'test'
+  ...
+# Subtest: N09 görev teslimi: sunucu ödülü, tek makbuz, tekrar paket aynı makbuz, ikinci teslim reddi
+ok 11 - N09 görev teslimi: sunucu ödülü, tek makbuz, tekrar paket aynı makbuz, ikinci teslim reddi
+  ---
+  duration_ms: 36.16953
+  type: 'test'
+  ...
+# Subtest: N09 görev kapıları: önceki görev ve seviye şartı
+ok 12 - N09 görev kapıları: önceki görev ve seviye şartı
+  ---
+  duration_ms: 17.34311
+  type: 'test'
+  ...
+# Subtest: N08/N13 yarış: aynı görev için 6 eşzamanlı farklı istek → tam 1 ödül
+ok 13 - N08/N13 yarış: aynı görev için 6 eşzamanlı farklı istek → tam 1 ödül
+  ---
+  duration_ms: 18.89222
+  type: 'test'
+  ...
+# Subtest: N08/N13 yarış: aynı idempotency anahtarıyla 6 eşzamanlı istek → aynı makbuz, tek ödül
+ok 14 - N08/N13 yarış: aynı idempotency anahtarıyla 6 eşzamanlı istek → aynı makbuz, tek ödül
+  ---
+  duration_ms: 15.08644
+  type: 'test'
+  ...
+# Subtest: N09/K04 atomiklik: ödülün ortasında hata → kısmi XP/altın/makbuz kalmaz
+ok 15 - N09/K04 atomiklik: ödülün ortasında hata → kısmi XP/altın/makbuz kalmaz
+  ---
+  duration_ms: 13.323356
+  type: 'test'
+  ...
+# Subtest: N06/X03 günlük seviye sınırı + XP bankası (V26 taslak değerleri) ve gün geçişi
+ok 16 - N06/X03 günlük seviye sınırı + XP bankası (V26 taslak değerleri) ve gün geçişi
+  ---
+  duration_ms: 19.434789
+  type: 'test'
+  ...
+# Subtest: N10/X05 XP Zindanı: rezervasyon, tek aktif koşu, erken zafer reddi, öldürme sınırı, tek ödül, günlük hak
+ok 17 - N10/X05 XP Zindanı: rezervasyon, tek aktif koşu, erken zafer reddi, öldürme sınırı, tek ödül, günlük hak
+  ---
+  duration_ms: 23.637125
+  type: 'test'
+  ...
+# Subtest: N10/N11 süresi geçen koşu ödülsüz kapanır; başkasının koşusu bitirilemez
+ok 18 - N10/N11 süresi geçen koşu ödülsüz kapanır; başkasının koşusu bitirilemez
+  ---
+  duration_ms: 16.738009
+  type: 'test'
+  ...
+# Subtest: N08 iki cihaz profil senkronu: eski revizyon reddi, yetkili alan yazılamaz
+ok 19 - N08 iki cihaz profil senkronu: eski revizyon reddi, yetkili alan yazılamaz
+  ---
+  duration_ms: 10.919631
+  type: 'test'
+  ...
+# Subtest: N11 makbuz sorgusu: bilinen/bilinmeyen anahtar, başkasının makbuzu görünmez
+ok 20 - N11 makbuz sorgusu: bilinen/bilinmeyen anahtar, başkasının makbuzu görünmez
+  ---
+  duration_ms: 14.227207
+  type: 'test'
+  ...
+# Subtest: N05 hız sınırı ve girdi doğrulama
+ok 21 - N05 hız sınırı ve girdi doğrulama
+  ---
+  duration_ms: 82.567793
+  type: 'test'
+  ...
+1..21
+# tests 21
+# suites 0
+# pass 21
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 494.559834

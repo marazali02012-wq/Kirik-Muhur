@@ -1,0 +1,4 @@
+{"users":2,"rpc_calls":10,"errors":0,"wall_ms":26,"rpc_per_s":384.6,"p50_ms":3.92,"p95_ms":8.04,"max_ms":8.04}
+{"users":10,"rpc_calls":50,"errors":0,"wall_ms":68,"rpc_per_s":735.3,"p50_ms":10.08,"p95_ms":19.06,"max_ms":22.93}
+{"users":50,"rpc_calls":250,"errors":0,"wall_ms":296,"rpc_per_s":844.6,"p50_ms":41.11,"p95_ms":83.88,"max_ms":116.8}
+{"characters":81,"ledger_rows":422,"receipts":351,"db_growth_bytes":1376256,"receipt_bytes_per_player":2085}

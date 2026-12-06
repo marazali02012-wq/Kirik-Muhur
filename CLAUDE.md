@@ -14,7 +14,7 @@
   - `imgdiff.py`'ı referansa karşı puan kovalamak için kullanma.
   - Piksel modu yalnız kendi önce/sonra karşılaştırmamız içindir.
 - **Teknoloji:** Tek dosya HTML5 ve yerel kayıt (localStorage + IndexedDB). Onaysız çatı ya da yığın değişikliği yapılmaz; architect'in Next.js/Supabase varsayılanları uygulanmaz.
-- **Sunucu ve ödeme:** Gerçek sunucu ve ödeme yok (T05/T06).
+- **Sunucu ve ödeme:** Ödeme yok (T06). Sunucu: 06.12.2026 komutuyla (`docs/KOMUT_TUM_SISTEMLER_ONLINE_06122026/`) çevrim içi altyapı A0 ilk öncelik; yalnız ayrı test ortamında ve `online/` klasöründe. Canlı veri, ücretli kaynak, ana dal ve yayın hâlâ kullanıcı onayı ister.
   - VIP, ödeme sistemi gelene kadar kapalı.
   - Arena Forge sunucusu ayrı projedir; karıştırma.
 - **Korunanlar:** Ana `index.html`, kayıt anahtarları ve canlı sürüm onaysız değişmez. Merge ve yayın yok. launch/deploy yalnız hazırlıktır; "yayınla" kararı kullanıcınındır.

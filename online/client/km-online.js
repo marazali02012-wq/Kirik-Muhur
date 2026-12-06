@@ -1,0 +1,103 @@
+// Kırık Mühür — çevrim içi istemci adaptörü (API v1). Oyun HTML'ine henüz BAĞLANMADI (N16).
+// Varsayılan: kapalı. Açık değilse hiçbir ağ çağrısı yapılmaz; yerel oyun aynen çalışır.
+// Yetkili değerler (XP, seviye, altın, eşya, hak) yalnız sunucu yanıtından gelir; istemci ödül miktarı göndermez.
+// Gizli anahtar yok: yalnız Supabase "publishable" anahtarı + kullanıcının kendi erişim belirteci.
+(function (root, factory) {
+  if (typeof module === 'object' && module.exports) module.exports = factory();
+  else root.KMOnline = factory();
+})(typeof self !== 'undefined' ? self : this, function () {
+  'use strict';
+  const PENDING_KEY = 'kirikMuhurOnlinePendingV1'; // oyun kayıt anahtarlarından ayrı
+  const MUTATING = new Set(['km_create_character', 'km_claim_mission', 'km_run_reserve', 'km_run_finish']);
+
+  function uuid() {
+    if (typeof crypto !== 'undefined' && crypto.randomUUID) return crypto.randomUUID();
+    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, (c) => {
+      const r = (Math.random() * 16) | 0; return (c === 'x' ? r : (r & 3) | 8).toString(16);
+    });
+  }
+  function memStore() { const m = new Map(); return { getItem: (k) => m.get(k) ?? null, setItem: (k, v) => m.set(k, String(v)) }; }
+
+  function create(opts) {
+    const o = Object.assign({ enabled: false, timeoutMs: 8000, retries: 2, storage: null, fetch: null }, opts || {});
+    const store = o.storage || (typeof localStorage !== 'undefined' ? localStorage : memStore());
+    const doFetch = o.fetch || (typeof fetch !== 'undefined' ? fetch.bind(globalThis) : null);
+    let status = 'offline'; // offline | online | unknown (sonucu bilinmeyen işlem var → çevrim içi ödül dondurulur)
+
+    const pending = () => { try { return JSON.parse(store.getItem(PENDING_KEY) || '{}'); } catch (e) { return {}; } };
+    const savePending = (p) => store.setItem(PENDING_KEY, JSON.stringify(p));
+
+    async function raw(fn, args) {
+      if (!o.enabled) throw Object.assign(new Error('KM_OFFLINE: çevrim içi kapalı'), { code: 'KM_OFFLINE' });
+      const token = await o.getAccessToken();
+      if (!token) throw Object.assign(new Error('KM_AUTH: oturum yok'), { code: 'KM_AUTH', definitive: true });
+      const ctl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+      const timer = ctl && setTimeout(() => ctl.abort(), o.timeoutMs);
+      try {
+        const res = await doFetch(`${o.url}/rest/v1/rpc/${fn}`, {
+          method: 'POST', signal: ctl && ctl.signal,
+          headers: { 'content-type': 'application/json', apikey: o.publishableKey, authorization: `Bearer ${token}` },
+          body: JSON.stringify(args),
+        });
+        const body = await res.json().catch(() => null);
+        if (!res.ok) {
+          const msg = (body && body.message) || `HTTP ${res.status}`;
+          throw Object.assign(new Error(msg), { code: (msg.match(/^KM_[A-Z_]+/) || ['KM_HTTP'])[0], definitive: true });
+        }
+        return body;
+      } finally { if (timer) clearTimeout(timer); }
+    }
+
+    // Mutasyon: aynı mantıksal işlem için tek idempotency anahtarı; ağ hatasında aynı anahtarla tekrar.
+    async function call(fn, args) {
+      if (!MUTATING.has(fn)) return raw(fn, args);
+      if (!o.enabled) throw Object.assign(new Error('KM_OFFLINE: çevrim içi kapalı'), { code: 'KM_OFFLINE' });
+      const p = pending();
+      const p_idem = args.p_idem || `${fn}.${uuid()}`;
+      p[p_idem] = { fn, args: Object.assign({}, args, { p_idem }), at: Date.now() };
+      savePending(p);
+      let lastErr;
+      for (let i = 0; i <= o.retries; i++) {
+        try {
+          const r = await raw(fn, p[p_idem].args);
+          const q = pending(); delete q[p_idem]; savePending(q);
+          status = Object.keys(q).length ? 'unknown' : 'online';
+          return r;
+        } catch (e) {
+          lastErr = e;
+          if (e.definitive) { const q = pending(); delete q[p_idem]; savePending(q); throw e; } // sunucu kesin reddetti
+        }
+      }
+      status = 'unknown';
+      throw Object.assign(new Error('KM_UNKNOWN: işlem sonucu bilinmiyor; makbuz sorgulanacak'), { code: 'KM_UNKNOWN', idem: p_idem, cause: lastErr });
+    }
+
+    // N11: sonucu bilinmeyen işlemleri makbuzla çöz. Sunucu kaydetmediyse aynı anahtarla yeniden gönder.
+    async function resolvePending() {
+      const out = [];
+      for (const [k, v] of Object.entries(pending())) {
+        const r = await raw('km_receipt_lookup', { p_idem: k });
+        if (r && r.ok) { out.push({ idem: k, result: r }); }
+        else { try { out.push({ idem: k, result: await raw(v.fn, v.args) }); } catch (e) { if (!e.definitive) throw e; out.push({ idem: k, error: e.code }); } }
+        const q = pending(); delete q[k]; savePending(q);
+      }
+      status = Object.keys(pending()).length ? 'unknown' : 'online';
+      return out;
+    }
+
+    return {
+      get status() { return status; },
+      get enabled() { return o.enabled; },
+      rewardsFrozen: () => status !== 'online',
+      serverTime: () => raw('km_server_time', {}),
+      createCharacter: (slot, name, cls, gender) => call('km_create_character', { p_slot: slot, p_name: name, p_class: cls, p_gender: gender }),
+      claimMission: (characterId, missionId) => call('km_claim_mission', { p_character: characterId, p_mission: missionId }),
+      runReserve: (characterId, code, difficulty) => call('km_run_reserve', { p_character: characterId, p_code: code, p_difficulty: difficulty }),
+      runFinish: (runId, outcome, kills) => call('km_run_finish', { p_run: runId, p_outcome: outcome, p_kills: kills }),
+      saveProfile: (characterId, expectedRevision, profile) => raw('km_save_profile', { p_character: characterId, p_expected_revision: expectedRevision, p_profile: profile }),
+      resolvePending,
+      pendingCount: () => Object.keys(pending()).length,
+    };
+  }
+  return { create, PENDING_KEY, version: 1 };
+});
