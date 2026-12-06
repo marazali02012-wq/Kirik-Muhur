@@ -2,7 +2,7 @@
 
 **Durum:** GELISTIRILIYOR. Yerel testler geçti; gerçek bir Supabase test projesi yok.
 
-- Birim ve DB testleri: 45/45, yerel PostgreSQL 16 üzerinde (boss: 10 test + 8 mutasyon RED kanıtı).
+- Birim ve DB testleri: 50/50, yerel PostgreSQL 16 üzerinde (boss: 10 test + 5 iki cihaz/eşzamanlılık testi + 8 mutasyon RED kanıtı).
 - Uçtan uca testler: 7/7, **gerçek yerel Supabase yığını** üzerinde (GoTrue, PostgREST, Kong) ve HTTP ile.
 - Bulut test projesi, iki fiziksel cihaz ve oyun HTML'ine bağlantı henüz yok; bu yüzden A0 kapanmadı.
 
@@ -70,7 +70,7 @@ Bu klasör oyunu değiştirmez. `index.html` ve kayıt anahtarları dokunulmadan
 ```bash
 cd online
 npm ci
-npm test              # geçici yerel PG16 (port 54329) + migration + seed, 45 test
+npm test              # geçici yerel PG16 (port 54329) + migration + seed, 50 test
 npx supabase start    # Docker gerekir; gerçek yerel Supabase yığını (API 54321)
 npx supabase db reset # migration + seed.sql
 npm run test:e2e      # yalnız publishable anahtar ile HTTP testleri, 7 test

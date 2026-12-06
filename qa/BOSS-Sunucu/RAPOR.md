@@ -23,7 +23,7 @@ Mevcut çevrim içi şema genişletildi; ikinci bir cüzdan, ledger veya makbuz 
 
 ## Testler
 
-`npm test`: **45/45 geçti** (boss 10, temel ve sistemler 35). Günlük: `npm_test.log`, SHA-256 `3f91a6b4dcb4635efb34b54fc4e7cbdcae9b1ac071886b79a4fddf691ce0d3db`. Özet: `npm_test_ozet.txt`.
+`npm test`: **50/50 geçti** (boss 10 + iki cihaz 5, temel ve sistemler 35). Günlük: `npm_test.log`, SHA-256 `6a0a0172de0988ee8411e83819c8eb0bbbe90175eeab95deb18cbb9da2ef06ab`. Özet: `npm_test_ozet.txt`.
 
 | Test | Kapsam |
 |---|---|
@@ -66,6 +66,7 @@ Her korumayı tek tek kaldırıp ilgili testi çalıştırdım; sonra dosyayı g
 |---|---|
 | `online/supabase/migrations/20261206000004_boss.sql` | `89db9f93161189439089fe0a89ae780e1385a41e5070087f8c1c96352c6eafb4` |
 | `online/db/0004_down.sql` | `0979b66d19058bf96625a1ab073fd99bfff8d4059eeb46e2f3e50eba08e02da2` |
+| `online/test/boss_two_device.test.js` | `f60a18cece81d97274cece77b15d9ef1f6d0e268890aa29c8ae6ab850eeb607a` |
 | `online/test/boss.test.js` | `d427bc42df41ca3544260738bb7da3246112a1b66a31d39c5978bf94655a9006` |
 
 Gizli anahtar yok: günlükte `service_role`, `secret` ya da JWT izi aranmış, bulunmamıştır.
@@ -78,3 +79,12 @@ Gizli anahtar yok: günlükte `service_role`, `secret` ya da JWT izi aranmış, 
 - **E03–E08 ekonomi/XP simülasyonu:** sıradaki iş.
 - **Gerçek Supabase (Q03 uzak), fiziksel Android (Q04), Drive yedeği:** erişim yok, BLOKE/BEKLİYOR.
 - **Ortak dünya bossu:** pilot kişisel instance kullanır; sahte oyuncu eklenmedi.
+
+## S08: iki cihaz, ağ kopması, oturum devri (`test/boss_two_device.test.js`, 5/5)
+Aynı hesabın iki istemcisi ayrı veritabanı bağlantılarından **aynı anda** çağırır (`Promise.allSettled`):
+- S08a farklı anahtarla eşzamanlı B1 bölge 2 girişi → ücret bir kez (−550), tek açık giriş (ikinci istek aynı girişe bağlanır).
+- S08b aynı savaşın iki cihazdan eşzamanlı bitirilmesi → tek ödül (diğeri `KM_ALREADY`), tek ganimet kaydı, generation 1.
+- S08c aynı boss için eşzamanlı iki savaş başlatma → en çok bir zafer ödülü.
+- S08d B3 ağ kopması: aynı anahtarla iki cihazdan tekrar → tek giriş, bilet 4→2 bir kez; girişte tek savaş (benzersiz indeks).
+- S08e oturum devri: yeni cihaz epoch +1 alır, eski cihazın profil yazımı `KM_SESSION`; boss durumu karaktere bağlı, devralan cihaz açık girişe ücretsiz bağlanır.
+Tasarım notu: boss RPC'leri oturum epoch'u istemez; çift ödül/ücret koruması karakter satır kilidi, `generation` ve benzersiz indekslerle sağlanır (testlerle gösterildi). Gerçek iki fiziksel cihaz testi Q04 ile BLOKE.
