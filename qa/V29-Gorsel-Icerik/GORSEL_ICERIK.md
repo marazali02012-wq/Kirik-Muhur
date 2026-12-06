@@ -20,6 +20,13 @@
 - KFS ekran arşivi Drive'da **yok**. Bulunanlar Kırık Mühür ve Arena Forge test paketleri ile kendi önizlemelerimiz.
 - `TRIPO_*.md` ve `TRIPO_ONAYLI_TARZ_REFERANSI_KOLAJ` (05.12) da okundu. Bunlar Tripo'ya gidecek karakter çizimi kuralları: tek karakter, T-poz, efektsiz, şeffaf PNG. Arayüz referansı değil; karakter/boss modeli üretilirken uygulanacak.
 
+**Üçüncü tarama ("daha fazla görsel olmalıydı", 06.12.2026):**
+- Drive: `mimeType contains 'image/'` ile bütün görseller listelendi (~60 dosya). Hepsi Kırık Mühür/Arena/Forge önizlemesi veya karşılaştırması; KFS ekranı yok.
+- Drive `sharedWithMe = true` (görsel, ZIP, klasör): boş. Ad araması (`Screenshot`, `IMG_`, `kung`, `KFS`, `saga`, `referans`): yalnız `Arena_Forge_M01_Yeni_Referans.png`.
+- Depo: bütün uzak dallardaki 617 görsel/ZIP yolu listelendi. KFS görseli yine yalnız `referans/kullanici_gonderileri/` altındaki 47 dosya. `referanslar/*.webp` (4) KFS değil.
+- Kirik-Muhur GitHub sürümleri ve PR ekleri: KFS yok.
+- Diğer 4 depo (Forge-2.5D, Arena-Forge-Pro, arena-forge-online-server, Arena-Forge-Pro2), bütün dallar: KFS yok. Yalnız kendi ekran görüntüleri ve Forge `studio/r70-reference`.
+
 **Eksik (ENGELLİ):** 222 ekranın 175'inin orijinal görüntüsü hiçbir erişilebilir yerde yok. Bu ekranlar yalnız yazılı kayıtlarıyla kullanıldı. Kullanıcı ZIP'leri yüklerse görsel olarak da işlenecek.
 
 ## Kaynak
