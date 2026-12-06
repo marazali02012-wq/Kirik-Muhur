@@ -1,0 +1,51 @@
+
+> kirik-muhur-online@1.0.0 test:e2e
+> node --test --test-concurrency=1 test/*.e2e.js
+
+TAP version 13
+# Stopped services: [supabase_inbucket_kirik-muhur supabase_realtime_kirik-muhur supabase_storage_kirik-muhur supabase_imgproxy_kirik-muhur supabase_pg_meta_kirik-muhur supabase_studio_kirik-muhur supabase_edge_runtime_kirik-muhur supabase_analytics_kirik-muhur supabase_vector_kirik-muhur supabase_pooler_kirik-muhur]
+# Subtest: N03 kayıt, parola ile giriş, yenileme, çıkış (GoTrue)
+ok 1 - N03 kayıt, parola ile giriş, yenileme, çıkış (GoTrue)
+  ---
+  duration_ms: 299.438478
+  type: 'test'
+  ...
+# Subtest: N05 REST üzerinden RLS: A, B'nin satırlarını göremez; doğrudan tablo yazımı reddedilir; anon RPC çağıramaz
+ok 2 - N05 REST üzerinden RLS: A, B'nin satırlarını göremez; doğrudan tablo yazımı reddedilir; anon RPC çağıramaz
+  ---
+  duration_ms: 225.486093
+  type: 'test'
+  ...
+# Subtest: K09 kurcalanmış JWT (sub değiştirilmiş) reddedilir
+ok 3 - K09 kurcalanmış JWT (sub değiştirilmiş) reddedilir
+  ---
+  duration_ms: 185.397484
+  type: 'test'
+  ...
+# Subtest: N09/N13 gerçek HTTP: görev ödülü, B A'nın karakterine dokunamaz, aynı hesap iki cihaz eşzamanlı → tek ödül
+ok 4 - N09/N13 gerçek HTTP: görev ödülü, B A'nın karakterine dokunamaz, aynı hesap iki cihaz eşzamanlı → tek ödül
+  ---
+  duration_ms: 244.766479
+  type: 'test'
+  ...
+# Subtest: X05 gerçek HTTP: olay tabanlı XP Zindanı, ara kayıt, uydurma olay reddi, tek ödül
+ok 5 - X05 gerçek HTTP: olay tabanlı XP Zindanı, ara kayıt, uydurma olay reddi, tek ödül
+  ---
+  duration_ms: 131.677693
+  type: 'test'
+  ...
+# Subtest: N07 gerçek HTTP: kayıt aktarımı önizleme + tek seferlik aktarım
+ok 6 - N07 gerçek HTTP: kayıt aktarımı önizleme + tek seferlik aktarım
+  ---
+  duration_ms: 104.271243
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2761.69476
