@@ -1,0 +1,31 @@
+{
+  "width": 360,
+  "case": "abort",
+  "midFrame": 5,
+  "used": 1,
+  "before": 17,
+  "after": 17,
+  "worldHP": [
+    180,
+    180
+  ],
+  "award": 0,
+  "fromFrame": 64,
+  "observed": {
+    "status": "lost",
+    "wave": 1,
+    "frame": 65,
+    "left": 147.40000000000052,
+    "seed": 467560299,
+    "hp": 0,
+    "alive": 2
+  },
+  "twoReopens": true,
+  "crossFixtureRejected": true,
+  "mutationsRejected": 4,
+  "diff": [
+    "dungeonInterrupted",
+    "savedAt"
+  ],
+  "errors": []
+}
