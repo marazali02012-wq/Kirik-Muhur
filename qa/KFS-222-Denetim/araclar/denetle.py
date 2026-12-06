@@ -58,6 +58,13 @@ for s in S:
 checks += 1
 if sorted(by_ref) != list(range(1, 223)): fails.append('222 ekranın hepsi bir sisteme bağlı değil')
 
+# DERİNLİK (8 adım): her sistem kayıtlı olmalı; TAM sistemde 0 olamaz (çalışmak ≠ tamamlanmak).
+from derinlik import D as DER, ADIM
+for s_ in S:
+    checks += 1
+    if s_['id'] not in DER: fails.append(f"{s_['id']}: derinlik kaydı yok"); continue
+    v = DER[s_['id']][0]
+    if s_['durum'] == 'TAM' and '0' in v: fails.append(f"{s_['id']}: TAM ama derinlik {v} ({''.join(a for a, x in zip(ADIM, v) if x == '0')} eksik)")
 os.makedirs(out, exist_ok=True)
 with open(os.path.join(out, 'KATALOG_222.csv'), 'w', newline='', encoding='utf-8-sig') as f:
     w = csv.writer(f)
@@ -74,6 +81,11 @@ with open(os.path.join(out, 'SISTEM_MATRISI.csv'), 'w', newline='', encoding='ut
                     ' ; '.join(s['var']), ' ; '.join(s['yok']), ' ; '.join(f'{k}={giris[k]["status"]}' for k in s['giris'] if k in giris),
                     s['eksik'], s['cozum'], s['kabul'], s['asama']])
 
+with open(os.path.join(out, 'SISTEM_DERINLIK.csv'), 'w', newline='', encoding='utf-8-sig') as f:
+    w = csv.writer(f); w.writerow(['sistem', 'ad', 'durum'] + list('M_dis_menu S_ic_sekme F_islev K_kaynak T_tuketim B_savas P_kalicilik U_uzun_omur'.split()) + ['puan', 'not'])
+    for s_ in S:
+        v, note = DER[s_['id']]; app = [x for x in v if x != '-']
+        w.writerow([s_['id'], s_['ad'], s_['durum']] + list(v) + [f"{app.count('1')}/{len(app)}", note])
 from collections import Counter
 dur = Counter(s['durum'] for s in S); bay = Counter(b for s in S for b in s['bayrak'])
 ekr = Counter()

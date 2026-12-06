@@ -1,0 +1,68 @@
+﻿sistem,ad,durum,M_dis_menu,S_ic_sekme,F_islev,K_kaynak,T_tuketim,B_savas,P_kalicilik,U_uzun_omur,puan,not
+S01,"Duyuru, sunucu seçimi, yükleme/onarım",SUNUCU,1,-,0,-,-,-,1,-,2/3,Yerel giriş ve kurtarma var; sunucu listesi/duyuru istemciye bağlı değil.
+S02,Karakter seçimi ve yuvaları,KISMİ,1,1,0,-,-,-,1,-,3/4,Tek yuva; çoklu karakter yalnız sunucu.
+S03,"Hikâye kartı, bölüm geçişi, bölge sineması",TAM,1,1,1,-,-,-,1,1,5/5,Bölüm kartları kayıtlı; Sv36 sonrası hikâye yok (S67) → U ileride S67 ile.
+S04,Dış HUD ve sistem açılış ikonları,TAM,1,1,1,-,-,-,1,-,4/4,HUD ve ikon açılışları.
+S05,"NPC konuşması, ödül bildirimi, otomatik devam",TAM,1,1,1,-,-,-,1,-,4/4,"NPC, otomatik devam."
+S06,"Ana/yan görev, toplama, gelişim yolu hedefleri",KISMİ,1,1,1,1,1,1,1,0,7/8,Görev zinciri ~Sv36 biter; 20 tur/av emri var ama ileri hikâye yok (U=0).
+S07,"Çanta, depo, eritme, düzenle",TAM,1,1,1,1,1,1,1,-,7/7,"Çanta 84/depo 72, eritme altın/toz verir."
+S08,Posta,KISMİ,1,1,0,1,1,-,1,-,5/6,Ödül postası taşma için var; oyuncu postası yok (F=0 sosyal posta).
+S09,"Eşya kartı, karşılaştırma, rastgele üstün nitelik",KISMİ,1,1,1,0,-,1,1,-,5/6,Karşılaştırma var; rastgele üstün nitelik (ref 200) yok → T yok.
+S10,"Rol ekranı, temel/üstün özellikler",KISMİ,1,1,1,-,0,1,1,1,6/7,Rol ekranı; üstün nitelikler (isabet/kaçınma) savaşta yok (B=0... kısmen) → T yok.
+S11,İtibar/ustalık ilerlemesi (Wuxun) ve kahraman jetonu,KISMİ,1,0,0,0,0,0,1,0,2/8,İtibar/Wuxun yalnız iz; jeton kazanımı/füzyonu yok.
+S12,"Dekor koleksiyonu (kıyafet, silah görünümü, formasyon, çerçeve, balon, pelerin)",KISMİ,1,1,1,1,0,0,1,1,6/8,"Kostüm/silah görünümü yalnız görünüm; koleksiyon gücü yok (B=0), tüketim yok."
+S13,Unvanlar,YOK,1,0,0,0,0,0,0,0,1/8,Yer tutucu görünür.
+S14,"Pet (yoldaş): seviye, yıldız, beceri, şekil, evrim/ekipman",KISMİ,1,1,1,1,1,1,1,0,7/8,Pet Sv1–10; evrim yok → Sv10 sonrası U=0 (V30 planı: Sv/5 tavan + 9 evrim).
+S15,"Binek: kazanım, sürüş, seviye, ekipman, evrim",KISMİ,1,1,1,1,1,1,1,0,7/8,"Binek Sv1–10, geyik özü toz ikamesi; evrim/ekipman yok."
+S16,"Kanat: kazanım, yükseltme, gizle, şekil, beceri, boss şekilleri",KISMİ,1,1,1,1,1,1,1,0,7/8,Kanat 3 tür × 10; kanat özü tüketir; şekil/beceri yok.
+S17,"Şekil koleksiyonları (büyü, kadim asker, savaşçı özü)",YOK,0,0,0,0,0,0,0,0,0/8,Yer tutucu.
+S18,Birinci dönüş / sınıf ilerlemesi ve sınıf değiştirme,KISMİ,1,1,0,1,0,1,1,0,5/8,9 terfi; sınıf değiştirme yok; ikinci dönüş ileri aşaması yok.
+S19,"Aktif beceriler, otomatik sıra, yetenek ağacı",KISMİ,1,1,1,1,1,1,1,0,7/8,"4 beceri × 10, yetenek 45 puan → U=0; H01 iç etiket."
+S20,Pasif beceri kitapları (kule/seviye şartlı),KISMİ,1,1,1,1,1,1,1,0,7/8,12 pasif kitap; son kitap Sv240/kat 225 → Sv240–500 ve Peri için yeni kitap yok.
+S21,Disiplin hedefleri (savunma eşiği) ve meydan okuma kitabı,TAM,1,1,1,1,1,1,1,1,8/8,8 disiplin eşiği Sv20→500 (savunma 35→1000); Sv500'e kadar hedef var.
+S22,Demirci / güçlendirme (yuva bazlı),TAM,1,1,1,1,1,1,1,1,8/8,"Yuva bazlı güçlendirme tavanı min(100,5R); av altınıyla 730 günde ~79/100 (simülasyon) → uzun ömür var."
+S23,Mücevher (elmas) işleme,KISMİ,1,1,1,1,1,1,1,0,7/8,Mücevher 3 tür × 12; 1 yuva/eşya; B2 mücevheri tüketir. 12 sonrası yok ama 3^11 maliyet fiilen uzun.
+S24,"Ekipman füzyonu, yıldız/renk, özel geçiş taşları",KISMİ,1,1,1,1,1,1,1,1,8/8,"Füzyon deterministik; 5★ yolu kule 4★ (R20+) ile 285. günde tam 5★ (S0) → çok hızlı, DENGE."
+S25,Setler ve set taşı,KISMİ,1,1,0,1,0,1,1,0,5/8,Set ilk 6 yuva 2/4/6; set taşı yok (T=0).
+S26,"Kader taşları: yuva, yükselt, erit, füzyon, çıkar",KISMİ,1,1,1,1,1,1,1,0,7/8,"Kader 6 taş, 3 yuva (kule 1/3/5. kat) → 5. kattan sonra yuva yok."
+S27,"Mühür Kulesi (500 kat), ilk zafer, kader açılımı",TAM,1,1,1,1,1,1,1,1,8/8,Mühür Kulesi 500 kat; günlük ekipman ödülü; kat Sv500.
+S28,"İlahi silah, gizli silah, enstrüman, kadim silah koleksiyonu",KISMİ,1,0,0,0,0,0,0,0,1/8,Enstrüman/gizli silah yer tutucu; ilahi silah yok.
+S29,Meridyen (boss kaynaklı nitelik düğümleri),KISMİ,1,1,1,1,1,1,1,0,7/8,6 meridyen düğümü; sonlu.
+S30,Ruh donanımı,KISMİ,1,1,1,1,1,1,1,0,7/8,4 ruh parçası; sonlu.
+S31,"İç zırh katmanı (ayrı ekipman, sandık, soğuk dövme)",YOK,0,0,0,0,0,0,0,0,0/8,İç zırh yok.
+S32,Canavar (pet) ekipmanı ve yüksek kutu,YOK,0,0,0,0,0,0,0,0,0/8,Canavar ekipmanı yok.
+S33,Dönüşüm ve dönüşüm setleri,YOK,1,0,0,0,0,0,0,0,1/8,Dönüşüm yer tutucu.
+S34,Peri (500 sonrası 100 seviye),KISMİ,1,1,0,1,1,1,1,0,6/8,Peri 1–100 XP; Peri içeriği (boss/harita) yok; tüketim yok.
+S35,"Hikâye zindanı (dalga + boss, süreli)",EKSİK,1,0,0,0,0,0,0,0,1/8,Hikâye zindanı yer tutucu.
+S36,"XP zindanı (deneme alanı), bilet, ilham",KISMİ,1,1,1,1,1,1,1,1,8/8,"XP Zindanı 4 zorluk, Sınav Mührü 10 kırık + 200 altın; XP tavansız."
+S37,Kaynak zindanları ve zorluk kademeleri,KISMİ,1,1,1,1,1,1,1,0,7/8,Hazine/Demir Mahzen; Demir Mahzen R≤8 (Sv100 sınırı) → U=0; zorluk yok.
+S38,"Takım zindanları (2 kişilik, ortalama seviye)",SUNUCU,0,0,0,0,0,0,0,0,0/8,Takım zindanı sunucu.
+S39,"Dünya/elit boss katmanları, yeniden doğma, ganimet günlüğü",KISMİ,1,1,1,1,1,1,1,0,7/8,B1/B2/B3 8 aile Sv20–150; Sv151–500 ailesi yok → U=0.
+S40,Kişisel boss ve bilet,KISMİ,1,1,1,1,1,1,1,0,7/8,Kişisel boss 2 hak + bilet; ödül Sv150 ile sınırlı.
+S41,"Arena (rakip listesi, günlük hak, sıra ödülü)",EKSİK,1,0,0,0,0,0,0,0,1/8,Solo Arena yer tutucu.
+S42,"Takım turnuvası, kamp savaşı, çapraz sunucu, diriltme hapı",SUNUCU,0,0,0,0,0,0,0,0,0/8,Sunucu.
+S43,"Günlük görevler, aktiflik puanı, günlük ödül görevi",KISMİ,1,1,1,1,1,1,1,0,7/8,Günlük ödüller sabit 30–200 altın; seviye ölçeği yok.
+S44,Akın (temizlenmiş içerik hızlı tamamlama),KISMİ,1,1,1,1,0,0,1,0,5/8,Akın kısmi.
+S45,Etkinlik takvimi (saat×gün),KISMİ,1,1,1,1,-,0,1,0,5/7,Takvim; zamanlama regresyonu doğrulanmadı.
+S46,"Giriş ödülleri: 7 gün, aylık, toplam giriş",KISMİ,1,1,1,1,0,1,1,0,6/8,Giriş ödülleri; aylık/toplam yok.
+S47,Seviye ödülleri,KISMİ,1,1,1,1,0,0,1,0,5/8,Seviye ödülü yalnız Sv5/10/15.
+S48,"Başarılar (kategori puanı, eşik ödülü)",YOK,0,0,0,0,0,0,0,0,0/8,Başarılar yok.
+S49,Ödül merkezi,TAM,1,1,1,1,-,1,1,-,6/6,Ödül merkezi.
+S50,"Mağazalar (günlük sınırlı, altın, onur, etkinlik, haftalık)",YOK,0,0,0,0,0,0,0,0,0/8,Mağaza yok.
+S51,Para birimleri ve ayrı defterler,KISMİ,1,1,1,1,0,1,1,0,6/8,Altın/toz/malzeme defteri; ayrı para birimleri (onur vb.) yok; toz birikiyor (simülasyon 970 bin).
+S52,"Sandıklar / kutular (seçmeli, rastgele)",YOK,0,0,0,0,0,0,0,0,0/8,Sandık yok.
+S53,EXP iksiri ve dünya seviyesi bonusu,YOK,0,0,0,0,0,0,0,0,0/8,EXP iksiri yok.
+S54,Çevrim dışı eğitim,TAM,1,1,1,1,-,1,1,1,7/7,Çevrim dışı 1200 dk; XP + yeşim kırığı.
+S55,Uçan ayakkabı (görev hedefine ışınlanma),TAM,1,1,1,1,-,1,1,-,6/6,Uçan ayakkabı 99.
+S56,Kaynak kurtarma (kaçırılan günlük),YOK,0,0,0,0,0,0,0,0,0/8,Kaynak kurtarma yok.
+S57,"Hazine avı, anahtar, puan takası",YOK,0,0,0,0,0,0,0,0,0/8,Hazine avı yok (O37).
+S58,"Sınırlı/festival etkinlikleri, üretim (takas tarifi)",YOK,0,0,0,0,0,0,0,0,0/8,Festival yok.
+S59,Sıralamalar,SUNUCU,0,0,1,1,-,1,1,-,4/6,Sıralama yalnız sunucuda; oyunda ekran yok.
+S60,Lonca,SUNUCU,0,0,0,0,0,0,0,0,0/8,Lonca yok.
+S61,"Sosyal: arkadaş, hediye/çiçek, cazibe, ilişki, casus",SUNUCU,0,0,0,0,0,0,0,0,0/8,Sosyal yok (O38).
+S62,Takım kurma,SUNUCU,0,0,0,0,0,0,0,0,0/8,Takım yok.
+S63,Sohbet,SUNUCU,0,0,0,0,0,0,0,0,0/8,Sohbet yok.
+S64,"Ayarlar (ses, görüntü, dil, çevrim dışı tercih)",KISMİ,1,1,1,-,-,-,1,-,4/4,Ayarlar kısmi.
+S65,Ad değiştirme,YOK,0,0,0,0,0,0,0,0,0/8,Ad değiştirme yok.
+S66,"Ücretli paketler, yükleme hedefleri, VIP satışı",KAPSAM_DISI,-,-,-,-,-,-,-,-,0/0,Kapsam dışı (T06).
+S67,"Dünya haritası, rota, bölge 5–7 içeriği",KISMİ,1,1,1,0,0,0,1,0,4/8,Harita 1–4 bölge; 5–7 içeriği yok.

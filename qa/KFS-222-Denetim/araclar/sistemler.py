@@ -123,8 +123,8 @@ sistem(id='S19', ad='Aktif beceriler, otomatik sıra, yetenek ağacı', refs=[11
   eksik='Beceri tavanı 10 ve yetenek puanı 45 → Sv225 sonrası yeni puan yok; Sv8 sonrası yeni aktif beceri yok.',
   cozum='Beceri tavanını terfi kademesine bağla (kademe×10); dönüşlerde 2 yeni beceri; yetenek puanı tavanı 100 (Sv500).',
   kabul='Sv225→230: yeni puan gelir; beceri tavanı terfi sonrası artar; mevcut kayıttaki beceri seviyeleri korunur.', asama='A5')
-sistem(id='S20', ad='Pasif beceri kitapları (kule/seviye şartlı)', refs=[77], e='',
-  durum='TAM', kod='KM194_BOOKS 12 kitap, Sv50+ ve kule katı şartı.', var=['KM194_BOOKS'],
+sistem(id='S20', ad='Pasif beceri kitapları (kule/seviye şartlı)', refs=[77], e='', bayrak=['ILERI'],
+  durum='KISMİ', kod='KM194_BOOKS 12 kitap, Sv50+ ve kule katı şartı.', var=['KM194_BOOKS'],
   eksik='—', cozum='—', kabul='Mevcut pasif testleri.', asama='—')
 sistem(id='S21', ad='Disiplin hedefleri (savunma eşiği) ve meydan okuma kitabı', refs=[31,75,76], e='',
   durum='TAM', kod='KM3166_TRIALS 8 disiplin, Sv20→500, savunma 35→1000.', var=['KM3166_TRIALS'],
@@ -218,8 +218,8 @@ sistem(id='S39', ad='Dünya/elit boss katmanları, yeniden doğma, ganimet günl
   var=['KM27_DEFS', 'km27Log', 'KM3104_WORLD', 'KM3102_ELITE'], giris={'worldboss': 'Sunucu gerekli'},
   eksik='Bölge 3–7 için 19 boss ailesi eksik (qa/V29-Denetimler); ortak dünya bossu istemciye bağlı değil.',
   cozum='BOSS-E08 planındaki 19 aile; ortak boss A6.', kabul='Her bölgede ≥3 aile; hak bitince hasar 0 (sunucu testi boss.test.js).', asama='A4')
-sistem(id='S40', ad='Kişisel boss ve bilet', refs=[157,203,204,205], e='KFS-E19',
-  durum='TAM', kod='B3 (KM27_DEFS z=3), KM3103_DAILY_TICKETS, 2 bilet giriş (qa/P4).', var=['KM3103_DAILY_TICKETS'],
+sistem(id='S40', ad='Kişisel boss ve bilet', refs=[157,203,204,205], e='KFS-E19', bayrak=['ILERI'],
+  durum='KISMİ', kod='B3 (KM27_DEFS z=3), KM3103_DAILY_TICKETS, 2 bilet giriş (qa/P4).', var=['KM3103_DAILY_TICKETS'],
   eksik='—', cozum='—', kabul='qa/P4-Kisisel-Boss-Bileti, V27.', asama='—')
 sistem(id='S41', ad='Arena (rakip listesi, günlük hak, sıra ödülü)', refs=[116,117,139,140,141,216], e='KFS-E31',
   durum='EKSİK', kod='XP Arena PvE (KM3132_XPA, günde 3). Solo Arena plan; PvP sunucu.',

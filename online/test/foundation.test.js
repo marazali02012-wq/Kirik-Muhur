@@ -15,7 +15,8 @@ test('N05 yetki denetimi: tüm km tablolarında RLS açık, istemciye yazma yetk
     from pg_class c join pg_namespace n on n.oid = c.relnamespace
     where n.nspname = 'public' and c.relname like 'km\\_%' and c.relkind = 'r'`);
   // 0001–0003: 13 tablo; 0004 (boss): +8 tablo; 0005 (V29 sıralama): +3. Yeni tablo eklenince bu liste bilinçli güncellenir.
-  assert.equal(t.rows.length, 24);
+  assert.equal(t.rows.length, 26);                                              // +2: km_gear_fragment, km_loot_pity (0007)
+  for (const n of ['km_gear_fragment', 'km_loot_pity']) assert.ok(t.rows.some((r) => r.relname === n), n);
   for (const n of ['km_rank_season', 'km_rank_snapshot', 'km_rank_claim']) assert.ok(t.rows.some((r) => r.relname === n), n);
   for (const n of ['km_boss_region', 'km_boss_catalog', 'km_boss_loot', 'km_vip_entitlement', 'km_boss_admission',
     'km_boss_spawn', 'km_boss_fight', 'km_loot_log']) assert.ok(t.rows.some((r) => r.relname === n), n);

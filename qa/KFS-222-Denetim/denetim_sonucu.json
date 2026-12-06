@@ -1,22 +1,22 @@
 {
- "kontrol": 178,
+ "kontrol": 245,
  "hata": [],
  "sistem_durum": {
   "SUNUCU": 8,
-  "KISMİ": 31,
-  "TAM": 12,
+  "KISMİ": 33,
+  "TAM": 10,
   "YOK": 13,
   "EKSİK": 2,
   "KAPSAM_DISI": 1
  },
  "bayrak": {
-  "ILERI": 13,
+  "ILERI": 15,
   "EKONOMI": 3
  },
  "ekran_durum_en_kotu": {
   "SUNUCU": 32,
-  "TAM": 34,
-  "KISMİ": 107,
+  "TAM": 29,
+  "KISMİ": 112,
   "YOK": 36,
   "KAPSAM_DISI": 5,
   "EKSİK": 8
