@@ -1,0 +1,49 @@
+{
+  "width": 393,
+  "case": "synthetic",
+  "browser": "141.0.7390.37",
+  "trustedNative": false,
+  "visibility": [
+    [
+      "hidden",
+      true,
+      false,
+      5,
+      2
+    ],
+    [
+      "visible",
+      false,
+      false,
+      5,
+      2
+    ]
+  ],
+  "observed_hidden_seconds": 3.026,
+  "frame": [
+    5,
+    5,
+    5,
+    6,
+    6
+  ],
+  "left": [
+    149.80000000000004,
+    149.80000000000004,
+    149.80000000000004,
+    149.76000000000005
+  ],
+  "rng": [
+    18383141,
+    18383141,
+    18383141
+  ],
+  "used": 1,
+  "worldXP": 17,
+  "worldHP": 180,
+  "sameDurableAndRuntime": true,
+  "closeReplayed": true,
+  "exactNextFrame": true,
+  "unchangedGetterEventDidNotPause": true,
+  "errors": []
+}

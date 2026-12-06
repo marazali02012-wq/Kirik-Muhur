@@ -1,0 +1,2 @@
+NATIVE NOT OBSERVED AT TAB ACTIVATION: {'visibility': 'visible', 'hidden': False, 'events': [], 'clockOn': True, 'frame': 5}
+playwright._impl._errors.TimeoutError: Page.wait_for_function: Timeout 3500ms exceeded.

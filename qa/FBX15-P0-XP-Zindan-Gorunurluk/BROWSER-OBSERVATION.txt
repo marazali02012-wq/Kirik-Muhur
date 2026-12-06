@@ -1,0 +1,16 @@
+1. Chromium Headless Shell 141.0.7390.37, two private QA tabs:
+   after explicit bring_to_front() on tab 2: tab 1 visibility=visible, events=[]
+   after the browser (CDP) minimizes its test window: visibility=visible, events=[]
+   back to tab 1: visibility=visible, events=[]
+   The live XP dungeon fixture also does not receive a native hidden state.
+2. Chromium CDP Page.setWebLifecycleState(frozen/active): visibility=visible, events=[]
+   Data-document navigation and back: fresh document; no BFCache evidence.
+3. Verified full Chrome for Testing 141.0.7390.37 archive launched with fresh profile:
+   process_singleton_posix.cc: socket() failed: Operation not permitted.
+4. Verified Debian Xvfb isolated virtual display cannot establish listening sockets,
+   including on the separately approved attempt. No user browser was involved.
+5. Verified Mozilla Firefox 140.5.0esr got as far as headless startup; Geckodriver 0.36.0
+   timed out opening a clean session, and direct Firefox BiDi did not expose a listener.
+   No real-tab result exists from that attempt.
+No native background visibility evidence. Synthetic test uses explicit document getters
+and emits an untrusted DOM event; the durable IndexedDB and actual 40ms game tick are real.
