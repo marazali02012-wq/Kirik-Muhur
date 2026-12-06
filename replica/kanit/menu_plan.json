@@ -1,0 +1,150 @@
+{
+ "items": [
+  {
+   "label": "gear:1:screen",
+   "placeholder": null,
+   "text": "Yükselt × Çanta Demirci İlahi donanım ◆ Mücevher ⛨ Setler Mühür Kılıcı Silah yuvası • 1. Aşama ↑ Sıradaki +1 Mevcut +0 ◆ 20 altın 1 ruh tozu Özellik bonusu SAL +0 → +1 SA"
+  },
+  {
+   "label": "gear:1:gems",
+   "placeholder": null,
+   "text": "EKİPMAN / DEMİRCİ MÜCEVHERLER × Demirci Mücevher Setler ⚔ +0 ⛨ +0 ♥ +0 Altın 4509 · Ruh tozu 3 Henüz kayıtlı mücevher işlemi yok. Donanım yuvaları ◇ Silah Boş ◇ Kask Ekip"
+  },
+  {
+   "label": "gear:1:sets",
+   "placeholder": null,
+   "text": "EKİPMAN / DEMİRCİ EKİPMAN SETLERİ × Demirci Mücevher Setler ⚔ +0 ⛨ +0 ♥ +0 Kuşanılan setler İlk altı ekipman yuvasındaki aynı kademe Nadir veya üzeri eşyalar sayılır. 2 /"
+  },
+  {
+   "label": "gear:1:craft",
+   "placeholder": null,
+   "text": "DONANIM FÜZYONU × ‹ Demirci Çanta Zindan bileti Silah Silah Zırh ve donanım Kask Zırh Eldiven Çizme Bacaklık Aksesuar Tılsım Kolye Yüzük Küpe Kademe 1 · Sv1 · Çırak 2 · S"
+  },
+  {
+   "label": "gear:2:screen",
+   "placeholder": null,
+   "text": "DONANIM ATÖLYESİ EKİPMAN × Çanta Demirci İlahi donanım Altın 4509 Ruh tozu 3 Çanta 3/84 ⚔ İlahi silah İlahi Mühür · kalıcı nitelikler Açık › ✷ Gizli silah Özel donanım Me"
+  },
+  {
+   "label": "gear:2:divine",
+   "placeholder": null,
+   "text": "‹ EKİPMAN × Kapat İLAHİ MÜHÜR ✦ İlahi Mühür · Kademe 1 Kalıcı ilahi donanım Kazanıldı · otomatik etkin Hikâye 28/28 Gerçek özellik bonusu Saldırı +10 → +13 Savunma +5 → +"
+  },
+  {
+   "label": "gear:2:hiddenweapon",
+   "placeholder": null,
+   "text": "EKİPMAN / İlahi donanım Gizli silah × Mekanik hazırlanıyor Özel donanım Mekanik henüz bağlı değil; maliyet veya ödül uygulanmıyor. ŞİMDİLİK KAPALI‹ EKİPMAN MENÜSÜNE DÖN"
+  },
+  {
+   "label": "gear:2:instrument",
+   "placeholder": null,
+   "text": "EKİPMAN / İlahi donanım Enstrüman × Mekanik hazırlanıyor İleri donanım Mekanik henüz bağlı değil; maliyet veya ödül uygulanmıyor. ŞİMDİLİK KAPALI‹ EKİPMAN MENÜSÜNE DÖN"
+  },
+  {
+   "label": "growth:0:screen",
+   "placeholder": null,
+   "text": "GÜÇLENME YOLU GELİŞİM × Gelişim yolu Pet Binek Kostüm Kanat Mühür Disiplinleri · 0/8 Hikâye 46 Seviye 160 Güç 2497 GELİŞİM YOLU ↗ Gelişim hedefleri Yan hedefler ve ödülle"
+  },
+  {
+   "label": "growth:0:progress",
+   "placeholder": null,
+   "text": "✦ KIRIK MÜHÜR • GELİŞİM Mühür Muhafızı • Seviye 160 • Gerçek oyun verileri 2497 GÜÇ 160 SEVİYE 46/46 HİKÂYE AÇILIŞ YOLU · Sistemler ve şartlar › ◇ KADER · 1. kat zaferi g"
+  },
+  {
+   "label": "growth:0:spirit",
+   "placeholder": null,
+   "text": "‹ Geri × Kapat RUH DONANIMI KUŞANILAN 0/4 RUH PARÇASI 0 SAVAŞ GÜCÜ 2497 Kor Pençesi Kilitli Kül Siperi Kilitli Ruh yuvaları Kolos Kalbi Kilitli Kadim Mühür Kilitli Kor Pe"
+  },
+  {
+   "label": "growth:0:warspirit",
+   "placeholder": null,
+   "text": "GELİŞİM / Gelişim yolu Savaş ruhları × Mekanik hazırlanıyor Savaş etkileri Mekanik henüz bağlı değil; maliyet veya ödül uygulanmıyor. ŞİMDİLİK KAPALI‹ GELİŞİM MENÜSÜNE DÖ"
+  },
+  {
+   "label": "growth:1:screen",
+   "placeholder": null,
+   "text": "GELİŞİM / PET Ruh Tilkisi × Gelişim yolu Pet Binek Kostüm Kanat Dinleniyor ↻ Modeli döndür ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ SEVİYE 1 / 10 Altın 4509 Ruh tozu 3 Gerçek etkiler Mevcut →"
+  },
+  {
+   "label": "growth:1:petevo",
+   "placeholder": null,
+   "text": "GELİŞİM / Pet Pet evrimi ve ekipmanı × Mekanik hazırlanıyor Gelişim ve pasif etkiler Mekanik henüz bağlı değil; maliyet veya ödül uygulanmıyor. ŞİMDİLİK KAPALI‹ GELİŞİM M"
+  },
+  {
+   "label": "growth:1:beast",
+   "placeholder": null,
+   "text": "GELİŞİM / Pet İlahi yaratıklar × Mekanik hazırlanıyor Toplama ve evrim Mekanik henüz bağlı değil; maliyet veya ödül uygulanmıyor. ŞİMDİLİK KAPALI‹ GELİŞİM MENÜSÜNE DÖN"
+  },
+  {
+   "label": "growth:2:screen",
+   "placeholder": null,
+   "text": "GELİŞİM / BİNEK Ay Işığı Geyiği × Gelişim yolu Pet Binek Kostüm Kanat Dinleniyor ↻ Modeli döndür ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ SEVİYE 1 / 10 Altın 4509 Ruh tozu 3 Gerçek etkiler Me"
+  },
+  {
+   "label": "growth:2:mountevo",
+   "placeholder": null,
+   "text": "GELİŞİM / Binek Binek evrimi × Mekanik hazırlanıyor Gelişim ve görünüm Mekanik henüz bağlı değil; maliyet veya ödül uygulanmıyor. ŞİMDİLİK KAPALI‹ GELİŞİM MENÜSÜNE DÖN"
+  },
+  {
+   "label": "growth:3:screen",
+   "placeholder": null,
+   "text": "GELİŞİM / KOLEKSİYON KOSTÜMLER × Gelişim yolu Pet Binek Kostüm Kanat ‹ ÖNİZLEME · 0° › Altın 4509 · Ruh tozu 3 ◆ Gezgin Pelerini Sv 3 açılır ◆ Gölge Pelerini Sv 8 açılır "
+  },
+  {
+   "label": "growth:4:screen",
+   "placeholder": null,
+   "text": "GELİŞİM / KOLEKSİYON KANATLAR × Kahraman Kanatlar Gelişim ‹ ÖNİZLEME · 0° › Kanat modeli Karakter üzerinde Takılı kanat yok Gizle Altın 4509 · Ruh tozu 3 ✧ Şafak Kanatlar"
+  },
+  {
+   "label": "hero:1:screen",
+   "placeholder": null,
+   "text": "✦ BECERİLER ‹ Oyuna dön Karakter Beceri Kader Sv 160 • Ruh 68/1022 • 4509 altın • 3 toz Normal saldırı · 511 ATK · 2 hedef (ikinci %40) · 76 menzil · 0,76 sn ✦ Keskin Müh"
+  },
+  {
+   "label": "hero:2:screen",
+   "placeholder": null,
+   "text": "KAHRAMAN DEFTERİ KAHRAMAN × Karakter Beceri Kader KADER ❖ Kader taşları Kader taşları · 0/3 yuva Kilitli · Mühür Kulesi 1. kat zaferi › ◇ Meridyen Boss zaferleri · ruh öz"
+  },
+  {
+   "label": "hero:2:fate",
+   "placeholder": null,
+   "text": "◇ KADER × ‹ Mühür Kulesi ‹ KAHRAMAN İşle Erit Füzyon ✧ 0/3 yuva 0/500 kat 🔒 Kat 1 🔒 Kat 3 🔒 Kat 5 Sonraki yuva: 1. kat zaferi Saldırı +0 Savunma +0 Azami can +0 Kader "
+  },
+  {
+   "label": "hero:2:meridian",
+   "placeholder": null,
+   "text": "‹ KAHRAMAN × Kapat MERİDYEN YOLU ✧ 1. düğüm ◇ 2. düğüm ◇ 3. düğüm ◇ 4. düğüm ◇ 5. düğüm ◇ 6. düğüm 0/6 düğüm · Ruh özü 0 Kül Lordu veya Kadim Kolos zaferi: +1 ruh özü. Sa"
+  },
+  {
+   "label": "event:1:tab",
+   "placeholder": null,
+   "text": "GÜNLÜK PLAN · 1 hazır ödül ETKİNLİK × Günlük Takvim Ödüller Sefer Günlük yenilenme 18:07:54 Haftalık 18:07:54 Haftalık giriş takvimi Pt — 30 Kas Sa — 1 Ara Ça — 2 Ara Pe "
+  },
+  {
+   "label": "event:2:tab",
+   "placeholder": null,
+   "text": "GÜNLÜK PLAN · 1 hazır ödül ETKİNLİK × Günlük Takvim Ödüller Sefer Günlük yenilenme 18:07:53 Haftalık 18:07:53 Hazır 1 Alındı 0 Süresi geçti 1 HEPSİNİ AL (1) Günlük ödülle"
+  },
+  {
+   "label": "event:3:tab",
+   "placeholder": null,
+   "text": "GÜNLÜK PLAN · 1 hazır ödül ETKİNLİK × Günlük Takvim Ödüller Sefer Günlük yenilenme 18:07:53 Haftalık 18:07:53 HİKÂYE SONRASI Günlük sefer 0/3 tamamlandı · Her sefer ayrı "
+  },
+  {
+   "label": "hero:km3143Rank",
+   "placeholder": null,
+   "text": "KAHRAMAN / GELİŞİM SINIF TERFİLERİ × Karakter Beceri Kader Terfiler Yetenekler Mühür Muhafızı Terfi 0 / 9 Sv 160 · Güç 2497 ⚔ +0 ⛨ +0 ♥ +0 SONRAKİ TERFİ Çıraklıktan çıkış"
+  },
+  {
+   "label": "hero:km3143Costume",
+   "placeholder": null,
+   "text": "GELİŞİM / KOLEKSİYON KOSTÜMLER × Gelişim yolu Pet Binek Kostüm Kanat ‹ ÖNİZLEME · 0° › Altın 4509 · Ruh tozu 3 ◆ Gezgin Pelerini Sv 3 açılır ◆ Gölge Pelerini Sv 8 açılır "
+  },
+  {
+   "label": "hero:km3143Wing",
+   "placeholder": null,
+   "text": "GELİŞİM / KOLEKSİYON KANATLAR × Kahraman Kanatlar Gelişim ‹ ÖNİZLEME · 0° › Kanat modeli Karakter üzerinde Takılı kanat yok Gizle Altın 4509 · Ruh tozu 3 ✧ Şafak Kanatlar"
+  }
+ ],
+ "errors": []
+}

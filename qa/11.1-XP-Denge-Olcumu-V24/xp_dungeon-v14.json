@@ -1,0 +1,282 @@
+[
+ {
+  "content": "xp_dungeon",
+  "gear": "v14",
+  "diff": 0,
+  "level": 10,
+  "hero": {
+   "tier": 2,
+   "atk": 182,
+   "def": 185,
+   "hp": 431,
+   "power": 767
+  },
+  "entered": true,
+  "errors": [],
+  "enemies": [
+   {
+    "hp": 204,
+    "atk": 15,
+    "def": 7
+   },
+   {
+    "hp": 204,
+    "atk": 15,
+    "def": 7
+   }
+  ],
+  "status": "won",
+  "wave": 3,
+  "diffRun": 0,
+  "gameSec": 6.3,
+  "hpLeft": 424,
+  "xpPrize": 760,
+  "levelNeed": 950,
+  "levelShare": 0.8
+ },
+ {
+  "content": "xp_dungeon",
+  "gear": "v14",
+  "diff": 0,
+  "level": 30,
+  "hero": {
+   "tier": 5,
+   "atk": 365,
+   "def": 363,
+   "hp": 871,
+   "power": 1558
+  },
+  "entered": true,
+  "errors": [],
+  "enemies": [
+   {
+    "hp": 464,
+    "atk": 34,
+    "def": 19
+   },
+   {
+    "hp": 464,
+    "atk": 34,
+    "def": 19
+   }
+  ],
+  "status": "won",
+  "wave": 3,
+  "diffRun": 0,
+  "gameSec": 6.4,
+  "hpLeft": 864,
+  "xpPrize": 2280,
+  "levelNeed": 2850,
+  "levelShare": 0.8
+ },
+ {
+  "content": "xp_dungeon",
+  "gear": "v14",
+  "diff": 1,
+  "level": 30,
+  "hero": {
+   "tier": 5,
+   "atk": 365,
+   "def": 363,
+   "hp": 871,
+   "power": 1558
+  },
+  "entered": true,
+  "errors": [],
+  "enemies": [
+   {
+    "hp": 742,
+    "atk": 45,
+    "def": 19
+   },
+   {
+    "hp": 742,
+    "atk": 45,
+    "def": 19
+   }
+  ],
+  "status": "won",
+  "wave": 3,
+  "diffRun": 1,
+  "gameSec": 6.1,
+  "hpLeft": 863,
+  "xpPrize": 2850,
+  "levelNeed": 2850,
+  "levelShare": 1.0
+ },
+ {
+  "content": "xp_dungeon",
+  "gear": "v14",
+  "diff": 1,
+  "level": 50,
+  "hero": {
+   "tier": 6,
+   "atk": 468,
+   "def": 435,
+   "hp": 1271,
+   "power": 2022
+  },
+  "entered": true,
+  "errors": [],
+  "enemies": [
+   {
+    "hp": 1158,
+    "atk": 71,
+    "def": 31
+   },
+   {
+    "hp": 1158,
+    "atk": 71,
+    "def": 31
+   }
+  ],
+  "status": "won",
+  "wave": 3,
+  "diffRun": 1,
+  "gameSec": 6.8,
+  "hpLeft": 1262,
+  "xpPrize": 4750,
+  "levelNeed": 4750,
+  "levelShare": 1.0
+ },
+ {
+  "content": "xp_dungeon",
+  "gear": "v14",
+  "diff": 2,
+  "level": 80,
+  "hero": {
+   "tier": 7,
+   "atk": 598,
+   "def": 518,
+   "hp": 1861,
+   "power": 2629
+  },
+  "entered": true,
+  "errors": [],
+  "enemies": [
+   {
+    "hp": 2674,
+    "atk": 142,
+    "def": 49
+   },
+   {
+    "hp": 2674,
+    "atk": 142,
+    "def": 49
+   }
+  ],
+  "status": "won",
+  "wave": 3,
+  "diffRun": 2,
+  "gameSec": 13.8,
+  "hpLeft": 1843,
+  "xpPrize": 9120,
+  "levelNeed": 7600,
+  "levelShare": 1.2
+ },
+ {
+  "content": "xp_dungeon",
+  "gear": "v14",
+  "diff": 2,
+  "level": 110,
+  "hero": {
+   "tier": 8,
+   "atk": 730,
+   "def": 602,
+   "hp": 2451,
+   "power": 3241
+  },
+  "entered": true,
+  "errors": [],
+  "enemies": [
+   {
+    "hp": 3610,
+    "atk": 192,
+    "def": 67
+   },
+   {
+    "hp": 3610,
+    "atk": 192,
+    "def": 67
+   }
+  ],
+  "status": "won",
+  "wave": 3,
+  "diffRun": 2,
+  "gameSec": 15,
+  "hpLeft": 2432,
+  "xpPrize": 12540,
+  "levelNeed": 10450,
+  "levelShare": 1.2
+ },
+ {
+  "content": "xp_dungeon",
+  "gear": "v14",
+  "diff": 3,
+  "level": 150,
+  "hero": {
+   "tier": 10,
+   "atk": 932,
+   "def": 748,
+   "hp": 3251,
+   "power": 4163
+  },
+  "entered": true,
+  "errors": [],
+  "enemies": [
+   {
+    "hp": 7084,
+    "atk": 325,
+    "def": 91
+   },
+   {
+    "hp": 7084,
+    "atk": 325,
+    "def": 91
+   }
+  ],
+  "status": "won",
+  "wave": 3,
+  "diffRun": 3,
+  "gameSec": 19.6,
+  "hpLeft": 2204,
+  "xpPrize": 20520,
+  "levelNeed": 14250,
+  "levelShare": 1.44
+ },
+ {
+  "content": "xp_dungeon",
+  "gear": "v14",
+  "diff": 3,
+  "level": 200,
+  "hero": {
+   "tier": 12,
+   "atk": 1164,
+   "def": 901,
+   "hp": 4241,
+   "power": 5229
+  },
+  "entered": true,
+  "errors": [],
+  "enemies": [
+   {
+    "hp": 9359,
+    "atk": 429,
+    "def": 121
+   },
+   {
+    "hp": 9359,
+    "atk": 429,
+    "def": 121
+   }
+  ],
+  "status": "won",
+  "wave": 3,
+  "diffRun": 3,
+  "gameSec": 20.9,
+  "hpLeft": 3085,
+  "xpPrize": 27360,
+  "levelNeed": 19000,
+  "levelShare": 1.44
+ }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "width": 360,
+    "case": "cancel",
+    "pass": true,
+    "marker": null,
+    "gold": 4509,
+    "mission": 16,
+    "receipt": 1,
+    "oldOwner": null,
+    "newOwner": null,
+    "pageErrors": []
+  },
+  {
+    "width": 360,
+    "case": "deny",
+    "pass": true,
+    "marker": null,
+    "gold": 4509,
+    "mission": 16,
+    "receipt": 1,
+    "oldOwner": null,
+    "newOwner": null,
+    "pageErrors": []
+  },
+  {
+    "width": 360,
+    "case": "two",
+    "pass": true,
+    "marker": null,
+    "gold": 4509,
+    "mission": 16,
+    "receipt": 1,
+    "oldOwner": false,
+    "newOwner": true,
+    "pageErrors": []
+  },
+  {
+    "width": 393,
+    "case": "cancel",
+    "pass": true,
+    "marker": null,
+    "gold": 4509,
+    "mission": 16,
+    "receipt": 1,
+    "oldOwner": null,
+    "newOwner": null,
+    "pageErrors": []
+  },
+  {
+    "width": 393,
+    "case": "deny",
+    "pass": true,
+    "marker": null,
+    "gold": 4509,
+    "mission": 16,
+    "receipt": 1,
+    "oldOwner": null,
+    "newOwner": null,
+    "pageErrors": []
+  },
+  {
+    "width": 393,
+    "case": "two",
+    "pass": true,
+    "marker": null,
+    "gold": 4509,
+    "mission": 16,
+    "receipt": 1,
+    "oldOwner": false,
+    "newOwner": true,
+    "pageErrors": []
+  }
+]

@@ -1,0 +1,15 @@
+PASS ret-gorev-metin {"issue": "Kayıt eksik; otomatik yükleme durduruldu. Ham kayıt korunuyor.", "mode": "select", "mi": 0, "lv": 1, "c": 45, "rc": 0, "dup": 0, "start": false, "raw": true, "yedek": true, "yeniMaceraDugmesi": true}
+PASS yeni-macera-sonrasi-yedek-korunur {"yedek": true, "mode": "select"}
+PASS ret-gorev-bool {"issue": "Kayıt eksik; otomatik yükleme durduruldu. Ham kayıt korunuyor.", "mode": "select", "mi": 0, "lv": 1, "c": 45, "rc": 0, "dup": 0, "start": false, "raw": true, "yedek": true, "yeniMaceraDugmesi": true}
+PASS ret-seviye-sonsuz {"issue": "Kayıt eksik; otomatik yükleme durduruldu. Ham kayıt korunuyor.", "mode": "select", "mi": 0, "lv": 1, "c": 45, "rc": 0, "dup": 0, "start": false, "raw": true, "yedek": true, "yeniMaceraDugmesi": true}
+PASS ret-seviye-negatif {"issue": "Kayıt eksik; otomatik yükleme durduruldu. Ham kayıt korunuyor.", "mode": "select", "mi": 0, "lv": 1, "c": 45, "rc": 0, "dup": 0, "start": false, "raw": true, "yedek": true, "yeniMaceraDugmesi": true}
+PASS ret-altin-negatif {"issue": "Kayıt eksik; otomatik yükleme durduruldu. Ham kayıt korunuyor.", "mode": "select", "mi": 0, "lv": 1, "c": 45, "rc": 0, "dup": 0, "start": false, "raw": true, "yedek": true, "yeniMaceraDugmesi": true}
+PASS ret-altin-metin {"issue": "Kayıt eksik; otomatik yükleme durduruldu. Ham kayıt korunuyor.", "mode": "select", "mi": 0, "lv": 1, "c": 45, "rc": 0, "dup": 0, "start": false, "raw": true, "yedek": true, "yeniMaceraDugmesi": true}
+FAIL ret-gorev-ileri {"issue": "", "mode": "game", "mi": 9999, "lv": 1, "c": 4509, "rc": 16, "dup": 0, "start": true, "raw": false, "yedek": false, "yeniMaceraDugmesi": false}
+FAIL ret-teslim-boslugu {"issue": "", "mode": "game", "mi": 16, "lv": 1, "c": 4509, "rc": 15, "dup": 0, "start": true, "raw": false, "yedek": false, "yeniMaceraDugmesi": false}
+FAIL kayitsiz-inceleme-ham-kaydi-ezmez {"raw": false, "issue": "Güvenli kopya geçersiz. Ham veri yedeklendi; otomatik yeni kayıt engellendi."}
+PASS temizle-yukle-seviye-kesirli {"issue": "", "mode": "game", "mi": 16, "lv": 3, "c": 4509, "rc": 16, "dup": 0, "start": true}
+PASS temizle-yukle-makbuz-tekrar {"issue": "", "mode": "game", "mi": 16, "lv": 1, "c": 4509, "rc": 16, "dup": 0, "start": true}
+PASS bilinmeyen-bolge-reddi [false, false, false, false, false]
+PASS js-hata-yok []
+SONUC 11 / 14

@@ -1,0 +1,13 @@
+material_ledger rc=0 PASS 35 / 35
+star_colour rc=0 PASS 32 / 32
+companion_wing rc=0 PASS 32 / 32
+resource_vault rc=0 PASS 13 / 13
+xp_arena_difficulty rc=0 PASS 19 / 19
+daily_hunt rc=0 PASS 22 / 22
+flying_shoes rc=0 PASS 21 / 21
+calendar rc=0 
+reward_centre_v21 rc=0 PASS 11 / 11
+reward_centre rc=0 PASS 18 / 18
+sweep rc=0 PASS 13 / 13
+offline_training rc=1 
+ALLDONE

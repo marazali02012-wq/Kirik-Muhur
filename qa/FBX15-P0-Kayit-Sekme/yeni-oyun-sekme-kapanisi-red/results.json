@@ -1,0 +1,734 @@
+[
+  {
+    "width": 360,
+    "case": "abort",
+    "pageErrors": [],
+    "initial": {
+      "local": {
+        "sha256": "7fb3ebffe17b6903282be32a68415ab5297b1501990b39d68a6bb4a72f481b3a",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "7fb3ebffe17b6903282be32a68415ab5297b1501990b39d68a6bb4a72f481b3a",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "nativeEvent": "abort",
+    "held": [
+      {
+        "owner": true,
+        "reset": true,
+        "disabled": null,
+        "game": "world",
+        "gold": 4509
+      },
+      {
+        "owner": false,
+        "reset": false,
+        "disabled": true,
+        "game": "home",
+        "gold": 45
+      }
+    ],
+    "pendingDisk": {
+      "local": {
+        "sha256": "7fb3ebffe17b6903282be32a68415ab5297b1501990b39d68a6bb4a72f481b3a",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "7fb3ebffe17b6903282be32a68415ab5297b1501990b39d68a6bb4a72f481b3a",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": []
+    },
+    "firstAfterClose": {
+      "local": {
+        "sha256": "4d077e0615ec81811f570b66e78d413dfa9c5e1a7d0274fde56365d4459a105d",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "4d077e0615ec81811f570b66e78d413dfa9c5e1a7d0274fde56365d4459a105d",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "screenAfterClose": {
+      "owner": true,
+      "reset": false,
+      "disabled": false,
+      "game": "home",
+      "gold": 4509
+    },
+    "recoveryText": [
+      "MACERAYA DEVAM ET",
+      "KAYITSIZ İNCELEMEYE GİR"
+    ],
+    "resumeNeverCalled": true,
+    "newOwner": true,
+    "stableWriters": [
+      false,
+      true
+    ],
+    "reopen": {
+      "local": {
+        "sha256": "0c22492b876d1c9a27d3429038c78a49f49375cce3129e8e72954530b758d719",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "0c22492b876d1c9a27d3429038c78a49f49375cce3129e8e72954530b758d719",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "reopenScreen": {
+      "owner": true,
+      "reset": false,
+      "disabled": false,
+      "game": "home",
+      "gold": 4509
+    },
+    "diagnosticCompleted": true
+  },
+  {
+    "width": 360,
+    "case": "success",
+    "pageErrors": [],
+    "initial": {
+      "local": {
+        "sha256": "da0de39234120de27af9ef21ae47b78f8caef559e7b97c0eded1061ac7ddb036",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "da0de39234120de27af9ef21ae47b78f8caef559e7b97c0eded1061ac7ddb036",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "nativeEvent": "complete",
+    "held": [
+      {
+        "owner": true,
+        "reset": true,
+        "disabled": null,
+        "game": "world",
+        "gold": 4509
+      },
+      {
+        "owner": false,
+        "reset": false,
+        "disabled": true,
+        "game": "home",
+        "gold": 45
+      }
+    ],
+    "pendingDisk": {
+      "local": {
+        "sha256": "da0de39234120de27af9ef21ae47b78f8caef559e7b97c0eded1061ac7ddb036",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": null,
+      "ops": []
+    },
+    "firstAfterClose": {
+      "local": {
+        "sha256": "1c066894d510bd73da40e51f1ae67577a89df5f126bce059d03d6a7d3c0dff6a",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "1c066894d510bd73da40e51f1ae67577a89df5f126bce059d03d6a7d3c0dff6a",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "screenAfterClose": {
+      "owner": true,
+      "reset": false,
+      "disabled": false,
+      "game": "home",
+      "gold": 4509
+    },
+    "recoveryText": [
+      "MACERAYA DEVAM ET",
+      "KAYITSIZ İNCELEMEYE GİR"
+    ],
+    "resumeNeverCalled": true,
+    "newOwner": true,
+    "confirmedResetLost": true,
+    "stableWriters": [
+      false,
+      true
+    ],
+    "reopen": {
+      "local": {
+        "sha256": "23a2d3fab503779ffd93645266d635106fc33c03e8c7434e9e6e8b3b4d128556",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "23a2d3fab503779ffd93645266d635106fc33c03e8c7434e9e6e8b3b4d128556",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "reopenScreen": {
+      "owner": true,
+      "reset": false,
+      "disabled": false,
+      "game": "home",
+      "gold": 4509
+    },
+    "diagnosticCompleted": true
+  },
+  {
+    "width": 393,
+    "case": "abort",
+    "pageErrors": [],
+    "initial": {
+      "local": {
+        "sha256": "7f7a413acff555c3ed027eaf0e4029125cc381bee902613cecacb1b12cb6c4f8",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "7f7a413acff555c3ed027eaf0e4029125cc381bee902613cecacb1b12cb6c4f8",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "nativeEvent": "abort",
+    "held": [
+      {
+        "owner": true,
+        "reset": true,
+        "disabled": null,
+        "game": "world",
+        "gold": 4509
+      },
+      {
+        "owner": false,
+        "reset": false,
+        "disabled": true,
+        "game": "home",
+        "gold": 45
+      }
+    ],
+    "pendingDisk": {
+      "local": {
+        "sha256": "7f7a413acff555c3ed027eaf0e4029125cc381bee902613cecacb1b12cb6c4f8",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "7f7a413acff555c3ed027eaf0e4029125cc381bee902613cecacb1b12cb6c4f8",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": []
+    },
+    "firstAfterClose": {
+      "local": {
+        "sha256": "d379e0f709b8026333e8439861bb4fa5e804ebbc90ace270ffc70ee6f4f396de",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "d379e0f709b8026333e8439861bb4fa5e804ebbc90ace270ffc70ee6f4f396de",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "screenAfterClose": {
+      "owner": true,
+      "reset": false,
+      "disabled": false,
+      "game": "home",
+      "gold": 4509
+    },
+    "recoveryText": [
+      "MACERAYA DEVAM ET",
+      "KAYITSIZ İNCELEMEYE GİR"
+    ],
+    "resumeNeverCalled": true,
+    "newOwner": true,
+    "stableWriters": [
+      false,
+      true
+    ],
+    "reopen": {
+      "local": {
+        "sha256": "c8c641682431f4520f53ba3e3edb156f4d63c94dec37a071012249a05d3b2daf",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "c8c641682431f4520f53ba3e3edb156f4d63c94dec37a071012249a05d3b2daf",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "reopenScreen": {
+      "owner": true,
+      "reset": false,
+      "disabled": false,
+      "game": "home",
+      "gold": 4509
+    },
+    "diagnosticCompleted": true
+  },
+  {
+    "width": 393,
+    "case": "success",
+    "pageErrors": [],
+    "initial": {
+      "local": {
+        "sha256": "8b80ee22b3b635fe721937037736c8cae76fed0134b6814c583540e4c5188b5b",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "8b80ee22b3b635fe721937037736c8cae76fed0134b6814c583540e4c5188b5b",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "remove",
+          "marker"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "nativeEvent": "complete",
+    "held": [
+      {
+        "owner": true,
+        "reset": true,
+        "disabled": null,
+        "game": "world",
+        "gold": 4509
+      },
+      {
+        "owner": false,
+        "reset": false,
+        "disabled": true,
+        "game": "home",
+        "gold": 45
+      }
+    ],
+    "pendingDisk": {
+      "local": {
+        "sha256": "8b80ee22b3b635fe721937037736c8cae76fed0134b6814c583540e4c5188b5b",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": null,
+      "ops": []
+    },
+    "firstAfterClose": {
+      "local": {
+        "sha256": "d02108796c955e3d0f7280f01f986c7953a330015dc6f0ca1535dd916d1edde9",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "d02108796c955e3d0f7280f01f986c7953a330015dc6f0ca1535dd916d1edde9",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "screenAfterClose": {
+      "owner": true,
+      "reset": false,
+      "disabled": false,
+      "game": "home",
+      "gold": 4509
+    },
+    "recoveryText": [
+      "MACERAYA DEVAM ET",
+      "KAYITSIZ İNCELEMEYE GİR"
+    ],
+    "resumeNeverCalled": true,
+    "newOwner": true,
+    "confirmedResetLost": true,
+    "stableWriters": [
+      false,
+      true
+    ],
+    "reopen": {
+      "local": {
+        "sha256": "5938ac4017f85b11351666280453714b63de8aa6938990b3b2139795037c8f98",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "5938ac4017f85b11351666280453714b63de8aa6938990b3b2139795037c8f98",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "reopenScreen": {
+      "owner": true,
+      "reset": false,
+      "disabled": false,
+      "game": "home",
+      "gold": 4509
+    },
+    "diagnosticCompleted": true
+  }
+]

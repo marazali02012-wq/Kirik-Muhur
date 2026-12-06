@@ -1,0 +1,54 @@
+{
+  "width": 393,
+  "case": "local-gap",
+  "errors": [],
+  "before": {
+    "local": {
+      "bytes": 4216,
+      "sha256": "e4323ae94066f33a9dd38a1abe4dd60bcbeb892c20919265b1ad3fa49145b655"
+    },
+    "idb": {
+      "bytes": 4228,
+      "sha256": "a5147d709714733918d5bd3e6dadc0d4ba155a1c37d54852e1c3e433e63555a0"
+    },
+    "localBackup": null,
+    "idbBackup": null
+  },
+  "boot": {
+    "blocked": false,
+    "disabled": false,
+    "newUi": false,
+    "msg": "Mühür Muhafızı • Seviye 12 • Kırık Tapınak",
+    "gold": 4509,
+    "mission": 16,
+    "receipt": 1,
+    "screen": "home"
+  },
+  "bootWrites": 5,
+  "game": {
+    "blocked": false,
+    "disabled": false,
+    "newUi": false,
+    "msg": "Mühür Muhafızı • Seviye 12 • Kırık Tapınak",
+    "gold": 4509,
+    "mission": 16,
+    "receipt": 1,
+    "screen": "world"
+  },
+  "final": {
+    "local": {
+      "bytes": 4227,
+      "sha256": "b0ff8d99faf46f8fd830a904b1c8de0d53882dba85ca4227d52a4a4ecdc3c136"
+    },
+    "idb": {
+      "bytes": 4227,
+      "sha256": "b0ff8d99faf46f8fd830a904b1c8de0d53882dba85ca4227d52a4a4ecdc3c136"
+    },
+    "localBackup": {
+      "bytes": 4216,
+      "sha256": "e4323ae94066f33a9dd38a1abe4dd60bcbeb892c20919265b1ad3fa49145b655"
+    },
+    "idbBackup": null
+  },
+  "pass": true
+}

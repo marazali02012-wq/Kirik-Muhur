@@ -1,0 +1,1071 @@
+{
+ "sizes": {
+  "320": {
+   "before": {
+    "tiles": [
+     {
+      "name": "Saldırı",
+      "box": [
+       22,
+       568,
+       90,
+       44
+      ],
+      "icon": null
+     },
+     {
+      "name": "Savunma",
+      "box": [
+       117,
+       568,
+       90,
+       44
+      ],
+      "icon": null
+     },
+     {
+      "name": "Can",
+      "box": [
+       211,
+       568,
+       90,
+       44
+      ],
+      "icon": null
+     },
+     {
+      "name": "Mana",
+      "box": [
+       22,
+       617,
+       90,
+       44
+      ],
+      "icon": null
+     },
+     {
+      "name": "Hız",
+      "box": [
+       117,
+       617,
+       90,
+       44
+      ],
+      "icon": null
+     },
+     {
+      "name": "Altın",
+      "box": [
+       211,
+       617,
+       90,
+       44
+      ],
+      "icon": null
+     }
+    ],
+    "btns": [
+     {
+      "id": "km3143Rank",
+      "box": [
+       22,
+       413,
+       90,
+       44
+      ],
+      "text": "♜ Terfiler",
+      "icon": null
+     },
+     {
+      "id": "km3143Costume",
+      "box": [
+       117,
+       413,
+       90,
+       44
+      ],
+      "text": "✦ Kostüm",
+      "icon": null
+     },
+     {
+      "id": "km3143Wing",
+      "box": [
+       211,
+       413,
+       90,
+       44
+      ],
+      "text": "◇ Kanat",
+      "icon": true
+     }
+    ],
+    "over": 0,
+    "open": {
+     "km3143Rank": true,
+     "km3143Costume": true,
+     "km3143Wing": true
+    },
+    "errors": []
+   },
+   "after": {
+    "tiles": [
+     {
+      "name": "Saldırı",
+      "box": [
+       22,
+       568,
+       90,
+       44
+      ],
+      "icon": {
+       "ok": true,
+       "w": 18,
+       "clear": true
+      }
+     },
+     {
+      "name": "Savunma",
+      "box": [
+       117,
+       568,
+       90,
+       44
+      ],
+      "icon": {
+       "ok": true,
+       "w": 18,
+       "clear": true
+      }
+     },
+     {
+      "name": "Can",
+      "box": [
+       211,
+       568,
+       90,
+       44
+      ],
+      "icon": {
+       "ok": true,
+       "w": 18,
+       "clear": true
+      }
+     },
+     {
+      "name": "Mana",
+      "box": [
+       22,
+       617,
+       90,
+       44
+      ],
+      "icon": {
+       "ok": true,
+       "w": 18,
+       "clear": true
+      }
+     },
+     {
+      "name": "Hız",
+      "box": [
+       117,
+       617,
+       90,
+       44
+      ],
+      "icon": {
+       "ok": true,
+       "w": 18,
+       "clear": true
+      }
+     },
+     {
+      "name": "Altın",
+      "box": [
+       211,
+       617,
+       90,
+       44
+      ],
+      "icon": {
+       "ok": true,
+       "w": 18,
+       "clear": true
+      }
+     }
+    ],
+    "btns": [
+     {
+      "id": "km3143Rank",
+      "box": [
+       22,
+       413,
+       90,
+       44
+      ],
+      "text": "Terfiler",
+      "icon": true
+     },
+     {
+      "id": "km3143Costume",
+      "box": [
+       117,
+       413,
+       90,
+       44
+      ],
+      "text": "Kostüm",
+      "icon": true
+     },
+     {
+      "id": "km3143Wing",
+      "box": [
+       211,
+       413,
+       90,
+       44
+      ],
+      "text": "Kanat",
+      "icon": true
+     }
+    ],
+    "over": 0,
+    "open": {
+     "km3143Rank": true,
+     "km3143Costume": true,
+     "km3143Wing": true
+    },
+    "errors": []
+   }
+  },
+  "360": {
+   "before": {
+    "tiles": [
+     {
+      "name": "Saldırı",
+      "box": [
+       22,
+       666,
+       103,
+       44
+      ],
+      "icon": null
+     },
+     {
+      "name": "Savunma",
+      "box": [
+       130,
+       666,
+       103,
+       44
+      ],
+      "icon": null
+     },
+     {
+      "name": "Can",
+      "box": [
+       237,
+       666,
+       103,
+       44
+      ],
+      "icon": null
+     },
+     {
+      "name": "Mana",
+      "box": [
+       22,
+       715,
+       103,
+       44
+      ],
+      "icon": null
+     },
+     {
+      "name": "Hız",
+      "box": [
+       130,
+       715,
+       103,
+       44
+      ],
+      "icon": null
+     },
+     {
+      "name": "Altın",
+      "box": [
+       237,
+       715,
+       103,
+       44
+      ],
+      "icon": null
+     }
+    ],
+    "btns": [
+     {
+      "id": "km3143Rank",
+      "box": [
+       22,
+       511,
+       103,
+       44
+      ],
+      "text": "♜ Terfiler",
+      "icon": null
+     },
+     {
+      "id": "km3143Costume",
+      "box": [
+       130,
+       511,
+       103,
+       44
+      ],
+      "text": "✦ Kostüm",
+      "icon": null
+     },
+     {
+      "id": "km3143Wing",
+      "box": [
+       237,
+       511,
+       103,
+       44
+      ],
+      "text": "◇ Kanat",
+      "icon": true
+     }
+    ],
+    "over": 0,
+    "open": {
+     "km3143Rank": true,
+     "km3143Costume": true,
+     "km3143Wing": true
+    },
+    "errors": []
+   },
+   "after": {
+    "tiles": [
+     {
+      "name": "Saldırı",
+      "box": [
+       22,
+       666,
+       103,
+       44
+      ],
+      "icon": {
+       "ok": true,
+       "w": 18,
+       "clear": true
+      }
+     },
+     {
+      "name": "Savunma",
+      "box": [
+       130,
+       666,
+       103,
+       44
+      ],
+      "icon": {
+       "ok": true,
+       "w": 18,
+       "clear": true
+      }
+     },
+     {
+      "name": "Can",
+      "box": [
+       237,
+       666,
+       103,
+       44
+      ],
+      "icon": {
+       "ok": true,
+       "w": 18,
+       "clear": true
+      }
+     },
+     {
+      "name": "Mana",
+      "box": [
+       22,
+       715,
+       103,
+       44
+      ],
+      "icon": {
+       "ok": true,
+       "w": 18,
+       "clear": true
+      }
+     },
+     {
+      "name": "Hız",
+      "box": [
+       130,
+       715,
+       103,
+       44
+      ],
+      "icon": {
+       "ok": true,
+       "w": 18,
+       "clear": true
+      }
+     },
+     {
+      "name": "Altın",
+      "box": [
+       237,
+       715,
+       103,
+       44
+      ],
+      "icon": {
+       "ok": true,
+       "w": 18,
+       "clear": true
+      }
+     }
+    ],
+    "btns": [
+     {
+      "id": "km3143Rank",
+      "box": [
+       22,
+       511,
+       103,
+       44
+      ],
+      "text": "Terfiler",
+      "icon": true
+     },
+     {
+      "id": "km3143Costume",
+      "box": [
+       130,
+       511,
+       103,
+       44
+      ],
+      "text": "Kostüm",
+      "icon": true
+     },
+     {
+      "id": "km3143Wing",
+      "box": [
+       237,
+       511,
+       103,
+       44
+      ],
+      "text": "Kanat",
+      "icon": true
+     }
+    ],
+    "over": 0,
+    "open": {
+     "km3143Rank": true,
+     "km3143Costume": true,
+     "km3143Wing": true
+    },
+    "errors": []
+   }
+  },
+  "393": {
+   "before": {
+    "tiles": [
+     {
+      "name": "Saldırı",
+      "box": [
+       31,
+       685,
+       107,
+       44
+      ],
+      "icon": null
+     },
+     {
+      "name": "Savunma",
+      "box": [
+       143,
+       685,
+       107,
+       44
+      ],
+      "icon": null
+     },
+     {
+      "name": "Can",
+      "box": [
+       255,
+       685,
+       107,
+       44
+      ],
+      "icon": null
+     },
+     {
+      "name": "Mana",
+      "box": [
+       31,
+       734,
+       107,
+       44
+      ],
+      "icon": null
+     },
+     {
+      "name": "Hız",
+      "box": [
+       143,
+       734,
+       107,
+       44
+      ],
+      "icon": null
+     },
+     {
+      "name": "Altın",
+      "box": [
+       255,
+       734,
+       107,
+       44
+      ],
+      "icon": null
+     }
+    ],
+    "btns": [
+     {
+      "id": "km3143Rank",
+      "box": [
+       31,
+       530,
+       107,
+       44
+      ],
+      "text": "♜ Terfiler",
+      "icon": null
+     },
+     {
+      "id": "km3143Costume",
+      "box": [
+       143,
+       530,
+       107,
+       44
+      ],
+      "text": "✦ Kostüm",
+      "icon": null
+     },
+     {
+      "id": "km3143Wing",
+      "box": [
+       255,
+       530,
+       107,
+       44
+      ],
+      "text": "◇ Kanat",
+      "icon": true
+     }
+    ],
+    "over": 0,
+    "open": {
+     "km3143Rank": true,
+     "km3143Costume": true,
+     "km3143Wing": true
+    },
+    "errors": []
+   },
+   "after": {
+    "tiles": [
+     {
+      "name": "Saldırı",
+      "box": [
+       31,
+       685,
+       107,
+       44
+      ],
+      "icon": {
+       "ok": true,
+       "w": 18,
+       "clear": true
+      }
+     },
+     {
+      "name": "Savunma",
+      "box": [
+       143,
+       685,
+       107,
+       44
+      ],
+      "icon": {
+       "ok": true,
+       "w": 18,
+       "clear": true
+      }
+     },
+     {
+      "name": "Can",
+      "box": [
+       255,
+       685,
+       107,
+       44
+      ],
+      "icon": {
+       "ok": true,
+       "w": 18,
+       "clear": true
+      }
+     },
+     {
+      "name": "Mana",
+      "box": [
+       31,
+       734,
+       107,
+       44
+      ],
+      "icon": {
+       "ok": true,
+       "w": 18,
+       "clear": true
+      }
+     },
+     {
+      "name": "Hız",
+      "box": [
+       143,
+       734,
+       107,
+       44
+      ],
+      "icon": {
+       "ok": true,
+       "w": 18,
+       "clear": true
+      }
+     },
+     {
+      "name": "Altın",
+      "box": [
+       255,
+       734,
+       107,
+       44
+      ],
+      "icon": {
+       "ok": true,
+       "w": 18,
+       "clear": true
+      }
+     }
+    ],
+    "btns": [
+     {
+      "id": "km3143Rank",
+      "box": [
+       31,
+       530,
+       107,
+       44
+      ],
+      "text": "Terfiler",
+      "icon": true
+     },
+     {
+      "id": "km3143Costume",
+      "box": [
+       143,
+       530,
+       107,
+       44
+      ],
+      "text": "Kostüm",
+      "icon": true
+     },
+     {
+      "id": "km3143Wing",
+      "box": [
+       255,
+       530,
+       107,
+       44
+      ],
+      "text": "Kanat",
+      "icon": true
+     }
+    ],
+    "over": 0,
+    "open": {
+     "km3143Rank": true,
+     "km3143Costume": true,
+     "km3143Wing": true
+    },
+    "errors": []
+   }
+  },
+  "412": {
+   "before": {
+    "tiles": [
+     {
+      "name": "Saldırı",
+      "box": [
+       40,
+       707,
+       107,
+       44
+      ],
+      "icon": null
+     },
+     {
+      "name": "Savunma",
+      "box": [
+       152,
+       707,
+       107,
+       44
+      ],
+      "icon": null
+     },
+     {
+      "name": "Can",
+      "box": [
+       265,
+       707,
+       107,
+       44
+      ],
+      "icon": null
+     },
+     {
+      "name": "Mana",
+      "box": [
+       40,
+       756,
+       107,
+       44
+      ],
+      "icon": null
+     },
+     {
+      "name": "Hız",
+      "box": [
+       152,
+       756,
+       107,
+       44
+      ],
+      "icon": null
+     },
+     {
+      "name": "Altın",
+      "box": [
+       265,
+       756,
+       107,
+       44
+      ],
+      "icon": null
+     }
+    ],
+    "btns": [
+     {
+      "id": "km3143Rank",
+      "box": [
+       40,
+       552,
+       107,
+       44
+      ],
+      "text": "♜ Terfiler",
+      "icon": null
+     },
+     {
+      "id": "km3143Costume",
+      "box": [
+       152,
+       552,
+       107,
+       44
+      ],
+      "text": "✦ Kostüm",
+      "icon": null
+     },
+     {
+      "id": "km3143Wing",
+      "box": [
+       265,
+       552,
+       107,
+       44
+      ],
+      "text": "◇ Kanat",
+      "icon": true
+     }
+    ],
+    "over": 0,
+    "open": {
+     "km3143Rank": true,
+     "km3143Costume": true,
+     "km3143Wing": true
+    },
+    "errors": []
+   },
+   "after": {
+    "tiles": [
+     {
+      "name": "Saldırı",
+      "box": [
+       40,
+       707,
+       107,
+       44
+      ],
+      "icon": {
+       "ok": true,
+       "w": 18,
+       "clear": true
+      }
+     },
+     {
+      "name": "Savunma",
+      "box": [
+       152,
+       707,
+       107,
+       44
+      ],
+      "icon": {
+       "ok": true,
+       "w": 18,
+       "clear": true
+      }
+     },
+     {
+      "name": "Can",
+      "box": [
+       265,
+       707,
+       107,
+       44
+      ],
+      "icon": {
+       "ok": true,
+       "w": 18,
+       "clear": true
+      }
+     },
+     {
+      "name": "Mana",
+      "box": [
+       40,
+       756,
+       107,
+       44
+      ],
+      "icon": {
+       "ok": true,
+       "w": 18,
+       "clear": true
+      }
+     },
+     {
+      "name": "Hız",
+      "box": [
+       152,
+       756,
+       107,
+       44
+      ],
+      "icon": {
+       "ok": true,
+       "w": 18,
+       "clear": true
+      }
+     },
+     {
+      "name": "Altın",
+      "box": [
+       265,
+       756,
+       107,
+       44
+      ],
+      "icon": {
+       "ok": true,
+       "w": 18,
+       "clear": true
+      }
+     }
+    ],
+    "btns": [
+     {
+      "id": "km3143Rank",
+      "box": [
+       40,
+       552,
+       107,
+       44
+      ],
+      "text": "Terfiler",
+      "icon": true
+     },
+     {
+      "id": "km3143Costume",
+      "box": [
+       152,
+       552,
+       107,
+       44
+      ],
+      "text": "Kostüm",
+      "icon": true
+     },
+     {
+      "id": "km3143Wing",
+      "box": [
+       265,
+       552,
+       107,
+       44
+      ],
+      "text": "Kanat",
+      "icon": true
+     }
+    ],
+    "over": 0,
+    "open": {
+     "km3143Rank": true,
+     "km3143Costume": true,
+     "km3143Wing": true
+    },
+    "errors": []
+   }
+  }
+ },
+ "checks": [
+  [
+   "320: 6 stat tiles each with a loaded icon",
+   true
+  ],
+  [
+   "320: icon never overlaps tile text",
+   true
+  ],
+  [
+   "320: tile geometry identical to V16",
+   true
+  ],
+  [
+   "320: Terfiler/Kostüm/Kanat: loaded icon, text label kept, no glyph, >=44px",
+   true
+  ],
+  [
+   "320: button geometry identical to V16",
+   true
+  ],
+  [
+   "320: buttons still open their screens",
+   true
+  ],
+  [
+   "320: no horizontal overflow, no page errors",
+   true
+  ],
+  [
+   "360: 6 stat tiles each with a loaded icon",
+   true
+  ],
+  [
+   "360: icon never overlaps tile text",
+   true
+  ],
+  [
+   "360: tile geometry identical to V16",
+   true
+  ],
+  [
+   "360: Terfiler/Kostüm/Kanat: loaded icon, text label kept, no glyph, >=44px",
+   true
+  ],
+  [
+   "360: button geometry identical to V16",
+   true
+  ],
+  [
+   "360: buttons still open their screens",
+   true
+  ],
+  [
+   "360: no horizontal overflow, no page errors",
+   true
+  ],
+  [
+   "393: 6 stat tiles each with a loaded icon",
+   true
+  ],
+  [
+   "393: icon never overlaps tile text",
+   true
+  ],
+  [
+   "393: tile geometry identical to V16",
+   true
+  ],
+  [
+   "393: Terfiler/Kostüm/Kanat: loaded icon, text label kept, no glyph, >=44px",
+   true
+  ],
+  [
+   "393: button geometry identical to V16",
+   true
+  ],
+  [
+   "393: buttons still open their screens",
+   true
+  ],
+  [
+   "393: no horizontal overflow, no page errors",
+   true
+  ],
+  [
+   "412: 6 stat tiles each with a loaded icon",
+   true
+  ],
+  [
+   "412: icon never overlaps tile text",
+   true
+  ],
+  [
+   "412: tile geometry identical to V16",
+   true
+  ],
+  [
+   "412: Terfiler/Kostüm/Kanat: loaded icon, text label kept, no glyph, >=44px",
+   true
+  ],
+  [
+   "412: button geometry identical to V16",
+   true
+  ],
+  [
+   "412: buttons still open their screens",
+   true
+  ],
+  [
+   "412: no horizontal overflow, no page errors",
+   true
+  ]
+ ],
+ "passed": true
+}

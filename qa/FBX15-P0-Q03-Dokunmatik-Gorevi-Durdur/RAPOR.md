@@ -1,0 +1,5 @@
+# P0 / Q03: dokunmatik joystick otomatik takibi durduruyor
+- FBX15-P0 Geçit Etiketi TEST, dal `kirik-muhur-3-224-superpowers-qa`, doğrulanmış ebeveyn `00596fd3b54a5149f03e0742b47ba2390160df74`. HTML aynı `aa99807c02dfd72bd02ca246d8d66d9c951f364c51b458c637e330e66cfdc0e1`. [Aynı test ZIP’i](https://drive.google.com/file/d/1RgD02jsBc6eLIefjVBDy6ILeUYVzzkgt/view).
+- Yalıtılmış kontrollü test kopyası, gerçek Chromium 393×852 mobil dokunma emülasyonu, Playwright/CDP, ağ kapalı. Şifalı Yosun başlangıç adımı 1/3 izole kopyaya kuruldu; gerçek görev menüsünden takip açıldı.
+- Etkin otomatik rota varken joystick alanına ilk dokunma otomatik hedefi temizledi, yan görev ve 1/3 korundu. Parmağı sürüklemek yaklaşık 100 oyun birimi elle hareket ettirdi. Parmağı bırakınca rota kendiliğinden canlanmadı. Yeniden girişte duraklama, bakiye ve 1/3 korundu. “Devam Et” ikinci gerçek yosuna döndü ve 2/3 sayıldı; JS sayfa hatası 0.
+- [Gerçek üç ekran](dur-devam-kaniti.jpg), [ölçüm](kanit.json), `q03_touch_suspend.py`. Test kaydı dışında oyun/ZIP değiştirilmedi. Fiziksel Android dokunma ve performans doğrulaması ayrı. Q03’ün cihaz koşulu ve P0 genel kabulü açık.

@@ -1,0 +1,1 @@
+Iki parcayi sirayla birlestir (cat Kirik_Muhur_P0_6.zip.part01 Kirik_Muhur_P0_6.zip.part02 > Kirik_Muhur_P0_6.zip). ZIP SHA256 c0ebd8297f07a2901328622d9139ebb25dbc985e200bb92c957497cebb5dc12f; icindeki index.html SHA256 3fa9ec11617c0eab5d03631a207e3325ef82db7715eb5752d7b9111bd7fda84d (72739302 bayt). Kullanici yuklemesi, 01.12.2026.

@@ -1,0 +1,2 @@
+FAIL 2.2 Sv50 B2 (KM-B050) zafer: Geliştirme Taşı +1, Kanat Özü +1 {"rw":{"st":"won","rw":{"gold":25,"dust":4,"extra":2,"mats":["upgrade_stone","wing_essence"],"slot":"weapon","tier":6,"rarity":1,"stars":0,"converted":false,"name":"Kristal Kılıç","item":"g3","mailed":false}},"m0":{"m":{"upgrade_stone":0,"wing_essence":0,"pet_evo":0,"mount_evo":0},"dust":524},"m1":{"m":{"upgrade_stone":0,"wing_essence":0,"pet_evo":0,"mount_evo":0},"dust":528}}
+SONUC 360 18/19

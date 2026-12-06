@@ -1,0 +1,223 @@
+{
+ "width": 360,
+ "steps": {
+  "ready": {
+   "z": "village",
+   "x": 494,
+   "y": 572,
+   "n": 0,
+   "q": "ready",
+   "auto": false,
+   "t": {
+    "zone": "village",
+    "x": 800,
+    "y": 460
+   },
+   "why": "Önce göreve başla",
+   "btn": {
+    "hidden": true,
+    "dis": null,
+    "txt": "⇪UÇAN AYAKKABI ×0"
+   }
+  },
+  "far0": {
+   "z": "forest",
+   "x": 120,
+   "y": 860
+  },
+  "started": {
+   "z": "forest",
+   "x": 120,
+   "y": 860,
+   "n": 0,
+   "q": "hunt",
+   "auto": false,
+   "t": {
+    "zone": "village",
+    "x": 800,
+    "y": 460
+   },
+   "why": "Uçan Ayakkabı yok · Günlük giriş ödülünden alınır",
+   "btn": {
+    "hidden": false,
+    "dis": "true",
+    "txt": "⇪ UÇAN AYAKKABI ×0"
+   }
+  },
+  "card": "Günlük giriş ◆ 30 altın · ❖ 3 ruh tozu · ⇪ 1 Uçan Ayakkabı Al",
+  "claimed": {
+   "c": 5489,
+   "n": 1,
+   "claimed": true
+  },
+  "far": {
+   "z": "forest",
+   "x": 120,
+   "y": 860
+  },
+  "used": {
+   "z": "village",
+   "x": 800,
+   "y": 530,
+   "n": 0,
+   "q": "hunt",
+   "auto": true,
+   "t": {
+    "zone": "village",
+    "x": 800,
+    "y": 460
+   },
+   "why": "Zaten hedefin yanındasın",
+   "btn": {
+    "hidden": false,
+    "dis": "true",
+    "txt": "⇪ UÇAN AYAKKABI ×0"
+   }
+  },
+  "reload": {
+   "z": "village",
+   "x": 800,
+   "y": 530,
+   "n": 0,
+   "q": "hunt",
+   "auto": false,
+   "t": {
+    "zone": "village",
+    "x": 800,
+    "y": 460
+   },
+   "why": "Zaten hedefin yanındasın",
+   "btn": {
+    "hidden": false,
+    "dis": "true",
+    "txt": "⇪ UÇAN AYAKKABI ×0"
+   }
+  },
+  "dead": {
+   "w": "Önce diril",
+   "r": false,
+   "n": 3
+  },
+  "locked": {
+   "w": "Sisli Vadi kilitli",
+   "r": false,
+   "n": 3,
+   "z": "forest",
+   "unl": false
+  },
+  "dungeon": {
+   "ok": true,
+   "hidden": true,
+   "w": "Zindan, kule ve arenada kullanılamaz",
+   "res": false,
+   "n": 3
+  },
+  "sanitised": [
+   99,
+   0,
+   0,
+   0,
+   0,
+   7
+  ],
+  "overflow": {
+   "q": [
+    5,
+    137
+   ],
+   "b": [
+    9,
+    133
+   ],
+   "hidden": false
+  }
+ },
+ "errors": [],
+ "checks": [
+  [
+   "button hidden before the quest starts",
+   true
+  ],
+  [
+   "route active: button shows ×0 and is disabled",
+   true
+  ],
+  [
+   "no shoes: refused with source hint, nothing moves",
+   true
+  ],
+  [
+   "login reward card names Uçan Ayakkabı",
+   true
+  ],
+  [
+   "source save failure: no shoes, no gold, not claimed",
+   true
+  ],
+  [
+   "login reward gives exactly 1 shoe (+30 gold)",
+   true
+  ],
+  [
+   "paused/menu: refused, shoe kept",
+   true
+  ],
+  [
+   "setup: hero in another zone, button enabled ×1",
+   true
+  ],
+  [
+   "use save failure: shoe, zone and position rolled back",
+   true
+  ],
+  [
+   "teleported into the target zone next to the target, 1 used",
+   true
+  ],
+  [
+   "quest phase kept, free auto-route on",
+   true
+  ],
+  [
+   "landing spot is walkable",
+   true
+  ],
+  [
+   "reload: zone and count persist (no refund, no double use)",
+   true
+  ],
+  [
+   "already next to target: refused",
+   true
+  ],
+  [
+   "dead: refused",
+   true
+  ],
+  [
+   "locked target zone: refused",
+   true
+  ],
+  [
+   "inside XP dungeon: hidden and refused, nothing consumed",
+   true
+  ],
+  [
+   "sanitizer: 500->99, -3/\"5\"/2.5/null->0, 7->7",
+   true
+  ],
+  [
+   "restore() reads fly1010 through the sanitizer",
+   true
+  ],
+  [
+   "button stays inside the quest panel",
+   true
+  ],
+  [
+   "no page errors",
+   true
+  ]
+ ],
+ "passed": true
+}

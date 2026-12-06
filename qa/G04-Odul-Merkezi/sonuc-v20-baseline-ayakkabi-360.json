@@ -1,0 +1,25 @@
+{
+ "width": 360,
+ "baseline": true,
+ "steps": {
+  "claim": true,
+  "w1": {
+   "coins": 5489,
+   "mat": 30,
+   "fly": 99
+  }
+ },
+ "errors": [],
+ "pass": 2,
+ "total": 2,
+ "results": [
+  {
+   "name": "V20 RED: login claimed at shoe cap, shoe clamped away (+30 altın, Uçan Ayakkabı stays at cap)",
+   "pass": true
+  },
+  {
+   "name": "no page errors",
+   "pass": true
+  }
+ ]
+}

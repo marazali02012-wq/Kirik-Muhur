@@ -1,0 +1,110 @@
+[
+  {
+    "mission": 4,
+    "phase": "hunt",
+    "zone": "forest",
+    "kills": 1,
+    "coins": 595,
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3"
+    ],
+    "shown": [],
+    "rewardQueue": [],
+    "rewardOpen": false,
+    "modalHidden": true,
+    "modal": "KIRIK MÜHÜR",
+    "reveal": null,
+    "petOpen": true,
+    "suspended": false,
+    "target": null,
+    "pos": [
+      525,
+      789
+    ],
+    "auto": false,
+    "intro": false,
+    "manual": true,
+    "paused": false,
+    "hp": 223,
+    "bosses": [],
+    "reward": null
+  },
+  {
+    "mission": 4,
+    "phase": "hunt",
+    "zone": "forest",
+    "kills": 1,
+    "coins": 595,
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3"
+    ],
+    "shown": [],
+    "rewardQueue": [],
+    "rewardOpen": false,
+    "modalHidden": true,
+    "modal": "KIRIK MÜHÜR",
+    "reveal": null,
+    "petOpen": true,
+    "suspended": false,
+    "target": null,
+    "pos": [
+      525,
+      789
+    ],
+    "auto": false,
+    "intro": false,
+    "manual": true,
+    "paused": false,
+    "hp": 223,
+    "bosses": [],
+    "reward": null
+  },
+  {
+    "mission": 4,
+    "phase": "hunt",
+    "zone": "forest",
+    "kills": 1,
+    "coins": 595,
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3"
+    ],
+    "shown": [],
+    "rewardQueue": [],
+    "rewardOpen": false,
+    "modalHidden": true,
+    "modal": "KIRIK MÜHÜR",
+    "reveal": null,
+    "petOpen": true,
+    "suspended": false,
+    "target": {
+      "x": 760,
+      "y": 808
+    },
+    "pos": [
+      528,
+      789
+    ],
+    "auto": true,
+    "intro": false,
+    "manual": false,
+    "paused": false,
+    "hp": 223,
+    "bosses": [],
+    "reward": null
+  }
+]

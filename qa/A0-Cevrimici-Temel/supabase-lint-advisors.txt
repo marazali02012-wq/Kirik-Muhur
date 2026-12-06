@@ -1,0 +1,11 @@
+Target: local stack (127.0.0.1:54322)
+Linting schema: extensions
+Linting schema: km_private
+Linting schema: public
+
+No schema errors found
+{"results":[],"message":"db lint","target":{"kind":"local","host":"127.0.0.1","port":54322}}
+supabase db advisors is planned for deprecation in a future release. It remains supported; consider supabase issues for security, performance, and health checks.
+Target: local stack (127.0.0.1:54322)
+No issues found
+{"results":[],"message":"db advisors","target":{"kind":"local","host":"127.0.0.1","port":54322}}

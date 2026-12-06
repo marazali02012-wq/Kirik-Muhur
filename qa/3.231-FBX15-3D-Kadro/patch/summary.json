@@ -1,0 +1,107 @@
+{
+  "widths": [
+    320,
+    393
+  ],
+  "boss": {
+    "ok": true,
+    "id": "seal_trial",
+    "foes": 1,
+    "health": 572,
+    "phase": "active"
+  },
+  "actors": [
+    [
+      "elder",
+      "Bilge Işın",
+      "elder"
+    ],
+    [
+      "smith",
+      "Demirci Oran",
+      "npcSmith"
+    ],
+    [
+      "groom",
+      "Seyis Tolga",
+      "npcRanger"
+    ],
+    [
+      "ranger",
+      "Gözcü Nera",
+      "npcRanger"
+    ],
+    [
+      "herbalist",
+      "Otacı Lin",
+      "npcHerbal"
+    ],
+    [
+      "scribe",
+      "Yazman Tara",
+      "npcScribe"
+    ],
+    [
+      "keeper",
+      "Geçit Bekçisi Varan",
+      "npcKeeper"
+    ],
+    [
+      "hermit",
+      "Münzevi Sela",
+      "npcHermit"
+    ],
+    [
+      "valeGuide",
+      "Gözcü Eren",
+      "npcRanger"
+    ],
+    [
+      "valeScribe",
+      "Yazman Mira",
+      "npcScribe"
+    ],
+    [
+      "crystalGuide",
+      "Gözcü Aras",
+      "npcRanger"
+    ],
+    [
+      "crystalKeeper",
+      "Usta Lale",
+      "npcSmith"
+    ],
+    [
+      "ironGuide",
+      "Gözcü Deren",
+      "ranger"
+    ],
+    [
+      "ironSmith",
+      "Usta Ilgaz",
+      "smith"
+    ]
+  ],
+  "creatures": [
+    "shade",
+    "thorn",
+    "sentinel",
+    "wisp",
+    "boss",
+    "ashlord",
+    "echoGuard",
+    "crystalGolem",
+    "terraceBlade",
+    "terraceRune"
+  ],
+  "castQa": {
+    "tested": 172,
+    "named": 14,
+    "max": 3366720,
+    "cache": 9,
+    "models": 21
+  },
+  "scripts": 31,
+  "preservedImages": 333,
+  "outputSha256": "708b1c8e776efe0cfb378a2977eca3c510c4b66dd65a4f77413dd2868104dd97"
+}

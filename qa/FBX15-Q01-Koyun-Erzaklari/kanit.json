@@ -1,0 +1,308 @@
+{
+  "before": {
+    "maxHp": 410,
+    "mode": "game",
+    "mp": 44,
+    "maxMp": 134,
+    "m": 16,
+    "phase": "ready",
+    "zone": "forest",
+    "hp": 255,
+    "gold": 4219,
+    "lv": 12,
+    "xp": 287,
+    "power": 341,
+    "gate": {
+      "kind": "growth",
+      "lv": 14,
+      "power": 0
+    },
+    "av": {
+      "day": 20791,
+      "lastAt": 1796390876065,
+      "budget": 95,
+      "used": 95
+    },
+    "side": null,
+    "step": null,
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "side327-pages",
+      "mission-10",
+      "mission-11",
+      "mission-12",
+      "side327-ember",
+      "lv335-10",
+      "side327-ashPatrol",
+      "side327-stonePatrol",
+      "side327-thornPatrol",
+      "mission-13",
+      "mission-14",
+      "mission-15",
+      "side327-lamp",
+      "side327-moss",
+      "side327-core",
+      "side327-pack"
+    ],
+    "rendered": null,
+    "open": false,
+    "pos": [
+      409,
+      770
+    ],
+    "auto": false,
+    "autoMain": false,
+    "manual": false,
+    "label": "GELİŞİM ŞARTLARI ›",
+    "aria": null,
+    "action": null
+  },
+  "definition": {
+    "id": "villageSupply",
+    "npc": "elder",
+    "zone": "village",
+    "title": "Köyün Erzakları",
+    "detail": "Köydeki iki erzak noktasını ziyaret et",
+    "kind": "collect",
+    "target": "village",
+    "points": [
+      {
+        "x": 300,
+        "y": 700,
+        "label": "Erzak sandığı"
+      },
+      {
+        "x": 1150,
+        "y": 800,
+        "label": "Tahıl torbası"
+      }
+    ],
+    "from": 3,
+    "coin": 70,
+    "xp": 120,
+    "mat": 2,
+    "status": "available",
+    "need": 2
+  },
+  "completion": {
+    "maxHp": 410,
+    "mode": "game",
+    "mp": 59,
+    "maxMp": 134,
+    "m": 16,
+    "phase": "ready",
+    "zone": "village",
+    "hp": 255,
+    "gold": 4289,
+    "lv": 12,
+    "xp": 407,
+    "power": 341,
+    "gate": {
+      "kind": "growth",
+      "lv": 14,
+      "power": 0
+    },
+    "av": {
+      "day": 20791,
+      "lastAt": 1796390886352,
+      "budget": 95,
+      "used": 95
+    },
+    "side": null,
+    "step": {
+      "st": "done",
+      "n": 2
+    },
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "side327-pages",
+      "mission-10",
+      "mission-11",
+      "mission-12",
+      "side327-ember",
+      "lv335-10",
+      "side327-ashPatrol",
+      "side327-stonePatrol",
+      "side327-thornPatrol",
+      "mission-13",
+      "mission-14",
+      "mission-15",
+      "side327-lamp",
+      "side327-moss",
+      "side327-core",
+      "side327-pack",
+      "side327-villageSupply"
+    ],
+    "rendered": "side327-villageSupply",
+    "open": true,
+    "pos": [
+      839,
+      505
+    ],
+    "auto": false,
+    "autoMain": false,
+    "manual": false,
+    "label": "GELİŞİM ŞARTLARI ›",
+    "aria": null,
+    "action": null
+  },
+  "reward": {
+    "id": "side327-villageSupply",
+    "title": "Köyün Erzakları",
+    "npc": "Bilge Işın",
+    "coin": 70,
+    "xp": 120,
+    "mat": 2
+  },
+  "reload": {
+    "maxHp": 410,
+    "mode": "game",
+    "mp": 59,
+    "maxMp": 134,
+    "m": 16,
+    "phase": "ready",
+    "zone": "village",
+    "hp": 255,
+    "gold": 4289,
+    "lv": 12,
+    "xp": 407,
+    "power": 341,
+    "gate": {
+      "kind": "growth",
+      "lv": 14,
+      "power": 0
+    },
+    "av": {
+      "day": 20791,
+      "lastAt": 1796390890052,
+      "budget": 95,
+      "used": 95
+    },
+    "side": null,
+    "step": {
+      "st": "done",
+      "n": 2
+    },
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "side327-pages",
+      "mission-10",
+      "mission-11",
+      "mission-12",
+      "side327-ember",
+      "lv335-10",
+      "side327-ashPatrol",
+      "side327-stonePatrol",
+      "side327-thornPatrol",
+      "mission-13",
+      "mission-14",
+      "mission-15",
+      "side327-lamp",
+      "side327-moss",
+      "side327-core",
+      "side327-pack",
+      "side327-villageSupply"
+    ],
+    "rendered": null,
+    "open": false,
+    "pos": [
+      839,
+      505
+    ],
+    "auto": false,
+    "autoMain": false,
+    "manual": false,
+    "label": "GELİŞİM ŞARTLARI ›",
+    "aria": null,
+    "action": null
+  },
+  "blockedDuplicate": 1,
+  "deaths": [],
+  "pageErrors": [],
+  "zoneAndProgressTransitions": [
+    [
+      [
+        "forest",
+        null,
+        null
+      ],
+      0.0
+    ],
+    [
+      [
+        "village",
+        null,
+        null
+      ],
+      1.15
+    ],
+    [
+      [
+        "village",
+        0,
+        "active"
+      ],
+      2.39
+    ],
+    [
+      [
+        "village",
+        1,
+        "active"
+      ],
+      4.65
+    ],
+    [
+      [
+        "village",
+        2,
+        "active"
+      ],
+      7.94
+    ],
+    [
+      [
+        "village",
+        2,
+        "done"
+      ],
+      10.07
+    ]
+  ]
+}

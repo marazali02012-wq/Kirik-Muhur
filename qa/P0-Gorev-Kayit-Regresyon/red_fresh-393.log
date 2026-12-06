@@ -1,0 +1,17 @@
+PASS M1-eski-yuklendi-kirikMuhurQuestFlowV323Test {"m": 16, "c": 4509, "lv": 1, "rc": 16, "dup": 0, "mode": "game"}
+PASS M1-guncel-anahtara-yazildi-kirikMuhurQuestFlowV323Test {"m": 16, "c": 4509}
+PASS M1-eski-anahtar-korundu-kirikMuhurQuestFlowV323Test null
+PASS M1-yeniden-acilis-kirikMuhurQuestFlowV323Test {"m": 16, "c": 4509, "lv": 1, "rc": 16, "dup": 0, "mode": "game"}
+PASS M1-eski-yuklendi-kirikMuhurQuestFlowV32 {"m": 16, "c": 4509, "lv": 1, "rc": 16, "dup": 0, "mode": "game"}
+PASS M1-guncel-anahtara-yazildi-kirikMuhurQuestFlowV32 {"m": 16, "c": 4509}
+PASS M1-eski-anahtar-korundu-kirikMuhurQuestFlowV32 null
+PASS M1-yeniden-acilis-kirikMuhurQuestFlowV32 {"m": 16, "c": 4509, "lv": 1, "rc": 16, "dup": 0, "mode": "game"}
+PASS M1-eski-yuklendi-kirikMuhurStep3TestV1 {"m": 16, "c": 4509, "lv": 1, "rc": 16, "dup": 0, "mode": "game"}
+PASS M1-guncel-anahtara-yazildi-kirikMuhurStep3TestV1 {"m": 16, "c": 4509}
+PASS M1-eski-anahtar-korundu-kirikMuhurStep3TestV1 null
+PASS M1-yeniden-acilis-kirikMuhurStep3TestV1 {"m": 16, "c": 4509, "lv": 1, "rc": 16, "dup": 0, "mode": "game"}
+PASS M2-guncel-kazanir {"m": 16, "c": 4509, "lv": 1, "rc": 16, "dup": 0, "mode": "game"}
+FAIL M3-yeni-oyunda-eski-canlanmaz {"m": 16, "c": 4509, "lv": 1, "rc": 16, "dup": 0, "mode": "game"}
+PASS M4-bozuk-eski-cokmez-ham-korunur {"raw": "{\"missionIndex\":3,\"coins\":", "issue": "Kayıt okunamadı. Eski kayıt silinmedi ve güvenlik kopyası alındı.", "mode": "select", "m": 0}
+PASS js-hata-yok []
+SONUC 15 / 16

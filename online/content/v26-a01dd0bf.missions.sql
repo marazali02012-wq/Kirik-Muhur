@@ -1,0 +1,55 @@
+-- ÜRETİLDİ: online/tools/export-missions.js. Kaynak index.html SHA-256 a01dd0bf3e21ddefda3a79c8811223e983e985fe3c18c7aca9530772799febf5. 46 görev.
+-- Yalnız sunucu yetkili alanlar (xp, altın, önceki görev, seviye). Metinler istemcide kalır.
+-- material (ruh tozu) şemada henüz yok (N02 açık madde). Görev → material: 1:2 2:4 3:2 4:2 5:4 6:3 7:4 8:2 9:3 10:5 11:3 12:4 13:4 14:3 15:4 16:6 17:3 18:4 19:5 20:4 21:5 22:6 23:4 24:5 25:5 26:5 27:6 28:7 29:7 30:7 31:8 32:8 33:9 34:9 35:9 36:10 37:10 38:10 39:11 40:11 41:12 42:13 43:14 44:15 45:16 46:17
+-- Güç kapısı (power) şemada henüz yok: 11:220 14:300
+begin;
+insert into public.km_content_version(id) values ('v26-a01dd0bf') on conflict (id) do nothing;
+insert into public.km_content_mission(content_version, mission_id, prev_mission, req_level, xp, gold, item_code) values
+  ('v26-a01dd0bf', 1, null, 1, 95, 70, null),
+  ('v26-a01dd0bf', 2, 1, 1, 180, 140, null),
+  ('v26-a01dd0bf', 3, 2, 1, 100, 78, null),
+  ('v26-a01dd0bf', 4, 3, 4, 110, 90, null),
+  ('v26-a01dd0bf', 5, 4, 1, 125, 96, null),
+  ('v26-a01dd0bf', 6, 5, 1, 140, 118, null),
+  ('v26-a01dd0bf', 7, 6, 1, 158, 130, null),
+  ('v26-a01dd0bf', 8, 7, 7, 142, 94, null),
+  ('v26-a01dd0bf', 9, 8, 1, 164, 105, null),
+  ('v26-a01dd0bf', 10, 9, 1, 210, 165, null),
+  ('v26-a01dd0bf', 11, 10, 9, 220, 150, null),
+  ('v26-a01dd0bf', 12, 11, 1, 250, 175, null),
+  ('v26-a01dd0bf', 13, 12, 1, 255, 170, null),
+  ('v26-a01dd0bf', 14, 13, 11, 240, 160, null),
+  ('v26-a01dd0bf', 15, 14, 1, 270, 185, null),
+  ('v26-a01dd0bf', 16, 15, 1, 380, 260, null),
+  ('v26-a01dd0bf', 17, 16, 14, 320, 180, null),
+  ('v26-a01dd0bf', 18, 17, 1, 400, 220, null),
+  ('v26-a01dd0bf', 19, 18, 1, 460, 240, null),
+  ('v26-a01dd0bf', 20, 19, 1, 410, 210, null),
+  ('v26-a01dd0bf', 21, 20, 16, 520, 270, null),
+  ('v26-a01dd0bf', 22, 21, 1, 580, 300, null),
+  ('v26-a01dd0bf', 23, 22, 18, 480, 240, null),
+  ('v26-a01dd0bf', 24, 23, 1, 560, 280, null),
+  ('v26-a01dd0bf', 25, 24, 1, 590, 290, null),
+  ('v26-a01dd0bf', 26, 25, 1, 560, 260, null),
+  ('v26-a01dd0bf', 27, 26, 20, 650, 320, null),
+  ('v26-a01dd0bf', 28, 27, 1, 720, 360, null),
+  ('v26-a01dd0bf', 29, 28, 22, 740, 370, null),
+  ('v26-a01dd0bf', 30, 29, 1, 760, 380, null),
+  ('v26-a01dd0bf', 31, 30, 1, 790, 390, null),
+  ('v26-a01dd0bf', 32, 31, 1, 810, 410, null),
+  ('v26-a01dd0bf', 33, 32, 24, 860, 430, null),
+  ('v26-a01dd0bf', 34, 33, 1, 900, 450, null),
+  ('v26-a01dd0bf', 35, 34, 26, 930, 460, null),
+  ('v26-a01dd0bf', 36, 35, 1, 960, 480, null),
+  ('v26-a01dd0bf', 37, 36, 1, 1000, 500, null),
+  ('v26-a01dd0bf', 38, 37, 1, 1030, 520, null),
+  ('v26-a01dd0bf', 39, 38, 28, 1080, 540, null),
+  ('v26-a01dd0bf', 40, 39, 1, 1120, 560, null),
+  ('v26-a01dd0bf', 41, 40, 30, 1600, 660, null),
+  ('v26-a01dd0bf', 42, 41, 1, 1700, 690, null),
+  ('v26-a01dd0bf', 43, 42, 1, 1800, 720, null),
+  ('v26-a01dd0bf', 44, 43, 1, 1900, 750, null),
+  ('v26-a01dd0bf', 45, 44, 35, 2000, 780, null),
+  ('v26-a01dd0bf', 46, 45, 1, 2100, 810, null)
+on conflict (content_version, mission_id) do nothing;
+commit;

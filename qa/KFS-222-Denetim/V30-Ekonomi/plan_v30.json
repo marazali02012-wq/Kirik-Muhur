@@ -1,0 +1,194 @@
+{
+ "_not": "TASLAK — Kırık Mühür'ün kendi değerleri; KFS oran/fiyatı kopyalanmadı. Kesinleşmesi kullanıcı onayı ister (O39/O40/O41).",
+ "boss_aileleri_mevcut": [
+  20,
+  35,
+  50,
+  65,
+  80,
+  100,
+  125,
+  150
+ ],
+ "yeniden_dogma_mevcut": [
+  180,
+  300,
+  600,
+  900,
+  1200,
+  1800,
+  2700,
+  3600
+ ],
+ "boss_aileleri_plan": [
+  160,
+  175,
+  190,
+  200,
+  220,
+  240,
+  260,
+  280,
+  300,
+  320,
+  340,
+  360,
+  380,
+  400,
+  420,
+  440,
+  460,
+  480,
+  500
+ ],
+ "yeniden_dogma_plan": [
+  3600,
+  3900,
+  4200,
+  4500,
+  4800,
+  5100,
+  5400,
+  5700,
+  6000,
+  6300,
+  6600,
+  6900,
+  7200,
+  7200,
+  7200,
+  7200,
+  7200,
+  7200,
+  7200
+ ],
+ "b2_hak_vip": {
+  "0": 2,
+  "4": 3,
+  "6": 4
+ },
+ "oturum": {
+  "30dk": 1,
+  "1s": 1,
+  "2s": 2,
+  "4s": 2,
+  "8s": 3,
+  "24s": 6,
+  "duzensiz": 1
+ },
+ "b1_tavan_oldurme": {
+  "30dk": 6,
+  "1s": 12,
+  "2s": 24,
+  "4s": 40,
+  "8s": 70,
+  "24s": 200,
+  "duzensiz": 12
+ },
+ "kule_gecikme_sv": 5,
+ "oz_aile_payi": [
+  0.4,
+  0.3,
+  0.4
+ ],
+ "evrim_oz_carpan": 3,
+ "yoldas_altin_rezerv": 0,
+ "guclendirme_rezerv": 0,
+ "senaryolar": {
+  "S0_mevcut": {
+   "yeni_bolgeler": false,
+   "kule_yildiz_eksi": 1,
+   "yoldas_plan": false
+  },
+  "S1_bolgeler": {
+   "yeni_bolgeler": true,
+   "kule_yildiz_eksi": 1,
+   "yoldas_plan": true
+  },
+  "S2_kule2": {
+   "yeni_bolgeler": true,
+   "kule_yildiz_eksi": 2,
+   "yoldas_plan": true
+  },
+  "S3_B_N3": {
+   "yeni_bolgeler": true,
+   "kule_yildiz_eksi": 2,
+   "yoldas_plan": true,
+   "parca_N": 3
+  },
+  "S3_B_N5": {
+   "yeni_bolgeler": true,
+   "kule_yildiz_eksi": 2,
+   "yoldas_plan": true,
+   "parca_N": 5
+  },
+  "S4_B_N3_P120": {
+   "yeni_bolgeler": true,
+   "kule_yildiz_eksi": 2,
+   "yoldas_plan": true,
+   "parca_N": 3,
+   "garanti_P": 120
+  },
+  "S4_B_N5_P120": {
+   "yeni_bolgeler": true,
+   "kule_yildiz_eksi": 2,
+   "yoldas_plan": true,
+   "parca_N": 5,
+   "garanti_P": 120
+  },
+  "S4_B_N5_P200": {
+   "yeni_bolgeler": true,
+   "kule_yildiz_eksi": 2,
+   "yoldas_plan": true,
+   "parca_N": 5,
+   "garanti_P": 200
+  },
+  "S5_kule3": {
+   "yeni_bolgeler": true,
+   "kule_yildiz_eksi": 3,
+   "yoldas_plan": true
+  },
+  "S6_kule3_B_N3": {
+   "yeni_bolgeler": true,
+   "kule_yildiz_eksi": 3,
+   "yoldas_plan": true,
+   "parca_N": 3
+  },
+  "S6_kule3_B_N5": {
+   "yeni_bolgeler": true,
+   "kule_yildiz_eksi": 3,
+   "yoldas_plan": true,
+   "parca_N": 5
+  },
+  "S7_kule3_B_N3_P120": {
+   "yeni_bolgeler": true,
+   "kule_yildiz_eksi": 3,
+   "yoldas_plan": true,
+   "parca_N": 3,
+   "garanti_P": 120
+  },
+  "S7_kule3_B_N5_P120": {
+   "yeni_bolgeler": true,
+   "kule_yildiz_eksi": 3,
+   "yoldas_plan": true,
+   "parca_N": 5,
+   "garanti_P": 120
+  },
+  "S7_kule3_B_N5_P200": {
+   "yeni_bolgeler": true,
+   "kule_yildiz_eksi": 3,
+   "yoldas_plan": true,
+   "parca_N": 5,
+   "garanti_P": 200
+  },
+  "S8_kule2_B_N5_P120_bir7": {
+   "yeni_bolgeler": true,
+   "kule_yildiz_eksi": 2,
+   "yoldas_plan": true,
+   "parca_N": 5,
+   "garanti_P": 120,
+   "kule_biriktir": 7,
+   "aciklama": "S4 + kule hakkı 7 güne kadar birikir (düzensiz oyuncu)"
+  }
+ }
+}

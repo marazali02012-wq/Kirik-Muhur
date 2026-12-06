@@ -1,0 +1,40 @@
+{
+  "mode": "layout",
+  "original": {
+    "width": 393,
+    "height": 852
+  },
+  "clone": {
+    "width": 393,
+    "height": 852
+  },
+  "compared_at": {
+    "width": 393,
+    "height": 852
+  },
+  "height_delta_pct": 0.0,
+  "score": 96.4,
+  "verdict": "matches",
+  "regions": [
+    {
+      "x": 32,
+      "y": 448,
+      "w": 128,
+      "h": 32,
+      "cells": 4,
+      "where": "middle left"
+    },
+    {
+      "x": 64,
+      "y": 512,
+      "w": 96,
+      "h": 64,
+      "cells": 4,
+      "where": "middle left"
+    }
+  ],
+  "files": {
+    "original": "km-p0/qa/q03-portal-proof/red-393.png",
+    "clone": "km-p0/qa/q03-portal-proof/green-393.png"
+  }
+}

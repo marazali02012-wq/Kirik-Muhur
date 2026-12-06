@@ -1,0 +1,244 @@
+{
+  "393": {
+    "paused": {
+      "zone": "forest",
+      "side": "pack",
+      "manual": true,
+      "battle": false,
+      "pos": {
+        "x": 324.1177850178411,
+        "y": 767.6079478828278
+      },
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 490,
+        "y": 766
+      },
+      "lock": null,
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "button": "▶ DEVAM ET",
+      "desc": "3 Diken Kurdu yen (Ruh Ormanı) · 2/3",
+      "receipt": 0
+    },
+    "fresh": {
+      "zone": "forest",
+      "side": "pack",
+      "manual": true,
+      "battle": false,
+      "pos": {
+        "x": 324,
+        "y": 768
+      },
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 705,
+        "y": 670
+      },
+      "lock": null,
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "button": "▶ DEVAM ET",
+      "desc": "3 Diken Kurdu yen (Ruh Ormanı) · 2/3",
+      "receipt": 0
+    },
+    "afterWait": {
+      "zone": "forest",
+      "side": "pack",
+      "manual": true,
+      "battle": false,
+      "pos": {
+        "x": 324,
+        "y": 768
+      },
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 705,
+        "y": 670
+      },
+      "lock": null,
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "button": "▶ DEVAM ET",
+      "desc": "3 Diken Kurdu yen (Ruh Ormanı) · 2/3",
+      "receipt": 0
+    },
+    "resumed": {
+      "zone": "forest",
+      "side": "pack",
+      "manual": false,
+      "battle": true,
+      "pos": {
+        "x": 340.06394912483756,
+        "y": 766.5633866636324
+      },
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 705,
+        "y": 670
+      },
+      "lock": "km366thorn4",
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "button": "Ⅱ DURDUR",
+      "desc": "3 Diken Kurdu yen (Ruh Ormanı) · 2/3",
+      "receipt": 0
+    }
+  },
+  "360": {
+    "paused": {
+      "zone": "forest",
+      "side": "pack",
+      "manual": true,
+      "battle": false,
+      "pos": {
+        "x": 311.1300572716782,
+        "y": 766.8402004298528
+      },
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 490,
+        "y": 766
+      },
+      "lock": null,
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "button": "▶ DEVAM ET",
+      "desc": "3 Diken Kurdu yen (Ruh Ormanı) · 2/3",
+      "receipt": 0
+    },
+    "fresh": {
+      "zone": "forest",
+      "side": "pack",
+      "manual": true,
+      "battle": false,
+      "pos": {
+        "x": 311,
+        "y": 767
+      },
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 705,
+        "y": 670
+      },
+      "lock": null,
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "button": "▶ DEVAM ET",
+      "desc": "3 Diken Kurdu yen (Ruh Ormanı) · 2/3",
+      "receipt": 0
+    },
+    "afterWait": {
+      "zone": "forest",
+      "side": "pack",
+      "manual": true,
+      "battle": false,
+      "pos": {
+        "x": 311,
+        "y": 767
+      },
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 705,
+        "y": 670
+      },
+      "lock": null,
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "button": "▶ DEVAM ET",
+      "desc": "3 Diken Kurdu yen (Ruh Ormanı) · 2/3",
+      "receipt": 0
+    },
+    "resumed": {
+      "zone": "forest",
+      "side": "pack",
+      "manual": false,
+      "battle": true,
+      "pos": {
+        "x": 323.0237064649226,
+        "y": 765.9927785160273
+      },
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 705,
+        "y": 670
+      },
+      "lock": "km366thorn4",
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "button": "Ⅱ DURDUR",
+      "desc": "3 Diken Kurdu yen (Ruh Ormanı) · 2/3",
+      "receipt": 0
+    }
+  },
+  "crossZone360": {
+    "village": {
+      "zone": "village",
+      "x": 1060,
+      "y": 640,
+      "route": {
+        "zone": "forest",
+        "x": 1040,
+        "y": 680,
+        "id": "sq-pack"
+      },
+      "side": "pack",
+      "target": {
+        "zone": "forest",
+        "x": 1040,
+        "y": 680
+      },
+      "enemy": null,
+      "lock": null,
+      "n": 1
+    },
+    "forest": {
+      "zone": "forest",
+      "x": 235,
+      "y": 610,
+      "route": null,
+      "side": "pack",
+      "target": {
+        "zone": "forest",
+        "x": 705,
+        "y": 670
+      },
+      "enemy": "thorn",
+      "lock": "km366thorn4",
+      "n": 1
+    },
+    "errors": []
+  }
+}

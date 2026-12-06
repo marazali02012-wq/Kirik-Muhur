@@ -1,0 +1,6 @@
+# P0 / Q01: KÜL LORDU (16. ana görev)
+- FBX15-P0 Yan Göreve Devam TEST, dal `kirik-muhur-3-224-superpowers-qa`, önceki doğrulanmış commit `312917b49502420ecc7263fcceed196c37b58aea`. HTML SHA-256 `2002f2f1b7e13ef18d8c76bbb9937904f0f7e4e9e2d9adfe222d8f8b0440a507`. Oyun/varlık/ZIP değişmedi.
+- Chromium 147 / Playwright 393×852 dokunmatik portre, önceki doğal görevlerden kayıtlı izole test profili. Otomatik rota/av, görev hedefi 1, Geçit Bekçisi Varan teslimi +260 altın. Diğer artış +60; toplam 3529→3849. Tek `mission-15`, yeniden girişte aynı bakiye ve iki yinelenen teslim reddi. Sayfa hatası 0.
+- [Gerçek giriş ve ödül ekranı](oyun-kaniti.jpg), [rota/teslim/kayıt](kanit.json), araç `qa/FBX15-P0-Odul-Sirasi/story.py --first 15 --last 15`. Değişiklik yalnız QA ve ana liste. [Doğrulanmış aynı test ZIP’i](https://drive.google.com/file/d/11w6VWBC93t6HzKB0jWku8Rp2NHfyyY9e/view).
+- Fiziksel Android ve genel Q01/P0 kabulü açık. Sırada Q01 kalan 7 NPC yan görevin doğal testi.
+- Kül Geçidi canlı örneklemesi: 38 farklı örneklenmiş oyun durumu, tüm bosslar için aynı anda en çok 1 canlı. Kül Lordu tek kimlik `ashlord1`, can 1265→0; ölüm gözlendi. +60 boss ganimeti ve ayrı +260 görev, ikisi de kalıcı. [Dövüş örnekleri](boss.json), [Kül Geçidi girişi ve teslim ekranı](oyun-kaniti.jpg).

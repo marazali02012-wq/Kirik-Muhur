@@ -1,0 +1,149 @@
+[
+  {
+    "name": "ambient-guard.glb",
+    "errors": 0,
+    "warnings": 0,
+    "animationCount": 6,
+    "triangles": 916
+  },
+  {
+    "name": "ambient-scout.glb",
+    "errors": 0,
+    "warnings": 0,
+    "animationCount": 6,
+    "triangles": 968
+  },
+  {
+    "name": "crystalGuide.glb",
+    "errors": 0,
+    "warnings": 0,
+    "animationCount": 6,
+    "triangles": 928
+  },
+  {
+    "name": "crystalKeeper.glb",
+    "errors": 0,
+    "warnings": 0,
+    "animationCount": 6,
+    "triangles": 1136
+  },
+  {
+    "name": "diken-kurdu.glb",
+    "errors": 0,
+    "warnings": 0,
+    "animationCount": 7,
+    "triangles": 1480
+  },
+  {
+    "name": "elder.glb",
+    "errors": 0,
+    "warnings": 0,
+    "animationCount": 6,
+    "triangles": 1016
+  },
+  {
+    "name": "groom.glb",
+    "errors": 0,
+    "warnings": 0,
+    "animationCount": 6,
+    "triangles": 912
+  },
+  {
+    "name": "herbalist.glb",
+    "errors": 0,
+    "warnings": 0,
+    "animationCount": 6,
+    "triangles": 1104
+  },
+  {
+    "name": "hermit.glb",
+    "errors": 0,
+    "warnings": 0,
+    "animationCount": 6,
+    "triangles": 1052
+  },
+  {
+    "name": "ironGuide.glb",
+    "errors": 0,
+    "warnings": 0,
+    "animationCount": 6,
+    "triangles": 1004
+  },
+  {
+    "name": "ironSmith.glb",
+    "errors": 0,
+    "warnings": 0,
+    "animationCount": 6,
+    "triangles": 1076
+  },
+  {
+    "name": "kadim-kolos.glb",
+    "errors": 0,
+    "warnings": 0,
+    "animationCount": 6,
+    "triangles": 632
+  },
+  {
+    "name": "keeper.glb",
+    "errors": 0,
+    "warnings": 0,
+    "animationCount": 6,
+    "triangles": 916
+  },
+  {
+    "name": "kul-lordu.glb",
+    "errors": 0,
+    "warnings": 0,
+    "animationCount": 6,
+    "triangles": 536
+  },
+  {
+    "name": "muhur-kolosu.glb",
+    "errors": 0,
+    "warnings": 0,
+    "animationCount": 6,
+    "triangles": 376
+  },
+  {
+    "name": "ranger.glb",
+    "errors": 0,
+    "warnings": 0,
+    "animationCount": 6,
+    "triangles": 1036
+  },
+  {
+    "name": "ruh-tilkisi.glb",
+    "errors": 0,
+    "warnings": 0,
+    "animationCount": 7,
+    "triangles": 1504
+  },
+  {
+    "name": "scribe.glb",
+    "errors": 0,
+    "warnings": 0,
+    "animationCount": 6,
+    "triangles": 996
+  },
+  {
+    "name": "smith.glb",
+    "errors": 0,
+    "warnings": 0,
+    "animationCount": 6,
+    "triangles": 1044
+  },
+  {
+    "name": "valeGuide.glb",
+    "errors": 0,
+    "warnings": 0,
+    "animationCount": 6,
+    "triangles": 968
+  },
+  {
+    "name": "valeScribe.glb",
+    "errors": 0,
+    "warnings": 0,
+    "animationCount": 6,
+    "triangles": 1028
+  }
+]

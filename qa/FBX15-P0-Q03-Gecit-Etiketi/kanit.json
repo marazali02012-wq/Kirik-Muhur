@@ -1,0 +1,496 @@
+{
+  "cases": {
+    "360": {
+      "before": {
+        "zone": "forest",
+        "p": [
+          257,
+          447
+        ],
+        "m": 16,
+        "coins": 4509,
+        "side": "moss",
+        "sq": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "action": "resume",
+        "label": "▶ DEVAM ET",
+        "questRect": {
+          "left": 5,
+          "right": 137,
+          "top": 434,
+          "bottom": 629
+        },
+        "panelBackground": "rgba(10, 25, 30, 0.28)",
+        "gate": {
+          "x": 145,
+          "y": 620,
+          "to": "village",
+          "open": true
+        },
+        "portalSample": {
+          "x": 97.49999409914027,
+          "y": 513.4999689221387,
+          "world": [
+            145,
+            559
+          ],
+          "left": 49.573340912500434,
+          "right": 145.4266472857801,
+          "top": 498.73955314879663,
+          "bottom": 518.5103852855667,
+          "at": 6505.799999999814,
+          "t": "FENER KÖYÜ"
+        },
+        "heroSample": null,
+        "overlap": true
+      },
+      "after": {
+        "zone": "forest",
+        "p": [
+          257,
+          447
+        ],
+        "m": 16,
+        "coins": 4509,
+        "side": "moss",
+        "sq": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "action": "resume",
+        "label": "▶ DEVAM ET",
+        "questRect": {
+          "left": 5,
+          "right": 137,
+          "top": 434,
+          "bottom": 629
+        },
+        "panelBackground": "rgba(10, 25, 30, 0.28)",
+        "gate": {
+          "x": 145,
+          "y": 620,
+          "to": "village",
+          "open": true
+        },
+        "portalSample": {
+          "x": 96.41666083137204,
+          "y": 420.5000003933906,
+          "world": [
+            145,
+            473.1538700086842
+          ],
+          "left": 48.49000764473221,
+          "right": 144.34331401801188,
+          "top": 405.73958462004856,
+          "bottom": 425.51041675681864,
+          "at": 7540.699999999953,
+          "t": "FENER KÖYÜ"
+        },
+        "heroSample": null,
+        "overlap": false
+      },
+      "freeAnchorBefore": [
+        145,
+        559
+      ],
+      "freeAnchorAfter": [
+        145,
+        559
+      ]
+    },
+    "393": {
+      "before": {
+        "zone": "forest",
+        "p": [
+          257,
+          447
+        ],
+        "m": 16,
+        "coins": 4509,
+        "side": "moss",
+        "sq": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "action": "resume",
+        "label": "▶ DEVAM ET",
+        "questRect": {
+          "left": 5,
+          "right": 137,
+          "top": 486,
+          "bottom": 681
+        },
+        "panelBackground": "rgba(10, 25, 30, 0.28)",
+        "gate": {
+          "x": 145,
+          "y": 620,
+          "to": "village",
+          "open": true
+        },
+        "portalSample": {
+          "x": 89.99249549031263,
+          "y": 546.8774725949767,
+          "world": [
+            145,
+            559
+          ],
+          "left": 38.95060931520409,
+          "right": 141.03438166542117,
+          "top": 531.1576296327265,
+          "bottom": 552.2135660775754,
+          "at": 6442.899999999907,
+          "t": "FENER KÖYÜ"
+        },
+        "heroSample": null,
+        "overlap": true
+      },
+      "after": {
+        "zone": "forest",
+        "p": [
+          257,
+          447
+        ],
+        "m": 16,
+        "coins": 4509,
+        "side": "moss",
+        "sq": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "action": "resume",
+        "label": "▶ DEVAM ET",
+        "questRect": {
+          "left": 5,
+          "right": 137,
+          "top": 486,
+          "bottom": 681
+        },
+        "panelBackground": "rgba(10, 25, 30, 0.28)",
+        "gate": {
+          "x": 145,
+          "y": 620,
+          "to": "village",
+          "open": true
+        },
+        "portalSample": {
+          "x": 89.99249549031263,
+          "y": 472.07750034689906,
+          "world": [
+            145,
+            494.16795146570735
+          ],
+          "left": 38.95060931520409,
+          "right": 141.03438166542117,
+          "top": 456.3576573846489,
+          "bottom": 477.4135938294977,
+          "at": 7403.799999999814,
+          "t": "FENER KÖYÜ"
+        },
+        "heroSample": null,
+        "overlap": false
+      },
+      "freeAnchorBefore": [
+        145,
+        559
+      ],
+      "freeAnchorAfter": [
+        145,
+        559
+      ]
+    },
+    "412": {
+      "before": {
+        "zone": "forest",
+        "p": [
+          257,
+          447
+        ],
+        "m": 16,
+        "coins": 4509,
+        "side": "moss",
+        "sq": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "action": "resume",
+        "label": "▶ DEVAM ET",
+        "questRect": {
+          "left": 5,
+          "right": 137,
+          "top": 490,
+          "bottom": 685
+        },
+        "panelBackground": "rgba(10, 25, 30, 0.28)",
+        "gate": {
+          "x": 145,
+          "y": 620,
+          "to": "village",
+          "open": true
+        },
+        "portalSample": {
+          "x": 91.69062163680792,
+          "y": 587.3156034573913,
+          "world": [
+            145,
+            559
+          ],
+          "left": 36.87451074767068,
+          "right": 146.50673252594515,
+          "top": 570.4333775141276,
+          "bottom": 593.0462673096918,
+          "at": 6465.90000000014,
+          "t": "FENER KÖYÜ"
+        },
+        "heroSample": null,
+        "overlap": true
+      },
+      "after": {
+        "zone": "forest",
+        "p": [
+          257,
+          447
+        ],
+        "m": 16,
+        "coins": 4509,
+        "side": "moss",
+        "sq": {
+          "st": "active",
+          "n": 1
+        },
+        "manual": true,
+        "action": "resume",
+        "label": "▶ DEVAM ET",
+        "questRect": {
+          "left": 5,
+          "right": 137,
+          "top": 490,
+          "bottom": 685
+        },
+        "panelBackground": "rgba(10, 25, 30, 0.28)",
+        "gate": {
+          "x": 145,
+          "y": 620,
+          "to": "village",
+          "open": true
+        },
+        "portalSample": {
+          "x": 200.5198217641455,
+          "y": 587.3156034573913,
+          "world": [
+            232.8318923534277,
+            559
+          ],
+          "left": 145.70371087500826,
+          "right": 255.33593265328273,
+          "top": 570.4333775141276,
+          "bottom": 593.0462673096918,
+          "at": 6502,
+          "t": "FENER KÖYÜ"
+        },
+        "heroSample": null,
+        "overlap": false
+      },
+      "freeAnchorBefore": [
+        145,
+        559
+      ],
+      "freeAnchorAfter": [
+        145,
+        559
+      ]
+    }
+  },
+  "fold": {
+    "collapsed": {
+      "zone": "forest",
+      "p": [
+        257,
+        447
+      ],
+      "m": 16,
+      "coins": 4509,
+      "side": "moss",
+      "sq": {
+        "st": "active",
+        "n": 1
+      },
+      "manual": true,
+      "action": "resume",
+      "label": "▶ DEVAM ET",
+      "questRect": {
+        "left": 5,
+        "right": 137,
+        "top": 486,
+        "bottom": 535
+      },
+      "panelBackground": "rgba(10, 25, 30, 0.28)",
+      "gate": {
+        "x": 145,
+        "y": 620,
+        "to": "village",
+        "open": true
+      },
+      "portalSample": {
+        "x": 91.14624543249613,
+        "y": 559.3062491327524,
+        "world": [
+          145,
+          569.7725045812389
+        ],
+        "left": 40.104359257387586,
+        "right": 142.18813160760467,
+        "top": 543.5864061705023,
+        "bottom": 564.6423426153511,
+        "at": 7675.399999999907,
+        "t": "FENER KÖYÜ"
+      },
+      "heroSample": null
+    },
+    "expanded": {
+      "zone": "forest",
+      "p": [
+        257,
+        447
+      ],
+      "m": 16,
+      "coins": 4509,
+      "side": "moss",
+      "sq": {
+        "st": "active",
+        "n": 1
+      },
+      "manual": true,
+      "action": "resume",
+      "label": "▶ DEVAM ET",
+      "questRect": {
+        "left": 5,
+        "right": 137,
+        "top": 486,
+        "bottom": 681
+      },
+      "panelBackground": "rgba(10, 25, 30, 0.28)",
+      "gate": {
+        "x": 145,
+        "y": 620,
+        "to": "village",
+        "open": true
+      },
+      "portalSample": {
+        "x": 91.14624543249613,
+        "y": 472.07750034689906,
+        "world": [
+          145,
+          494.16795146570735
+        ],
+        "left": 40.104359257387586,
+        "right": 142.18813160760467,
+        "top": 456.3576573846489,
+        "bottom": 477.4135938294977,
+        "at": 8142.100000000093,
+        "t": "FENER KÖYÜ"
+      },
+      "heroSample": null
+    }
+  },
+  "touch": {
+    "before": {
+      "zone": "forest",
+      "p": [
+        257,
+        447
+      ],
+      "m": 16,
+      "coins": 4509,
+      "side": "moss",
+      "sq": {
+        "st": "active",
+        "n": 1
+      },
+      "manual": true,
+      "action": "resume",
+      "label": "▶ DEVAM ET",
+      "questRect": {
+        "left": 5,
+        "right": 137,
+        "top": 486,
+        "bottom": 681
+      },
+      "panelBackground": "rgba(10, 25, 30, 0.28)",
+      "gate": {
+        "x": 145,
+        "y": 620,
+        "to": "village",
+        "open": true
+      },
+      "portalSample": {
+        "x": 88.83874554812914,
+        "y": 472.07750034689906,
+        "world": [
+          145,
+          494.16795146570735
+        ],
+        "left": 37.796859373020595,
+        "right": 139.88063172323768,
+        "top": 456.3576573846489,
+        "bottom": 477.4135938294977,
+        "at": 7158.600000000093,
+        "t": "FENER KÖYÜ"
+      },
+      "heroSample": null
+    },
+    "after": {
+      "zone": "village",
+      "p": [
+        1057,
+        630
+      ],
+      "m": 16,
+      "coins": 4509,
+      "side": "moss",
+      "sq": {
+        "st": "active",
+        "n": 1
+      },
+      "manual": true,
+      "action": "resume",
+      "label": "▶ DEVAM ET",
+      "questRect": {
+        "left": 5,
+        "right": 137,
+        "top": 486,
+        "bottom": 681
+      },
+      "panelBackground": "rgba(10, 25, 30, 0.28)",
+      "gate": {
+        "x": 145,
+        "y": 620,
+        "to": "village",
+        "open": true
+      },
+      "portalSample": {
+        "x": 153.44874231040487,
+        "y": 444.1937277406456,
+        "world": [
+          145,
+          559
+        ],
+        "left": 102.40685613529632,
+        "right": 204.4906284855134,
+        "top": 428.4738847783955,
+        "bottom": 449.52982122324426,
+        "at": 8811.300000000047,
+        "t": "FENER KÖYÜ"
+      },
+      "heroSample": null
+    }
+  },
+  "viewport": "Chromium touch emulation, not physical Android",
+  "backcompatNaturalSave": "16 main / 12 side retained"
+}

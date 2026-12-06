@@ -1,0 +1,1103 @@
+{
+  "red": {
+    "initial": {
+      "zone": "forest",
+      "side": "pack",
+      "manual": true,
+      "battle": false,
+      "pos": {
+        "x": 280,
+        "y": 765
+      },
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 490,
+        "y": 766
+      },
+      "lock": null,
+      "walk": null,
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "button": "▶ DEVAM ET",
+      "desc": "3 Diken Kurdu yen (Ruh Ormanı) · 2/3",
+      "enemies": [
+        [
+          "thorn1",
+          "thorn",
+          0,
+          true
+        ],
+        [
+          "thorn2",
+          "thorn",
+          12,
+          false
+        ],
+        [
+          "shade1",
+          "shade",
+          246,
+          false
+        ]
+      ],
+      "npc": {
+        "name": "Gözcü Nera",
+        "d": 80.23091673413685
+      },
+      "coins": 4509,
+      "receipt": 0,
+      "reward": null
+    },
+    "first": {
+      "zone": "forest",
+      "side": "pack",
+      "manual": false,
+      "battle": false,
+      "pos": {
+        "x": 304.0449801433804,
+        "y": 762.6886000396216
+      },
+      "route": {
+        "zone": "forest",
+        "x": 1040,
+        "y": 680,
+        "id": "sq-pack"
+      },
+      "target": {
+        "zone": "forest",
+        "x": 490,
+        "y": 766
+      },
+      "lock": null,
+      "walk": {
+        "x": 1040,
+        "y": 680
+      },
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "button": "Ⅱ DURDUR",
+      "desc": "3 Diken Kurdu yen (Ruh Ormanı) · 2/3",
+      "enemies": [
+        [
+          "thorn1",
+          "thorn",
+          0,
+          true
+        ],
+        [
+          "thorn2",
+          "thorn",
+          12,
+          false
+        ],
+        [
+          "shade1",
+          "shade",
+          246,
+          false
+        ]
+      ],
+      "npc": {
+        "name": "Gözcü Nera",
+        "d": 60.04292944382004
+      },
+      "coins": 4509,
+      "receipt": 0,
+      "reward": null
+    },
+    "paused": {
+      "zone": "forest",
+      "side": "pack",
+      "manual": true,
+      "battle": false,
+      "pos": {
+        "x": 336.1290227170804,
+        "y": 759.6044197121098
+      },
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 490,
+        "y": 766
+      },
+      "lock": null,
+      "walk": null,
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "button": "▶ DEVAM ET",
+      "desc": "3 Diken Kurdu yen (Ruh Ormanı) · 2/3",
+      "enemies": [
+        [
+          "thorn1",
+          "thorn",
+          0,
+          true
+        ],
+        [
+          "thorn2",
+          "thorn",
+          12,
+          false
+        ],
+        [
+          "shade1",
+          "shade",
+          246,
+          false
+        ]
+      ],
+      "npc": {
+        "name": "Gözcü Nera",
+        "d": 40.54639433462476
+      },
+      "coins": 4509,
+      "receipt": 0,
+      "reward": null
+    },
+    "still": {
+      "zone": "forest",
+      "side": "pack",
+      "manual": true,
+      "battle": false,
+      "pos": {
+        "x": 336.1290227170804,
+        "y": 759.6044197121098
+      },
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 490,
+        "y": 766
+      },
+      "lock": null,
+      "walk": null,
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "button": "▶ DEVAM ET",
+      "desc": "3 Diken Kurdu yen (Ruh Ormanı) · 2/3",
+      "enemies": [
+        [
+          "thorn1",
+          "thorn",
+          0,
+          true
+        ],
+        [
+          "thorn2",
+          "thorn",
+          12,
+          false
+        ],
+        [
+          "shade1",
+          "shade",
+          246,
+          false
+        ]
+      ],
+      "npc": {
+        "name": "Gözcü Nera",
+        "d": 40.54639433462476
+      },
+      "coins": 4509,
+      "receipt": 0,
+      "reward": null
+    },
+    "mode": "red",
+    "width": 393,
+    "errors": []
+  },
+  "green": {
+    "initial": {
+      "zone": "forest",
+      "side": "pack",
+      "manual": true,
+      "battle": false,
+      "pos": {
+        "x": 280,
+        "y": 765
+      },
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 490,
+        "y": 766
+      },
+      "lock": null,
+      "walk": null,
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "button": "▶ DEVAM ET",
+      "desc": "3 Diken Kurdu yen (Ruh Ormanı) · 2/3",
+      "enemies": [
+        [
+          "thorn1",
+          "thorn",
+          0,
+          true
+        ],
+        [
+          "thorn2",
+          "thorn",
+          12,
+          false
+        ],
+        [
+          "shade1",
+          "shade",
+          246,
+          false
+        ]
+      ],
+      "npc": {
+        "name": "Gözcü Nera",
+        "d": 80.23091673413685
+      },
+      "coins": 4509,
+      "receipt": 0,
+      "reward": null
+    },
+    "first": {
+      "zone": "forest",
+      "side": "pack",
+      "manual": false,
+      "battle": true,
+      "pos": {
+        "x": 292.98772774616293,
+        "y": 765.7677474529751
+      },
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 490,
+        "y": 766
+      },
+      "lock": "thorn2",
+      "walk": {
+        "x": 490,
+        "y": 766
+      },
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "button": "Ⅱ DURDUR",
+      "desc": "3 Diken Kurdu yen (Ruh Ormanı) · 2/3",
+      "enemies": [
+        [
+          "thorn1",
+          "thorn",
+          0,
+          true
+        ],
+        [
+          "thorn2",
+          "thorn",
+          12,
+          false
+        ],
+        [
+          "shade1",
+          "shade",
+          246,
+          false
+        ]
+      ],
+      "npc": {
+        "name": "Gözcü Nera",
+        "d": 68.09175030533018
+      },
+      "coins": 4509,
+      "receipt": 0,
+      "reward": null
+    },
+    "paused": {
+      "zone": "forest",
+      "side": "pack",
+      "manual": true,
+      "battle": false,
+      "pos": {
+        "x": 321.51712490559976,
+        "y": 767.4542142801338
+      },
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 490,
+        "y": 766
+      },
+      "lock": null,
+      "walk": null,
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "button": "▶ DEVAM ET",
+      "desc": "3 Diken Kurdu yen (Ruh Ormanı) · 2/3",
+      "enemies": [
+        [
+          "thorn1",
+          "thorn",
+          0,
+          true
+        ],
+        [
+          "thorn2",
+          "thorn",
+          12,
+          false
+        ],
+        [
+          "shade1",
+          "shade",
+          246,
+          false
+        ]
+      ],
+      "npc": {
+        "name": "Gözcü Nera",
+        "d": 43.24348571476316
+      },
+      "coins": 4509,
+      "receipt": 0,
+      "reward": null
+    },
+    "still": {
+      "zone": "forest",
+      "side": "pack",
+      "manual": true,
+      "battle": false,
+      "pos": {
+        "x": 321.51712490559976,
+        "y": 767.4542142801338
+      },
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 490,
+        "y": 766
+      },
+      "lock": null,
+      "walk": null,
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "button": "▶ DEVAM ET",
+      "desc": "3 Diken Kurdu yen (Ruh Ormanı) · 2/3",
+      "enemies": [
+        [
+          "thorn1",
+          "thorn",
+          0,
+          true
+        ],
+        [
+          "thorn2",
+          "thorn",
+          12,
+          false
+        ],
+        [
+          "shade1",
+          "shade",
+          246,
+          false
+        ]
+      ],
+      "npc": {
+        "name": "Gözcü Nera",
+        "d": 43.24348571476316
+      },
+      "coins": 4509,
+      "receipt": 0,
+      "reward": null
+    },
+    "returning": {
+      "zone": "forest",
+      "side": "pack",
+      "manual": false,
+      "battle": false,
+      "pos": {
+        "x": 417.5391024629621,
+        "y": 773.1303902933764
+      },
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 354,
+        "y": 796
+      },
+      "lock": null,
+      "walk": {
+        "x": 490,
+        "y": 766
+      },
+      "progress": {
+        "st": "active",
+        "n": 3
+      },
+      "status": "turnin",
+      "button": "Ⅱ DURDUR",
+      "desc": "Teslim: Gözcü Nera · 3/3",
+      "enemies": [
+        [
+          "thorn1",
+          "thorn",
+          0,
+          true
+        ],
+        [
+          "thorn2",
+          "thorn",
+          0,
+          true
+        ],
+        [
+          "shade1",
+          "shade",
+          246,
+          false
+        ]
+      ],
+      "npc": {
+        "name": "Gözcü Nera",
+        "d": 67.52952383907417
+      },
+      "coins": 4517,
+      "receipt": 0,
+      "reward": null
+    },
+    "paid": {
+      "zone": "forest",
+      "side": null,
+      "manual": false,
+      "battle": false,
+      "pos": {
+        "x": 412.2758665466263,
+        "y": 776.5198908166418
+      },
+      "route": null,
+      "target": null,
+      "lock": null,
+      "walk": null,
+      "progress": {
+        "st": "done",
+        "n": 3
+      },
+      "status": "done",
+      "button": "GELİŞİM ŞARTLARI ›",
+      "desc": "Sv 12/14",
+      "enemies": [
+        [
+          "thorn1",
+          "thorn",
+          0,
+          true
+        ],
+        [
+          "thorn2",
+          "thorn",
+          0,
+          true
+        ],
+        [
+          "shade1",
+          "shade",
+          246,
+          false
+        ]
+      ],
+      "npc": {
+        "name": "Gözcü Nera",
+        "d": 61.445514690299014
+      },
+      "coins": 4627,
+      "receipt": 1,
+      "reward": {
+        "id": "side327-pack",
+        "npc": "Gözcü Nera",
+        "coin": 110,
+        "xp": 140,
+        "mat": 3
+      }
+    },
+    "reopened": {
+      "zone": "forest",
+      "side": null,
+      "manual": false,
+      "battle": false,
+      "pos": {
+        "x": 412,
+        "y": 777
+      },
+      "route": null,
+      "target": null,
+      "lock": null,
+      "walk": null,
+      "progress": {
+        "st": "done",
+        "n": 3
+      },
+      "status": "done",
+      "button": "GELİŞİM ŞARTLARI ›",
+      "desc": "Sv 12/14",
+      "enemies": [
+        [
+          "shade1",
+          "shade",
+          246,
+          false
+        ],
+        [
+          "shade2",
+          "shade",
+          252,
+          false
+        ],
+        [
+          "shade3",
+          "shade",
+          258,
+          false
+        ],
+        [
+          "thorn1",
+          "thorn",
+          288,
+          false
+        ],
+        [
+          "thorn2",
+          "thorn",
+          294,
+          false
+        ],
+        [
+          "thorn3",
+          "thorn",
+          300,
+          false
+        ],
+        [
+          "km366shade4",
+          "shade",
+          246,
+          false
+        ],
+        [
+          "km366shade5",
+          "shade",
+          252,
+          false
+        ],
+        [
+          "km366shade6",
+          "shade",
+          258,
+          false
+        ],
+        [
+          "km366thorn4",
+          "thorn",
+          288,
+          false
+        ],
+        [
+          "km366thorn5",
+          "thorn",
+          294,
+          false
+        ]
+      ],
+      "npc": {
+        "name": "Gözcü Nera",
+        "d": 61.032778078668514
+      },
+      "coins": 4627,
+      "receipt": 1,
+      "reward": null
+    },
+    "mode": "green",
+    "width": 393,
+    "errors": []
+  },
+  "green360": {
+    "initial": {
+      "zone": "forest",
+      "side": "pack",
+      "manual": true,
+      "battle": false,
+      "pos": {
+        "x": 280,
+        "y": 765
+      },
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 490,
+        "y": 766
+      },
+      "lock": null,
+      "walk": null,
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "button": "▶ DEVAM ET",
+      "desc": "3 Diken Kurdu yen (Ruh Ormanı) · 2/3",
+      "enemies": [
+        [
+          "thorn1",
+          "thorn",
+          0,
+          true
+        ],
+        [
+          "thorn2",
+          "thorn",
+          12,
+          false
+        ],
+        [
+          "shade1",
+          "shade",
+          246,
+          false
+        ]
+      ],
+      "npc": {
+        "name": "Gözcü Nera",
+        "d": 80.23091673413685
+      },
+      "coins": 4509,
+      "receipt": 0,
+      "reward": null
+    },
+    "first": {
+      "zone": "forest",
+      "side": "pack",
+      "manual": false,
+      "battle": true,
+      "pos": {
+        "x": 295.5728150433607,
+        "y": 765.920560495174
+      },
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 490,
+        "y": 766
+      },
+      "lock": "thorn2",
+      "walk": {
+        "x": 490,
+        "y": 766
+      },
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "button": "Ⅱ DURDUR",
+      "desc": "3 Diken Kurdu yen (Ruh Ormanı) · 2/3",
+      "enemies": [
+        [
+          "thorn1",
+          "thorn",
+          0,
+          true
+        ],
+        [
+          "thorn2",
+          "thorn",
+          12,
+          false
+        ],
+        [
+          "shade1",
+          "shade",
+          246,
+          false
+        ]
+      ],
+      "npc": {
+        "name": "Gözcü Nera",
+        "d": 65.71536063114792
+      },
+      "coins": 4509,
+      "receipt": 0,
+      "reward": null
+    },
+    "paused": {
+      "zone": "forest",
+      "side": "pack",
+      "manual": true,
+      "battle": false,
+      "pos": {
+        "x": 331.90419253952143,
+        "y": 768.0682281304148
+      },
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 490,
+        "y": 766
+      },
+      "lock": null,
+      "walk": null,
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "button": "▶ DEVAM ET",
+      "desc": "3 Diken Kurdu yen (Ruh Ormanı) · 2/3",
+      "enemies": [
+        [
+          "thorn1",
+          "thorn",
+          0,
+          true
+        ],
+        [
+          "thorn2",
+          "thorn",
+          12,
+          false
+        ],
+        [
+          "shade1",
+          "shade",
+          246,
+          false
+        ]
+      ],
+      "npc": {
+        "name": "Gözcü Nera",
+        "d": 35.61472430196661
+      },
+      "coins": 4509,
+      "receipt": 0,
+      "reward": null
+    },
+    "still": {
+      "zone": "forest",
+      "side": "pack",
+      "manual": true,
+      "battle": false,
+      "pos": {
+        "x": 331.90419253952143,
+        "y": 768.0682281304148
+      },
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 490,
+        "y": 766
+      },
+      "lock": null,
+      "walk": null,
+      "progress": {
+        "st": "active",
+        "n": 2
+      },
+      "status": "active",
+      "button": "▶ DEVAM ET",
+      "desc": "3 Diken Kurdu yen (Ruh Ormanı) · 2/3",
+      "enemies": [
+        [
+          "thorn1",
+          "thorn",
+          0,
+          true
+        ],
+        [
+          "thorn2",
+          "thorn",
+          12,
+          false
+        ],
+        [
+          "shade1",
+          "shade",
+          246,
+          false
+        ]
+      ],
+      "npc": {
+        "name": "Gözcü Nera",
+        "d": 35.61472430196661
+      },
+      "coins": 4509,
+      "receipt": 0,
+      "reward": null
+    },
+    "returning": {
+      "zone": "forest",
+      "side": "pack",
+      "manual": false,
+      "battle": false,
+      "pos": {
+        "x": 417.5546752780056,
+        "y": 773.1313108538716
+      },
+      "route": null,
+      "target": {
+        "zone": "forest",
+        "x": 354,
+        "y": 796
+      },
+      "lock": null,
+      "walk": {
+        "x": 490,
+        "y": 766
+      },
+      "progress": {
+        "st": "active",
+        "n": 3
+      },
+      "status": "turnin",
+      "button": "Ⅱ DURDUR",
+      "desc": "Teslim: Gözcü Nera · 3/3",
+      "enemies": [
+        [
+          "thorn1",
+          "thorn",
+          0,
+          true
+        ],
+        [
+          "thorn2",
+          "thorn",
+          0,
+          true
+        ],
+        [
+          "shade1",
+          "shade",
+          246,
+          false
+        ]
+      ],
+      "npc": {
+        "name": "Gözcü Nera",
+        "d": 67.543864954228
+      },
+      "coins": 4517,
+      "receipt": 0,
+      "reward": null
+    },
+    "paid": {
+      "zone": "forest",
+      "side": null,
+      "manual": false,
+      "battle": false,
+      "pos": {
+        "x": 412.2914348088558,
+        "y": 776.5202869130526
+      },
+      "route": null,
+      "target": null,
+      "lock": null,
+      "walk": null,
+      "progress": {
+        "st": "done",
+        "n": 3
+      },
+      "status": "done",
+      "button": "GELİŞİM ŞARTLARI ›",
+      "desc": "Sv 12/14",
+      "enemies": [
+        [
+          "thorn1",
+          "thorn",
+          0,
+          true
+        ],
+        [
+          "thorn2",
+          "thorn",
+          0,
+          true
+        ],
+        [
+          "shade1",
+          "shade",
+          246,
+          false
+        ]
+      ],
+      "npc": {
+        "name": "Gözcü Nera",
+        "d": 61.460154523275285
+      },
+      "coins": 4627,
+      "receipt": 1,
+      "reward": {
+        "id": "side327-pack",
+        "npc": "Gözcü Nera",
+        "coin": 110,
+        "xp": 140,
+        "mat": 3
+      }
+    },
+    "reopened": {
+      "zone": "forest",
+      "side": null,
+      "manual": false,
+      "battle": false,
+      "pos": {
+        "x": 412,
+        "y": 777
+      },
+      "route": null,
+      "target": null,
+      "lock": null,
+      "walk": null,
+      "progress": {
+        "st": "done",
+        "n": 3
+      },
+      "status": "done",
+      "button": "GELİŞİM ŞARTLARI ›",
+      "desc": "Sv 12/14",
+      "enemies": [
+        [
+          "shade1",
+          "shade",
+          246,
+          false
+        ],
+        [
+          "shade2",
+          "shade",
+          252,
+          false
+        ],
+        [
+          "shade3",
+          "shade",
+          258,
+          false
+        ],
+        [
+          "thorn1",
+          "thorn",
+          288,
+          false
+        ],
+        [
+          "thorn2",
+          "thorn",
+          294,
+          false
+        ],
+        [
+          "thorn3",
+          "thorn",
+          300,
+          false
+        ],
+        [
+          "km366shade4",
+          "shade",
+          246,
+          false
+        ],
+        [
+          "km366shade5",
+          "shade",
+          252,
+          false
+        ],
+        [
+          "km366shade6",
+          "shade",
+          258,
+          false
+        ],
+        [
+          "km366thorn4",
+          "thorn",
+          288,
+          false
+        ],
+        [
+          "km366thorn5",
+          "thorn",
+          294,
+          false
+        ]
+      ],
+      "npc": {
+        "name": "Gözcü Nera",
+        "d": 61.032778078668514
+      },
+      "coins": 4627,
+      "receipt": 1,
+      "reward": null
+    },
+    "mode": "green",
+    "width": 360,
+    "errors": []
+  },
+  "crosszone": {
+    "village": {
+      "zone": "village",
+      "x": 1060,
+      "y": 640,
+      "route": {
+        "zone": "forest",
+        "x": 1040,
+        "y": 680,
+        "id": "sq-pack"
+      },
+      "side": "pack",
+      "target": {
+        "zone": "forest",
+        "x": 1040,
+        "y": 680
+      },
+      "enemy": null,
+      "lock": null,
+      "n": 1
+    },
+    "forest": {
+      "zone": "forest",
+      "x": 235,
+      "y": 610,
+      "route": null,
+      "side": "pack",
+      "target": {
+        "zone": "forest",
+        "x": 705,
+        "y": 670
+      },
+      "enemy": "thorn",
+      "lock": "km366thorn4",
+      "n": 1
+    },
+    "errors": []
+  }
+}

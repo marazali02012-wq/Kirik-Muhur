@@ -1,0 +1,364 @@
+[
+  {
+    "width": 360,
+    "height": 800,
+    "hero": "guardian",
+    "source": "normal",
+    "active": {
+      "hp": 78,
+      "x": 384.7766034823267,
+      "y": 547.7013228956903,
+      "kills": 1,
+      "coins": 51,
+      "manual": false,
+      "autoPath": true,
+      "autoBattle": true,
+      "action": "pause",
+      "receipts": []
+    },
+    "paused": {
+      "hp": 78,
+      "x": 384.7766034823267,
+      "y": 547.7013228956903,
+      "kills": 1,
+      "coins": 51,
+      "manual": true,
+      "autoPath": false,
+      "autoBattle": false,
+      "action": "resume",
+      "receipts": []
+    },
+    "waited": {
+      "hp": 78,
+      "x": 384.7766034823267,
+      "y": 547.7013228956903,
+      "kills": 1,
+      "coins": 51,
+      "manual": true,
+      "autoPath": false,
+      "autoBattle": false,
+      "action": "resume",
+      "receipts": []
+    },
+    "resumed": {
+      "hp": 57,
+      "x": 384.7766034823267,
+      "y": 547.7013228956903,
+      "kills": 1,
+      "coins": 51,
+      "manual": false,
+      "autoPath": true,
+      "autoBattle": true,
+      "action": "pause",
+      "receipts": []
+    },
+    "reopened": {
+      "manual": true,
+      "autoBattle": false,
+      "kills": 1,
+      "coins": 51,
+      "receipts": []
+    },
+    "delivery": {
+      "coins": 133,
+      "mission": 1,
+      "receipts": [
+        "mission-0"
+      ]
+    },
+    "errors": []
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "hero": "weaver",
+    "source": "mage",
+    "active": {
+      "hp": 11,
+      "x": 347.3048234883908,
+      "y": 604.069006692676,
+      "kills": 0,
+      "coins": 45,
+      "manual": false,
+      "autoPath": true,
+      "autoBattle": true,
+      "action": "pause",
+      "receipts": []
+    },
+    "paused": {
+      "hp": 11,
+      "x": 347.3048234883908,
+      "y": 604.069006692676,
+      "kills": 0,
+      "coins": 45,
+      "manual": true,
+      "autoPath": false,
+      "autoBattle": false,
+      "action": "resume",
+      "receipts": []
+    },
+    "waited": {
+      "hp": 11,
+      "x": 347.3048234883908,
+      "y": 604.069006692676,
+      "kills": 0,
+      "coins": 45,
+      "manual": true,
+      "autoPath": false,
+      "autoBattle": false,
+      "action": "resume",
+      "receipts": []
+    },
+    "resumed": {
+      "hp": 0,
+      "x": 347.3048234883908,
+      "y": 604.069006692676,
+      "kills": 1,
+      "coins": 51,
+      "manual": false,
+      "autoPath": true,
+      "autoBattle": true,
+      "action": "pause",
+      "receipts": []
+    },
+    "reopened": null,
+    "delivery": null,
+    "errors": []
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "hero": "guardian",
+    "source": "pet",
+    "active": {
+      "hp": 78,
+      "x": 383.6596260115192,
+      "y": 547.439265680208,
+      "kills": 1,
+      "coins": 51,
+      "manual": false,
+      "autoPath": true,
+      "autoBattle": true,
+      "action": "pause",
+      "receipts": []
+    },
+    "paused": {
+      "hp": 78,
+      "x": 383.6596260115192,
+      "y": 547.439265680208,
+      "kills": 1,
+      "coins": 51,
+      "manual": true,
+      "autoPath": false,
+      "autoBattle": false,
+      "action": "resume",
+      "receipts": []
+    },
+    "waited": {
+      "hp": 78,
+      "x": 383.6596260115192,
+      "y": 547.439265680208,
+      "kills": 1,
+      "coins": 51,
+      "manual": true,
+      "autoPath": false,
+      "autoBattle": false,
+      "action": "resume",
+      "receipts": []
+    },
+    "resumed": {
+      "hp": 72,
+      "x": 383.6596260115192,
+      "y": 547.439265680208,
+      "kills": 1,
+      "coins": 51,
+      "manual": false,
+      "autoPath": true,
+      "autoBattle": true,
+      "action": "pause",
+      "receipts": []
+    },
+    "reopened": null,
+    "delivery": null,
+    "errors": []
+  },
+  {
+    "width": 360,
+    "height": 800,
+    "hero": "guardian",
+    "source": "spin",
+    "active": {
+      "hp": 78,
+      "x": 338.9876668742499,
+      "y": 609.3659288605228,
+      "kills": 0,
+      "coins": 45,
+      "manual": false,
+      "autoPath": true,
+      "autoBattle": true,
+      "action": "pause",
+      "receipts": []
+    },
+    "paused": {
+      "hp": 78,
+      "x": 338.9876668742499,
+      "y": 609.3659288605228,
+      "kills": 0,
+      "coins": 45,
+      "manual": true,
+      "autoPath": false,
+      "autoBattle": false,
+      "action": "resume",
+      "receipts": []
+    },
+    "waited": {
+      "hp": 78,
+      "x": 338.9876668742499,
+      "y": 609.3659288605228,
+      "kills": 0,
+      "coins": 45,
+      "manual": true,
+      "autoPath": false,
+      "autoBattle": false,
+      "action": "resume",
+      "receipts": []
+    },
+    "resumed": {
+      "hp": 57,
+      "x": 338.9876668742499,
+      "y": 609.3659288605228,
+      "kills": 0,
+      "coins": 45,
+      "manual": false,
+      "autoPath": true,
+      "autoBattle": true,
+      "action": "pause",
+      "receipts": []
+    },
+    "reopened": null,
+    "delivery": null,
+    "errors": []
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "hero": "guardian",
+    "source": "jump",
+    "active": {
+      "hp": 78,
+      "x": 339.0032665842524,
+      "y": 609.3658337403398,
+      "kills": 0,
+      "coins": 45,
+      "manual": false,
+      "autoPath": true,
+      "autoBattle": true,
+      "action": "pause",
+      "receipts": []
+    },
+    "paused": {
+      "hp": 78,
+      "x": 339.0032665842524,
+      "y": 609.3658337403398,
+      "kills": 0,
+      "coins": 45,
+      "manual": true,
+      "autoPath": false,
+      "autoBattle": false,
+      "action": "resume",
+      "receipts": []
+    },
+    "waited": {
+      "hp": 78,
+      "x": 339.0032665842524,
+      "y": 609.3658337403398,
+      "kills": 0,
+      "coins": 45,
+      "manual": true,
+      "autoPath": false,
+      "autoBattle": false,
+      "action": "resume",
+      "receipts": []
+    },
+    "resumed": {
+      "hp": 57,
+      "x": 339.0032665842524,
+      "y": 609.3658337403398,
+      "kills": 0,
+      "coins": 45,
+      "manual": false,
+      "autoPath": true,
+      "autoBattle": true,
+      "action": "pause",
+      "receipts": []
+    },
+    "reopened": null,
+    "delivery": null,
+    "errors": []
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "hero": "guardian",
+    "source": "nova",
+    "active": {
+      "hp": 8,
+      "x": 385.68665576766364,
+      "y": 604.5368866730648,
+      "kills": 0,
+      "coins": 195,
+      "manual": false,
+      "autoPath": true,
+      "autoBattle": true,
+      "action": "pause",
+      "receipts": [
+        "lv335-5"
+      ]
+    },
+    "paused": {
+      "hp": 8,
+      "x": 385.68665576766364,
+      "y": 604.5368866730648,
+      "kills": 0,
+      "coins": 195,
+      "manual": true,
+      "autoPath": false,
+      "autoBattle": false,
+      "action": "resume",
+      "receipts": [
+        "lv335-5"
+      ]
+    },
+    "waited": {
+      "hp": 8,
+      "x": 385.68665576766364,
+      "y": 604.5368866730648,
+      "kills": 0,
+      "coins": 195,
+      "manual": true,
+      "autoPath": false,
+      "autoBattle": false,
+      "action": "resume",
+      "receipts": [
+        "lv335-5"
+      ]
+    },
+    "resumed": {
+      "hp": 0,
+      "x": 385.68665576766364,
+      "y": 604.5368866730648,
+      "kills": 1,
+      "coins": 201,
+      "manual": false,
+      "autoPath": true,
+      "autoBattle": true,
+      "action": "pause",
+      "receipts": [
+        "lv335-5"
+      ]
+    },
+    "reopened": null,
+    "delivery": null,
+    "errors": []
+  }
+]

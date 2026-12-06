@@ -1,0 +1,43 @@
+{
+  "mission": 8,
+  "phase": "travel",
+  "zone": "village",
+  "kills": 0,
+  "coins": 1183,
+  "receipts": [
+    "mission-0",
+    "side324-regions",
+    "mission-1",
+    "mission-2",
+    "side324-shadows",
+    "mission-3",
+    "mission-4",
+    "mission-5",
+    "lv335-5",
+    "mission-6",
+    "mission-7"
+  ],
+  "shown": [],
+  "rewardQueue": [],
+  "rewardOpen": false,
+  "modalHidden": true,
+  "modal": "KIRIK MÜHÜR",
+  "reveal": null,
+  "petOpen": true,
+  "suspended": false,
+  "target": {
+    "x": 1215,
+    "y": 640
+  },
+  "pos": [
+    1178,
+    711
+  ],
+  "auto": true,
+  "intro": false,
+  "manual": false,
+  "paused": false,
+  "hp": 294,
+  "bosses": [],
+  "reward": null
+}

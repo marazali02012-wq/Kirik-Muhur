@@ -1,0 +1,14 @@
+{
+  "source": "75958d01093324d5832d8996f11eba85b13c251b36e2ad1076fb19b515e8cf14",
+  "candidate": "f4af863d2684b9322c027372fe9fe1973f9ef5e42ae5ee3ddde752fbcd553085",
+  "unchangedModelCount": 26,
+  "frames": 144,
+  "edge_clip_count": 0,
+  "assets": [
+    "yanki-muhafizi-attack.webp",
+    "yanki-muhafizi-death.webp",
+    "yanki-muhafizi-hit.webp",
+    "yanki-muhafizi-idle.webp",
+    "yanki-muhafizi-walk.webp"
+  ]
+}

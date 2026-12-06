@@ -1,0 +1,482 @@
+[
+  {
+    "file": "A01_ana_panel.webp",
+    "width": 640,
+    "height": 960,
+    "bytes": 99238,
+    "sha256": "1fea8e453c7d7b86617118bbd95b64a70d4453233437ab80639ddfe6c3445994",
+    "alphaCorners": 0
+  },
+  {
+    "file": "A02_kucuk_bilgi_paneli.webp",
+    "width": 720,
+    "height": 240,
+    "bytes": 25186,
+    "sha256": "5f2fa65944ea4aff3a42cf60883a7082395e2d5b439a9c2329460e224fca3e7f",
+    "alphaCorners": 0
+  },
+  {
+    "file": "A03_sekme_paneli.webp",
+    "width": 720,
+    "height": 99,
+    "bytes": 12800,
+    "sha256": "4f5fb83eb03562e979d33d307b8cc4560d341baf3bb62f1ffe71cdd9d1ac3144",
+    "alphaCorners": 0
+  },
+  {
+    "file": "A04_acilir_pencere.webp",
+    "width": 576,
+    "height": 716,
+    "bytes": 54698,
+    "sha256": "837b0ff8159ff69f1ca5fcd7b054fd67e9b7c251dd452fea697450127bbfd49b",
+    "alphaCorners": 0
+  },
+  {
+    "file": "A05_odul_paneli.webp",
+    "width": 720,
+    "height": 490,
+    "bytes": 48698,
+    "sha256": "0808451a127307788551065bc706c1e9079cc189df27b02348a328e6d8ec34dc",
+    "alphaCorners": 0
+  },
+  {
+    "file": "A06_uyari_paneli.webp",
+    "width": 728,
+    "height": 433,
+    "bytes": 32806,
+    "sha256": "77f1b1683ef623d38cf319cfadac82efd05305152075d00a4c3cd72320a8b1e8",
+    "alphaCorners": 0
+  },
+  {
+    "file": "B01_ana_altin.webp",
+    "width": 368,
+    "height": 168,
+    "bytes": 9122,
+    "sha256": "aef9985976642ce98473d67579a8b84640337c81ed4df0694d4acd4b1609c9b3",
+    "alphaCorners": 0
+  },
+  {
+    "file": "B02_ikincil_koyu.webp",
+    "width": 368,
+    "height": 168,
+    "bytes": 8254,
+    "sha256": "f73f3b2c64b4621ab4d8e0dbba5e8162e03b5fd532114e077d1c9979cee26c82",
+    "alphaCorners": 0
+  },
+  {
+    "file": "B03_kilitli.webp",
+    "width": 368,
+    "height": 168,
+    "bytes": 9492,
+    "sha256": "7ca1ec419c522ffe9916001c28d10ed3ec1cc6c1a6a59f72a667c290b450f79a",
+    "alphaCorners": 0
+  },
+  {
+    "file": "B04_aktif_sekme.webp",
+    "width": 368,
+    "height": 151,
+    "bytes": 8234,
+    "sha256": "7d17f71c7072a8e1b78df9456de586dbc487b2ad755ac4265293eaee3e5b0973",
+    "alphaCorners": 0
+  },
+  {
+    "file": "B05_pasif_sekme.webp",
+    "width": 368,
+    "height": 156,
+    "bytes": 6860,
+    "sha256": "2ff99a851fc1e093112b7cd97566dc922997851c28f960919a3aa244c2ddada2",
+    "alphaCorners": 0
+  },
+  {
+    "file": "B06_kapat.webp",
+    "width": 169,
+    "height": 168,
+    "bytes": 6774,
+    "sha256": "66144891b81168a2b5f98ebd65b9029014c631c4208add9e0599a1a3de9eaf9a",
+    "alphaCorners": 0
+  },
+  {
+    "file": "B07_geri.webp",
+    "width": 167,
+    "height": 168,
+    "bytes": 6054,
+    "sha256": "6de08f558b0bf7d4e6d80e22a1b4c5a07b3f68fd98b928c6d9225e044ae51f65",
+    "alphaCorners": 0
+  },
+  {
+    "file": "C01_rol.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 5648,
+    "sha256": "11a3cb36554307d77361a8154992112b8a579a0c0baa5d004114c112d6084b89",
+    "alphaCorners": 0
+  },
+  {
+    "file": "C02_canta.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 7210,
+    "sha256": "12227c04d4f8cd8b7f5f75c5258c8f3ca91e8dadb4de3cbec9ae4cdd2007cc72",
+    "alphaCorners": 0
+  },
+  {
+    "file": "C03_depo.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 5528,
+    "sha256": "5249c66d4a56c66722d42e5000316a284088b3176e90c5f5f560453e411e77ac",
+    "alphaCorners": 0
+  },
+  {
+    "file": "C04_demirci.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 3878,
+    "sha256": "f4148228c5154cdc353e8aef616bdc51877ac2bf187addf8ee6df7b61a0bfd39",
+    "alphaCorners": 0
+  },
+  {
+    "file": "C05_mucevher.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 4750,
+    "sha256": "a6bc99979f23654fac80622675106572b3805a1445b6705ff78c80014df44772",
+    "alphaCorners": 0
+  },
+  {
+    "file": "C06_fuzyon.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 6018,
+    "sha256": "09afb53c007362b5cef6305d9b86d17126673a002d3af4fb529cc48570996ac0",
+    "alphaCorners": 0
+  },
+  {
+    "file": "C07_beceri.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 6064,
+    "sha256": "71dbe093e7b1faf017411b54a8d95d05102cb83ace7e02c343e72cb68151d8fa",
+    "alphaCorners": 0
+  },
+  {
+    "file": "C08_gorev.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 6732,
+    "sha256": "3ac7632eef8bdab35d74b7528ed3ed2e9a559438405199c7b1fcb37250f51944",
+    "alphaCorners": 0
+  },
+  {
+    "file": "C09_posta.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 4900,
+    "sha256": "d33271832db3b25d771b050201d0d419f099752f3791e5c921c0831ccada484e",
+    "alphaCorners": 0
+  },
+  {
+    "file": "C10_etkinlik.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 6144,
+    "sha256": "58bff1e72dd62e244ad560637d2083117840de277d4a0a6e2565a893acbdf22d",
+    "alphaCorners": 0
+  },
+  {
+    "file": "C11_harita.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 6360,
+    "sha256": "141bba906509f378dbc5306d34e6732af9afcf1ec51aed86ab7ef32d91d99862",
+    "alphaCorners": 0
+  },
+  {
+    "file": "C12_boss.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 5732,
+    "sha256": "8a2ac3ab2061bc41dc09d36689173cac6d67b370d2dc684efa3c5dbe121ab292",
+    "alphaCorners": 0
+  },
+  {
+    "file": "C13_kule.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 6856,
+    "sha256": "3927ccb4f71add5b984a202196ff8bbf7cdb2b991d3314d3fc7c10df5484b0d1",
+    "alphaCorners": 0
+  },
+  {
+    "file": "C14_zindan.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 5824,
+    "sha256": "506934bfd042c7d80f5327afaa4c55780a6e5f562d83684ef33202ea192dca8c",
+    "alphaCorners": 0
+  },
+  {
+    "file": "C15_pet.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 6040,
+    "sha256": "a115ebba9bee9044a3b5f9b2d9aa55d509e07ee60a46a4c5971b35b9b2fd7502",
+    "alphaCorners": 0
+  },
+  {
+    "file": "C16_binek.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 6674,
+    "sha256": "8fb0bea1cd16adc73e717b7c4368a3c86891fd581a329ed51ba01a406930ec4e",
+    "alphaCorners": 0
+  },
+  {
+    "file": "C17_kanat.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 6048,
+    "sha256": "79380c26f4435d8e1afc1e40943c5a99623952d7939f89c63a8d04b04523168b",
+    "alphaCorners": 0
+  },
+  {
+    "file": "C18_kader.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 7012,
+    "sha256": "3f5b4a55c7960b6fae8020d8ecace3155d09a61473874840889b9a6d6e2a379a",
+    "alphaCorners": 0
+  },
+  {
+    "file": "D01_saldiri.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 4854,
+    "sha256": "6d0d707736d8dc6f0b58f1b58dedce260fbb8c962ee55dd9da6544b0a093f80c",
+    "alphaCorners": 0
+  },
+  {
+    "file": "D02_savunma.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 5436,
+    "sha256": "c163131960a4454dd01df067ed139ad5acf24dbbcb1044190d4a7ed61f31c11d",
+    "alphaCorners": 0
+  },
+  {
+    "file": "D03_hp.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 4506,
+    "sha256": "cc7d949bc53c20d23dd938e3bf4990f0772d0ddd82de2329b66780b537126df5",
+    "alphaCorners": 0
+  },
+  {
+    "file": "D04_kritik.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 7150,
+    "sha256": "91c5d4d6cab97385080db407c00fe59d52fed2da90be359c3a8a15c7d8d7111f",
+    "alphaCorners": 0
+  },
+  {
+    "file": "D05_kacinma.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 5702,
+    "sha256": "05d82d3ef60b8650d2070cb450970adfd18aeb111bf142d5017eacd60a530cd6",
+    "alphaCorners": 0
+  },
+  {
+    "file": "D06_isabet.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 5716,
+    "sha256": "c4dfdb849255f32ddb7b8e0f3723c083bf9adc95b1dc7157612c8692e4d0ff5f",
+    "alphaCorners": 0
+  },
+  {
+    "file": "D07_zirh_kirma.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 7650,
+    "sha256": "6fb102e23bf5a304f72010f3cfd7192769e05e9da108bfc8c684ad2dbd6e94f8",
+    "alphaCorners": 0
+  },
+  {
+    "file": "D08_guc.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 5676,
+    "sha256": "9c583996fbc9ddc90847ffc301d76201afa92342e800764ef34762d6d8ae6ba6",
+    "alphaCorners": 0
+  },
+  {
+    "file": "D09_altin.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 5878,
+    "sha256": "1264711da0ba7823938eedd40614ce76e2062a8230659b6a788768b4607287d3",
+    "alphaCorners": 0
+  },
+  {
+    "file": "D10_ruh_tozu.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 6544,
+    "sha256": "424861e6c163b62f7e5317cef78d80d9b75fc07dbb4dd9761d578941d841fc2e",
+    "alphaCorners": 0
+  },
+  {
+    "file": "D11_mucevher.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 4146,
+    "sha256": "56a6be598fb2f0830261f82f0e8facdf94d896753578edfc05f6fafbbad8a3e7",
+    "alphaCorners": 0
+  },
+  {
+    "file": "D12_kilit.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 4528,
+    "sha256": "0fd46ecd2eebc8d34c9d20dda3c5b7fa1b3c68cebfce296a6a991589e8c283f7",
+    "alphaCorners": 0
+  },
+  {
+    "file": "D13_uyari.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 4648,
+    "sha256": "9bb5b587cc6a324e3dff9517a8a2bf59041d45b6f673ab54682a53b038d277db",
+    "alphaCorners": 0
+  },
+  {
+    "file": "D14_onay.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 4276,
+    "sha256": "3b0b9861cb1c0900530c92de35129b491942f95cba2b5e5b5962fdbc0416a057",
+    "alphaCorners": 0
+  },
+  {
+    "file": "E01_1_siradan.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 1092,
+    "sha256": "27015a015593892075c410fbd95aeadf7c5492baa240b8ac3735d6af5eed4aad",
+    "alphaCorners": 0
+  },
+  {
+    "file": "E01_2_nadir.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 1364,
+    "sha256": "381d81f542554dd9a71721c5c3e050f91450ac36feffe418df3b1c85fd5392ea",
+    "alphaCorners": 0
+  },
+  {
+    "file": "E01_3_destansi.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 1378,
+    "sha256": "553105a35b55d9bf3f5dff326151450af4c28d1ec86fdd10244e337fe3fc1a16",
+    "alphaCorners": 0
+  },
+  {
+    "file": "E01_4_efsanevi.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 1334,
+    "sha256": "325b34612b3c9365d829bb1014fef239464c7eb4b39674afb75acc4bdd36d6a8",
+    "alphaCorners": 0
+  },
+  {
+    "file": "E01_5_kadim.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 1438,
+    "sha256": "c768fc701b1b9f741512dfe8d984238c9fa769a04d43156f692dce09a5ddf773",
+    "alphaCorners": 0
+  },
+  {
+    "file": "F01_silah.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 4520,
+    "sha256": "158238a562902f39504a168b340f256114a9ae2fe06295bc8160e84e330a2229",
+    "alphaCorners": 0
+  },
+  {
+    "file": "F02_kask.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 4692,
+    "sha256": "993d568f8e89417a9b892b50868f9d4909ce09040f18785252e9b8dc2a8b3075",
+    "alphaCorners": 0
+  },
+  {
+    "file": "F03_zirh.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 5428,
+    "sha256": "078cb94df5ea1fd5bb1f306b095d0cb4d4ff7f1a0a3dcf0e5b743cb11a2f429d",
+    "alphaCorners": 0
+  },
+  {
+    "file": "F04_eldiven.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 4966,
+    "sha256": "51a24779dc5f14dbd0b987c381fc97de7bda57b09e28825fc3cca1d7615509f7",
+    "alphaCorners": 0
+  },
+  {
+    "file": "F05_bacak_koruyucu.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 6498,
+    "sha256": "60982c9c99dc253ff177998614c8b25719efca02515375f613d9bbd722c040aa",
+    "alphaCorners": 0
+  },
+  {
+    "file": "F06_bot.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 5842,
+    "sha256": "8590f5ad7388a5891d288bc823faa1d7e0ebf1ddf155c96eb2f19d5050daf03a",
+    "alphaCorners": 0
+  },
+  {
+    "file": "F07_kolye.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 5146,
+    "sha256": "cc7c34ac1b7523e46ae53c85615f9bf02f972ff6e17337a9432c5bee4105fe2a",
+    "alphaCorners": 0
+  },
+  {
+    "file": "F08_yuzuk.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 5728,
+    "sha256": "b8cd41331c60f9edaa956dda16c7b32ded1987f0ccb517ba4e6d15b07e1e07d4",
+    "alphaCorners": 0
+  },
+  {
+    "file": "F09_tilsim.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 3812,
+    "sha256": "cab08b78f4055f8c0708506490cdcd93996977dcf96c103bcbeb320b8ac98e68",
+    "alphaCorners": 0
+  },
+  {
+    "file": "F10_kupe.webp",
+    "width": 128,
+    "height": 128,
+    "bytes": 3968,
+    "sha256": "dcdf59357b50a6c63baa8df774bfb9f7be56f5e0b3eb6760f734a0f76d83fdf2",
+    "alphaCorners": 0
+  }
+]

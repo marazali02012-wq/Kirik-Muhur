@@ -1,0 +1,648 @@
+{
+  "base360": {
+    "width": 360,
+    "messages": [
+      {
+        "text": "Görev ödülü kaydedilemedi. İlerleme korundu; tekrar dene.",
+        "at": 5053.199999999997
+      },
+      {
+        "text": "Görev ödülü kaydedilemedi. İlerleme korundu; tekrar dene.",
+        "at": 6567.799999999988
+      },
+      {
+        "text": "Görev ödülü kaydedilemedi. İlerleme korundu; tekrar dene.",
+        "at": 8084
+      },
+      {
+        "text": "Görev ödülü kaydedilemedi. İlerleme korundu; tekrar dene.",
+        "at": 9600.699999999997
+      }
+    ],
+    "wait": {
+      "zone": "forest",
+      "side": "pack",
+      "n": 3,
+      "st": "active",
+      "gold": 4509,
+      "xp": 807,
+      "level": 12,
+      "receipt": 0,
+      "opened": false,
+      "queued": [],
+      "target": {
+        "zone": "forest",
+        "x": 354,
+        "y": 796
+      },
+      "manual": false,
+      "battle": false,
+      "moving": false,
+      "distance": 34.668186402859874,
+      "toast": "Görev ödülü kaydedilemedi. İlerleme korundu; tekrar dene.",
+      "log": [
+        "Görev ödülü kaydedilemedi. İlerleme korundu; tekrar dene.",
+        "Görev ödülü kaydedilemedi. İlerleme korundu; tekrar dene."
+      ],
+      "button": "Ⅱ DURDUR",
+      "desc": "Teslim: Gözcü Nera · 3/3"
+    },
+    "paid": {
+      "zone": "forest",
+      "side": null,
+      "n": 3,
+      "st": "done",
+      "gold": 4619,
+      "xp": 947,
+      "level": 12,
+      "receipt": 1,
+      "opened": true,
+      "queued": [],
+      "target": null,
+      "manual": false,
+      "battle": false,
+      "moving": false,
+      "distance": 34.668186402859874,
+      "toast": "YAN GÖREV TAMAMLANDI: Diken Sürüsü",
+      "log": [
+        "YAN GÖREV TAMAMLANDI: Diken Sürüsü",
+        "Görev ödülü kaydedilemedi. İlerleme korundu; tekrar dene."
+      ],
+      "button": "GELİŞİM ŞARTLARI ›",
+      "desc": "Sv 12/14"
+    },
+    "reload": {
+      "zone": "forest",
+      "side": null,
+      "n": 3,
+      "st": "done",
+      "gold": 4619,
+      "xp": 947,
+      "level": 12,
+      "receipt": 1,
+      "opened": false,
+      "queued": [],
+      "target": null,
+      "manual": false,
+      "battle": false,
+      "moving": false,
+      "distance": 35,
+      "toast": "Kaldığın yerden devam",
+      "log": [
+        "Kaldığın yerden devam",
+        "Görev hazır. Hedefe gitmek için göreve dokun."
+      ],
+      "button": "GELİŞİM ŞARTLARI ›",
+      "desc": "Sv 12/14"
+    },
+    "duplicateRejections": 2,
+    "pageErrors": [],
+    "retry": "automatic",
+    "attempts": [
+      {
+        "rejected": 1,
+        "ok": false,
+        "diskSame": true,
+        "at": 5053.399999999994
+      },
+      {
+        "rejected": 1,
+        "ok": false,
+        "diskSame": true,
+        "at": 6567.899999999994
+      },
+      {
+        "rejected": 1,
+        "ok": false,
+        "diskSame": true,
+        "at": 8084
+      },
+      {
+        "rejected": 1,
+        "ok": false,
+        "diskSame": true,
+        "at": 9600.699999999997
+      },
+      {
+        "rejected": 0,
+        "ok": true,
+        "diskSame": false,
+        "at": 11119
+      }
+    ]
+  },
+  "base393": {
+    "width": 393,
+    "messages": [
+      {
+        "text": "Görev ödülü kaydedilemedi. İlerleme korundu; tekrar dene.",
+        "at": 4856.800000000003
+      },
+      {
+        "text": "Görev ödülü kaydedilemedi. İlerleme korundu; tekrar dene.",
+        "at": 6365.800000000003
+      },
+      {
+        "text": "Görev ödülü kaydedilemedi. İlerleme korundu; tekrar dene.",
+        "at": 7870.5
+      },
+      {
+        "text": "Görev ödülü kaydedilemedi. İlerleme korundu; tekrar dene.",
+        "at": 9388
+      }
+    ],
+    "wait": {
+      "zone": "forest",
+      "side": "pack",
+      "n": 3,
+      "st": "active",
+      "gold": 4509,
+      "xp": 807,
+      "level": 12,
+      "receipt": 0,
+      "opened": false,
+      "queued": [],
+      "target": {
+        "zone": "forest",
+        "x": 354,
+        "y": 796
+      },
+      "manual": false,
+      "battle": false,
+      "moving": false,
+      "distance": 34.66818640286001,
+      "toast": "Görev ödülü kaydedilemedi. İlerleme korundu; tekrar dene.",
+      "log": [
+        "Görev ödülü kaydedilemedi. İlerleme korundu; tekrar dene.",
+        "Görev ödülü kaydedilemedi. İlerleme korundu; tekrar dene."
+      ],
+      "button": "Ⅱ DURDUR",
+      "desc": "Teslim: Gözcü Nera · 3/3"
+    },
+    "paid": {
+      "zone": "forest",
+      "side": null,
+      "n": 3,
+      "st": "done",
+      "gold": 4619,
+      "xp": 947,
+      "level": 12,
+      "receipt": 1,
+      "opened": true,
+      "queued": [],
+      "target": null,
+      "manual": false,
+      "battle": false,
+      "moving": false,
+      "distance": 34.66818640286001,
+      "toast": "YAN GÖREV TAMAMLANDI: Diken Sürüsü",
+      "log": [
+        "YAN GÖREV TAMAMLANDI: Diken Sürüsü",
+        "Görev ödülü kaydedilemedi. İlerleme korundu; tekrar dene."
+      ],
+      "button": "GELİŞİM ŞARTLARI ›",
+      "desc": "Sv 12/14"
+    },
+    "reload": {
+      "zone": "forest",
+      "side": null,
+      "n": 3,
+      "st": "done",
+      "gold": 4619,
+      "xp": 947,
+      "level": 12,
+      "receipt": 1,
+      "opened": false,
+      "queued": [],
+      "target": null,
+      "manual": false,
+      "battle": false,
+      "moving": false,
+      "distance": 35,
+      "toast": "Kaldığın yerden devam",
+      "log": [
+        "Kaldığın yerden devam",
+        "Görev hazır. Hedefe gitmek için göreve dokun."
+      ],
+      "button": "GELİŞİM ŞARTLARI ›",
+      "desc": "Sv 12/14"
+    },
+    "duplicateRejections": 2,
+    "pageErrors": [],
+    "retry": "automatic",
+    "attempts": [
+      {
+        "rejected": 1,
+        "ok": false,
+        "diskSame": true,
+        "at": 4856.899999999994
+      },
+      {
+        "rejected": 1,
+        "ok": false,
+        "diskSame": true,
+        "at": 6365.800000000003
+      },
+      {
+        "rejected": 1,
+        "ok": false,
+        "diskSame": true,
+        "at": 7870.5
+      },
+      {
+        "rejected": 1,
+        "ok": false,
+        "diskSame": true,
+        "at": 9388.199999999997
+      },
+      {
+        "rejected": 0,
+        "ok": true,
+        "diskSame": false,
+        "at": 10906.399999999994
+      }
+    ]
+  },
+  "cand360": {
+    "width": 360,
+    "messages": [
+      {
+        "text": "Görev ödülü kaydedilemedi. İlerleme korundu.",
+        "at": 6042
+      }
+    ],
+    "wait": {
+      "zone": "forest",
+      "side": "pack",
+      "n": 3,
+      "st": "active",
+      "gold": 4509,
+      "xp": 807,
+      "level": 12,
+      "receipt": 0,
+      "opened": false,
+      "queued": [],
+      "target": {
+        "zone": "forest",
+        "x": 354,
+        "y": 796
+      },
+      "manual": false,
+      "battle": false,
+      "moving": false,
+      "distance": 34.668186402859874,
+      "toast": "Görev ödülü kaydedilemedi. İlerleme korundu.",
+      "log": [
+        "Görev ödülü kaydedilemedi. İlerleme korundu.",
+        "Yan görev takibi: Diken Sürüsü"
+      ],
+      "button": "Ⅱ DURDUR",
+      "desc": "Teslim: Gözcü Nera · 3/3"
+    },
+    "paid": {
+      "zone": "forest",
+      "side": null,
+      "n": 3,
+      "st": "done",
+      "gold": 4619,
+      "xp": 947,
+      "level": 12,
+      "receipt": 1,
+      "opened": true,
+      "queued": [],
+      "target": null,
+      "manual": false,
+      "battle": false,
+      "moving": false,
+      "distance": 34.668186402859874,
+      "toast": "YAN GÖREV TAMAMLANDI: Diken Sürüsü",
+      "log": [
+        "YAN GÖREV TAMAMLANDI: Diken Sürüsü",
+        "Görev ödülü kaydedilemedi. İlerleme korundu."
+      ],
+      "button": "GELİŞİM ŞARTLARI ›",
+      "desc": "Sv 12/14"
+    },
+    "reload": {
+      "zone": "forest",
+      "side": null,
+      "n": 3,
+      "st": "done",
+      "gold": 4619,
+      "xp": 947,
+      "level": 12,
+      "receipt": 1,
+      "opened": false,
+      "queued": [],
+      "target": null,
+      "manual": false,
+      "battle": false,
+      "moving": false,
+      "distance": 35,
+      "toast": "Kaldığın yerden devam",
+      "log": [
+        "Kaldığın yerden devam",
+        "Görev hazır. Hedefe gitmek için göreve dokun."
+      ],
+      "button": "GELİŞİM ŞARTLARI ›",
+      "desc": "Sv 12/14"
+    },
+    "duplicateRejections": 2,
+    "pageErrors": [],
+    "retry": "automatic",
+    "attempts": [
+      {
+        "rejected": 1,
+        "ok": false,
+        "diskSame": true,
+        "at": 6042.100000000006
+      },
+      {
+        "rejected": 1,
+        "ok": false,
+        "diskSame": true,
+        "at": 7557.899999999994
+      },
+      {
+        "rejected": 1,
+        "ok": false,
+        "diskSame": true,
+        "at": 9074.199999999997
+      },
+      {
+        "rejected": 1,
+        "ok": false,
+        "diskSame": true,
+        "at": 10590.600000000006
+      },
+      {
+        "rejected": 0,
+        "ok": true,
+        "diskSame": false,
+        "at": 12108.300000000003
+      }
+    ]
+  },
+  "cand393": {
+    "width": 393,
+    "messages": [
+      {
+        "text": "Görev ödülü kaydedilemedi. İlerleme korundu.",
+        "at": 5293.300000000003
+      }
+    ],
+    "wait": {
+      "zone": "forest",
+      "side": "pack",
+      "n": 3,
+      "st": "active",
+      "gold": 4509,
+      "xp": 807,
+      "level": 12,
+      "receipt": 0,
+      "opened": false,
+      "queued": [],
+      "target": {
+        "zone": "forest",
+        "x": 354,
+        "y": 796
+      },
+      "manual": false,
+      "battle": false,
+      "moving": false,
+      "distance": 34.66818640286001,
+      "toast": "Görev ödülü kaydedilemedi. İlerleme korundu.",
+      "log": [
+        "Görev ödülü kaydedilemedi. İlerleme korundu.",
+        "Yan görev takibi: Diken Sürüsü"
+      ],
+      "button": "Ⅱ DURDUR",
+      "desc": "Teslim: Gözcü Nera · 3/3"
+    },
+    "paid": {
+      "zone": "forest",
+      "side": null,
+      "n": 3,
+      "st": "done",
+      "gold": 4619,
+      "xp": 947,
+      "level": 12,
+      "receipt": 1,
+      "opened": true,
+      "queued": [],
+      "target": null,
+      "manual": false,
+      "battle": false,
+      "moving": false,
+      "distance": 34.66818640286001,
+      "toast": "YAN GÖREV TAMAMLANDI: Diken Sürüsü",
+      "log": [
+        "YAN GÖREV TAMAMLANDI: Diken Sürüsü",
+        "Görev ödülü kaydedilemedi. İlerleme korundu."
+      ],
+      "button": "GELİŞİM ŞARTLARI ›",
+      "desc": "Sv 12/14"
+    },
+    "reload": {
+      "zone": "forest",
+      "side": null,
+      "n": 3,
+      "st": "done",
+      "gold": 4619,
+      "xp": 947,
+      "level": 12,
+      "receipt": 1,
+      "opened": false,
+      "queued": [],
+      "target": null,
+      "manual": false,
+      "battle": false,
+      "moving": false,
+      "distance": 35,
+      "toast": "Kaldığın yerden devam",
+      "log": [
+        "Kaldığın yerden devam",
+        "Görev hazır. Hedefe gitmek için göreve dokun."
+      ],
+      "button": "GELİŞİM ŞARTLARI ›",
+      "desc": "Sv 12/14"
+    },
+    "duplicateRejections": 2,
+    "pageErrors": [],
+    "retry": "automatic",
+    "attempts": [
+      {
+        "rejected": 1,
+        "ok": false,
+        "diskSame": true,
+        "at": 5293.300000000003
+      },
+      {
+        "rejected": 1,
+        "ok": false,
+        "diskSame": true,
+        "at": 6808.800000000003
+      },
+      {
+        "rejected": 1,
+        "ok": false,
+        "diskSame": true,
+        "at": 8325.100000000006
+      },
+      {
+        "rejected": 1,
+        "ok": false,
+        "diskSame": true,
+        "at": 9841.399999999994
+      },
+      {
+        "rejected": 0,
+        "ok": true,
+        "diskSame": false,
+        "at": 11358.600000000006
+      }
+    ]
+  },
+  "long393": {
+    "width": 393,
+    "messages": [
+      {
+        "text": "Görev ödülü kaydedilemedi. İlerleme korundu.",
+        "at": 6023.299999999988
+      },
+      {
+        "text": "Görev ödülü kaydedilemedi. İlerleme korundu.",
+        "at": 15122.299999999988
+      }
+    ],
+    "wait": {
+      "zone": "forest",
+      "side": "pack",
+      "n": 3,
+      "st": "active",
+      "gold": 4509,
+      "xp": 807,
+      "level": 12,
+      "receipt": 0,
+      "opened": false,
+      "queued": [],
+      "target": {
+        "zone": "forest",
+        "x": 354,
+        "y": 796
+      },
+      "manual": false,
+      "battle": false,
+      "moving": false,
+      "distance": 34.66818640285996,
+      "toast": "Görev ödülü kaydedilemedi. İlerleme korundu.",
+      "log": [
+        "Görev ödülü kaydedilemedi. İlerleme korundu.",
+        "Görev ödülü kaydedilemedi. İlerleme korundu."
+      ],
+      "button": "Ⅱ DURDUR",
+      "desc": "Teslim: Gözcü Nera · 3/3"
+    },
+    "paid": {
+      "zone": "forest",
+      "side": null,
+      "n": 3,
+      "st": "done",
+      "gold": 4619,
+      "xp": 947,
+      "level": 12,
+      "receipt": 1,
+      "opened": true,
+      "queued": [],
+      "target": null,
+      "manual": false,
+      "battle": false,
+      "moving": false,
+      "distance": 34.66818640285996,
+      "toast": "YAN GÖREV TAMAMLANDI: Diken Sürüsü",
+      "log": [
+        "YAN GÖREV TAMAMLANDI: Diken Sürüsü",
+        "Görev ödülü kaydedilemedi. İlerleme korundu."
+      ],
+      "button": "GELİŞİM ŞARTLARI ›",
+      "desc": "Sv 12/14"
+    },
+    "reload": {
+      "zone": "forest",
+      "side": null,
+      "n": 3,
+      "st": "done",
+      "gold": 4619,
+      "xp": 947,
+      "level": 12,
+      "receipt": 1,
+      "opened": false,
+      "queued": [],
+      "target": null,
+      "manual": false,
+      "battle": false,
+      "moving": false,
+      "distance": 35,
+      "toast": "Kaldığın yerden devam",
+      "log": [
+        "Kaldığın yerden devam",
+        "Görev hazır. Hedefe gitmek için göreve dokun."
+      ],
+      "button": "GELİŞİM ŞARTLARI ›",
+      "desc": "Sv 12/14"
+    },
+    "duplicateRejections": 2,
+    "pageErrors": [],
+    "retry": "automatic",
+    "attempts": [
+      {
+        "rejected": 1,
+        "ok": false,
+        "diskSame": true,
+        "at": 6023.399999999994
+      },
+      {
+        "rejected": 1,
+        "ok": false,
+        "diskSame": true,
+        "at": 7539.899999999994
+      },
+      {
+        "rejected": 1,
+        "ok": false,
+        "diskSame": true,
+        "at": 9056.299999999988
+      },
+      {
+        "rejected": 1,
+        "ok": false,
+        "diskSame": true,
+        "at": 10572.199999999997
+      },
+      {
+        "rejected": 1,
+        "ok": false,
+        "diskSame": true,
+        "at": 12090.099999999991
+      },
+      {
+        "rejected": 1,
+        "ok": false,
+        "diskSame": true,
+        "at": 13610
+      },
+      {
+        "rejected": 1,
+        "ok": false,
+        "diskSame": true,
+        "at": 15122.399999999994
+      },
+      {
+        "rejected": 0,
+        "ok": true,
+        "diskSame": false,
+        "at": 16639.5
+      }
+    ]
+  }
+}

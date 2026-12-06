@@ -1,0 +1,3 @@
+    at async /home/user/km/qa/V28-XP-Ekonomi/test_v28.js:69:3 {
+  log: []
+}

@@ -1,0 +1,5 @@
+ERROR ReferenceError: structuredClone is not defined
+    at km222Settle (index.html:5514:115)
+    at km228PickWorldResource (index.html:3078:11)
+    at pickDrop (index.html:3087:98)
+    at tick (index.html:3171:47)

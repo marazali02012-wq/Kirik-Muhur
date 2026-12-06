@@ -1,0 +1,131 @@
+{
+ "width": 360,
+ "steps": {
+  "A": {
+   "run": false,
+   "disk": {
+    "src": "local",
+    "int": true,
+    "entry": null,
+    "refund": null,
+    "xpa": 1,
+    "xpd": 0,
+    "jade": null
+   }
+  },
+  "A2": {
+   "msg": "Kayıt güvenli kopyadan (IndexedDB) yüklendi",
+   "left": 2,
+   "before": 3,
+   "disk": {
+    "src": "local",
+    "int": false,
+    "entry": null,
+    "refund": null,
+    "xpa": 1,
+    "xpd": 0,
+    "jade": null
+   }
+  }
+ },
+ "errors": [],
+ "trace": [
+  [
+   "booted",
+   {
+    "shift": 0,
+    "deny": 0
+   },
+   {
+    "ls": {
+     "at": 1796489582530,
+     "int": false,
+     "e": null,
+     "cap": null,
+     "xpa": null
+    },
+    "idb": {
+     "at": 1796489582530,
+     "int": false,
+     "e": null,
+     "cap": null,
+     "xpa": null
+    },
+    "fromIdb": false
+   }
+  ],
+  [
+   "pre-crash",
+   {
+    "shift": 0,
+    "deny": 0
+   },
+   {
+    "ls": {
+     "at": 1796489583991,
+     "int": true,
+     "e": null,
+     "cap": null,
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489583990,
+      "wins": 0
+     }
+    },
+    "idb": {
+     "at": 1796489583991,
+     "int": true,
+     "e": null,
+     "cap": null,
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489583990,
+      "wins": 0
+     }
+    },
+    "fromIdb": false
+   }
+  ],
+  [
+   "booted",
+   {
+    "shift": 0,
+    "deny": 0
+   },
+   {
+    "ls": {
+     "at": 1796489587213,
+     "int": false,
+     "e": null,
+     "cap": null,
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489583990,
+      "wins": 0
+     }
+    },
+    "idb": {
+     "at": 1796489587213,
+     "int": false,
+     "e": null,
+     "cap": null,
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489583990,
+      "wins": 0
+     }
+    },
+    "fromIdb": true
+   }
+  ]
+ ],
+ "right_lost": true
+}

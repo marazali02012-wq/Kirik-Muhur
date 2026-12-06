@@ -1,0 +1,9 @@
+# Kırık Mühür · Kule Kat 3 · Rün Askeri
+Test adayı. Kung Fu Saga resmî Play ve 101 / 144–149 kayıtları ölçek ve okunabilirlik için incelendi. Özgün yürüyen kiremit-yeşim muhafız, iki yana açılan mermer kitap ve ayrı rün çekirdeği. Demir Teras'ın süzülen Rün Bekçisi ile paylaşılmaz. 1.558 üçgen, 46 mesh, Khronos 0 hata ve 0 uyarı.
+
+- Yalnız gerçek Kule soldier:mage, kanonik kat tanımı ve km388-boss kimliği. 32 önceki atlas, oyun dengesi, lobi ve çizim kancaları dışındaki baytlar aynı. Kat 1 Kemik Nöbetçisi ve Kat 2 Gölge Bıçağı eski çizim yollarını kullandı. Başka kimlik/kat ailesi/Mahzen, tanım kopyası, eski çiziciye dönüş ve gerçek ölüm kuyruğu denendi.
+- 320/393 gerçek Chromium ve 144 alfa kare (sekiz yön, beş hareket). Normal Kule lobisi ve Mücadele Et ile gerçek Kat 3 arena sahnesi: 1115 HP, 21 ATK, 7 DEF, hız 45 ve doğum konumu aynı. Denetimli büyü hazırlığı kareleri kitap hareketini kullandı. Bu gerçek oyun görseli testidir; karakterin saldırı mantığı değiştirilmedi.
+- İlk iki kat kontrollü kayıt, ardından uygulamanın gerçek hasar ve ödül işlevleri. 45→135 altın, tek +90 ödül, tek zafer, Kat 4 açıldı, ikinci bitirme ve ödül reddedildi. Doğal tüm Kule tırmanışı değildi.
+- Taze final HTML'de ilk üç gerçek Q01 hikâye görevi, üç ayrı yeniden giriş ve her görevde iki yinelenen teslim reddi. 133, 348, 426 altın ve tekil makbuzlar korundu. Önceki dördüncü görev P0/Q01 raporu değiştirilmedi.
+- Tam tek index.html ZIP SHA-256 602986f841ac76323bde08f9cf75a4976807877a129a056f5534ec84cc69c8ee (52426958 bayt); HTML 748a03696359ecf985c4d2b018a3f4ad091783ee29bd6c1b10a3794416fce443 (69969588 bayt); CRC geçti. Ebeveyn Gölge Bıçağı HTML 28f464c7020b5d498b1c967752a34e30c7afd1154d1fe6b1f2c34b62b616609d.
+- Replica aracı bulunmadı; yerel gerçek Chromium ve görsel önce/sonra. Fiziksel Android, canlı ve Play Store yok. Sırada Kat 4 Demir Muhafız (soldier:warrior); bölgedeki Demir Nöbetçisi ile karıştırılmamalı.

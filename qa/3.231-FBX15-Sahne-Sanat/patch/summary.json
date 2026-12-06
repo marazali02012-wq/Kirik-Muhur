@@ -1,0 +1,28 @@
+{
+  "zones": [
+    "village",
+    "forest",
+    "arena",
+    "ashpass",
+    "mistvale",
+    "crystalruins",
+    "ironterrace"
+  ],
+  "geometryAndGatesEqual": true,
+  "instance": {
+    "ok": true,
+    "kind": "individual",
+    "id": "seal_trial",
+    "foes": 1,
+    "health": 572,
+    "phase": "active"
+  },
+  "portraitWidths": [
+    393,
+    320
+  ],
+  "scripts": 31,
+  "preservedImages": 328,
+  "newArt": 5,
+  "outputSha256": "0b6478a2c353ffb70ff7785e3f525badc97ff4e68a40bc950785e67320ca382a"
+}

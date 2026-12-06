@@ -1,0 +1,8 @@
+# 3.227 — Son tekrar testi ve Replica Diff doğrulaması (29.11.2026)
+- HTML SHA256 dda0ec9fce4c29878725eff0c1f8723b4aa3ab4cb4dbdbaeb0c3acc3ea0e4970. Kod değiştirilmedi.
+- Önceki zaman aşımı giderildi: aynı nihai HTML üzerinde 320x568, 360x800, 393x852, 412x915 dört ekranın tamamında görev paneli/kuşanma çakışması 0 px², kart ekran içinde, iki düğme 44px. Gerçek kapatma/kuşanma tıklamaları geçti; sayfa hatası 0. Node 21/21.
+- Kullanıcı KFS_Referans_01 arşivinin HUD 5. görüntüsü ve BlueStacks / Malavida Kung Fu Saga ile Dragon Trail rehberleri incelendi. Özgün Kırık Mühür arayüzü korundu.
+- Replica Diff tam kaynak blob 74311b31472959ad81d5b62f951db83a54721aec. GitHub bağlayıcıdan okunan resize ile render_text arası 6468 karakterlik orijinal karşılaştırma çekirdeği yerel kopyayla FNV-1a d870fc36 eşleşti. DNS/ham GitHub indirme engeli sürüyor. Çekirdek çalıştırıldı; PNG yükleme için Pillow kullanıldı. Tam CLI kurulumu ve parity.py çalıştırması yapılmadı.
+- Üç kontrol: aynı ekran layout 100, aynı ekran pixel 100, tamamen farklı kırmızı/mavi kontrol pixel 0; hepsi geçti.
+- 3.226 ve son 3.227 görüntüleri karşılaştırıldı: 320 layout 81.5/pixel 90.1; 360 82.3/92.0; 393 82.2/92.3; 412 80.8/92.5. Bunlar sürümler arası görüntü benzerliği, oyunun tamamlanma veya Kung Fu Saga uyum puanı değildir. Karakter hareketleri fark alanlarını etkiler. Görsellerde değişiklik bölgeleri işaretlendi. 360 fark haritası ve gerçek 320/412 ekranları ayrıca incelendi.
+- Normal kalıcı kayıt, fiziksel Android, doğal oynanış ve bütün HUD durumları doğrulanmadı; kontrollü kayıtsız Chromium önizlemesi. Ana index.html ve diğer projeler değiştirilmedi.

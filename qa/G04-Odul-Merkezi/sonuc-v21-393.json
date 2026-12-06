@@ -1,0 +1,218 @@
+{
+ "width": 393,
+ "baseline": false,
+ "steps": {
+  "cap": {
+   "all": {
+    "text": "HAZIR ÖDÜL YOK",
+    "dis": true
+   },
+   "login": {
+    "text": "Ayakkabı dolu",
+    "dis": true
+   },
+   "lv": [
+    {
+     "lv": "5",
+     "state": "done",
+     "text": "Teslim edildi"
+    },
+    {
+     "lv": "10",
+     "state": "done",
+     "text": "Teslim edildi"
+    },
+    {
+     "lv": "15",
+     "state": "done",
+     "text": "Teslim edildi"
+    }
+   ],
+   "mail": null,
+   "head": "GÜNLÜK PLAN · 0 hazır ödül",
+   "overflow": false
+  },
+  "single": false,
+  "all": {
+   "ok": false,
+   "why": "fly"
+  },
+  "w3": {
+   "coins": 5489,
+   "mat": 30,
+   "fly": 99
+  },
+  "lv_done": {
+   "all": {
+    "text": "HAZIR ÖDÜL YOK",
+    "dis": true
+   },
+   "login": {
+    "text": "Alındı",
+    "dis": true
+   },
+   "lv": [
+    {
+     "lv": "5",
+     "state": "done",
+     "text": "Teslim edildi"
+    },
+    {
+     "lv": "10",
+     "state": "done",
+     "text": "Teslim edildi"
+    },
+    {
+     "lv": "15",
+     "state": "done",
+     "text": "Teslim edildi"
+    }
+   ],
+   "mail": null,
+   "head": "GÜNLÜK PLAN · 0 hazır ödül",
+   "overflow": false
+  },
+  "lv_locked": {
+   "all": {
+    "text": "HAZIR ÖDÜL YOK",
+    "dis": true
+   },
+   "login": {
+    "text": "Alındı",
+    "dis": true
+   },
+   "lv": [
+    {
+     "lv": "5",
+     "state": "done",
+     "text": "Teslim edildi"
+    },
+    {
+     "lv": "10",
+     "state": "done",
+     "text": "Teslim edildi"
+    },
+    {
+     "lv": "15",
+     "state": "locked",
+     "text": "Sv 15"
+    }
+   ],
+   "mail": null,
+   "head": "GÜNLÜK PLAN · 0 hazır ödül",
+   "overflow": false
+  },
+  "fill": {
+   "n": 55,
+   "count": 60,
+   "cap": 60,
+   "mail": 0
+  },
+  "lv_pending": [
+   {
+    "lv": "5",
+    "state": "done",
+    "text": "Teslim edildi"
+   },
+   {
+    "lv": "10",
+    "state": "done",
+    "text": "Teslim edildi"
+   },
+   {
+    "lv": "15",
+    "state": "pending",
+    "text": "Otomatik gelir"
+   }
+  ],
+  "c1": {
+   "coins": 5989,
+   "mat": 42,
+   "fly": 99
+  },
+  "m1": 1,
+  "lv_after": {
+   "all": {
+    "text": "HAZIR ÖDÜL YOK",
+    "dis": true
+   },
+   "login": {
+    "text": "Alındı",
+    "dis": true
+   },
+   "lv": [
+    {
+     "lv": "5",
+     "state": "done",
+     "text": "Teslim edildi"
+    },
+    {
+     "lv": "10",
+     "state": "done",
+     "text": "Teslim edildi"
+    },
+    {
+     "lv": "15",
+     "state": "done",
+     "text": "Teslim edildi"
+    }
+   ],
+   "mail": "Ödül postası 1 eşya bekliyor · çanta 60/60 Aç",
+   "head": "GÜNLÜK PLAN · 0 hazır ödül",
+   "overflow": false
+  },
+  "mailpage": {
+   "page": "mail",
+   "title": "Ödül postası\n×"
+  }
+ },
+ "errors": [],
+ "pass": 11,
+ "total": 11,
+ "results": [
+  {
+   "name": "shoe at cap: login card \"Ayakkabı dolu\" disabled, HEPSİNİ AL has nothing, header 0 hazır",
+   "pass": true
+  },
+  {
+   "name": "shoe at cap: claim refused (single and all, why=fly), nothing lost",
+   "pass": true
+  },
+  {
+   "name": "one below cap: HEPSİNİ AL (1) gives +30 altın +3 ruh tozu, shoe reaches cap",
+   "pass": true
+  },
+  {
+   "name": "level rewards Sv5/10/15 shown as Teslim edildi (delivered by the game)",
+   "pass": true
+  },
+  {
+   "name": "no horizontal overflow",
+   "pass": true
+  },
+  {
+   "name": "Sv15 not reached: card shows \"Sv 15\"",
+   "pass": true
+  },
+  {
+   "name": "Sv15 reached while screen open (game paused): \"Otomatik gelir\", not delivered yet",
+   "pass": true
+  },
+  {
+   "name": "game delivers Sv15 by itself once: +500 altın +12 ruh tozu, full bag -> gear to Ödül postası",
+   "pass": true
+  },
+  {
+   "name": "centre: Sv15 Teslim edildi, Ödül postası shows the waiting gear",
+   "pass": true
+  },
+  {
+   "name": "Aç opens the existing Ödül postası page",
+   "pass": true
+  },
+  {
+   "name": "no page errors",
+   "pass": true
+  }
+ ]
+}

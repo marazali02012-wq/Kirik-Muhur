@@ -1,0 +1,203 @@
+{
+ "width": 393,
+ "pass": 13,
+ "total": 13,
+ "results": [
+  {
+   "name": "Kat 5 Mühür Devi açılıyor (büyük, görsel tower)",
+   "pass": true,
+   "info": {
+    "allowed": true,
+    "visual": "tower",
+    "large": true,
+    "guardian": "Mühür Devi",
+    "overflow": false
+   }
+  },
+  {
+   "name": "lobide yatay taşma yok",
+   "pass": true
+  },
+  {
+   "name": "V17: Mühür Devi 3D atlası yok, eski model çiziliyor",
+   "pass": true,
+   "info": {
+    "ok": true,
+    "calls": []
+   }
+  },
+  {
+   "name": "boss istatistikleri V17 ile aynı",
+   "pass": true,
+   "info": {
+    "id": "km388-boss",
+    "kind": "tower",
+    "name": "Mühür Devi",
+    "hp": 1516,
+    "attack": 26,
+    "def": 7,
+    "speed": 45,
+    "x": 930,
+    "y": 445,
+    "n": 1
+   }
+  },
+  {
+   "name": "176 karenin hepsi dolu",
+   "pass": true,
+   "info": {
+    "frames": 176,
+    "minVis": 8190
+   }
+  },
+  {
+   "name": "V18: savaşta muhur-devi çiziliyor",
+   "pass": true,
+   "info": {
+    "ok": true,
+    "calls": [
+     "muhur-devi"
+    ]
+   }
+  },
+  {
+   "name": "yürüme/saldırı/darbe/büyü hazırlığı muhur-devi",
+   "pass": true,
+   "info": {
+    "walk": [
+     "muhur-devi"
+    ],
+    "attack": [
+     "muhur-devi"
+    ],
+    "hit": [
+     "muhur-devi"
+    ],
+    "cast": [
+     "muhur-devi"
+    ]
+   }
+  },
+  {
+   "name": "başka kimlik ve kopya tanım devi çizmiyor",
+   "pass": true,
+   "info": {
+    "o": {
+     "ok": true,
+     "calls": []
+    },
+    "c": {
+     "ok": true,
+     "calls": []
+    }
+   }
+  },
+  {
+   "name": "Kat 10 Mühür Kolosu, Kat 3 Rün Askeri, Kat 1 Kemik Nöbetçisi değişmedi",
+   "pass": true,
+   "info": {
+    "v17": [
+     {
+      "ok": true,
+      "calls": [
+       "muhur-kolosu"
+      ]
+     },
+     {
+      "ok": false,
+      "calls": [
+       "kule-run-askeri"
+      ]
+     },
+     {
+      "ok": false,
+      "calls": [
+       "kemik-nobetcisi"
+      ]
+     }
+    ],
+    "v18": [
+     {
+      "ok": true,
+      "calls": [
+       "muhur-kolosu"
+      ]
+     },
+     {
+      "ok": false,
+      "calls": [
+       "kule-run-askeri"
+      ]
+     },
+     {
+      "ok": false,
+      "calls": [
+       "kemik-nobetcisi"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "kapsam tam olarak 25 Mühür Devi katı",
+   "pass": true,
+   "info": [
+    5,
+    25,
+    45,
+    65,
+    85,
+    105,
+    125,
+    145,
+    165,
+    185,
+    205,
+    225,
+    245,
+    265,
+    285,
+    305,
+    325,
+    345,
+    365,
+    385,
+    405,
+    425,
+    445,
+    465,
+    485
+   ]
+  },
+  {
+   "name": "atlas yüklenemezse eski çizim devreye giriyor",
+   "pass": true
+  },
+  {
+   "name": "gerçek öldürme: zafer, tek ödül farkı V17 ile aynı, ölüm atlası çiziliyor",
+   "pass": true,
+   "info": {
+    "v17": {
+     "status": "won",
+     "dead": true,
+     "coins": 130,
+     "deathDraws": 0
+    },
+    "v18": {
+     "status": "won",
+     "dead": true,
+     "coins": 130,
+     "deathDraws": 2
+    }
+   }
+  },
+  {
+   "name": "sayfa hatası yok",
+   "pass": true,
+   "info": [
+    [],
+    []
+   ]
+  }
+ ]
+}

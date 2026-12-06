@@ -1,0 +1,209 @@
+{
+ "total": 22,
+ "errors": [],
+ "report": {
+  "canta_depo": [],
+  "canta_posta": [],
+  "canta_demirci": [
+   {
+    "sel": ".km364ring > span.center",
+    "txt": "↑",
+    "cr": 2.43,
+    "need": 3,
+    "fg": "rgb(255, 255, 255)",
+    "bg": "rgb(201,159,98)"
+   }
+  ],
+  "canta_ilahi": [],
+  "canta_gorev": [
+   {
+    "sel": ".km364name > b",
+    "txt": "Sv 1 • Sentetik",
+    "cr": 3.78,
+    "need": 4.5,
+    "fg": "rgb(38, 27, 32)",
+    "bg": "rgb(150,113,78)"
+   },
+   {
+    "sel": ".km3128wallet > b",
+    "txt": "4509",
+    "cr": 3.78,
+    "need": 4.5,
+    "fg": "rgb(38, 27, 32)",
+    "bg": "rgb(150,113,78)"
+   },
+   {
+    "sel": ".km3128wallet > b",
+    "txt": "3",
+    "cr": 3.78,
+    "need": 4.5,
+    "fg": "rgb(38, 27, 32)",
+    "bg": "rgb(150,113,78)"
+   }
+  ],
+  "kahraman_terfi": [],
+  "kahraman_kostum": [
+   {
+    "sel": " > span",
+    "txt": "◆",
+    "cr": 1.8,
+    "need": 3,
+    "fg": "rgb(168, 57, 73)",
+    "bg": "rgb(38,62,71)"
+   },
+   {
+    "sel": " > span",
+    "txt": "◆",
+    "cr": 1.02,
+    "need": 3,
+    "fg": "rgb(69, 49, 104)",
+    "bg": "rgb(38,62,71)"
+   }
+  ],
+  "kahraman_kanat": [
+   {
+    "sel": ".km3144hide > button#km3144Hide",
+    "txt": "Gizle",
+    "cr": 2.67,
+    "need": 4.5,
+    "fg": "rgba(255, 255, 255, 0.3)",
+    "bg": "rgb(50,33,24)"
+   },
+   {
+    "sel": " > small",
+    "txt": "Saldırı",
+    "cr": 1.25,
+    "need": 4.5,
+    "fg": "rgb(73, 54, 34)",
+    "bg": "rgb(24,45,56)"
+   },
+   {
+    "sel": " > b",
+    "txt": "+0",
+    "cr": 1.25,
+    "need": 4.5,
+    "fg": "rgb(73, 54, 34)",
+    "bg": "rgb(24,45,56)"
+   },
+   {
+    "sel": " > em",
+    "txt": "→ +2",
+    "cr": 1.25,
+    "need": 4.5,
+    "fg": "rgb(73, 54, 34)",
+    "bg": "rgb(24,45,56)"
+   },
+   {
+    "sel": " > small",
+    "txt": "Savunma",
+    "cr": 1.25,
+    "need": 4.5,
+    "fg": "rgb(73, 54, 34)",
+    "bg": "rgb(24,45,56)"
+   },
+   {
+    "sel": " > b",
+    "txt": "+0",
+    "cr": 1.25,
+    "need": 4.5,
+    "fg": "rgb(73, 54, 34)",
+    "bg": "rgb(24,45,56)"
+   },
+   {
+    "sel": " > em",
+    "txt": "→ +1",
+    "cr": 1.25,
+    "need": 4.5,
+    "fg": "rgb(73, 54, 34)",
+    "bg": "rgb(24,45,56)"
+   },
+   {
+    "sel": " > small",
+    "txt": "Can",
+    "cr": 1.25,
+    "need": 4.5,
+    "fg": "rgb(73, 54, 34)",
+    "bg": "rgb(24,45,56)"
+   },
+   {
+    "sel": " > b",
+    "txt": "+0",
+    "cr": 1.25,
+    "need": 4.5,
+    "fg": "rgb(73, 54, 34)",
+    "bg": "rgb(24,45,56)"
+   },
+   {
+    "sel": " > em",
+    "txt": "→ +8",
+    "cr": 1.25,
+    "need": 4.5,
+    "fg": "rgb(73, 54, 34)",
+    "bg": "rgb(24,45,56)"
+   }
+  ],
+  "kahraman_kader": [],
+  "beceri_agac": [],
+  "beceri_pasif": [],
+  "zindan_kule": [],
+  "zindan_takim": [],
+  "arena_xp": [],
+  "arena_siralama": [],
+  "etkinlik_takvim": [],
+  "etkinlik_odul": [],
+  "etkinlik_sefer": [],
+  "boss_ortak": [],
+  "bz_ekipman": [
+   {
+    "sel": ".km27card > button",
+    "txt": "Sv 51",
+    "cr": 2.29,
+    "need": 4.5,
+    "fg": "rgb(239, 229, 209)",
+    "bg": "rgb(159,152,142)"
+   },
+   {
+    "sel": ".km27card > button",
+    "txt": "Sv 151",
+    "cr": 2.29,
+    "need": 4.5,
+    "fg": "rgb(239, 229, 209)",
+    "bg": "rgb(159,152,142)"
+   },
+   {
+    "sel": ".km27card > button",
+    "txt": "Sv 201",
+    "cr": 2.29,
+    "need": 4.5,
+    "fg": "rgb(239, 229, 209)",
+    "bg": "rgb(159,152,142)"
+   },
+   {
+    "sel": ".km27card > button",
+    "txt": "Sv 301",
+    "cr": 2.29,
+    "need": 4.5,
+    "fg": "rgb(239, 229, 209)",
+    "bg": "rgb(159,152,142)"
+   },
+   {
+    "sel": ".km27card > button",
+    "txt": "Sv 401",
+    "cr": 2.29,
+    "need": 4.5,
+    "fg": "rgb(239, 229, 209)",
+    "bg": "rgb(159,152,142)"
+   },
+   {
+    "sel": ".km27card > button",
+    "txt": "Peri",
+    "cr": 2.29,
+    "need": 4.5,
+    "fg": "rgb(239, 229, 209)",
+    "bg": "rgb(159,152,142)"
+   }
+  ],
+  "gelisim_acilis": [],
+  "gelisim_hedef": []
+ }
+}

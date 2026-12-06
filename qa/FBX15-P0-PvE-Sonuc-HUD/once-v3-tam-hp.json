@@ -1,0 +1,96 @@
+[
+  {
+    "width": 360,
+    "height": 800,
+    "kind": "xpdungeon",
+    "prep": {
+      "mission": 3,
+      "receipts": [
+        "mission-0",
+        "mission-1",
+        "mission-2"
+      ],
+      "xp": 0,
+      "level": 4,
+      "gold": 45,
+      "manual": true,
+      "zone": "village",
+      "x": 494.28031122407134,
+      "y": 572.2094091274828,
+      "hp": 237,
+      "remaining": 2
+    },
+    "loss": {
+      "status": "lost",
+      "hp": 0,
+      "reward": null,
+      "action": "YENİLGİ",
+      "overworldRespawn": false
+    },
+    "returned": {
+      "mission": 3,
+      "receipts": [
+        "mission-0",
+        "mission-1",
+        "mission-2"
+      ],
+      "xp": 0,
+      "level": 4,
+      "gold": 45,
+      "manual": true,
+      "zone": "village",
+      "x": 494.28031122407134,
+      "y": 572.2094091274828,
+      "hp": 237,
+      "remaining": 1
+    },
+    "errors": []
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "kind": "xparena",
+    "prep": {
+      "mission": 3,
+      "receipts": [
+        "mission-0",
+        "mission-1",
+        "mission-2"
+      ],
+      "xp": 0,
+      "level": 4,
+      "gold": 45,
+      "manual": true,
+      "zone": "village",
+      "x": 491.8793122269252,
+      "y": 573.1795802338878,
+      "hp": 237,
+      "remaining": 3
+    },
+    "loss": {
+      "status": "lost",
+      "hp": 0,
+      "reward": null,
+      "action": "YENİLGİ",
+      "overworldRespawn": false
+    },
+    "returned": {
+      "mission": 3,
+      "receipts": [
+        "mission-0",
+        "mission-1",
+        "mission-2"
+      ],
+      "xp": 0,
+      "level": 4,
+      "gold": 45,
+      "manual": true,
+      "zone": "village",
+      "x": 491.8793122269252,
+      "y": 573.1795802338878,
+      "hp": 237,
+      "remaining": 2
+    },
+    "errors": []
+  }
+]

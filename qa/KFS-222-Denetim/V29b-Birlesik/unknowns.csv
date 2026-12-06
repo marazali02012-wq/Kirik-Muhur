@@ -1,0 +1,11 @@
+system_id,question,source_checked,access_status,next_action,approval_needed
+V29b-S07/S09,KFS gerçek boss düşme oranları ve yıldız ağırlıkları,"K1–K8, 157/158 yazılı kayıt",Kesin oran hiçbir kaynakta yok,Kendi oranlarımız ölçüldü (loot.csv ÖLÇÜLDÜ); KFS sayısı kopyalanmaz,Hedef bekleme süresi (P50/P90) kararı
+V29b-S07,Bölge 3–7 (Sv151–500) boss aileleri,KM27_FAM yalnız Sv20–150,Kodda yok,E08/O29 planı,O29
+V29b-S11,R11–R24 ekipmanın boss dışı tek kaynağı kule günlük 1 parça; yeterli mi,km3163DailyGear,Kodda doğrulandı,10 yuva × kademe başına ≥10 gün; simülasyon gerekli,Ekonomi (O36)
+V29b-S08,Evrim özlerinin Sv10 sonrası değeri,km334CanUp,Kodda doğrulandı: tüketici Sv10'da biter,Pet/binek evrimi tasarımı (A3),Evet
+V29b-S05,Füzyonun %100 deterministik kalması mı başarısızlık/koruma mı,km3162Fuse,Kodda deterministik,Kullanıcı kararı; referanstan oran kopyalanmaz,Evet
+V29b-S10,XP Arena 0.6–9.9 sn zafer (O1) V29d'de hâlâ geçerli mi,Önceki rapor,Bu turda doğal savaş koşulmadı,Doğal savaş ölçümü,Hayır (ölçüm)
+V29b-S19,Takvim 12/13 ve ödül merkezi paralel 15/18 regresyonu V29d'de,V29 raporu,Bu turda koşulmadı,Regresyon testini V29d üzerinde tekrar koş,Hayır (ölçüm)
+V29b-S01,Görev 13 Sv9–11 ölüm riski (O6/O7),Önceki rapor,Bu turda koşulmadı,Doğal koşu,O6/O7
+V29b-S25,Kalan 175 referans ekranın görüntüsü,"GitHub 11 dal, Drive",Erişilemez (yüklenmedi),Kullanıcı yüklerse GÖRSEL-DENETİM,Hayır
+V29b-S20,Açık dünya ve çevrim dışı XP'nin sunucu doğrulaması,SIRALAMA.md,Sunucuda yalnız görev/zindan/boss,Sıralama ödülü kapalı kalır,O32

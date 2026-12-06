@@ -1,0 +1,504 @@
+{
+ "width": 393,
+ "baseline": false,
+ "steps": {
+  "ui0": {
+   "rows": {
+    "xp_arena": {
+     "g": "active",
+     "text": "Kalan hak 3/3",
+     "btn": "Git",
+     "bh": 44,
+     "at": 0
+    },
+    "xp_dungeon": {
+     "g": "active",
+     "text": "Kalan hak 2/2",
+     "btn": "Git",
+     "bh": 44,
+     "at": 0
+    },
+    "res_vault": {
+     "g": "active",
+     "text": "Kalan hak 2/2",
+     "btn": "Git",
+     "bh": 44,
+     "at": 0
+    },
+    "seal_trial": {
+     "g": "active",
+     "text": "Bilet 6/6 · giriş 2 bilet",
+     "btn": "Git",
+     "bh": 44,
+     "at": 0
+    },
+    "ash_elite": {
+     "g": "active",
+     "text": "Hazır · zaferden sonra 60 dk yeniden doğuş",
+     "btn": "Git",
+     "bh": 44,
+     "at": 0
+    },
+    "world_colossus": {
+     "g": "active",
+     "text": "Hazır · zaferden sonra 30 dk yeniden doğuş",
+     "btn": "Git",
+     "bh": 44,
+     "at": 0
+    },
+    "hunt": {
+     "g": "active",
+     "text": "Kalan emir 3/3",
+     "btn": "Git",
+     "bh": 44,
+     "at": 0
+    },
+    "dayreset": {
+     "g": "soon",
+     "text": "Haklar, biletler, av emirleri · 00.00 00:40:54",
+     "btn": null,
+     "bh": 0,
+     "at": 1796504400000
+    },
+    "weekreset": {
+     "g": "soon",
+     "text": "Haftalık giriş ve puan · Pazartesi 00.00 24:40:54",
+     "btn": null,
+     "bh": 0,
+     "at": 1796590800000
+    },
+    "iron_vault": {
+     "g": "locked",
+     "text": "Hikâye görevi 46 gerekli",
+     "btn": "İncele",
+     "bh": 44,
+     "at": 0
+    }
+   },
+   "clock": "23:19",
+   "warn": false,
+   "body": "GÜNLÜK PLAN · 1 hazır ödül\nETKİNLİK\n×\nGünlük\nTakvim\nÖdüller\nSefer\nGünlük yenilenme\n00:40:54\nHaftalık\n24:40:54\nHaftalık giriş takvimi\nPt\n—\n30 Kas\nSa\n—\n1 Ara\nÇa\n—\n2 Ara\nPe\n—\n3 Ara\nCu\n—\n4 Ara\nCt\n●\n5 Ara\nPa\n·\n6 Ara\n\nKaçırılan günler geriye dönük alınamaz. Pazartesi 00.00'da haftalık haklar yenilenir.\n\nGünlük giriş\n◆ 30 altın · ❖ 3 ruh tozu · ⇪ 1 Uçan Ayakkabı\nAl\nTürkiye saati\n23:19\nCihaz saati · UTC+3 · sunucu saati yok\nAktif\nXP Arena\nKalan hak 3/3\nGit\nXP Zindanı\nKalan hak 2/2\nGit\nHazine Mahzeni\nKalan hak 2/2\nGit\nMühür Denemesi\nBilet 6/6 · giriş 2 bilet\nGit\nKül Lordu\nHazır · zaferden sonra 60 dk yeniden doğuş\nGit\nKadim Kolos\nHazır · zaferden sonra 30 dk yeniden doğuş\nGit\nGünlük av emirleri\nKalan emir 3/3\nGit\nYaklaşan\nGünlük yenilenme\nHaklar, biletler, av emirleri · 00.00 00:40:54\nHaftalık yenilenme\nHaftalık giriş ve puan · Pazartesi 00.00 24:40:54\nBugün biten\n\nBugün biten yok.\n\nKilitli\nDemir Mahzen\nHikâye görevi 46 gerekli\nİncele\n\nTakvim gerçek hak ve sayaçlardan okunur. Saatli canlı etkinlik tanımlanmadı; ödül ve süre değerleri onay bekliyor.\n\nOYUNA DÖN",
+   "overflow": false
+  },
+  "tsi": "23:19",
+  "auth": {
+   "xp_arena": {
+    "locked": false,
+    "rem": 3,
+    "daily": 3,
+    "cd": 0
+   },
+   "xp_dungeon": {
+    "locked": false,
+    "rem": 2,
+    "daily": 2,
+    "cd": 0
+   },
+   "res_vault": {
+    "locked": false,
+    "rem": 2,
+    "daily": 2,
+    "cd": 0
+   },
+   "iron_vault": {
+    "locked": true,
+    "rem": 2,
+    "daily": 2,
+    "cd": 0
+   },
+   "ash_elite": {
+    "locked": false,
+    "rem": null,
+    "daily": null,
+    "cd": 0
+   },
+   "world_colossus": {
+    "locked": false,
+    "rem": null,
+    "daily": null,
+    "cd": 0
+   },
+   "tickets": 6,
+   "hunt": 3
+  },
+  "goxp": "ARENA / DENEYİM\nXP Arena\n×\n✦\nTek rakip · PvE\n\nOtomatik savaş · Gerçek oyuncu yok\n\nGünlük hak: 3/3\nNormal\nXP ×1\nZor\nİlk zafer ödülü\nKâbus\nSv 80\nCehennem\nSv 150\nGiriş şartı\nSv 2 · 1 ana görev\nGünlük hak",
+  "run1": "won",
+  "run2": "won",
+  "ui2": {
+   "rows": {
+    "xp_arena": {
+     "g": "active",
+     "text": "Kalan hak 3/3",
+     "btn": "Git",
+     "bh": 44,
+     "at": 0
+    },
+    "xp_dungeon": {
+     "g": "active",
+     "text": "Kalan hak 2/2",
+     "btn": "Git",
+     "bh": 44,
+     "at": 0
+    },
+    "seal_trial": {
+     "g": "active",
+     "text": "Bilet 6/6 · giriş 2 bilet",
+     "btn": "Git",
+     "bh": 44,
+     "at": 0
+    },
+    "ash_elite": {
+     "g": "active",
+     "text": "Hazır · zaferden sonra 60 dk yeniden doğuş",
+     "btn": "Git",
+     "bh": 44,
+     "at": 0
+    },
+    "world_colossus": {
+     "g": "active",
+     "text": "Hazır · zaferden sonra 30 dk yeniden doğuş",
+     "btn": "Git",
+     "bh": 44,
+     "at": 0
+    },
+    "hunt": {
+     "g": "active",
+     "text": "Kalan emir 3/3",
+     "btn": "Git",
+     "bh": 44,
+     "at": 0
+    },
+    "dayreset": {
+     "g": "soon",
+     "text": "Haklar, biletler, av emirleri · 00.00 00:40:44",
+     "btn": null,
+     "bh": 0,
+     "at": 1796504400000
+    },
+    "weekreset": {
+     "g": "soon",
+     "text": "Haftalık giriş ve puan · Pazartesi 00.00 24:40:44",
+     "btn": null,
+     "bh": 0,
+     "at": 1796590800000
+    },
+    "res_vault": {
+     "g": "done",
+     "text": "Bugünkü haklar bitti · yenilenme 00:40:44",
+     "btn": "İncele",
+     "bh": 44,
+     "at": 1796504400000
+    },
+    "iron_vault": {
+     "g": "locked",
+     "text": "Hikâye görevi 46 gerekli",
+     "btn": "İncele",
+     "bh": 44,
+     "at": 0
+    }
+   },
+   "clock": "23:19",
+   "warn": false,
+   "body": "GÜNLÜK PLAN · 2 hazır ödül\nETKİNLİK\n×\nGünlük\nTakvim\nÖdüller\nSefer\nGünlük yenilenme\n00:40:44\nHaftalık\n24:40:44\nHaftalık giriş takvimi\nPt\n—\n30 Kas\nSa\n—\n1 Ara\nÇa\n—\n2 Ara\nPe\n—\n3 Ara\nCu\n—\n4 Ara\nCt\n●\n5 Ara\nPa\n·\n6 Ara\n\nKaçırılan günler geriye dönük alınamaz. Pazartesi 00.00'da haftalık haklar yenilenir.\n\nGünlük giriş\n◆ 30 altın · ❖ 3 ruh tozu · ⇪ 1 Uçan Ayakkabı\nAl\nTürkiye saati\n23:19\nCihaz saati · UTC+3 · sunucu saati yok\nAktif\nXP Arena\nKalan hak 3/3\nGit\nXP Zindanı\nKalan hak 2/2\nGit\nMühür Denemesi\nBilet 6/6 · giriş 2 bilet\nGit\nKül Lordu\nHazır · zaferden sonra 60 dk yeniden doğuş\nGit\nKadim Kolos\nHazır · zaferden sonra 30 dk yeniden doğuş\nGit\nGünlük av emirleri\nKalan emir 3/3\nGit\nYaklaşan\nGünlük yenilenme\nHaklar, biletler, av emirleri · 00.00 00:40:44\nHaftalık yenilenme\nHaftalık giriş ve puan · Pazartesi 00.00 24:40:44\nBugün biten\nHazine Mahzeni\nBugünkü haklar bitti · yenilenme 00:40:44\nİncele\nKilitli\nDemir Mahzen\nHikâye görevi 46 gerekli\nİncele\n\nTakvim gerçek hak ve sayaçlardan okunur. Saatli canlı etkinlik tanımlanmadı; ödül ve süre değerleri onay bekliyor.\n\nOYUNA DÖN",
+   "overflow": false
+  },
+  "elite": "won",
+  "ui3": {
+   "rows": {
+    "xp_arena": {
+     "g": "active",
+     "text": "Kalan hak 3/3",
+     "btn": "Git",
+     "bh": 44,
+     "at": 0
+    },
+    "xp_dungeon": {
+     "g": "active",
+     "text": "Kalan hak 2/2",
+     "btn": "Git",
+     "bh": 44,
+     "at": 0
+    },
+    "seal_trial": {
+     "g": "active",
+     "text": "Bilet 6/6 · giriş 2 bilet",
+     "btn": "Git",
+     "bh": 44,
+     "at": 0
+    },
+    "world_colossus": {
+     "g": "active",
+     "text": "Hazır · zaferden sonra 30 dk yeniden doğuş",
+     "btn": "Git",
+     "bh": 44,
+     "at": 0
+    },
+    "hunt": {
+     "g": "active",
+     "text": "Kalan emir 3/3",
+     "btn": "Git",
+     "bh": 44,
+     "at": 0
+    },
+    "ash_elite": {
+     "g": "soon",
+     "text": "Yeniden doğuş 00:59:58",
+     "btn": "İncele",
+     "bh": 44,
+     "at": 1796505558520
+    },
+    "dayreset": {
+     "g": "soon",
+     "text": "Haklar, biletler, av emirleri · 00.00 00:40:40",
+     "btn": null,
+     "bh": 0,
+     "at": 1796504400000
+    },
+    "weekreset": {
+     "g": "soon",
+     "text": "Haftalık giriş ve puan · Pazartesi 00.00 24:40:40",
+     "btn": null,
+     "bh": 0,
+     "at": 1796590800000
+    },
+    "res_vault": {
+     "g": "done",
+     "text": "Bugünkü haklar bitti · yenilenme 00:40:40",
+     "btn": "İncele",
+     "bh": 44,
+     "at": 1796504400000
+    },
+    "iron_vault": {
+     "g": "locked",
+     "text": "Hikâye görevi 46 gerekli",
+     "btn": "İncele",
+     "bh": 44,
+     "at": 0
+    }
+   },
+   "clock": "23:19",
+   "warn": false,
+   "body": "GÜNLÜK PLAN · 2 hazır ödül\nETKİNLİK\n×\nGünlük\nTakvim\nÖdüller\nSefer\nGünlük yenilenme\n00:40:40\nHaftalık\n24:40:40\nHaftalık giriş takvimi\nPt\n—\n30 Kas\nSa\n—\n1 Ara\nÇa\n—\n2 Ara\nPe\n—\n3 Ara\nCu\n—\n4 Ara\nCt\n●\n5 Ara\nPa\n·\n6 Ara\n\nKaçırılan günler geriye dönük alınamaz. Pazartesi 00.00'da haftalık haklar yenilenir.\n\nGünlük giriş\n◆ 30 altın · ❖ 3 ruh tozu · ⇪ 1 Uçan Ayakkabı\nAl\nTürkiye saati\n23:19\nCihaz saati · UTC+3 · sunucu saati yok\nAktif\nXP Arena\nKalan hak 3/3\nGit\nXP Zindanı\nKalan hak 2/2\nGit\nMühür Denemesi\nBilet 6/6 · giriş 2 bilet\nGit\nKadim Kolos\nHazır · zaferden sonra 30 dk yeniden doğuş\nGit\nGünlük av emirleri\nKalan emir 3/3\nGit\nYaklaşan\nKül Lordu\nYeniden doğuş 00:59:58\nİncele\nGünlük yenilenme\nHaklar, biletler, av emirleri · 00.00 00:40:40\nHaftalık yenilenme\nHaftalık giriş ve puan · Pazartesi 00.00 24:40:40\nBugün biten\nHazine Mahzeni\nBugünkü haklar bitti · yenilenme 00:40:40\nİncele\nKilitli\nDemir Mahzen\nHikâye görevi 46 gerekli\nİncele\n\nTakvim gerçek hak ve sayaçlardan okunur. Saatli canlı etkinlik tanımlanmadı; ödül ve süre değerleri onay bekliyor.\n\nOYUNA DÖN",
+   "overflow": false
+  },
+  "live4": {
+   "xp_arena": {
+    "g": "active",
+    "text": "Kalan hak 3/3"
+   },
+   "xp_dungeon": {
+    "g": "active",
+    "text": "Kalan hak 2/2"
+   },
+   "res_vault": {
+    "g": "active",
+    "text": "Kalan hak 2/2"
+   },
+   "seal_trial": {
+    "g": "active",
+    "text": "Bilet 6/6 · giriş 2 bilet"
+   },
+   "ash_elite": {
+    "g": "active",
+    "text": "Hazır · zaferden sonra 60 dk yeniden doğuş"
+   },
+   "world_colossus": {
+    "g": "active",
+    "text": "Hazır · zaferden sonra 30 dk yeniden doğuş"
+   },
+   "hunt": {
+    "g": "active",
+    "text": "Kalan emir 3/3"
+   },
+   "dayreset": {
+    "g": "soon",
+    "text": "Haklar, biletler, av emirleri · 00.00 23:40:39"
+   },
+   "weekreset": {
+    "g": "soon",
+    "text": "Haftalık giriş ve puan · Pazartesi 00.00 23:40:39"
+   },
+   "iron_vault": {
+    "g": "locked",
+    "text": "Hikâye görevi 46 gerekli"
+   }
+  },
+  "live5": {
+   "xp_arena": {
+    "g": "active",
+    "text": "Kalan hak 3/3"
+   },
+   "xp_dungeon": {
+    "g": "active",
+    "text": "Kalan hak 2/2"
+   },
+   "res_vault": {
+    "g": "active",
+    "text": "Kalan hak 2/2"
+   },
+   "seal_trial": {
+    "g": "active",
+    "text": "Bilet 6/6 · giriş 2 bilet"
+   },
+   "ash_elite": {
+    "g": "active",
+    "text": "Hazır · zaferden sonra 60 dk yeniden doğuş"
+   },
+   "world_colossus": {
+    "g": "active",
+    "text": "Hazır · zaferden sonra 30 dk yeniden doğuş"
+   },
+   "hunt": {
+    "g": "active",
+    "text": "Kalan emir 3/3"
+   },
+   "dayreset": {
+    "g": "soon",
+    "text": "Haklar, biletler, av emirleri · 00.00 23:59:56"
+   },
+   "weekreset": {
+    "g": "soon",
+    "text": "Haftalık giriş ve puan · Pazartesi 00.00 167:59:56"
+   },
+   "iron_vault": {
+    "g": "locked",
+    "text": "Hikâye görevi 46 gerekli"
+   }
+  },
+  "ui6": {
+   "rows": {
+    "xp_arena": {
+     "g": "clock",
+     "text": "Cihaz saati geride",
+     "btn": null,
+     "bh": 0,
+     "at": 0
+    },
+    "xp_dungeon": {
+     "g": "clock",
+     "text": "Cihaz saati geride",
+     "btn": null,
+     "bh": 0,
+     "at": 0
+    },
+    "res_vault": {
+     "g": "clock",
+     "text": "Cihaz saati geride",
+     "btn": null,
+     "bh": 0,
+     "at": 0
+    },
+    "iron_vault": {
+     "g": "clock",
+     "text": "Cihaz saati geride",
+     "btn": null,
+     "bh": 0,
+     "at": 0
+    },
+    "seal_trial": {
+     "g": "clock",
+     "text": "Cihaz saati geride",
+     "btn": null,
+     "bh": 0,
+     "at": 0
+    },
+    "ash_elite": {
+     "g": "clock",
+     "text": "Cihaz saati geride",
+     "btn": null,
+     "bh": 0,
+     "at": 0
+    },
+    "world_colossus": {
+     "g": "clock",
+     "text": "Cihaz saati geride",
+     "btn": null,
+     "bh": 0,
+     "at": 0
+    },
+    "hunt": {
+     "g": "clock",
+     "text": "Cihaz saati geride",
+     "btn": null,
+     "bh": 0,
+     "at": 0
+    },
+    "dayreset": {
+     "g": "soon",
+     "text": "Haklar, biletler, av emirleri · 00.00 23:59:55",
+     "btn": null,
+     "bh": 0,
+     "at": 1796418000000
+    },
+    "weekreset": {
+     "g": "soon",
+     "text": "Haftalık giriş ve puan · Pazartesi 00.00 71:59:55",
+     "btn": null,
+     "bh": 0,
+     "at": 1796590800000
+    }
+   },
+   "clock": "00:00",
+   "warn": true,
+   "body": "GÜNLÜK PLAN · 0 hazır ödül\nETKİNLİK\n×\nGünlük\nTakvim\nÖdüller\nSefer\nGünlük yenilenme\nSaat hatası\nHaftalık\nSaat hatası\n\nCihaz saati geri alınmış. Ödüller geçici olarak kilitli.\n\nHaftalık giriş takvimi\nPt\n—\n30 Kas\nSa\n—\n1 Ara\nÇa\n—\n2 Ara\nPe\n—\n3 Ara\nCu\n—\n4 Ara\nCt\n●\n5 Ara\nPa\n·\n6 Ara\n\nKaçırılan günler geriye dönük alınamaz. Pazartesi 00.00'da haftalık haklar yenilenir.\n\nGünlük giriş\n◆ 30 altın · ❖ 3 ruh tozu · ⇪ 1 Uçan Ayakkabı\nSaat hatası\nTürkiye saati\n00:00\nCihaz saati · UTC+3 · sunucu saati yok\n\nCihaz saati geri alınmış. Haklar ve ödüller geçici olarak kilitli.\n\nSaat hatası\nXP Arena\nCihaz saati geride\nXP Zindanı\nCihaz saati geride\nHazine Mahzeni\nCihaz saati geride\nDemir Mahzen\nCihaz saati geride\nMühür Denemesi\nCihaz saati geride\nKül Lordu\nCihaz saati geride\nKadim Kolos\nCihaz saati geride\nGünlük av emirleri\nCihaz saati geride\nAktif\n\nŞu an açık hak yok.\n\nYaklaşan\nGünlük yenilenme\nHaklar, biletler, av emirleri · 00.00 23:59:55\nHaftalık yenilenme\nHaftalık giriş ve puan · Pazartesi 00.00 71:59:55\nBugün biten\n\nBugün biten yok.\n\nKilitli\n\nKilitli içerik yok.\n\nTakvim gerçek hak ve sayaçlardan okunur. Saatli canlı etkinlik tanımlanmadı; ödül ve süre değerleri onay bekliyor.\n\nOYUNA DÖN",
+   "overflow": false
+  }
+ },
+ "errors": [],
+ "pass": 13,
+ "total": 13,
+ "results": [
+  {
+   "name": "Türkiye saati shown (UTC+3 from device clock), \"henüz uygulanmadı\" gone",
+   "pass": true
+  },
+  {
+   "name": "every row equals its own authority (rights, tickets, orders, lock)",
+   "pass": true
+  },
+  {
+   "name": "Yaklaşan: daily reset 00.00 TSİ and weekly Monday 00.00 with their real times",
+   "pass": true
+  },
+  {
+   "name": "buttons at least 44 px, no horizontal overflow",
+   "pass": true
+  },
+  {
+   "name": "Git (XP Arena) opens the existing XP Arena screen",
+   "pass": true
+  },
+  {
+   "name": "Git (Hazine Mahzeni) opens its screen with the Gir button",
+   "pass": true
+  },
+  {
+   "name": "after a real Hazine Mahzeni win: row says Kalan hak 1/2",
+   "pass": true
+  },
+  {
+   "name": "rights spent: Hazine Mahzeni moves to Bugün biten with the countdown to 00.00",
+   "pass": true
+  },
+  {
+   "name": "after a real Kül Lordu win: Yaklaşan with the real respawn countdown (~60 min)",
+   "pass": true
+  },
+  {
+   "name": "live: respawn countdown hits zero on the open screen, Kül Lordu back in Aktif",
+   "pass": true
+  },
+  {
+   "name": "live: 00.00 TSİ passes on the open screen, Hazine Mahzeni Kalan hak 2/2 again",
+   "pass": true
+  },
+  {
+   "name": "clock moved back: warning, rows marked, no Git buttons",
+   "pass": true
+  },
+  {
+   "name": "no page errors",
+   "pass": true
+  }
+ ]
+}

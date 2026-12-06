@@ -1,0 +1,87 @@
+{
+  "width": 393,
+  "case": "dual-json",
+  "errors": [],
+  "before": {
+    "local": {
+      "bytes": 19,
+      "sha256": "868c2d7ebfe3d74be50cfa2db49dbc36fe7905844d0997c2e9c2062a07e33f81"
+    },
+    "idb": {
+      "bytes": 17,
+      "sha256": "14e95e97443e73cbea49d9c25c641388c43eda79469a9bd893e29e48c14f52c5"
+    },
+    "localBackup": null,
+    "idbBackup": null
+  },
+  "boot": {
+    "blocked": true,
+    "disabled": true,
+    "newUi": false,
+    "msg": "Güvenli kopya geçersiz. Ham veri yedeklendi; otomatik yeni kayıt engellendi.",
+    "gold": 45,
+    "mission": 0,
+    "receipt": 0,
+    "screen": "home"
+  },
+  "bootWrites": 0,
+  "afterBoot": {
+    "local": {
+      "bytes": 19,
+      "sha256": "868c2d7ebfe3d74be50cfa2db49dbc36fe7905844d0997c2e9c2062a07e33f81"
+    },
+    "idb": {
+      "bytes": 17,
+      "sha256": "14e95e97443e73cbea49d9c25c641388c43eda79469a9bd893e29e48c14f52c5"
+    },
+    "localBackup": null,
+    "idbBackup": {
+      "bytes": 17,
+      "sha256": "14e95e97443e73cbea49d9c25c641388c43eda79469a9bd893e29e48c14f52c5"
+    }
+  },
+  "afterRetry": {
+    "local": {
+      "bytes": 19,
+      "sha256": "868c2d7ebfe3d74be50cfa2db49dbc36fe7905844d0997c2e9c2062a07e33f81"
+    },
+    "idb": {
+      "bytes": 17,
+      "sha256": "14e95e97443e73cbea49d9c25c641388c43eda79469a9bd893e29e48c14f52c5"
+    },
+    "localBackup": null,
+    "idbBackup": {
+      "bytes": 17,
+      "sha256": "14e95e97443e73cbea49d9c25c641388c43eda79469a9bd893e29e48c14f52c5"
+    }
+  },
+  "game": {
+    "blocked": false,
+    "disabled": false,
+    "newUi": false,
+    "msg": "Mühür Muhafızı • Seviye 12 • Kırık Tapınak",
+    "gold": 4509,
+    "mission": 16,
+    "receipt": 1,
+    "screen": "world"
+  },
+  "final": {
+    "local": {
+      "bytes": 4227,
+      "sha256": "10baaed69ae015427809d0423cc2cd7546d6efccfb7cd3f71a2ad0bff8532499"
+    },
+    "idb": {
+      "bytes": 4227,
+      "sha256": "10baaed69ae015427809d0423cc2cd7546d6efccfb7cd3f71a2ad0bff8532499"
+    },
+    "localBackup": {
+      "bytes": 19,
+      "sha256": "868c2d7ebfe3d74be50cfa2db49dbc36fe7905844d0997c2e9c2062a07e33f81"
+    },
+    "idbBackup": {
+      "bytes": 17,
+      "sha256": "14e95e97443e73cbea49d9c25c641388c43eda79469a9bd893e29e48c14f52c5"
+    }
+  },
+  "pass": true
+}

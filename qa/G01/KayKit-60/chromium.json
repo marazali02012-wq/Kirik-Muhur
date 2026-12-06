@@ -1,0 +1,38 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "count": 60,
+    "scroll": 320,
+    "iw": 320,
+    "warningOpenClose": true,
+    "errors": 0
+  },
+  {
+    "width": 360,
+    "height": 800,
+    "count": 60,
+    "scroll": 360,
+    "iw": 360,
+    "warningOpenClose": true,
+    "errors": 0
+  },
+  {
+    "width": 393,
+    "height": 852,
+    "count": 60,
+    "scroll": 393,
+    "iw": 393,
+    "warningOpenClose": true,
+    "errors": 0
+  },
+  {
+    "width": 412,
+    "height": 915,
+    "count": 60,
+    "scroll": 412,
+    "iw": 412,
+    "warningOpenClose": true,
+    "errors": 0
+  }
+]

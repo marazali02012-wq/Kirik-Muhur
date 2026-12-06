@@ -1,0 +1,17 @@
+FAIL M1-eski-yuklendi-kirikMuhurQuestFlowV323Test {"m": 0, "c": 45, "lv": 1, "rc": 0, "dup": 0, "mode": "select"}
+FAIL M1-guncel-anahtara-yazildi-kirikMuhurQuestFlowV323Test null
+PASS M1-eski-anahtar-korundu-kirikMuhurQuestFlowV323Test null
+FAIL M1-yeniden-acilis-kirikMuhurQuestFlowV323Test {"m": 0, "c": 45, "lv": 1, "rc": 0, "dup": 0, "mode": "select"}
+FAIL M1-eski-yuklendi-kirikMuhurQuestFlowV32 {"m": 0, "c": 45, "lv": 1, "rc": 0, "dup": 0, "mode": "select"}
+FAIL M1-guncel-anahtara-yazildi-kirikMuhurQuestFlowV32 null
+PASS M1-eski-anahtar-korundu-kirikMuhurQuestFlowV32 null
+FAIL M1-yeniden-acilis-kirikMuhurQuestFlowV32 {"m": 0, "c": 45, "lv": 1, "rc": 0, "dup": 0, "mode": "select"}
+FAIL M1-eski-yuklendi-kirikMuhurStep3TestV1 {"m": 0, "c": 45, "lv": 1, "rc": 0, "dup": 0, "mode": "select"}
+FAIL M1-guncel-anahtara-yazildi-kirikMuhurStep3TestV1 null
+PASS M1-eski-anahtar-korundu-kirikMuhurStep3TestV1 null
+FAIL M1-yeniden-acilis-kirikMuhurStep3TestV1 {"m": 0, "c": 45, "lv": 1, "rc": 0, "dup": 0, "mode": "select"}
+PASS M2-guncel-kazanir {"m": 16, "c": 4509, "lv": 1, "rc": 16, "dup": 0, "mode": "game"}
+PASS M3-yeni-oyunda-eski-canlanmaz {"m": 0, "c": 45, "lv": 1, "rc": 0, "dup": 0, "mode": "select"}
+PASS M4-bozuk-eski-cokmez-ham-korunur {"raw": "{\"missionIndex\":3,\"coins\":", "issue": "", "mode": "select", "m": 0}
+PASS js-hata-yok []
+SONUC 7 / 16

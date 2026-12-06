@@ -1,0 +1,1239 @@
+{
+ "width": 412,
+ "steps": {
+  "A": {
+   "run": false,
+   "disk": {
+    "src": "local",
+    "int": true,
+    "entry": {
+     "id": "xp_arena",
+     "day": 20792,
+     "at": 1796489527528,
+     "fought": 0,
+     "ticket": 0,
+     "prev": {
+      "row": null,
+      "wallet": {
+       "day": 20792,
+       "lastAt": 0,
+       "tickets": 6,
+       "cards": 0,
+       "giftDay": -1
+      },
+      "jade": null
+     }
+    },
+    "refund": {
+     "day": 20792,
+     "ids": []
+    },
+    "xpa": 1,
+    "xpd": 0,
+    "jade": null
+   }
+  },
+  "A2": {
+   "msg": "Giriş tamamlanamadı • giriş hakkı iade edildi • güvenli kopyadan yüklendi",
+   "left": 3,
+   "disk": {
+    "src": "local",
+    "int": false,
+    "entry": null,
+    "refund": {
+     "day": 20792,
+     "ids": [
+      "xp_arena"
+     ]
+    },
+    "xpa": 0,
+    "xpd": 0,
+    "jade": null
+   }
+  },
+  "B": {
+   "run": false,
+   "disk": {
+    "src": "local",
+    "int": true,
+    "entry": {
+     "id": "xp_arena",
+     "day": 20792,
+     "at": 1796489531135,
+     "fought": 0,
+     "ticket": 0,
+     "prev": {
+      "row": null,
+      "wallet": {
+       "day": 20792,
+       "lastAt": 0,
+       "tickets": 6,
+       "cards": 0,
+       "giftDay": -1
+      },
+      "jade": null
+     }
+    },
+    "refund": {
+     "day": 20792,
+     "ids": [
+      "xp_arena"
+     ]
+    },
+    "xpa": 1,
+    "xpd": 0,
+    "jade": null
+   }
+  },
+  "B2": {
+   "msg": "Kayıt güvenli kopyadan (IndexedDB) yüklendi",
+   "left": 2
+  },
+  "C": {
+   "disk": {
+    "src": "local",
+    "int": true,
+    "entry": {
+     "id": "xp_dungeon",
+     "day": 20792,
+     "at": 1796489534576,
+     "fought": 1,
+     "ticket": 0,
+     "prev": {
+      "row": null,
+      "wallet": {
+       "day": 20792,
+       "lastAt": 1796489531135,
+       "tickets": 6,
+       "cards": 0,
+       "giftDay": -1
+      },
+      "jade": null
+     }
+    },
+    "refund": {
+     "day": 20792,
+     "ids": [
+      "xp_arena"
+     ]
+    },
+    "xpa": 1,
+    "xpd": 1,
+    "jade": null
+   }
+  },
+  "C2": {
+   "msg": "Kayıt güvenli kopyadan (IndexedDB) yüklendi",
+   "left": 1
+  },
+  "D": {
+   "run": false,
+   "disk": {
+    "src": "local",
+    "int": true,
+    "entry": {
+     "id": "xp_dungeon",
+     "day": 20792,
+     "at": 1796489539886,
+     "fought": 0,
+     "ticket": 1,
+     "prev": {
+      "row": {
+       "day": 20792,
+       "used": 2,
+       "readyAt": 0,
+       "lastAt": 1796489538892,
+       "wins": 0
+      },
+      "wallet": {
+       "day": 20792,
+       "lastAt": 1796489538892,
+       "tickets": 6,
+       "cards": 0,
+       "giftDay": -1
+      },
+      "jade": {
+       "frag": 0,
+       "tick": 2,
+       "day": 20792,
+       "used": 0,
+       "lastAt": 0
+      }
+     }
+    },
+    "refund": {
+     "day": 20792,
+     "ids": [
+      "xp_arena"
+     ]
+    },
+    "xpa": 1,
+    "xpd": 2,
+    "jade": {
+     "frag": 0,
+     "tick": 1,
+     "day": 20792,
+     "used": 1,
+     "lastAt": 1796489539886
+    }
+   }
+  },
+  "D2": {
+   "msg": "Giriş tamamlanamadı • Sınav Mührü iade edildi • güvenli kopyadan yüklendi",
+   "jade": {
+    "frag": 0,
+    "tick": 2,
+    "day": 20792,
+    "used": 0,
+    "lastAt": 0
+   },
+   "left": 0
+  },
+  "E": {
+   "run": false,
+   "disk": {
+    "src": "local",
+    "int": true,
+    "entry": {
+     "id": "xp_arena",
+     "day": 20793,
+     "at": 1796575947208,
+     "fought": 0,
+     "ticket": 0,
+     "prev": {
+      "row": {
+       "day": 20792,
+       "used": 1,
+       "readyAt": 0,
+       "lastAt": 1796489531135,
+       "wins": 0
+      },
+      "wallet": {
+       "day": 20793,
+       "lastAt": 1796489538892,
+       "tickets": 6,
+       "cards": 0,
+       "giftDay": -1
+      },
+      "jade": null
+     }
+    },
+    "refund": {
+     "day": 20793,
+     "ids": []
+    },
+    "xpa": 1,
+    "xpd": 2,
+    "jade": {
+     "frag": 0,
+     "tick": 2,
+     "day": 20793,
+     "used": 0,
+     "lastAt": 0
+    }
+   }
+  },
+  "E2": {
+   "msg": "Giriş tamamlanamadı • giriş hakkı iade edildi • kayıt yazılamadı, ilk başarılı kayıtta kalıcı olacak • güvenli kopyadan yüklendi",
+   "left": 3,
+   "disk": {
+    "src": "idb",
+    "int": false,
+    "entry": null,
+    "refund": {
+     "day": 20793,
+     "ids": [
+      "xp_arena"
+     ]
+    },
+    "xpa": 1,
+    "xpd": 2,
+    "jade": {
+     "frag": 0,
+     "tick": 2,
+     "day": 20793,
+     "used": 0,
+     "lastAt": 0
+    }
+   }
+  },
+  "E3": {
+   "msg": "Kayıt güvenli kopyadan (IndexedDB) yüklendi",
+   "left": 3,
+   "disk": {
+    "src": "local",
+    "int": false,
+    "entry": null,
+    "refund": {
+     "day": 20793,
+     "ids": [
+      "xp_arena"
+     ]
+    },
+    "xpa": 1,
+    "xpd": 2,
+    "jade": {
+     "frag": 0,
+     "tick": 2,
+     "day": 20793,
+     "used": 0,
+     "lastAt": 0
+    }
+   }
+  },
+  "F": {
+   "run": false,
+   "disk": {
+    "src": "local",
+    "int": true,
+    "entry": {
+     "id": "xp_dungeon",
+     "day": 20793,
+     "at": 1796575954357,
+     "fought": 0,
+     "ticket": 0,
+     "prev": {
+      "row": {
+       "day": 20792,
+       "used": 2,
+       "readyAt": 0,
+       "lastAt": 1796489538892,
+       "wins": 0
+      },
+      "wallet": {
+       "day": 20793,
+       "lastAt": 1796489538892,
+       "tickets": 6,
+       "cards": 0,
+       "giftDay": -1
+      },
+      "jade": null
+     }
+    },
+    "refund": {
+     "day": 20793,
+     "ids": [
+      "xp_arena"
+     ]
+    },
+    "xpa": 1,
+    "xpd": 1,
+    "jade": {
+     "frag": 0,
+     "tick": 2,
+     "day": 20793,
+     "used": 0,
+     "lastAt": 0
+    }
+   }
+  },
+  "F2": {
+   "msg": "Kayıt güvenli kopyadan (IndexedDB) yüklendi",
+   "disk": {
+    "src": "local",
+    "int": false,
+    "entry": null,
+    "refund": {
+     "day": 20793,
+     "ids": [
+      "xp_arena"
+     ]
+    },
+    "xpa": 1,
+    "xpd": 1,
+    "jade": {
+     "frag": 0,
+     "tick": 2,
+     "day": 20793,
+     "used": 0,
+     "lastAt": 0
+    }
+   }
+  },
+  "G": {
+   "st": "won",
+   "disk": {
+    "src": "local",
+    "int": false,
+    "entry": null,
+    "refund": {
+     "day": 20796,
+     "ids": []
+    },
+    "xpa": 1,
+    "xpd": 1,
+    "jade": {
+     "frag": 0,
+     "tick": 2,
+     "day": 20796,
+     "used": 0,
+     "lastAt": 0
+    }
+   },
+   "after": {
+    "src": "local",
+    "int": false,
+    "entry": null,
+    "refund": {
+     "day": 20796,
+     "ids": []
+    },
+    "xpa": 1,
+    "xpd": 1,
+    "jade": {
+     "frag": 0,
+     "tick": 2,
+     "day": 20796,
+     "used": 0,
+     "lastAt": 0
+    }
+   }
+  }
+ },
+ "errors": [],
+ "trace": [
+  [
+   "booted",
+   {
+    "shift": 0,
+    "deny": 0
+   },
+   {
+    "ls": {
+     "at": 1796489526017,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20792,
+      "ids": []
+     },
+     "xpa": null
+    },
+    "idb": {
+     "at": 1796489526017,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20792,
+      "ids": []
+     },
+     "xpa": null
+    },
+    "fromIdb": false
+   }
+  ],
+  [
+   "pre-crash",
+   {
+    "shift": 0,
+    "deny": 0
+   },
+   {
+    "ls": {
+     "at": 1796489527528,
+     "int": true,
+     "e": "xp_arena/0",
+     "cap": {
+      "day": 20792,
+      "ids": []
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489527528,
+      "wins": 0
+     }
+    },
+    "idb": {
+     "at": 1796489527528,
+     "int": true,
+     "e": "xp_arena/0",
+     "cap": {
+      "day": 20792,
+      "ids": []
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489527528,
+      "wins": 0
+     }
+    },
+    "fromIdb": false
+   }
+  ],
+  [
+   "booted",
+   {
+    "shift": 0,
+    "deny": 0
+   },
+   {
+    "ls": {
+     "at": 1796489530749,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20792,
+      "ids": [
+       "xp_arena"
+      ]
+     },
+     "xpa": null
+    },
+    "idb": {
+     "at": 1796489530749,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20792,
+      "ids": [
+       "xp_arena"
+      ]
+     },
+     "xpa": null
+    },
+    "fromIdb": true
+   }
+  ],
+  [
+   "pre-crash",
+   {
+    "shift": 0,
+    "deny": 0
+   },
+   {
+    "ls": {
+     "at": 1796489531136,
+     "int": true,
+     "e": "xp_arena/0",
+     "cap": {
+      "day": 20792,
+      "ids": [
+       "xp_arena"
+      ]
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "idb": {
+     "at": 1796489531136,
+     "int": true,
+     "e": "xp_arena/0",
+     "cap": {
+      "day": 20792,
+      "ids": [
+       "xp_arena"
+      ]
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "fromIdb": true
+   }
+  ],
+  [
+   "booted",
+   {
+    "shift": 0,
+    "deny": 0
+   },
+   {
+    "ls": {
+     "at": 1796489534265,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20792,
+      "ids": [
+       "xp_arena"
+      ]
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "idb": {
+     "at": 1796489534265,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20792,
+      "ids": [
+       "xp_arena"
+      ]
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "fromIdb": true
+   }
+  ],
+  [
+   "pre-crash",
+   {
+    "shift": 0,
+    "deny": 0
+   },
+   {
+    "ls": {
+     "at": 1796489535099,
+     "int": true,
+     "e": "xp_dungeon/1",
+     "cap": {
+      "day": 20792,
+      "ids": [
+       "xp_arena"
+      ]
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "idb": {
+     "at": 1796489535099,
+     "int": true,
+     "e": "xp_dungeon/1",
+     "cap": {
+      "day": 20792,
+      "ids": [
+       "xp_arena"
+      ]
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "fromIdb": true
+   }
+  ],
+  [
+   "booted",
+   {
+    "shift": 0,
+    "deny": 0
+   },
+   {
+    "ls": {
+     "at": 1796489538583,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20792,
+      "ids": [
+       "xp_arena"
+      ]
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "idb": {
+     "at": 1796489538583,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20792,
+      "ids": [
+       "xp_arena"
+      ]
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "fromIdb": true
+   }
+  ],
+  [
+   "pre-crash",
+   {
+    "shift": 0,
+    "deny": 0
+   },
+   {
+    "ls": {
+     "at": 1796489539886,
+     "int": true,
+     "e": "xp_dungeon/0",
+     "cap": {
+      "day": 20792,
+      "ids": [
+       "xp_arena"
+      ]
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "idb": {
+     "at": 1796489539886,
+     "int": true,
+     "e": "xp_dungeon/0",
+     "cap": {
+      "day": 20792,
+      "ids": [
+       "xp_arena"
+      ]
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "fromIdb": true
+   }
+  ],
+  [
+   "booted",
+   {
+    "shift": 0,
+    "deny": 0
+   },
+   {
+    "ls": {
+     "at": 1796489543115,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20792,
+      "ids": [
+       "xp_arena",
+       "xp_dungeon"
+      ]
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "idb": {
+     "at": 1796489543115,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20792,
+      "ids": [
+       "xp_arena",
+       "xp_dungeon"
+      ]
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "fromIdb": true
+   }
+  ],
+  [
+   "pre-crash",
+   {
+    "shift": 86400000,
+    "deny": 0
+   },
+   {
+    "ls": {
+     "at": 1796489543115,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20792,
+      "ids": [
+       "xp_arena",
+       "xp_dungeon"
+      ]
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "idb": {
+     "at": 1796489543115,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20792,
+      "ids": [
+       "xp_arena",
+       "xp_dungeon"
+      ]
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "fromIdb": true
+   }
+  ],
+  [
+   "booted",
+   {
+    "shift": 86400000,
+    "deny": 0
+   },
+   {
+    "ls": {
+     "at": 1796575946898,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20793,
+      "ids": []
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "idb": {
+     "at": 1796575946898,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20793,
+      "ids": []
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "fromIdb": true
+   }
+  ],
+  [
+   "pre-crash",
+   {
+    "shift": 86400000,
+    "deny": 1
+   },
+   {
+    "ls": {
+     "at": 1796575947208,
+     "int": true,
+     "e": "xp_arena/0",
+     "cap": {
+      "day": 20793,
+      "ids": []
+     },
+     "xpa": {
+      "day": 20793,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796575947208,
+      "wins": 0
+     }
+    },
+    "idb": {
+     "at": 1796575947208,
+     "int": true,
+     "e": "xp_arena/0",
+     "cap": {
+      "day": 20793,
+      "ids": []
+     },
+     "xpa": {
+      "day": 20793,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796575947208,
+      "wins": 0
+     }
+    },
+    "fromIdb": true
+   }
+  ],
+  [
+   "pre-crash",
+   {
+    "shift": 86400000,
+    "deny": 0
+   },
+   {
+    "ls": {
+     "at": 1796575950754,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20793,
+      "ids": [
+       "xp_arena"
+      ]
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "idb": {
+     "at": 1796575950754,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20793,
+      "ids": [
+       "xp_arena"
+      ]
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "fromIdb": true
+   }
+  ],
+  [
+   "booted",
+   {
+    "shift": 86400000,
+    "deny": 0
+   },
+   {
+    "ls": {
+     "at": 1796575953982,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20793,
+      "ids": [
+       "xp_arena"
+      ]
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "idb": {
+     "at": 1796575953982,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20793,
+      "ids": [
+       "xp_arena"
+      ]
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "fromIdb": true
+   }
+  ],
+  [
+   "pre-crash",
+   {
+    "shift": 82800000,
+    "deny": 0
+   },
+   {
+    "ls": {
+     "at": 1796575954357,
+     "int": true,
+     "e": "xp_dungeon/0",
+     "cap": {
+      "day": 20793,
+      "ids": [
+       "xp_arena"
+      ]
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "idb": {
+     "at": 1796575954357,
+     "int": true,
+     "e": "xp_dungeon/0",
+     "cap": {
+      "day": 20793,
+      "ids": [
+       "xp_arena"
+      ]
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "fromIdb": true
+   }
+  ],
+  [
+   "booted",
+   {
+    "shift": 82800000,
+    "deny": 0
+   },
+   {
+    "ls": {
+     "at": 1796572357715,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20793,
+      "ids": [
+       "xp_arena"
+      ]
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "idb": {
+     "at": 1796572357715,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20793,
+      "ids": [
+       "xp_arena"
+      ]
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "fromIdb": true
+   }
+  ],
+  [
+   "pre-crash",
+   {
+    "shift": 345600000,
+    "deny": 0
+   },
+   {
+    "ls": {
+     "at": 1796572357715,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20793,
+      "ids": [
+       "xp_arena"
+      ]
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "idb": {
+     "at": 1796572357715,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20793,
+      "ids": [
+       "xp_arena"
+      ]
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "fromIdb": true
+   }
+  ],
+  [
+   "booted",
+   {
+    "shift": 345600000,
+    "deny": 0
+   },
+   {
+    "ls": {
+     "at": 1796835161198,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20796,
+      "ids": []
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "idb": {
+     "at": 1796835161198,
+     "int": false,
+     "e": null,
+     "cap": {
+      "day": 20796,
+      "ids": []
+     },
+     "xpa": {
+      "day": 20792,
+      "used": 1,
+      "readyAt": 0,
+      "lastAt": 1796489531135,
+      "wins": 0
+     }
+    },
+    "fromIdb": true
+   }
+  ]
+ ],
+ "checks": [
+  [
+   "RED reproduced: right spent on disk, marker unfought, no fight",
+   true
+  ],
+  [
+   "reopen: arena right given back, toast says so",
+   true
+  ],
+  [
+   "reopen: disk clean (no marker, refund recorded)",
+   true
+  ],
+  [
+   "cap: second interrupted arena entry the same day is not refunded",
+   true
+  ],
+  [
+   "fight progressed: marker fought=1 on disk",
+   true
+  ],
+  [
+   "fought entry closed: right stays spent, no refund",
+   true
+  ],
+  [
+   "ticket entry interrupted: ticket spent on disk before",
+   true
+  ],
+  [
+   "ticket entry: Sınav Mührü and daily ticket use given back",
+   true
+  ],
+  [
+   "boot refund save denied: refund kept in memory; disk either still has the marker (no cap) or refund+cap together",
+   true
+  ],
+  [
+   "next save made the refund durable: no second refund, marker gone, cap set",
+   true
+  ],
+  [
+   "clock moved back: no refund",
+   true
+  ],
+  [
+   "normal win: result saved, no marker left",
+   true
+  ],
+  [
+   "no page errors",
+   true
+  ]
+ ],
+ "passed": true
+}

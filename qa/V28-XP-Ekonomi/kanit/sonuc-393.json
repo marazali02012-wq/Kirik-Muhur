@@ -1,0 +1,143 @@
+{
+ "width": 393,
+ "results": [
+  {
+   "n": "1.0 oyundaki tablo = v28_egri.json (Sv1 95, Sv500 0, toplam)",
+   "ok": true
+  },
+  {
+   "n": "1.1 yeni karakter: doğum = bugün, sınır gün1 = Sv20",
+   "ok": true
+  },
+  {
+   "n": "1.2 Sv19→20: XP = need(20)−1, banka = 10 seviye (yeni eğri)",
+   "ok": true
+  },
+  {
+   "n": "1.3 verilen XP yalnız sığan kadar",
+   "ok": true
+  },
+  {
+   "n": "1.4 yeniden açılış: XP, banka, doğum, v=28 korunur (çift ölçekleme yok)",
+   "ok": true
+  },
+  {
+   "n": "1.4b diskteki kayıt v=28 taşır",
+   "ok": true
+  },
+  {
+   "n": "1.5 23:59:59 sınır açılmaz",
+   "ok": true
+  },
+  {
+   "n": "1.6 gün 2–4: açılış oracle ile aynı (seviye, XP, banka, sınır)",
+   "ok": true
+  },
+  {
+   "n": "1.7 açılan seviye diske yazıldı",
+   "ok": true
+  },
+  {
+   "n": "1.8 saat geri alınınca seviye düşmez/artmaz",
+   "ok": true
+  },
+  {
+   "n": "1.9 gün 34 sınırı = tablo (Sv177)",
+   "ok": true
+  },
+  {
+   "n": "1.10 HUD XP metni yeni ihtiyacı gösterir",
+   "ok": true
+  },
+  {
+   "n": "2.1 V27 Sv80 kaydı: seviye 80, XP ve banka need oranıyla ölçeklenir, v=28",
+   "ok": true
+  },
+  {
+   "n": "2.2 ikinci açılış: yeniden ölçekleme yok",
+   "ok": true
+  },
+  {
+   "n": "2.3 doğum günü olmayan eski Sv80: seviye korunur, doğum = tablodan (sınır ≥ 80)",
+   "ok": true
+  },
+  {
+   "n": "2.4 sınırın üstündeki eski Sv300: seviye düşmez/artmaz, XP need−1, banka dolu",
+   "ok": true
+  },
+  {
+   "n": "2.5 499→500 (need(499)), XP 0, dönüşümsüz Peri XP almaz",
+   "ok": true
+  },
+  {
+   "n": "2.6 Peri ihtiyacı değişmedi (P1 47500, P99 140600, P100 tavan 0)",
+   "ok": true
+  },
+  {
+   "n": "4.1 gelecek doğum/negatif banka reddedilir; aşırı XP need−1",
+   "ok": true
+  },
+  {
+   "n": "4.2 aşırı banka tavana kırpılır",
+   "ok": true
+  },
+  {
+   "n": "4.3 tam sayı olmayan alanlar reddedilir",
+   "ok": true
+  },
+  {
+   "n": "4.4 geçersiz girdi: need/ölçek güvenli",
+   "ok": true
+  },
+  {
+   "n": "3.0 tavan = zafer ödülü, öldürme başına tavan/40 (Sv30 N, Sv200 Cehennem, Sv400 Kâbus)",
+   "ok": true
+  },
+  {
+   "n": "3.0b 113 öldürme → tavan; 5 öldürme → 5×öldürme başına",
+   "ok": true
+  },
+  {
+   "n": "3.0c ayrıntıda \"koşu tavanı 2280 XP (40 öldürme)\"",
+   "ok": true
+  },
+  {
+   "n": "3.0d sınır satırı tablo ile: \"Sv <bugün> · yarın Sv <yarın>\", eski \"her gün +10\" yok",
+   "ok": true
+  },
+  {
+   "n": "3.1 gerçek giriş",
+   "ok": true
+  },
+  {
+   "n": "3.2 süre sonu zafer: XP = min(tavan, öldürme × 57)",
+   "ok": true
+  },
+  {
+   "n": "3.3 ödül oyuncuya yeni eğriyle işlendi",
+   "ok": true
+  },
+  {
+   "n": "3.4 sınırda zafer: yalnız 100 XP, capped, \"sınırda birikti\", Sv30 XP need−1 banka dolu",
+   "ok": true
+  },
+  {
+   "n": "5.1 Sv30 fiyat değişmedi: 1200, ≥44 px",
+   "ok": true
+  },
+  {
+   "n": "5.2 1. alım −1200, 2. fiyat 2400",
+   "ok": true
+  },
+  {
+   "n": "5.3 fiyat k·min(40·Sv, 6000): Sv100 4000/8000, Sv150 6000/12000, Sv151+ 6000/12000",
+   "ok": true
+  },
+  {
+   "n": "sayfa hatası yok",
+   "ok": true
+  }
+ ],
+ "errors": [],
+ "summary": "34/34"
+}

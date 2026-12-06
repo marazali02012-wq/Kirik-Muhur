@@ -1,0 +1,34 @@
+{
+  "route": [
+    {
+      "y": 540,
+      "blockedMid": false,
+      "route": [
+        {
+          "x": 735,
+          "y": 525
+        },
+        {
+          "x": 730,
+          "y": 540
+        }
+      ]
+    },
+    {
+      "y": 752,
+      "blockedMid": false,
+      "route": [
+        {
+          "x": 735,
+          "y": 735
+        },
+        {
+          "x": 730,
+          "y": 752
+        }
+      ]
+    }
+  ],
+  "blockedLamp": true,
+  "blockedWater": true
+}

@@ -1,0 +1,55 @@
+{
+ "p_any": 0.019845360824742263,
+ "p_slot": 0.0019845360824742265,
+ "giris_gun": 2,
+ "oyuncu": 10000,
+ "tohum": 1,
+ "not": "TASLAK; gerçek oynanış değil",
+ "sonuc": [
+  {
+   "model": "A",
+   "N": null,
+   "pity": null,
+   "P10_gun": 28,
+   "P50_gun": 176,
+   "P90_gun": 591,
+   "ort_gun": 253.9
+  },
+  {
+   "model": "B",
+   "N": 3,
+   "pity": null,
+   "P10_gun": 20,
+   "P50_gun": 60,
+   "P90_gun": 127,
+   "ort_gun": 68.4
+  },
+  {
+   "model": "B",
+   "N": 5,
+   "pity": null,
+   "P10_gun": 27,
+   "P50_gun": 98,
+   "P90_gun": 185,
+   "ort_gun": 103.5
+  },
+  {
+   "model": "C",
+   "N": null,
+   "pity": 40,
+   "P10_gun": 20,
+   "P50_gun": 20,
+   "P90_gun": 20,
+   "ort_gun": 19.2
+  },
+  {
+   "model": "C",
+   "N": null,
+   "pity": 80,
+   "P10_gun": 27,
+   "P50_gun": 40,
+   "P90_gun": 40,
+   "ort_gun": 37.0
+  }
+ ]
+}

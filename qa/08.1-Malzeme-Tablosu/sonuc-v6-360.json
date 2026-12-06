@@ -1,0 +1,346 @@
+{
+ "width": 360,
+ "steps": {
+  "hunt": {
+   "r": 6,
+   "g": 6,
+   "d": 0
+  },
+  "worldLoot": {
+   "r": true,
+   "g": 0,
+   "d": 1
+  },
+  "smelt": {
+   "r": true,
+   "g": 5,
+   "d": 1
+  },
+  "quest": {
+   "r": true,
+   "g": 25,
+   "d": 2
+  },
+  "bossWin": {
+   "r": true,
+   "g": 50,
+   "d": 3
+  },
+  "event": {
+   "r": true,
+   "g": 30,
+   "d": 3
+  },
+  "growth": {
+   "r": true,
+   "g": 90,
+   "d": 8
+  },
+  "forge": {
+   "r": "sword",
+   "g": -80,
+   "d": -4
+  },
+  "gemCraft": {
+   "r": true,
+   "g": -60,
+   "d": -6
+  },
+  "fusion": {
+   "r": "g7",
+   "g": -40,
+   "d": -2
+  },
+  "skill": {
+   "r": true,
+   "g": -30,
+   "d": -1
+  },
+  "pet": {
+   "r": true,
+   "g": -40,
+   "d": -2
+  },
+  "mount": {
+   "r": true,
+   "g": -40,
+   "d": -2
+  },
+  "costume": {
+   "r": true,
+   "g": -100,
+   "d": -8
+  },
+  "open": {
+   "tower": 5,
+   "divine": true,
+   "spirit": true,
+   "slots": 3
+  },
+  "fateUp": {
+   "r": true,
+   "g": -70,
+   "d": -6
+  },
+  "divine": {
+   "r": true,
+   "g": -180,
+   "d": -12
+  },
+  "spirit": {
+   "r": true,
+   "g": -100,
+   "d": -5
+  },
+  "fate0": {
+   "stock": [
+    3,
+    3
+   ],
+   "essence": 0,
+   "fused": false
+  },
+  "melt": {
+   "r": true,
+   "after": {
+    "stock": [
+     2,
+     3
+    ],
+    "essence": 1,
+    "fused": false
+   }
+  },
+  "daily": {
+   "r": true,
+   "after": {
+    "stock": [
+     2,
+     3
+    ],
+    "essence": 2,
+    "fused": false
+   }
+  },
+  "fuse": {
+   "r": true,
+   "after": {
+    "stock": [
+     1,
+     2
+    ],
+    "essence": 0,
+    "fused": true
+   },
+   "stone": 1
+  },
+  "ticket": {
+   "start": 6,
+   "afterEntry": 4,
+   "cardsAfterWin": 1,
+   "cardsSecondWin": 1,
+   "eliteTickets": 6,
+   "daily": 6,
+   "cost": 2
+  },
+  "gemSource": [
+   "Mücevher üretimi: 60 altın + 6 ruh tozu",
+   "Mücevher birleştirme: 3 × Yakut 1",
+   "Mücevher birleştirme: 3 × Safir 2",
+   "Mücevher üretimi: 60 altın + 6 ruh tozu"
+  ],
+  "rows": [
+   {
+    "id": "gold",
+    "n": 499291,
+    "source": "Görev ödülü · Av · Eşya eritme",
+    "use": "Demirci, mücevher üretimi, füzyon ve gelişim"
+   },
+   {
+    "id": "dust",
+    "n": 49959,
+    "source": "Görev ödülü · Dünya ganimeti · Eşya eritme",
+    "use": "Demirci, mücevher, füzyon, pet, binek ve kader geliştirme"
+   },
+   {
+    "id": "boss_ticket",
+    "n": 6,
+    "source": "Günlük 6 bilet yenilenir",
+    "use": "Kişisel boss girişinde 2 adet tüketilir; giriş hakkı ayrıca kontrol edilir"
+   },
+   {
+    "id": "boss_reset",
+    "n": 0,
+    "source": "Kişisel boss günlük ilk ödülü",
+    "use": "Uygun elit boss bekleme süresini sıfırlar"
+   },
+   {
+    "id": "fate_ash",
+    "n": 1,
+    "source": "Kül Lordu galibiyeti · ilk kule katı gerekli",
+    "use": "Eritme: 1 kader özü; Çifte Yankı füzyonunda 1 adet"
+   },
+   {
+    "id": "fate_colossus",
+    "n": 2,
+    "source": "Dünya bossu galibiyeti · ilk kule katı gerekli",
+    "use": "Eritme: 1 kader özü; Çifte Yankı füzyonunda 1 adet"
+   },
+   {
+    "id": "fate_essence",
+    "n": 0,
+    "source": "Günlük kule ödülü · kader eritme",
+    "use": "Çifte Yankı füzyonunda 2 adet; 5. kule katı gerekli"
+   }
+  ],
+  "ui": {
+   "text": "Mevcut malzeme ve kaynaklar\n◆\nAltın\n×499291\nPara birimi\nKaynak: Görev ödülü · Av · Eşya eritme\nKullanım: Demirci, mücevher üretimi, füzyon ve gelişim\n❖\nRuh tozu\n×49959\nGeliştirme malzemesi\nKaynak: Görev ödülü · Dünya ganimeti · Eşya eritme\nKullanım: Demirci, mücevher, füzyon, pet, binek ve kader geliştirme\n▤\nKişisel boss bileti\n×6\nGiriş bileti\nKaynak: Günlük 6 bilet yenilenir\nKullanım: Kişisel boss girişinde 2 adet tüketilir; giriş hakkı ayrıca kontrol edilir\n↻\nYenileme kartı\n×0\nYenileme eşyası\nKaynak: Kişisel boss günlük ilk ödülü\nKullanım: Uygun elit boss bekleme süresini sıfırlar\n◆\nYakut 1\n×1\nMücevher · 1. seviye\nKaynak: Mücevher üretimi: 60 altın + 6 ruh tozu\nKullanım: Mücevher yuvası: +2 Saldırı · %0.5 zırh kırma · Silah, Eldiven, Çizme, Tılsım, Kolye, Yüzük\n◇\nKül Kaderi\n×1\nKader malzemesi\nKaynak: Kül Lordu galibiyeti · ilk kule katı gerekli\nKullanım: Eritme: 1 kader özü; Çifte Yank",
+   "overflow": 0,
+   "count": 8
+  }
+ },
+ "errors": [],
+ "checks": [
+  [
+   "source:hunt",
+   true
+  ],
+  [
+   "source:worldLoot",
+   true
+  ],
+  [
+   "source:smelt",
+   true
+  ],
+  [
+   "source:quest",
+   true
+  ],
+  [
+   "source:bossWin",
+   true
+  ],
+  [
+   "source:event",
+   true
+  ],
+  [
+   "source:growth",
+   true
+  ],
+  [
+   "use:forge",
+   true
+  ],
+  [
+   "use:gemCraft",
+   true
+  ],
+  [
+   "use:fusion",
+   true
+  ],
+  [
+   "use:skill",
+   true
+  ],
+  [
+   "use:pet",
+   true
+  ],
+  [
+   "use:mount",
+   true
+  ],
+  [
+   "use:costume",
+   true
+  ],
+  [
+   "use:fateUp",
+   true
+  ],
+  [
+   "use:divine",
+   true
+  ],
+  [
+   "use:spirit",
+   true
+  ],
+  [
+   "hunt gold only",
+   true
+  ],
+  [
+   "world loot dust only",
+   true
+  ],
+  [
+   "melt 1 stone -> 1 essence",
+   true
+  ],
+  [
+   "daily tower gives essence",
+   true
+  ],
+  [
+   "fuse uses 1+1 stones and 2 essence",
+   true
+  ],
+  [
+   "ticket 6/day, 2 per personal entry, elite free",
+   true
+  ],
+  [
+   "reset card once per day",
+   true
+  ],
+  [
+   "gem source",
+   true
+  ],
+  [
+   "text source Boss ve kule zaferi",
+   false
+  ],
+  [
+   "text source Etkinlik ve gelişim ödülü",
+   false
+  ],
+  [
+   "text use beceri",
+   false
+  ],
+  [
+   "text use pet/binek",
+   false
+  ],
+  [
+   "text use kostüm/kanat",
+   false
+  ],
+  [
+   "text use kader",
+   false
+  ],
+  [
+   "text use İlahi Mühür",
+   false
+  ],
+  [
+   "text use Ruh Donanımı",
+   false
+  ],
+  [
+   "no horizontal overflow",
+   true
+  ],
+  [
+   "no page errors",
+   true
+  ]
+ ],
+ "passed": false
+}

@@ -1,0 +1,462 @@
+[
+  {
+    "width": 360,
+    "case": "abort",
+    "pageErrors": [],
+    "initial": {
+      "local": {
+        "sha256": "994cb3fa0dff14c2ccfba2debad79e44131bb9d848e5b10fee849d783cb0b65f",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "994cb3fa0dff14c2ccfba2debad79e44131bb9d848e5b10fee849d783cb0b65f",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "nativeEvent": "abort",
+    "held": [
+      {
+        "owner": true,
+        "reset": true,
+        "disabled": null,
+        "game": "world",
+        "gold": 4509
+      },
+      {
+        "owner": false,
+        "reset": false,
+        "disabled": true,
+        "game": "home",
+        "gold": 45
+      }
+    ],
+    "after": {
+      "local": {
+        "sha256": "d52818628358b8d13b8717149cdecd84cbaed827036271cb35a410947e201efa",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "d52818628358b8d13b8717149cdecd84cbaed827036271cb35a410947e201efa",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "winner": "new",
+    "reopen": {
+      "local": {
+        "sha256": "385a90ddeab34e97086fafce3c5fa5c4dd665354e46396aa2078bb244755d063",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "385a90ddeab34e97086fafce3c5fa5c4dd665354e46396aa2078bb244755d063",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "passed": true
+  },
+  {
+    "width": 360,
+    "case": "success",
+    "pageErrors": [],
+    "initial": {
+      "local": {
+        "sha256": "835658854edbfb647e0e71490381356045153da656ea8169245b639103011ea7",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "835658854edbfb647e0e71490381356045153da656ea8169245b639103011ea7",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "nativeEvent": "complete",
+    "held": [
+      {
+        "owner": true,
+        "reset": true,
+        "disabled": null,
+        "game": "world",
+        "gold": 4509
+      },
+      {
+        "owner": false,
+        "reset": false,
+        "disabled": true,
+        "game": "home",
+        "gold": 45
+      }
+    ],
+    "after": {
+      "local": null,
+      "marker": "1",
+      "idb": null,
+      "ops": []
+    },
+    "winner": "old",
+    "reopen": {
+      "local": null,
+      "marker": "1",
+      "idb": null,
+      "ops": []
+    },
+    "passed": true
+  },
+  {
+    "width": 393,
+    "case": "abort",
+    "pageErrors": [],
+    "initial": {
+      "local": {
+        "sha256": "b891e77af9be3537a8c14a360c65f331c48e69c48a6a076b6df27f25a51b6f77",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "b891e77af9be3537a8c14a360c65f331c48e69c48a6a076b6df27f25a51b6f77",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "nativeEvent": "abort",
+    "held": [
+      {
+        "owner": true,
+        "reset": true,
+        "disabled": null,
+        "game": "world",
+        "gold": 4509
+      },
+      {
+        "owner": false,
+        "reset": false,
+        "disabled": true,
+        "game": "home",
+        "gold": 45
+      }
+    ],
+    "after": {
+      "local": {
+        "sha256": "b80eb5156d02c83621680b2b9f1fa0b17cef3f2da8c7599e687fa5c6b24fccaa",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "b80eb5156d02c83621680b2b9f1fa0b17cef3f2da8c7599e687fa5c6b24fccaa",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "winner": "new",
+    "reopen": {
+      "local": {
+        "sha256": "4b10a50c8a24ea64551ed4269e7e479b889740a14100e8d8a6032051d8ffa8cb",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "4b10a50c8a24ea64551ed4269e7e479b889740a14100e8d8a6032051d8ffa8cb",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "passed": true
+  },
+  {
+    "width": 393,
+    "case": "success",
+    "pageErrors": [],
+    "initial": {
+      "local": {
+        "sha256": "e6d16a4a75c0189e76d46dd1ff2b7f7b040226ef74853b955b86903f1e8faac9",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "marker": null,
+      "idb": {
+        "sha256": "e6d16a4a75c0189e76d46dd1ff2b7f7b040226ef74853b955b86903f1e8faac9",
+        "mission": 16,
+        "gold": 4509,
+        "receipt": 1
+      },
+      "ops": [
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "remove",
+          "marker"
+        ],
+        [
+          "set",
+          "local"
+        ],
+        [
+          "put",
+          "idb"
+        ],
+        [
+          "remove",
+          "marker"
+        ]
+      ]
+    },
+    "nativeEvent": "complete",
+    "held": [
+      {
+        "owner": true,
+        "reset": true,
+        "disabled": null,
+        "game": "world",
+        "gold": 4509
+      },
+      {
+        "owner": false,
+        "reset": false,
+        "disabled": true,
+        "game": "home",
+        "gold": 45
+      }
+    ],
+    "after": {
+      "local": null,
+      "marker": "1",
+      "idb": null,
+      "ops": []
+    },
+    "winner": "old",
+    "reopen": {
+      "local": null,
+      "marker": "1",
+      "idb": null,
+      "ops": []
+    },
+    "passed": true
+  }
+]

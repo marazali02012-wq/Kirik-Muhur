@@ -1,0 +1,28 @@
+{
+ "width": 360,
+ "baseline": true,
+ "steps": {
+  "tsi": 10,
+  "v0": {
+   "has": false,
+   "text": "",
+   "dis": null,
+   "h": 0,
+   "note": "",
+   "rights": "Tek oyuncu · 180 sn · Günlük 2/2 hak",
+   "overflow": false
+  }
+ },
+ "errors": [],
+ "checks": [
+  [
+   "V22 RED: vault screen has no quick clear, only MÜCADELEYE GİR",
+   true
+  ],
+  [
+   "no page errors",
+   true
+  ]
+ ],
+ "passed": true
+}

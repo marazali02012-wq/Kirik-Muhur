@@ -1,0 +1,6 @@
+{"migration":"0005","characters":1000,"rank_top100_p50_ms":6,"rank_me_p50_ms":10.1,"opening_close_ms":1.7}
+{"migration":"0005","characters":10000,"rank_top100_p50_ms":50.4,"rank_me_p50_ms":95.6,"opening_close_ms":54}
+{"migration":"0005","characters":50000,"rank_top100_p50_ms":376.7,"rank_me_p50_ms":590.1,"opening_close_ms":328.6}
+{"migration":"0006","characters":1000,"rank_top100_p50_ms":2,"rank_me_p50_ms":1.3,"opening_close_ms":1.7,"note":"yerel PG, tek bağlantı, medyan/5"}
+{"migration":"0006","characters":10000,"rank_top100_p50_ms":1.5,"rank_me_p50_ms":2.7,"opening_close_ms":43.2,"note":"yerel PG, tek bağlantı, medyan/5"}
+{"migration":"0006","characters":50000,"rank_top100_p50_ms":1.9,"rank_me_p50_ms":19.3,"opening_close_ms":275.3,"note":"yerel PG, tek bağlantı, medyan/5"}

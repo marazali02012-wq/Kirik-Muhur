@@ -1,0 +1,6 @@
+FAIL 4.2 geçersiz girdi güvenli (zorluk dışı → Normal) [95,95,0,0,1000000,253]
+FAIL 5.0 öldürme başı = floor(Lt·95·8·zXP%/(1000·K_z)) {"u":[253,316,844,1013,1900,3040,7600],"e":[36,37,100,132,247,558,1395]}
+FAIL 5.0c koşu tavanı yok: 30. dalga (113 öldürme) = öldürme × değer {"big":28589,"k30":113}
+FAIL 5.0e ayrıntıda "36 XP · koşu tavanı yok" "30\nSentetik\nSV 30 • GÜÇ 529\n180/731\n68/242\n20950 ALTIN\n27 TOZ\n⌖ HARİTA\nFener Köyü\nX: 513 Y: 564\n❖\nRuh tozu\n×8\n▣\nKül Dövme Zırh\n×1\n◆\nAltın\n×500\n❖\nRuh tozu\n×12\n✋\nKadim Eldiven\n×1\nKadim Eldiven\n+27 SAL · +12 SAV\nKUŞAN (8)\n✕\nXP 0/5184\n✦\nHazır\n❖\nHazır\n✚\nHazır\n✹\nHazır\n▤\nÇANTA\n♟\nKARAKTER\n✦\nBECERİ\n▣\nGÖREV\nA"
+FAIL 5.2 süre sonu zafer: XP = öldürme × 36 {"s":"won","r":{"xp":4048,"levels":0,"diff":0,"first":null,"kills":16,"capped":false}}
+SONUC 360 20/25

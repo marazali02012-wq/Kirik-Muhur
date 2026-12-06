@@ -1,0 +1,306 @@
+{
+ "width": 360,
+ "steps": {
+  "items": [
+   {
+    "id": "g1",
+    "n": 1,
+    "tier": 3,
+    "star": 1,
+    "q": "Beyaz 1★"
+   },
+   {
+    "id": "g2",
+    "n": 1,
+    "tier": 24,
+    "star": 1,
+    "q": "Beyaz 1★"
+   },
+   {
+    "id": "g3",
+    "n": 2,
+    "tier": 4,
+    "star": 2,
+    "q": "Turuncu 2★"
+   },
+   {
+    "id": "g4",
+    "n": 2,
+    "tier": 24,
+    "star": 2,
+    "q": "Turuncu 2★"
+   },
+   {
+    "id": "g5",
+    "n": 3,
+    "tier": 5,
+    "star": 3,
+    "q": "Kırmızı 3★"
+   },
+   {
+    "id": "g6",
+    "n": 3,
+    "tier": 24,
+    "star": 3,
+    "q": "Kırmızı 3★"
+   },
+   {
+    "id": "g7",
+    "n": 4,
+    "tier": 12,
+    "star": 4,
+    "q": "Yeşil 4★"
+   },
+   {
+    "id": "g8",
+    "n": 4,
+    "tier": 24,
+    "star": 4,
+    "q": "Yeşil 4★"
+   },
+   {
+    "id": "g9",
+    "n": 5,
+    "tier": 20,
+    "star": 5,
+    "q": "Çok renkli 5★"
+   },
+   {
+    "id": "g10",
+    "n": 5,
+    "tier": 24,
+    "star": 5,
+    "q": "Çok renkli 5★"
+   }
+  ],
+  "cells": [
+   {
+    "s": 1,
+    "label": "R3 · 1★",
+    "col": "#fff"
+   },
+   {
+    "s": 1,
+    "label": "R24 · 1★",
+    "col": "#fff"
+   },
+   {
+    "s": 2,
+    "label": "R4 · 2★",
+    "col": "#ff9a45"
+   },
+   {
+    "s": 2,
+    "label": "R24 · 2★",
+    "col": "#ff9a45"
+   },
+   {
+    "s": 3,
+    "label": "R5 · 3★",
+    "col": "#ff4d59"
+   },
+   {
+    "s": 3,
+    "label": "R24 · 3★",
+    "col": "#ff4d59"
+   },
+   {
+    "s": 4,
+    "label": "R12 · 4★",
+    "col": "#59e47a"
+   },
+   {
+    "s": 4,
+    "label": "R24 · 4★",
+    "col": "#59e47a"
+   },
+   {
+    "s": 5,
+    "label": "R20 · 5★",
+    "col": "#fff"
+   },
+   {
+    "s": 5,
+    "label": "R24 · 5★",
+    "col": "#fff"
+   }
+  ],
+  "options": [
+   [
+    1,
+    "Sıradan → Nadir"
+   ],
+   [
+    2,
+    "Nadir → Destansı"
+   ],
+   [
+    3,
+    "Destansı → Efsanevi"
+   ],
+   [
+    4,
+    "Efsanevi → Kadim"
+   ],
+   [
+    5,
+    "Altın 1★ · K3+"
+   ],
+   [
+    6,
+    "Kızıl 2★ · K4+"
+   ],
+   [
+    7,
+    "Kızıl 3★ · K5+"
+   ],
+   [
+    8,
+    "Pembe 4★ · K12+"
+   ],
+   [
+    9,
+    "Prizmatik 5★ · K20+"
+   ]
+  ],
+  "altar": {
+   "5": "Ebedi Miğfer · Beyaz 1★",
+   "6": "Ebedi Miğfer · Turuncu 2★",
+   "7": "Ebedi Miğfer · Kırmızı 3★",
+   "8": "Ebedi Miğfer · Yeşil 4★",
+   "9": "Ebedi Miğfer · Çok renkli 5★"
+  }
+ },
+ "errors": [],
+ "checks": [
+  [
+   "1★ K3 quality 'Beyaz 1★'",
+   true
+  ],
+  [
+   "1★ R3 bag cell",
+   true
+  ],
+  [
+   "1★ K24 quality 'Beyaz 1★'",
+   true
+  ],
+  [
+   "1★ R24 bag cell",
+   true
+  ],
+  [
+   "2★ K4 quality 'Turuncu 2★'",
+   true
+  ],
+  [
+   "2★ R4 bag cell",
+   true
+  ],
+  [
+   "2★ K24 quality 'Turuncu 2★'",
+   true
+  ],
+  [
+   "2★ R24 bag cell",
+   true
+  ],
+  [
+   "3★ K5 quality 'Kırmızı 3★'",
+   true
+  ],
+  [
+   "3★ R5 bag cell",
+   true
+  ],
+  [
+   "3★ K24 quality 'Kırmızı 3★'",
+   true
+  ],
+  [
+   "3★ R24 bag cell",
+   true
+  ],
+  [
+   "4★ K12 quality 'Yeşil 4★'",
+   true
+  ],
+  [
+   "4★ R12 bag cell",
+   true
+  ],
+  [
+   "4★ K24 quality 'Yeşil 4★'",
+   true
+  ],
+  [
+   "4★ R24 bag cell",
+   true
+  ],
+  [
+   "5★ K20 quality 'Çok renkli 5★'",
+   true
+  ],
+  [
+   "5★ R20 bag cell",
+   true
+  ],
+  [
+   "5★ K24 quality 'Çok renkli 5★'",
+   true
+  ],
+  [
+   "5★ R24 bag cell",
+   true
+  ],
+  [
+   "same star -> same colour across R tiers",
+   true
+  ],
+  [
+   "fusion option 5 names Beyaz 1★",
+   false
+  ],
+  [
+   "fusion output card 1★ same name",
+   true
+  ],
+  [
+   "fusion option 6 names Turuncu 2★",
+   false
+  ],
+  [
+   "fusion output card 2★ same name",
+   true
+  ],
+  [
+   "fusion option 7 names Kırmızı 3★",
+   false
+  ],
+  [
+   "fusion output card 3★ same name",
+   true
+  ],
+  [
+   "fusion option 8 names Yeşil 4★",
+   false
+  ],
+  [
+   "fusion output card 4★ same name",
+   true
+  ],
+  [
+   "fusion option 9 names Çok renkli 5★",
+   false
+  ],
+  [
+   "fusion output card 5★ same name",
+   true
+  ],
+  [
+   "no page errors",
+   true
+  ]
+ ],
+ "passed": false
+}

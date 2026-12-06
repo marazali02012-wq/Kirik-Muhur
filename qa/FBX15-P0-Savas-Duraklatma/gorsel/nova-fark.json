@@ -1,0 +1,113 @@
+{
+  "mode": "layout",
+  "original": {
+    "width": 412,
+    "height": 915
+  },
+  "clone": {
+    "width": 412,
+    "height": 915
+  },
+  "compared_at": {
+    "width": 412,
+    "height": 915
+  },
+  "height_delta_pct": 0.0,
+  "score": 82.3,
+  "verdict": "close",
+  "regions": [
+    {
+      "x": 170,
+      "y": 238,
+      "w": 204,
+      "h": 170,
+      "cells": 12,
+      "where": "middle right"
+    },
+    {
+      "x": 102,
+      "y": 102,
+      "w": 136,
+      "h": 68,
+      "cells": 5,
+      "where": "top centre"
+    },
+    {
+      "x": 204,
+      "y": 408,
+      "w": 68,
+      "h": 102,
+      "cells": 4,
+      "where": "middle centre"
+    },
+    {
+      "x": 238,
+      "y": 34,
+      "w": 34,
+      "h": 34,
+      "cells": 1,
+      "where": "top centre"
+    },
+    {
+      "x": 374,
+      "y": 102,
+      "w": 34,
+      "h": 34,
+      "cells": 1,
+      "where": "top right"
+    },
+    {
+      "x": 238,
+      "y": 204,
+      "w": 34,
+      "h": 34,
+      "cells": 1,
+      "where": "top centre"
+    },
+    {
+      "x": 306,
+      "y": 204,
+      "w": 34,
+      "h": 34,
+      "cells": 1,
+      "where": "top right"
+    },
+    {
+      "x": 34,
+      "y": 374,
+      "w": 34,
+      "h": 34,
+      "cells": 1,
+      "where": "middle left"
+    },
+    {
+      "x": 374,
+      "y": 544,
+      "w": 34,
+      "h": 34,
+      "cells": 1,
+      "where": "middle right"
+    },
+    {
+      "x": 170,
+      "y": 646,
+      "w": 34,
+      "h": 34,
+      "cells": 1,
+      "where": "bottom centre"
+    },
+    {
+      "x": 136,
+      "y": 816,
+      "w": 34,
+      "h": 34,
+      "cells": 1,
+      "where": "bottom centre"
+    }
+  ],
+  "files": {
+    "original": "/workspace/scratch/km/baseline-final/nova-paused.png",
+    "clone": "/workspace/scratch/km/final-proof/nova-paused.png"
+  },
+  "diff_image": "qa/FBX15-P0-Savas-Duraklatma/gorsel/nova-fark.png"
+}

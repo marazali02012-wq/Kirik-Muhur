@@ -1,0 +1,5 @@
+FAIL 1.4 yeniden açılış: XP, banka, doğum, v=28 korunur (çift ölçekleme yok) {"lv":20,"xp":1167,"cap":{"born":20794,"bank":8678,"v":28}}
+FAIL 1.6 gün 2–4: açılış oracle ile aynı (seviye, XP, banka, sınır) [{"d":2,"g":{"lv":20,"xp":1167,"bank":8678,"cap":20},"o":{"lv":20,"xp":1167,"bank":14117},"cap":20},{"d":3,"g":{"lv":24,"xp":1344,"bank":3565,"cap":24},"o":{"lv":24,"xp":1344,"bank":9004},"cap":24},{"d":4,"g":{"lv":26,"xp":712,"bank":0,"cap":34},"o":{"lv":30,"xp":1167,"bank":0},"cap":34}]
+FAIL 1.7 açılan seviye diske yazıldı {"lv":26,"cap":{"born":20794,"bank":0,"v":28}}
+FAIL 1.8 saat geri alınınca seviye düşmez/artmaz {"before":26,"lv":26}
+SONUC 360 29/33

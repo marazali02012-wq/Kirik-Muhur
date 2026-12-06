@@ -1,0 +1,472 @@
+[
+  {
+    "source_capture": {
+      "width": 360,
+      "initial": {
+        "kind": "xparena",
+        "clock": 90,
+        "wave": 1,
+        "status": "active",
+        "player": {
+          "x": 850,
+          "y": 600,
+          "hp": 237,
+          "maxHp": 237,
+          "mp": 86,
+          "maxMp": 86,
+          "cd": 0,
+          "skillCd": 0,
+          "skill2Cd": 0,
+          "skill3Cd": 0,
+          "healCd": 0
+        },
+        "enemy": {
+          "id": "km3132-1-0",
+          "x": 929.5940551517114,
+          "y": 445.7865181435593,
+          "hp": 267,
+          "maxHp": 267,
+          "cd": 0,
+          "dead": false
+        },
+        "world": {
+          "xp": 17,
+          "coins": 4509,
+          "mission": 16,
+          "rewards": 16,
+          "ledger": {
+            "day": 20792,
+            "used": 1,
+            "readyAt": 0,
+            "lastAt": 1796482121356,
+            "wins": 0
+          }
+        },
+        "flags": {
+          "auto": true,
+          "target": "km3132-1-0"
+        },
+        "reward": null
+      },
+      "progress1": {
+        "kind": "xparena",
+        "clock": 89.46670000000003,
+        "wave": 1,
+        "status": "active",
+        "player": {
+          "x": 888.6625137635613,
+          "y": 535.2911611746708,
+          "hp": 237,
+          "maxHp": 237,
+          "mp": 66,
+          "maxMp": 86,
+          "cd": 0.76,
+          "skillCd": 5,
+          "skill2Cd": 0,
+          "skill3Cd": 0,
+          "healCd": 0
+        },
+        "enemy": {
+          "id": "km3132-1-0",
+          "x": 918.3652946654852,
+          "y": 468.79967008960347,
+          "hp": 237,
+          "maxHp": 267,
+          "cd": 0,
+          "dead": false
+        },
+        "world": {
+          "xp": 17,
+          "coins": 4509,
+          "mission": 16,
+          "rewards": 16,
+          "ledger": {
+            "day": 20792,
+            "used": 1,
+            "readyAt": 0,
+            "lastAt": 1796482121356,
+            "wins": 0
+          }
+        },
+        "flags": {
+          "auto": true,
+          "target": "km3132-1-0"
+        },
+        "reward": null
+      },
+      "progress2": {
+        "kind": "xparena",
+        "clock": 89.28340000000004,
+        "wave": 1,
+        "status": "active",
+        "player": {
+          "x": 888.6625137635613,
+          "y": 535.2911611746708,
+          "hp": 237,
+          "maxHp": 237,
+          "mp": 66.22485000000002,
+          "maxMp": 86,
+          "cd": 0.6101000000000002,
+          "skillCd": 4.850099999999999,
+          "skill2Cd": 0,
+          "skill3Cd": 0,
+          "healCd": 0
+        },
+        "enemy": {
+          "id": "km3132-1-0",
+          "x": 915.1248955585311,
+          "y": 476.05350160940384,
+          "hp": 157,
+          "maxHp": 267,
+          "cd": 0,
+          "dead": false
+        },
+        "world": {
+          "xp": 17,
+          "coins": 4509,
+          "mission": 16,
+          "rewards": 16,
+          "ledger": {
+            "day": 20792,
+            "used": 1,
+            "readyAt": 0,
+            "lastAt": 1796482121356,
+            "wins": 0
+          }
+        },
+        "flags": {
+          "auto": true,
+          "target": "km3132-1-0"
+        },
+        "reward": null
+      },
+      "terminal": {
+        "kind": "xparena",
+        "clock": 84.9169000000003,
+        "wave": 1,
+        "status": "won",
+        "player": {
+          "x": 936.6626006980817,
+          "y": 454.9541735684732,
+          "hp": 216,
+          "maxHp": 237,
+          "mp": 54.77460000000024,
+          "maxMp": 86,
+          "cd": 0.5433999999999994,
+          "skillCd": 0.4835999999999958,
+          "skill2Cd": 3.150199999999967,
+          "skill3Cd": 0,
+          "healCd": 0
+        },
+        "enemy": {
+          "id": "km3132-1-0",
+          "x": 912.9631883490887,
+          "y": 480.8926153651079,
+          "hp": 0,
+          "maxHp": 267,
+          "cd": 1.4833999999999992,
+          "dead": true
+        },
+        "world": {
+          "xp": 188,
+          "coins": 4509,
+          "mission": 16,
+          "rewards": 16,
+          "ledger": {
+            "day": 20792,
+            "used": 1,
+            "readyAt": 1796482126466,
+            "lastAt": 1796482126466,
+            "wins": 1
+          }
+        },
+        "flags": {
+          "auto": false,
+          "target": null
+        },
+        "reward": {
+          "xp": 171,
+          "levels": 0
+        }
+      },
+      "before": {
+        "xp": 17,
+        "coins": 4509,
+        "missionIndex": 16,
+        "bossLife": {}
+      },
+      "after": {
+        "xp": 188,
+        "coins": 4509,
+        "missionIndex": 16,
+        "bossLife": {
+          "xp_arena": {
+            "day": 20792,
+            "used": 1,
+            "readyAt": 1796482126466,
+            "lastAt": 1796482126466,
+            "wins": 1
+          }
+        }
+      }
+    },
+    "journal_test": {
+      "width": 360,
+      "admission_close_before": true,
+      "progress_close_after": true,
+      "abort_keeps_last": true,
+      "malformed_invalid": true,
+      "rewind_rejected": true,
+      "competing_writers_committed": 1,
+      "terminal_before_and_after_checked": true,
+      "duplicate_award": false,
+      "synthetic_loss_no_award": true,
+      "fourth_right_rejected": true,
+      "terminal": "won",
+      "reward": 171,
+      "last_right": true,
+      "performance_component": {
+        "n": 100,
+        "p50_ms": 1.4,
+        "p95_ms": 4.7,
+        "max_ms": 5.9,
+        "payload_bytes": 555
+      }
+    }
+  },
+  {
+    "source_capture": {
+      "width": 393,
+      "initial": {
+        "kind": "xparena",
+        "clock": 90,
+        "wave": 1,
+        "status": "active",
+        "player": {
+          "x": 850,
+          "y": 600,
+          "hp": 237,
+          "maxHp": 237,
+          "mp": 86,
+          "maxMp": 86,
+          "cd": 0,
+          "skillCd": 0,
+          "skill2Cd": 0,
+          "skill3Cd": 0,
+          "healCd": 0
+        },
+        "enemy": {
+          "id": "km3132-1-0",
+          "x": 929.5964859591861,
+          "y": 445.7818084540769,
+          "hp": 267,
+          "maxHp": 267,
+          "cd": 0,
+          "dead": false
+        },
+        "world": {
+          "xp": 17,
+          "coins": 4509,
+          "mission": 16,
+          "rewards": 16,
+          "ledger": {
+            "day": 20792,
+            "used": 1,
+            "readyAt": 0,
+            "lastAt": 1796482121438,
+            "wins": 0
+          }
+        },
+        "flags": {
+          "auto": true,
+          "target": "km3132-1-0"
+        },
+        "reward": null
+      },
+      "progress1": {
+        "kind": "xparena",
+        "clock": 89.48330000000003,
+        "wave": 1,
+        "status": "active",
+        "player": {
+          "x": 888.6625137635612,
+          "y": 535.2911611746706,
+          "hp": 237,
+          "maxHp": 237,
+          "mp": 66,
+          "maxMp": 86,
+          "cd": 0.76,
+          "skillCd": 5,
+          "skill2Cd": 0,
+          "skill3Cd": 0,
+          "healCd": 0
+        },
+        "enemy": {
+          "id": "km3132-1-0",
+          "x": 918.3677059628296,
+          "y": 468.79495090256177,
+          "hp": 237,
+          "maxHp": 267,
+          "cd": 0,
+          "dead": false
+        },
+        "world": {
+          "xp": 17,
+          "coins": 4509,
+          "mission": 16,
+          "rewards": 16,
+          "ledger": {
+            "day": 20792,
+            "used": 1,
+            "readyAt": 0,
+            "lastAt": 1796482121438,
+            "wins": 0
+          }
+        },
+        "flags": {
+          "auto": true,
+          "target": "km3132-1-0"
+        },
+        "reward": null
+      },
+      "progress2": {
+        "kind": "xparena",
+        "clock": 89.31670000000004,
+        "wave": 1,
+        "status": "active",
+        "player": {
+          "x": 888.6625137635612,
+          "y": 535.2911611746706,
+          "hp": 237,
+          "maxHp": 237,
+          "mp": 66.225,
+          "maxMp": 86,
+          "cd": 0.6099999999999999,
+          "skillCd": 4.85,
+          "skill2Cd": 0,
+          "skill3Cd": 0,
+          "healCd": 0
+        },
+        "enemy": {
+          "id": "km3132-1-0",
+          "x": 915.1251175609607,
+          "y": 476.05360921219886,
+          "hp": 157,
+          "maxHp": 267,
+          "cd": 0,
+          "dead": false
+        },
+        "world": {
+          "xp": 17,
+          "coins": 4509,
+          "mission": 16,
+          "rewards": 16,
+          "ledger": {
+            "day": 20792,
+            "used": 1,
+            "readyAt": 0,
+            "lastAt": 1796482121438,
+            "wins": 0
+          }
+        },
+        "flags": {
+          "auto": true,
+          "target": "km3132-1-0"
+        },
+        "reward": null
+      },
+      "terminal": {
+        "kind": "xparena",
+        "clock": 84.9335000000003,
+        "wave": 1,
+        "status": "won",
+        "player": {
+          "x": 936.6786033941762,
+          "y": 454.92739010869417,
+          "hp": 216,
+          "maxHp": 237,
+          "mp": 54.749850000000094,
+          "maxMp": 86,
+          "cd": 0.5432999999999991,
+          "skillCd": 0.5000999999999923,
+          "skill2Cd": 3.1500999999999704,
+          "skill3Cd": 0,
+          "healCd": 0
+        },
+        "enemy": {
+          "id": "km3132-1-0",
+          "x": 912.9633919597147,
+          "y": 480.892714751957,
+          "hp": 0,
+          "maxHp": 267,
+          "cd": 1.4999000000000011,
+          "dead": true
+        },
+        "world": {
+          "xp": 188,
+          "coins": 4509,
+          "mission": 16,
+          "rewards": 16,
+          "ledger": {
+            "day": 20792,
+            "used": 1,
+            "readyAt": 1796482126533,
+            "lastAt": 1796482126533,
+            "wins": 1
+          }
+        },
+        "flags": {
+          "auto": false,
+          "target": null
+        },
+        "reward": {
+          "xp": 171,
+          "levels": 0
+        }
+      },
+      "before": {
+        "xp": 17,
+        "coins": 4509,
+        "missionIndex": 16,
+        "bossLife": {}
+      },
+      "after": {
+        "xp": 188,
+        "coins": 4509,
+        "missionIndex": 16,
+        "bossLife": {
+          "xp_arena": {
+            "day": 20792,
+            "used": 1,
+            "readyAt": 1796482126533,
+            "lastAt": 1796482126533,
+            "wins": 1
+          }
+        }
+      }
+    },
+    "journal_test": {
+      "width": 393,
+      "admission_close_before": true,
+      "progress_close_after": true,
+      "abort_keeps_last": true,
+      "malformed_invalid": true,
+      "rewind_rejected": true,
+      "competing_writers_committed": 1,
+      "terminal_before_and_after_checked": true,
+      "duplicate_award": false,
+      "synthetic_loss_no_award": true,
+      "fourth_right_rejected": true,
+      "terminal": "won",
+      "reward": 171,
+      "last_right": true,
+      "performance_component": {
+        "n": 100,
+        "p50_ms": 1.1,
+        "p95_ms": 5.5,
+        "max_ms": 9.4,
+        "payload_bytes": 555
+      }
+    }
+  }
+]

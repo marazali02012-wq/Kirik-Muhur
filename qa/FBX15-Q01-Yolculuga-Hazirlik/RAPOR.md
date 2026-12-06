@@ -1,0 +1,7 @@
+# P0/Q01 · 8. görev: Yolculuğa Hazırlık ve gerçek binek açılışı
+FBX15-P0 Ödül Sırası V2; HTML 149c3fba207251d58e12077b9011b2cdac6f43707e4cf9737a3df8cb8146d6bb, oyun düzeltmesi 63999340a9c0217a105ac8c81ae0909a8e0f8ba9. Oyun HTML, ZIP ve kayıt biçimi değiştirilmedi.
+- 393×852 gerçek Chromium, önceki 7. görevden doğal ve izole profil. Başlangıç seviye 5 / 173 XP, 1.089 altın ve normal av 95/95; seviye 7 kapısı doğru biçimde kapalı.
+- Gelişim ekranından gerçek yerel otomatik PvE: bir XP Arena +213 XP ve iki üç dalgalı XP Zindanı +380/+456 XP; günlük haklar 3/2→2/0, normal av 95/95; ana görev ve altın üç savaştan dönüşte değişmedi. Seviye 7 / 177 XP, koşul açıldı. Hızlandırma ve oyuncu verisi atama yok.
+- Gerçek rota → ahır incelemesi → Seyis Tolga → Ay Işığı Geyiği → tek +94, 1.089→1.183, bir mission-7 makbuzu. Yeniden girişte görev sırası 8, binek/açıklık ve bakiye korundu. İki ek teslim reddedildi. Beklenen tam otomatik düzen: eski manuel kaydırma eğitimi çıkmadı.
+- İlk gerçek koşuda ahır ve NPC aynı yarıçapta olduğu için 250 ms örnekleme, kısa dönüş durumunu kaçırdı; oyun ödülü ve bağımsız yeniden giriş doğru. İkinci koşu seviye 7'ye kadar geçti; HUD rota duraklatıldı ve normal yeniden açılışta “DEVAM ET” etiketiyle aynı görev/kayıt vardı. Görünür DEVAM ET düğmesinden tamamlanan gerçek koşu, gözle görülür rota, ödül ve reload dahil geçti. İlk iki durum kanıtta saklandı. Test çıktısı oyun kodunun değiştirilmesi değildir.
+- Fiziksel Android, binicinin model üzerindeki oturuşu ve canlı sunucu doğrulanmadı. Sıradaki doğal 9. görev.

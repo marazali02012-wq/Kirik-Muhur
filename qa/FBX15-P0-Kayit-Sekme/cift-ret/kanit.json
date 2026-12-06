@@ -1,0 +1,1212 @@
+{
+  "dualx360": {
+    "width": 360,
+    "errors": [],
+    "initial": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 595,
+      "mission": 4,
+      "receipt": 0,
+      "notice": "Mühür parçalarını topla!",
+      "paused": false,
+      "manual": false
+    },
+    "paid": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Gözcü Nera: Görev tamamlandı! +96 altın • +125 XP • +4 toz",
+      "paused": true,
+      "manual": false
+    },
+    "paidDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "pausedUnsaved": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "KAYIT BAŞARISIZ — ilerleme henüz saklanmadı.",
+      "paused": false,
+      "manual": true
+    },
+    "refused": {
+      "owner": false,
+      "mode": "select",
+      "held": false,
+      "gold": 45,
+      "mission": 0,
+      "receipt": 0,
+      "notice": "",
+      "paused": true,
+      "manual": false
+    },
+    "retained": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "İlerleme kaydedilemedi. Oyun bu sekmede açık kaldı.",
+      "paused": false,
+      "manual": true
+    },
+    "fault": {
+      "local": 5,
+      "idb": 6,
+      "on": true,
+      "at": 19965.70000000007
+    },
+    "blockedDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "harnessFailure": "New tab did not become writable within 20 seconds after stores recovered and reload."
+  },
+  "dualx393": {
+    "width": 393,
+    "errors": [],
+    "initial": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 595,
+      "mission": 4,
+      "receipt": 0,
+      "notice": "Mühür parçalarını topla!",
+      "paused": false,
+      "manual": false
+    },
+    "paid": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Gözcü Nera: Görev tamamlandı! +96 altın • +125 XP • +4 toz",
+      "paused": true,
+      "manual": false
+    },
+    "paidDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "pausedUnsaved": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "KAYIT BAŞARISIZ — ilerleme henüz saklanmadı.",
+      "paused": false,
+      "manual": true
+    },
+    "refused": {
+      "owner": false,
+      "mode": "select",
+      "held": false,
+      "gold": 45,
+      "mission": 0,
+      "receipt": 0,
+      "notice": "",
+      "paused": true,
+      "manual": false
+    },
+    "retained": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "İlerleme kaydedilemedi. Oyun bu sekmede açık kaldı.",
+      "paused": false,
+      "manual": true
+    },
+    "fault": {
+      "local": 5,
+      "idb": 6,
+      "on": true,
+      "at": 18666.70000000007
+    },
+    "blockedDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "harnessFailure": "New tab did not become writable within 20 seconds after stores recovered and reload."
+  },
+  "greenDual360": {
+    "width": 360,
+    "errors": [],
+    "initial": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 595,
+      "mission": 4,
+      "receipt": 0,
+      "notice": "Mühür parçalarını topla!",
+      "paused": false,
+      "manual": false
+    },
+    "paid": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Gözcü Nera: Görev tamamlandı! +96 altın • +125 XP • +4 toz",
+      "paused": true,
+      "manual": false
+    },
+    "paidDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "pausedUnsaved": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "KAYIT BAŞARISIZ — ilerleme henüz saklanmadı.",
+      "paused": false,
+      "manual": true
+    },
+    "refused": {
+      "owner": false,
+      "mode": "select",
+      "held": false,
+      "gold": 45,
+      "mission": 0,
+      "receipt": 0,
+      "notice": "",
+      "paused": true,
+      "manual": false
+    },
+    "retained": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "İlerleme kaydedilemedi. Oyun bu sekmede açık kaldı.",
+      "paused": false,
+      "manual": true
+    },
+    "fault": {
+      "local": 11,
+      "idb": 18,
+      "on": true,
+      "at": 15393.399999999907
+    },
+    "blockedDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "harnessFailure": "New tab did not become writable within 20 seconds after stores recovered and reload."
+  },
+  "greenDual393": {
+    "width": 393,
+    "errors": [],
+    "initial": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 595,
+      "mission": 4,
+      "receipt": 0,
+      "notice": "Mühür parçalarını topla!",
+      "paused": false,
+      "manual": false
+    },
+    "paid": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Gözcü Nera: Görev tamamlandı! +96 altın • +125 XP • +4 toz",
+      "paused": true,
+      "manual": false
+    },
+    "paidDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "pausedUnsaved": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "KAYIT BAŞARISIZ — ilerleme henüz saklanmadı.",
+      "paused": false,
+      "manual": true
+    },
+    "refused": {
+      "owner": false,
+      "mode": "select",
+      "held": false,
+      "gold": 45,
+      "mission": 0,
+      "receipt": 0,
+      "notice": "",
+      "paused": true,
+      "manual": false
+    },
+    "retained": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "İlerleme kaydedilemedi. Oyun bu sekmede açık kaldı.",
+      "paused": false,
+      "manual": true
+    },
+    "fault": {
+      "local": 10,
+      "idb": 16,
+      "on": true,
+      "at": 15082.5
+    },
+    "blockedDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "harnessFailure": "New tab did not become writable within 20 seconds after stores recovered and reload."
+  },
+  "v2dual360": {
+    "width": 360,
+    "errors": [],
+    "initial": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 595,
+      "mission": 4,
+      "receipt": 0,
+      "notice": "Mühür parçalarını topla!",
+      "paused": false,
+      "manual": false
+    },
+    "paid": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Gözcü Nera: Görev tamamlandı! +96 altın • +125 XP • +4 toz",
+      "paused": true,
+      "manual": false
+    },
+    "paidDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "pausedUnsaved": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "KAYIT BAŞARISIZ — ilerleme henüz saklanmadı.",
+      "paused": false,
+      "manual": true
+    },
+    "refused": {
+      "owner": false,
+      "mode": "select",
+      "held": false,
+      "gold": 45,
+      "mission": 0,
+      "receipt": 0,
+      "notice": "",
+      "paused": true,
+      "manual": false
+    },
+    "retained": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "İlerleme kaydedilemedi. Oyun bu sekmede açık kaldı.",
+      "paused": false,
+      "manual": true
+    },
+    "fault": {
+      "local": 11,
+      "idb": 18,
+      "on": true,
+      "at": 14254.400000000023
+    },
+    "blockedDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "new": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kaldığın yerden devam",
+      "paused": false,
+      "manual": true
+    },
+    "oldAfter": {
+      "owner": false,
+      "mode": "select",
+      "held": true,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "İlerleme kaydedilemedi. Oyun bu sekmede açık kaldı.",
+      "paused": true,
+      "manual": true
+    },
+    "reopen": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kaldığın yerden devam",
+      "paused": false,
+      "manual": true
+    },
+    "finalDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "PASS": true,
+    "duplicateRejections": 2
+  },
+  "v2dual393": {
+    "width": 393,
+    "errors": [],
+    "initial": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 595,
+      "mission": 4,
+      "receipt": 0,
+      "notice": "Mühür parçalarını topla!",
+      "paused": false,
+      "manual": false
+    },
+    "paid": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Gözcü Nera: Görev tamamlandı! +96 altın • +125 XP • +4 toz",
+      "paused": true,
+      "manual": false
+    },
+    "paidDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "pausedUnsaved": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "KAYIT BAŞARISIZ — ilerleme henüz saklanmadı.",
+      "paused": false,
+      "manual": true
+    },
+    "refused": {
+      "owner": false,
+      "mode": "select",
+      "held": false,
+      "gold": 45,
+      "mission": 0,
+      "receipt": 0,
+      "notice": "",
+      "paused": true,
+      "manual": false
+    },
+    "retained": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "İlerleme kaydedilemedi. Oyun bu sekmede açık kaldı.",
+      "paused": false,
+      "manual": true
+    },
+    "fault": {
+      "local": 10,
+      "idb": 16,
+      "on": true,
+      "at": 15061.800000000047
+    },
+    "blockedDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "new": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kaldığın yerden devam",
+      "paused": false,
+      "manual": true
+    },
+    "oldAfter": {
+      "owner": false,
+      "mode": "select",
+      "held": true,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "İlerleme kaydedilemedi. Oyun bu sekmede açık kaldı.",
+      "paused": true,
+      "manual": true
+    },
+    "reopen": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kaldığın yerden devam",
+      "paused": false,
+      "manual": true
+    },
+    "finalDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "PASS": true,
+    "duplicateRejections": 2
+  },
+  "v2quick393": {
+    "width": 393,
+    "errors": [],
+    "initial": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 595,
+      "mission": 4,
+      "receipt": 0,
+      "notice": "Mühür parçalarını topla!",
+      "paused": false,
+      "manual": false
+    },
+    "paid": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Gözcü Nera: Görev tamamlandı! +96 altın • +125 XP • +4 toz",
+      "paused": true,
+      "manual": false
+    },
+    "paidDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "pausedUnsaved": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "KAYIT BAŞARISIZ — ilerleme henüz saklanmadı.",
+      "paused": false,
+      "manual": true
+    },
+    "refused": {
+      "owner": false,
+      "mode": "select",
+      "held": false,
+      "gold": 45,
+      "mission": 0,
+      "receipt": 0,
+      "notice": "",
+      "paused": true,
+      "manual": false
+    },
+    "retained": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "İlerleme kaydedilemedi. Oyun bu sekmede açık kaldı.",
+      "paused": false,
+      "manual": true
+    },
+    "fault": {
+      "local": 4,
+      "idb": 6,
+      "on": true,
+      "at": 13877.400000000023
+    },
+    "blockedDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "new": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kaldığın yerden devam",
+      "paused": false,
+      "manual": true
+    },
+    "oldAfter": {
+      "owner": false,
+      "mode": "select",
+      "held": true,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "İlerleme kaydedilemedi. Oyun bu sekmede açık kaldı.",
+      "paused": true,
+      "manual": true
+    },
+    "reopen": {
+      "owner": true,
+      "mode": "game",
+      "held": false,
+      "gold": 691,
+      "mission": 5,
+      "receipt": 1,
+      "notice": "Kaldığın yerden devam",
+      "paused": false,
+      "manual": true
+    },
+    "finalDisk": {
+      "local": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      },
+      "idb": {
+        "mission": 5,
+        "gold": 691,
+        "count": 1
+      }
+    },
+    "PASS": true,
+    "duplicateRejections": 2
+  },
+  "v2race360": {
+    "width": 360,
+    "launch_gap_ms": 0,
+    "errors": [],
+    "initial": [
+      {
+        "mode": "select",
+        "owns": false,
+        "mission": 0,
+        "coins": 45,
+        "receipt": 0,
+        "button": "KAYIT KONTROLÜ GEREKLİ",
+        "ownerProbe": [
+          {
+            "version": null,
+            "open": 1796415266845.4,
+            "events": [
+              [
+                "success",
+                1796415266848.8
+              ]
+            ]
+          },
+          {
+            "version": 8,
+            "open": 1796415266849,
+            "events": [
+              [
+                "success",
+                1796415266850.2
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "mode": "game",
+        "owns": true,
+        "mission": 4,
+        "coins": 595,
+        "receipt": 0,
+        "button": "MACERAYA DEVAM ET",
+        "ownerProbe": [
+          {
+            "version": null,
+            "open": 1796415266845.0999,
+            "events": [
+              [
+                "success",
+                1796415266848.3
+              ]
+            ]
+          },
+          {
+            "version": 8,
+            "open": 1796415266848.4,
+            "events": [
+              [
+                "upgradeneeded",
+                1796415266849.7
+              ],
+              [
+                "success",
+                1796415266850
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "firstOpenGap": 0.3,
+    "initialDisk": {
+      "local": {
+        "m": 4,
+        "c": 595,
+        "n": 0
+      },
+      "backup": {
+        "m": 4,
+        "c": 595,
+        "n": 0
+      }
+    },
+    "deniedBefore": {
+      "save": false,
+      "reset": false,
+      "active": false
+    },
+    "started": {
+      "mode": "game",
+      "owns": true,
+      "mission": 4,
+      "coins": 595,
+      "receipt": 0,
+      "button": "MACERAYA DEVAM ET",
+      "ownerProbe": [
+        {
+          "version": null,
+          "open": 1796415266845.0999,
+          "events": [
+            [
+              "success",
+              1796415266848.3
+            ]
+          ]
+        },
+        {
+          "version": 8,
+          "open": 1796415266848.4,
+          "events": [
+            [
+              "upgradeneeded",
+              1796415266849.7
+            ],
+            [
+              "success",
+              1796415266850
+            ]
+          ]
+        }
+      ]
+    },
+    "reward": {
+      "mode": "game",
+      "owns": true,
+      "mission": 5,
+      "coins": 691,
+      "receipt": 1,
+      "button": "",
+      "ownerProbe": [
+        {
+          "version": null,
+          "open": 1796415266845.0999,
+          "events": [
+            [
+              "success",
+              1796415266848.3
+            ]
+          ]
+        },
+        {
+          "version": 8,
+          "open": 1796415266848.4,
+          "events": [
+            [
+              "upgradeneeded",
+              1796415266849.7
+            ],
+            [
+              "success",
+              1796415266850
+            ]
+          ]
+        }
+      ]
+    },
+    "deniedAfter": {
+      "save": false,
+      "reset": false,
+      "active": false
+    },
+    "afterLoser": {
+      "local": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      },
+      "backup": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      }
+    },
+    "reopen": {
+      "mode": "game",
+      "owns": true,
+      "mission": 5,
+      "coins": 691,
+      "receipt": 1,
+      "button": "MACERAYA DEVAM ET",
+      "ownerProbe": [
+        {
+          "version": null,
+          "open": 1796415280477.9001,
+          "events": [
+            [
+              "success",
+              1796415280480.4001
+            ]
+          ]
+        },
+        {
+          "version": 9,
+          "open": 1796415280480.5,
+          "events": [
+            [
+              "upgradeneeded",
+              1796415280480.9001
+            ],
+            [
+              "success",
+              1796415280481.4001
+            ]
+          ]
+        }
+      ]
+    },
+    "reopenedDisk": {
+      "local": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      },
+      "backup": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      }
+    },
+    "pass": true
+  },
+  "v2race393": {
+    "width": 393,
+    "launch_gap_ms": 0,
+    "errors": [],
+    "initial": [
+      {
+        "mode": "game",
+        "owns": true,
+        "mission": 4,
+        "coins": 595,
+        "receipt": 0,
+        "button": "MACERAYA DEVAM ET",
+        "ownerProbe": [
+          {
+            "version": null,
+            "open": 1796415268086.3,
+            "events": [
+              [
+                "success",
+                1796415268092.2
+              ]
+            ]
+          },
+          {
+            "version": 8,
+            "open": 1796415268092.5,
+            "events": [
+              [
+                "upgradeneeded",
+                1796415268093.2
+              ],
+              [
+                "success",
+                1796415268094
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "mode": "select",
+        "owns": false,
+        "mission": 0,
+        "coins": 45,
+        "receipt": 0,
+        "button": "KAYIT KONTROLÜ GEREKLİ",
+        "ownerProbe": [
+          {
+            "version": null,
+            "open": 1796415268080,
+            "events": [
+              [
+                "success",
+                1796415268092.3
+              ]
+            ]
+          },
+          {
+            "version": 8,
+            "open": 1796415268092.5,
+            "events": [
+              [
+                "success",
+                1796415268094.1
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "firstOpenGap": 6.3,
+    "initialDisk": {
+      "local": {
+        "m": 4,
+        "c": 595,
+        "n": 0
+      },
+      "backup": {
+        "m": 4,
+        "c": 595,
+        "n": 0
+      }
+    },
+    "deniedBefore": {
+      "save": false,
+      "reset": false,
+      "active": false
+    },
+    "started": {
+      "mode": "game",
+      "owns": true,
+      "mission": 4,
+      "coins": 595,
+      "receipt": 0,
+      "button": "MACERAYA DEVAM ET",
+      "ownerProbe": [
+        {
+          "version": null,
+          "open": 1796415268086.3,
+          "events": [
+            [
+              "success",
+              1796415268092.2
+            ]
+          ]
+        },
+        {
+          "version": 8,
+          "open": 1796415268092.5,
+          "events": [
+            [
+              "upgradeneeded",
+              1796415268093.2
+            ],
+            [
+              "success",
+              1796415268094
+            ]
+          ]
+        }
+      ]
+    },
+    "reward": {
+      "mode": "game",
+      "owns": true,
+      "mission": 5,
+      "coins": 691,
+      "receipt": 1,
+      "button": "",
+      "ownerProbe": [
+        {
+          "version": null,
+          "open": 1796415268086.3,
+          "events": [
+            [
+              "success",
+              1796415268092.2
+            ]
+          ]
+        },
+        {
+          "version": 8,
+          "open": 1796415268092.5,
+          "events": [
+            [
+              "upgradeneeded",
+              1796415268093.2
+            ],
+            [
+              "success",
+              1796415268094
+            ]
+          ]
+        }
+      ]
+    },
+    "deniedAfter": {
+      "save": false,
+      "reset": false,
+      "active": false
+    },
+    "afterLoser": {
+      "local": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      },
+      "backup": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      }
+    },
+    "reopen": {
+      "mode": "game",
+      "owns": true,
+      "mission": 5,
+      "coins": 691,
+      "receipt": 1,
+      "button": "MACERAYA DEVAM ET",
+      "ownerProbe": [
+        {
+          "version": null,
+          "open": 1796415282007.9001,
+          "events": [
+            [
+              "success",
+              1796415282011.5
+            ]
+          ]
+        },
+        {
+          "version": 9,
+          "open": 1796415282011.7002,
+          "events": [
+            [
+              "upgradeneeded",
+              1796415282012.1
+            ],
+            [
+              "success",
+              1796415282012.3
+            ]
+          ]
+        }
+      ]
+    },
+    "reopenedDisk": {
+      "local": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      },
+      "backup": {
+        "m": 5,
+        "c": 691,
+        "n": 1
+      }
+    },
+    "pass": true
+  }
+}

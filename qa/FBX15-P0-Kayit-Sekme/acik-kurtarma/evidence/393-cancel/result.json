@@ -1,0 +1,53 @@
+{
+  "width": 393,
+  "case": "cancel",
+  "pageErrors": [],
+  "initial": {
+    "local": null,
+    "marker": "1",
+    "idb": "a5147d709714733918d5bd3e6dadc0d4ba155a1c37d54852e1c3e433e63555a0",
+    "ops": []
+  },
+  "cancel": {
+    "local": null,
+    "marker": "1",
+    "idb": "a5147d709714733918d5bd3e6dadc0d4ba155a1c37d54852e1c3e433e63555a0",
+    "ops": []
+  },
+  "retry": {
+    "local": null,
+    "marker": "1",
+    "idb": "a5147d709714733918d5bd3e6dadc0d4ba155a1c37d54852e1c3e433e63555a0",
+    "ops": []
+  },
+  "final": {
+    "local": "891750f07e669cff65fc1aafafc7ba4b16b606853c1019aa9d06b17d16e100ed",
+    "marker": null,
+    "idb": "891750f07e669cff65fc1aafafc7ba4b16b606853c1019aa9d06b17d16e100ed",
+    "ops": [
+      "setItem:local",
+      "put:idb",
+      "setItem:local",
+      "put:idb",
+      "removeItem:flag",
+      "setItem:local",
+      "put:idb",
+      "removeItem:flag"
+    ]
+  },
+  "state": {
+    "unsafe": false,
+    "blocked": false,
+    "owner": true,
+    "mode": "game",
+    "gold": 4509,
+    "mission": 16,
+    "receipt": 1,
+    "disabled": false,
+    "screen": "world",
+    "msg": "Mühür Muhafızı • Seviye 12 • Kırık Tapınak",
+    "recover": false,
+    "newGame": false
+  },
+  "pass": true
+}

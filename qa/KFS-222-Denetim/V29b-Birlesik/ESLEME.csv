@@ -1,0 +1,68 @@
+﻿sistem_222,ad,V29b_satirlari
+S01,"Duyuru, sunucu seçimi, yükleme/onarım",S21 S26
+S02,Karakter seçimi ve yuvaları,S21
+S03,"Hikâye kartı, bölüm geçişi, bölge sineması",S02
+S04,Dış HUD ve sistem açılış ikonları,S01 S25
+S05,"NPC konuşması, ödül bildirimi, otomatik devam",S01
+S06,"Ana/yan görev, toplama, gelişim yolu hedefleri",S01 S02
+S07,"Çanta, depo, eritme, düzenle",S04
+S08,Posta,S22
+S09,"Eşya kartı, karşılaştırma, rastgele üstün nitelik",S04
+S10,"Rol ekranı, temel/üstün özellikler",S04 S16
+S11,İtibar/ustalık ilerlemesi (Wuxun) ve kahraman jetonu,S16
+S12,"Dekor koleksiyonu (kıyafet, silah görünümü, formasyon, çerçeve, balon, pelerin)",S15 S25
+S13,Unvanlar,S15
+S14,"Pet (yoldaş): seviye, yıldız, beceri, şekil, evrim/ekipman",S08 S13
+S15,"Binek: kazanım, sürüş, seviye, ekipman, evrim",S08 S14
+S16,"Kanat: kazanım, yükseltme, gizle, şekil, beceri, boss şekilleri",S08 S15
+S17,"Şekil koleksiyonları (büyü, kadim asker, savaşçı özü)",S15
+S18,Birinci dönüş / sınıf ilerlemesi ve sınıf değiştirme,S16
+S19,"Aktif beceriler, otomatik sıra, yetenek ağacı",S16
+S20,Pasif beceri kitapları (kule/seviye şartlı),S16
+S21,Disiplin hedefleri (savunma eşiği) ve meydan okuma kitabı,S16
+S22,Demirci / güçlendirme (yuva bazlı),S05 S18
+S23,Mücevher (elmas) işleme,S06
+S24,"Ekipman füzyonu, yıldız/renk, özel geçiş taşları",S05
+S25,Setler ve set taşı,S06
+S26,"Kader taşları: yuva, yükselt, erit, füzyon, çıkar",S06 S11
+S27,"Mühür Kulesi (500 kat), ilk zafer, kader açılımı",S11
+S28,"İlahi silah, gizli silah, enstrüman, kadim silah koleksiyonu",S12 S17
+S29,Meridyen (boss kaynaklı nitelik düğümleri),S06 S17
+S30,Ruh donanımı,S06 S17
+S31,"İç zırh katmanı (ayrı ekipman, sandık, soğuk dövme)",S17
+S32,Canavar (pet) ekipmanı ve yüksek kutu,S13
+S33,Dönüşüm ve dönüşüm setleri,S17
+S34,Peri (500 sonrası 100 seviye),S03 S11
+S35,"Hikâye zindanı (dalga + boss, süreli)",S12
+S36,"XP zindanı (deneme alanı), bilet, ilham",S10
+S37,Kaynak zindanları ve zorluk kademeleri,S10 S12
+S38,"Takım zindanları (2 kişilik, ortalama seviye)",S23
+S39,"Dünya/elit boss katmanları, yeniden doğma, ganimet günlüğü",S07 S08
+S40,Kişisel boss ve bilet,S09
+S41,"Arena (rakip listesi, günlük hak, sıra ödülü)",S24
+S42,"Takım turnuvası, kamp savaşı, çapraz sunucu, diriltme hapı",S24
+S43,"Günlük görevler, aktiflik puanı, günlük ödül görevi",S19
+S44,Akın (temizlenmiş içerik hızlı tamamlama),S19
+S45,Etkinlik takvimi (saat×gün),S19
+S46,"Giriş ödülleri: 7 gün, aylık, toplam giriş",S19
+S47,Seviye ödülleri,S19
+S48,"Başarılar (kategori puanı, eşik ödülü)",S15
+S49,Ödül merkezi,S19
+S50,"Mağazalar (günlük sınırlı, altın, onur, etkinlik, haftalık)",S18 S24
+S51,Para birimleri ve ayrı defterler,S18
+S52,"Sandıklar / kutular (seçmeli, rastgele)",S18
+S53,EXP iksiri ve dünya seviyesi bonusu,S03
+S54,Çevrim dışı eğitim,S03
+S55,Uçan ayakkabı (görev hedefine ışınlanma),S01
+S56,Kaynak kurtarma (kaçırılan günlük),S19
+S57,"Hazine avı, anahtar, puan takası",S18
+S58,"Sınırlı/festival etkinlikleri, üretim (takas tarifi)",S19
+S59,Sıralamalar,S20
+S60,Lonca,S23
+S61,"Sosyal: arkadaş, hediye/çiçek, cazibe, ilişki, casus",S22
+S62,Takım kurma,S22
+S63,Sohbet,S22
+S64,"Ayarlar (ses, görüntü, dil, çevrim dışı tercih)",S25
+S65,Ad değiştirme,S21
+S66,"Ücretli paketler, yükleme hedefleri, VIP satışı",S18
+S67,"Dünya haritası, rota, bölge 5–7 içeriği",S02

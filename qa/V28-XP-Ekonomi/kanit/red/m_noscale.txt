@@ -1,0 +1,3 @@
+FAIL 2.1 V27 Sv80 kaydı: seviye 80, XP ve banka need oranıyla ölçeklenir, v=28 {"c":{"lv":80,"xp":3000,"cap":{"born":20693,"bank":8991,"v":28}},"ex":5394,"eb":8991}
+FAIL 2.2 ikinci açılış: yeniden ölçekleme yok {"lv":80,"xp":3000,"bank":8991}
+SONUC 360 31/33

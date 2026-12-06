@@ -1,0 +1,791 @@
+{
+  "browser": "Chromium 147.0.7727.0 393x852 portrait, touch mobile emulation, offline",
+  "gameSHA256": "149c3fba207251d58e12077b9011b2cdac6f43707e4cf9737a3df8cb8146d6bb",
+  "ledger": [
+    {
+      "step": "start",
+      "mission": 10,
+      "level": 8,
+      "xp": 28,
+      "power": 215,
+      "coins": 1459,
+      "gate": {
+        "kind": "growth",
+        "lv": 9,
+        "power": 220
+      },
+      "budget": {
+        "day": 20791,
+        "lastAt": 1796389428984,
+        "budget": 95,
+        "used": 95
+      },
+      "arena": 2,
+      "dungeon": 0,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9"
+      ],
+      "zone": "arena",
+      "pos": [
+        451,
+        741
+      ],
+      "pages": null,
+      "side": null,
+      "ash": true,
+      "mainAuto": false
+    },
+    {
+      "step": "arena-win-1",
+      "status": "won",
+      "xp": 342,
+      "expected": 342,
+      "wave": 1
+    },
+    {
+      "step": "after-arena-1",
+      "mission": 10,
+      "level": 8,
+      "xp": 370,
+      "power": 215,
+      "coins": 1459,
+      "gate": {
+        "kind": "growth",
+        "lv": 9,
+        "power": 220
+      },
+      "budget": {
+        "day": 20791,
+        "lastAt": 1796389432551,
+        "budget": 95,
+        "used": 95
+      },
+      "arena": 1,
+      "dungeon": 0,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9"
+      ],
+      "zone": "arena",
+      "pos": [
+        451,
+        741
+      ],
+      "pages": null,
+      "side": null,
+      "ash": true,
+      "mainAuto": false
+    },
+    {
+      "step": "arena-win-2",
+      "status": "won",
+      "xp": 342,
+      "expected": 342,
+      "wave": 1
+    },
+    {
+      "step": "after-arena-2",
+      "mission": 10,
+      "level": 8,
+      "xp": 712,
+      "power": 215,
+      "coins": 1459,
+      "gate": {
+        "kind": "growth",
+        "lv": 9,
+        "power": 220
+      },
+      "budget": {
+        "day": 20791,
+        "lastAt": 1796389436440,
+        "budget": 95,
+        "used": 95
+      },
+      "arena": 0,
+      "dungeon": 0,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9"
+      ],
+      "zone": "arena",
+      "pos": [
+        451,
+        741
+      ],
+      "pages": null,
+      "side": null,
+      "ash": true,
+      "mainAuto": false
+    },
+    {
+      "step": "pages",
+      "mission": 10,
+      "level": 9,
+      "xp": 52,
+      "power": 230,
+      "coins": 1539,
+      "gate": null,
+      "budget": {
+        "day": 20791,
+        "lastAt": 1796389446664,
+        "budget": 95,
+        "used": 95
+      },
+      "arena": 0,
+      "dungeon": 0,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "side327-pages"
+      ],
+      "zone": "arena",
+      "pos": [
+        440,
+        718
+      ],
+      "pages": {
+        "st": "done",
+        "n": 2
+      },
+      "side": null,
+      "ash": true,
+      "mainAuto": false
+    },
+    {
+      "step": "side-reload",
+      "mission": 10,
+      "level": 9,
+      "xp": 52,
+      "power": 230,
+      "coins": 1539,
+      "gate": null,
+      "budget": {
+        "day": 20791,
+        "lastAt": 1796389451544,
+        "budget": 95,
+        "used": 95
+      },
+      "arena": 0,
+      "dungeon": 0,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "side327-pages"
+      ],
+      "zone": "arena",
+      "pos": [
+        464,
+        671
+      ],
+      "pages": {
+        "st": "done",
+        "n": 2
+      },
+      "side": null,
+      "ash": true,
+      "mainAuto": true
+    },
+    {
+      "step": "final",
+      "mission": 11,
+      "level": 9,
+      "xp": 272,
+      "power": 230,
+      "coins": 1689,
+      "gate": null,
+      "budget": {
+        "day": 20791,
+        "lastAt": 1796389464773,
+        "budget": 95,
+        "used": 95
+      },
+      "arena": 0,
+      "dungeon": 0,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "side327-pages",
+        "mission-10"
+      ],
+      "zone": "ashpass",
+      "pos": [
+        1109,
+        364
+      ],
+      "pages": {
+        "st": "done",
+        "n": 2
+      },
+      "side": null,
+      "ash": true,
+      "mainAuto": true
+    }
+  ],
+  "sideSamples": [
+    {
+      "seconds": 0.01,
+      "state": {
+        "mission": 10,
+        "level": 8,
+        "xp": 712,
+        "power": 215,
+        "coins": 1459,
+        "gate": {
+          "kind": "growth",
+          "lv": 9,
+          "power": 220
+        },
+        "budget": {
+          "day": 20791,
+          "lastAt": 1796389436801,
+          "budget": 95,
+          "used": 95
+        },
+        "arena": 0,
+        "dungeon": 0,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4",
+          "mission-5",
+          "lv335-5",
+          "mission-6",
+          "mission-7",
+          "mission-8",
+          "mission-9"
+        ],
+        "zone": "arena",
+        "pos": [
+          447,
+          741
+        ],
+        "pages": null,
+        "side": "pages",
+        "ash": true,
+        "mainAuto": false
+      }
+    },
+    {
+      "seconds": 0.27,
+      "state": {
+        "mission": 10,
+        "level": 8,
+        "xp": 712,
+        "power": 215,
+        "coins": 1459,
+        "gate": {
+          "kind": "growth",
+          "lv": 9,
+          "power": 220
+        },
+        "budget": {
+          "day": 20791,
+          "lastAt": 1796389437062,
+          "budget": 95,
+          "used": 95
+        },
+        "arena": 0,
+        "dungeon": 0,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4",
+          "mission-5",
+          "lv335-5",
+          "mission-6",
+          "mission-7",
+          "mission-8",
+          "mission-9"
+        ],
+        "zone": "arena",
+        "pos": [
+          423,
+          738
+        ],
+        "pages": {
+          "st": "active",
+          "n": 0
+        },
+        "side": "pages",
+        "ash": true,
+        "mainAuto": false
+      }
+    },
+    {
+      "seconds": 1.55,
+      "state": {
+        "mission": 10,
+        "level": 8,
+        "xp": 712,
+        "power": 215,
+        "coins": 1459,
+        "gate": {
+          "kind": "growth",
+          "lv": 9,
+          "power": 220
+        },
+        "budget": {
+          "day": 20791,
+          "lastAt": 1796389438348,
+          "budget": 95,
+          "used": 95
+        },
+        "arena": 0,
+        "dungeon": 0,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4",
+          "mission-5",
+          "lv335-5",
+          "mission-6",
+          "mission-7",
+          "mission-8",
+          "mission-9"
+        ],
+        "zone": "arena",
+        "pos": [
+          327,
+          473
+        ],
+        "pages": {
+          "st": "active",
+          "n": 1
+        },
+        "side": "pages",
+        "ash": true,
+        "mainAuto": false
+      }
+    },
+    {
+      "seconds": 5.93,
+      "state": {
+        "mission": 10,
+        "level": 8,
+        "xp": 712,
+        "power": 215,
+        "coins": 1459,
+        "gate": {
+          "kind": "growth",
+          "lv": 9,
+          "power": 220
+        },
+        "budget": {
+          "day": 20791,
+          "lastAt": 1796389442727,
+          "budget": 95,
+          "used": 95
+        },
+        "arena": 0,
+        "dungeon": 0,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4",
+          "mission-5",
+          "lv335-5",
+          "mission-6",
+          "mission-7",
+          "mission-8",
+          "mission-9"
+        ],
+        "zone": "arena",
+        "pos": [
+          1086,
+          457
+        ],
+        "pages": {
+          "st": "active",
+          "n": 2
+        },
+        "side": "pages",
+        "ash": true,
+        "mainAuto": false
+      }
+    },
+    {
+      "seconds": 9.85,
+      "state": {
+        "mission": 10,
+        "level": 9,
+        "xp": 52,
+        "power": 230,
+        "coins": 1539,
+        "gate": null,
+        "budget": {
+          "day": 20791,
+          "lastAt": 1796389446650,
+          "budget": 95,
+          "used": 95
+        },
+        "arena": 0,
+        "dungeon": 0,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4",
+          "mission-5",
+          "lv335-5",
+          "mission-6",
+          "mission-7",
+          "mission-8",
+          "mission-9",
+          "side327-pages"
+        ],
+        "zone": "arena",
+        "pos": [
+          440,
+          718
+        ],
+        "pages": {
+          "st": "done",
+          "n": 2
+        },
+        "side": null,
+        "ash": true,
+        "mainAuto": false
+      }
+    }
+  ],
+  "storySamples": [
+    {
+      "seconds": 0.0,
+      "state": {
+        "mission": 10,
+        "phase": "travel",
+        "zone": "arena",
+        "kills": 0,
+        "coins": 1539,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4",
+          "mission-5",
+          "lv335-5",
+          "mission-6",
+          "mission-7",
+          "mission-8",
+          "mission-9",
+          "side327-pages"
+        ],
+        "shown": [],
+        "rewardQueue": [],
+        "rewardOpen": false,
+        "modalHidden": true,
+        "modal": "KIRIK MÜHÜR",
+        "reveal": null,
+        "petOpen": true,
+        "suspended": false,
+        "target": {
+          "x": 712,
+          "y": 215
+        },
+        "pos": [
+          473,
+          654
+        ],
+        "auto": true,
+        "intro": false,
+        "manual": false,
+        "paused": false,
+        "hp": 332,
+        "bosses": [],
+        "reward": null
+      }
+    },
+    {
+      "seconds": 2.08,
+      "state": {
+        "mission": 10,
+        "phase": "hunt",
+        "zone": "ashpass",
+        "kills": 0,
+        "coins": 1539,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4",
+          "mission-5",
+          "lv335-5",
+          "mission-6",
+          "mission-7",
+          "mission-8",
+          "mission-9",
+          "side327-pages"
+        ],
+        "shown": [],
+        "rewardQueue": [],
+        "rewardOpen": false,
+        "modalHidden": true,
+        "modal": "KIRIK MÜHÜR",
+        "reveal": null,
+        "petOpen": true,
+        "suspended": false,
+        "target": {
+          "x": 330,
+          "y": 700
+        },
+        "pos": [
+          269,
+          600
+        ],
+        "auto": true,
+        "intro": false,
+        "manual": false,
+        "paused": false,
+        "hp": 332,
+        "bosses": [],
+        "reward": null
+      }
+    },
+    {
+      "seconds": 2.6,
+      "state": {
+        "mission": 10,
+        "phase": "return",
+        "zone": "ashpass",
+        "kills": 1,
+        "coins": 1539,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4",
+          "mission-5",
+          "lv335-5",
+          "mission-6",
+          "mission-7",
+          "mission-8",
+          "mission-9",
+          "side327-pages"
+        ],
+        "shown": [],
+        "rewardQueue": [],
+        "rewardOpen": false,
+        "modalHidden": true,
+        "modal": "KIRIK MÜHÜR",
+        "reveal": null,
+        "petOpen": true,
+        "suspended": false,
+        "target": {
+          "x": 1180,
+          "y": 300
+        },
+        "pos": [
+          350,
+          646
+        ],
+        "auto": true,
+        "intro": false,
+        "manual": false,
+        "paused": false,
+        "hp": 332,
+        "bosses": [],
+        "reward": null
+      }
+    },
+    {
+      "seconds": 7.61,
+      "state": {
+        "mission": 11,
+        "phase": "ready",
+        "zone": "ashpass",
+        "kills": 0,
+        "coins": 1689,
+        "receipts": [
+          "mission-0",
+          "side324-regions",
+          "mission-1",
+          "mission-2",
+          "side324-shadows",
+          "mission-3",
+          "mission-4",
+          "mission-5",
+          "lv335-5",
+          "mission-6",
+          "mission-7",
+          "mission-8",
+          "mission-9",
+          "side327-pages",
+          "mission-10"
+        ],
+        "shown": [
+          "mission-10"
+        ],
+        "rewardQueue": [],
+        "rewardOpen": true,
+        "modalHidden": false,
+        "modal": "✦ GÖREV TAMAMLANDI",
+        "reveal": null,
+        "petOpen": true,
+        "suspended": false,
+        "target": null,
+        "pos": [
+          1135,
+          339
+        ],
+        "auto": false,
+        "intro": false,
+        "manual": false,
+        "paused": true,
+        "hp": 299,
+        "bosses": [],
+        "reward": {
+          "id": "mission-10",
+          "coins": 150,
+          "title": "KÜL GEÇİDİ’NE ÇAĞRI",
+          "npc": "Münzevi Sela"
+        }
+      }
+    }
+  ],
+  "storyObservationCount": 30,
+  "reload": {
+    "mission": 11,
+    "phase": "hunt",
+    "zone": "ashpass",
+    "kills": 0,
+    "coins": 1689,
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "side327-pages",
+      "mission-10"
+    ],
+    "shown": [],
+    "rewardQueue": [],
+    "rewardOpen": false,
+    "modalHidden": true,
+    "modal": "KIRIK MÜHÜR",
+    "reveal": null,
+    "petOpen": true,
+    "suspended": false,
+    "target": {
+      "x": 1068.6388396660564,
+      "y": 409.5523915129296
+    },
+    "pos": [
+      1111,
+      361
+    ],
+    "auto": true,
+    "intro": false,
+    "manual": false,
+    "paused": false,
+    "hp": 299,
+    "bosses": [],
+    "reward": null
+  },
+  "blockedDuplicateSideAttempts": 1,
+  "blockedDuplicateMainAttempts": 2,
+  "pageErrors": []
+}

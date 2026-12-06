@@ -1,0 +1,23 @@
+{
+  "mode": "layout",
+  "original": {
+    "width": 393,
+    "height": 852
+  },
+  "clone": {
+    "width": 393,
+    "height": 852
+  },
+  "compared_at": {
+    "width": 393,
+    "height": 852
+  },
+  "height_delta_pct": 0.0,
+  "score": 99.6,
+  "verdict": "matches",
+  "regions": [],
+  "files": {
+    "original": "km-p0/qa/q03-marker-proof/locked-0.png",
+    "clone": "km-p0/qa/q03-marker-proof/locked-1.png"
+  }
+}

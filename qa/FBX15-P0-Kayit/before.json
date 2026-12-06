@@ -1,0 +1,23 @@
+[
+  {
+    "width": 360,
+    "errors": [
+      "km186Seen is not defined"
+    ],
+    "start_enabled": false
+  },
+  {
+    "width": 393,
+    "errors": [
+      "km186Seen is not defined"
+    ],
+    "start_enabled": false
+  },
+  {
+    "width": 412,
+    "errors": [
+      "km186Seen is not defined"
+    ],
+    "start_enabled": false
+  }
+]

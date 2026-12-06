@@ -1,0 +1,195 @@
+{
+ "width": 393,
+ "baseline": false,
+ "steps": {
+  "tsi": 10,
+  "v0": {
+   "has": true,
+   "text": "HIZLI AKIN · önce 1 zafer",
+   "dis": true,
+   "h": 44,
+   "note": "Hızlı akın, daha önce kazandığın mahzeni dövüşmeden bitirir: 1 günlük hak düşer, zafer ödülünün aynısı verilir. Kayıt yazılamazsa iptal edilir.",
+   "rights": "Tek oyuncu · 180 sn · Günlük 2/2 hak",
+   "overflow": false
+  },
+  "force0": false,
+  "run": "won",
+  "runReward": {
+   "gold": 470,
+   "dust": 22,
+   "slot": null,
+   "name": ""
+  },
+  "afterWin": {
+   "c": 5929,
+   "m": 49,
+   "inv": 5,
+   "mail": 0,
+   "wins": 1,
+   "used": 1,
+   "left": 1,
+   "boss": 1,
+   "seq": 2
+  },
+  "v1": {
+   "has": true,
+   "text": "HIZLI AKIN · 1 hak",
+   "dis": false,
+   "h": 44,
+   "note": "Hızlı akın, daha önce kazandığın mahzeni dövüşmeden bitirir: 1 günlük hak düşer, zafer ödülünün aynısı verilir. Kayıt yazılamazsa iptal edilir.",
+   "rights": "Tek oyuncu · 180 sn · Günlük 1/2 hak",
+   "overflow": false
+  },
+  "afterSweep": {
+   "c": 6399,
+   "m": 71,
+   "inv": 5,
+   "mail": 0,
+   "wins": 2,
+   "used": 2,
+   "left": 0,
+   "boss": 1,
+   "seq": 2
+  },
+  "v2": {
+   "note": "Son akın: +470 altın, +22 ruh tozu. Hızlı akın, daha önce kazandığın mahzeni dövüşmeden bitirir: 1 günlük hak düşer, zafer ödülünün aynısı verilir. Kayıt yazılamazsa iptal edilir.",
+   "text": "HIZLI AKIN · hak yok",
+   "dis": true,
+   "rights": "Tek oyuncu · 180 sn · Günlük 0/2 hak"
+  },
+  "force1": false,
+  "denied": false,
+  "deniedState": {
+   "ledger": "{\"day\":20793,\"used\":2,\"readyAt\":1796540409556,\"lastAt\":1796540409556,\"wins\":2}"
+  },
+  "first": true,
+  "dbl": [
+   true,
+   false
+  ],
+  "back": {
+   "ok": false,
+   "rb": true
+  },
+  "gearPower": {
+   "p": 1156,
+   "need": 950,
+   "a": {
+    "row": {
+     "day": 20795,
+     "used": 0,
+     "readyAt": 0,
+     "lastAt": 0,
+     "wins": 0
+    },
+    "remaining": 2,
+    "cooldown": 0,
+    "allowed": true,
+    "rollback": false,
+    "resetAt": 1796763600000,
+    "locked": false,
+    "ticketOK": true
+   }
+  },
+  "gearRun": "won",
+  "gearReward": {
+   "gold": 240,
+   "dust": 22,
+   "slot": "weapon",
+   "name": "Kristal Kılıç"
+  },
+  "next": {
+   "slot": "helm",
+   "loot": {
+    "gold": 240,
+    "dust": 22,
+    "slot": "helm",
+    "tier": 6,
+    "rarity": 4,
+    "stars": 0
+   }
+  },
+  "vg": {
+   "has": true,
+   "text": "HIZLI AKIN · 1 hak",
+   "dis": false,
+   "h": 44,
+   "note": "Hızlı akın, daha önce kazandığın mahzeni dövüşmeden bitirir: 1 günlük hak düşer, zafer ödülünün aynısı verilir. Kayıt yazılamazsa iptal edilir.",
+   "rights": "Tek oyuncu · 180 sn · Günlük 1/2 hak",
+   "overflow": false
+  },
+  "gearSweep": {
+   "c": 7819,
+   "m": 159,
+   "inv": 84,
+   "mail": 1,
+   "wins": 2,
+   "used": 2,
+   "left": 0,
+   "boss": 1,
+   "seq": 82
+  },
+  "gearMail": {
+   "slot": "helm",
+   "tier": 6,
+   "rarity": 4,
+   "name": "Kristal Miğfer"
+  }
+ },
+ "errors": [],
+ "checks": [
+  [
+   "never won: HIZLI AKIN shown but closed (\"önce 1 zafer\")",
+   true
+  ],
+  [
+   "never won: forced call refused, nothing changes",
+   true
+  ],
+  [
+   "after a real win: HIZLI AKIN open, 1/2 rights, 44 px, no overflow",
+   true
+  ],
+  [
+   "sweep pays exactly the real victory reward (gold, dust, no item) and spends one right",
+   true
+  ],
+  [
+   "screen shows the result and closes: \"Son akın: +gold altın, +dust ruh tozu\", hak yok, 0/2",
+   true
+  ],
+  [
+   "no right left: forced call refused, nothing changes",
+   true
+  ],
+  [
+   "reload: gold, dust, wins and used right persist",
+   true
+  ],
+  [
+   "next day 2/2; save write refused -> sweep cancelled, gold/dust/right/wins/activity all restored",
+   true
+  ],
+  [
+   "double call with one right left: exactly one sweep paid",
+   true
+  ],
+  [
+   "clock moved back: refused, nothing changes",
+   true
+  ],
+  [
+   "Demir Mahzen: real win, then sweep pays 240/22 and the next slot of the rotation; bag full -> Ödül postası",
+   true
+  ],
+  [
+   "screen note names the mailed item",
+   true
+  ],
+  [
+   "no page errors",
+   true
+  ]
+ ],
+ "passed": true
+}

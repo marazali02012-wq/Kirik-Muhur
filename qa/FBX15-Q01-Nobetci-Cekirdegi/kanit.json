@@ -1,0 +1,315 @@
+{
+  "before": {
+    "maxHp": 410,
+    "mode": "game",
+    "mp": 134,
+    "maxMp": 134,
+    "m": 16,
+    "phase": "ready",
+    "zone": "forest",
+    "hp": 389,
+    "gold": 3969,
+    "lv": 12,
+    "xp": 37,
+    "power": 341,
+    "gate": {
+      "kind": "growth",
+      "lv": 14,
+      "power": 0
+    },
+    "av": {
+      "day": 20791,
+      "lastAt": 1796390813052,
+      "budget": 95,
+      "used": 95
+    },
+    "side": null,
+    "step": null,
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "side327-pages",
+      "mission-10",
+      "mission-11",
+      "mission-12",
+      "side327-ember",
+      "lv335-10",
+      "side327-ashPatrol",
+      "side327-stonePatrol",
+      "side327-thornPatrol",
+      "mission-13",
+      "mission-14",
+      "mission-15",
+      "side327-lamp",
+      "side327-moss"
+    ],
+    "rendered": null,
+    "open": false,
+    "pos": [
+      356,
+      357
+    ],
+    "auto": false,
+    "autoMain": false,
+    "manual": false,
+    "label": "GELİŞİM ŞARTLARI ›",
+    "aria": null,
+    "action": null
+  },
+  "definition": {
+    "id": "core",
+    "npc": "smith",
+    "zone": "village",
+    "title": "Nöbetçi Çekirdeği",
+    "detail": "2 Taş Nöbetçi yen (Kırık Tapınak)",
+    "kind": "hunt",
+    "target": "sentinel",
+    "count": 2,
+    "from": 3,
+    "coin": 90,
+    "xp": 110,
+    "mat": 3,
+    "status": "available",
+    "need": 2
+  },
+  "completion": {
+    "maxHp": 410,
+    "mode": "game",
+    "mp": 93,
+    "maxMp": 134,
+    "m": 16,
+    "phase": "ready",
+    "zone": "village",
+    "hp": 342,
+    "gold": 4079,
+    "lv": 12,
+    "xp": 147,
+    "power": 341,
+    "gate": {
+      "kind": "growth",
+      "lv": 14,
+      "power": 0
+    },
+    "av": {
+      "day": 20791,
+      "lastAt": 1796390831531,
+      "budget": 95,
+      "used": 95
+    },
+    "side": null,
+    "step": {
+      "st": "done",
+      "n": 2
+    },
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "side327-pages",
+      "mission-10",
+      "mission-11",
+      "mission-12",
+      "side327-ember",
+      "lv335-10",
+      "side327-ashPatrol",
+      "side327-stonePatrol",
+      "side327-thornPatrol",
+      "mission-13",
+      "mission-14",
+      "mission-15",
+      "side327-lamp",
+      "side327-moss",
+      "side327-core"
+    ],
+    "rendered": "side327-core",
+    "open": true,
+    "pos": [
+      908,
+      653
+    ],
+    "auto": false,
+    "autoMain": false,
+    "manual": false,
+    "label": "GELİŞİM ŞARTLARI ›",
+    "aria": null,
+    "action": null
+  },
+  "reward": {
+    "id": "side327-core",
+    "title": "Nöbetçi Çekirdeği",
+    "npc": "Demirci Oran",
+    "coin": 90,
+    "xp": 110,
+    "mat": 3
+  },
+  "reload": {
+    "maxHp": 410,
+    "mode": "game",
+    "mp": 93,
+    "maxMp": 134,
+    "m": 16,
+    "phase": "ready",
+    "zone": "village",
+    "hp": 342,
+    "gold": 4079,
+    "lv": 12,
+    "xp": 147,
+    "power": 341,
+    "gate": {
+      "kind": "growth",
+      "lv": 14,
+      "power": 0
+    },
+    "av": {
+      "day": 20791,
+      "lastAt": 1796390834533,
+      "budget": 95,
+      "used": 95
+    },
+    "side": null,
+    "step": {
+      "st": "done",
+      "n": 2
+    },
+    "receipts": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "side327-pages",
+      "mission-10",
+      "mission-11",
+      "mission-12",
+      "side327-ember",
+      "lv335-10",
+      "side327-ashPatrol",
+      "side327-stonePatrol",
+      "side327-thornPatrol",
+      "mission-13",
+      "mission-14",
+      "mission-15",
+      "side327-lamp",
+      "side327-moss",
+      "side327-core"
+    ],
+    "rendered": null,
+    "open": false,
+    "pos": [
+      908,
+      653
+    ],
+    "auto": false,
+    "autoMain": false,
+    "manual": false,
+    "label": "GELİŞİM ŞARTLARI ›",
+    "aria": null,
+    "action": null
+  },
+  "blockedDuplicate": 1,
+  "deaths": [],
+  "pageErrors": [],
+  "zoneAndProgressTransitions": [
+    [
+      [
+        "forest",
+        null,
+        null
+      ],
+      0.0
+    ],
+    [
+      [
+        "village",
+        null,
+        null
+      ],
+      1.23
+    ],
+    [
+      [
+        "village",
+        0,
+        "active"
+      ],
+      2.05
+    ],
+    [
+      [
+        "forest",
+        0,
+        "active"
+      ],
+      3.28
+    ],
+    [
+      [
+        "arena",
+        0,
+        "active"
+      ],
+      8.84
+    ],
+    [
+      [
+        "arena",
+        1,
+        "active"
+      ],
+      12.57
+    ],
+    [
+      [
+        "arena",
+        2,
+        "active"
+      ],
+      12.77
+    ],
+    [
+      [
+        "village",
+        2,
+        "active"
+      ],
+      17.65
+    ],
+    [
+      [
+        "village",
+        2,
+        "done"
+      ],
+      18.27
+    ]
+  ]
+}

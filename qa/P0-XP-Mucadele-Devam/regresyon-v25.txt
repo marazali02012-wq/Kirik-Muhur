@@ -1,0 +1,22 @@
+test_material_ledger: PASS 35 / 35
+test_star_colour: PASS 32 / 32
+test_companion_wing: PASS 32 / 32
+test_tower_peri: PASS 19 / 19
+test_resource_vault: PASS 13 / 13
+test_xp_arena_difficulty: PASS 19 / 19
+test_xp_difficulty: PASS 19 / 19
+test_dungeon_ticket: PASS 19 / 19
+test_offline_training: PASS 20 / 20
+test_daily_hunt: PASS 22 / 22
+test_flying_shoes: PASS 21 / 21
+niyet: PASS 20 / 20
+vm: # pass 50 # fail 0 
+hud:   },   errors: [] } 
+iade: PASS 13 / 13
+test_calendar: PASS 13 / 13
+test_reward_centre: PASS 18 / 18
+test_reward_centre_v21: PASS 11 / 11
+test_sweep: PASS 13 / 13
+test_personal_boss: PASS 15 / 15
+kesinti: PASS 35 / 35
+EXIT 0

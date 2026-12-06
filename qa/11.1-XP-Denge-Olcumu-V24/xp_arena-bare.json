@@ -1,0 +1,242 @@
+[
+ {
+  "content": "xp_arena",
+  "gear": "bare",
+  "diff": 0,
+  "level": 10,
+  "hero": {
+   "tier": 2,
+   "atk": 59,
+   "def": 22,
+   "hp": 391,
+   "power": 269
+  },
+  "entered": true,
+  "errors": [],
+  "enemies": [
+   {
+    "hp": 465,
+    "atk": 21,
+    "def": 7
+   }
+  ],
+  "status": "won",
+  "wave": 1,
+  "diffRun": 0,
+  "gameSec": 2.2,
+  "hpLeft": 378,
+  "xpPrize": 427,
+  "levelNeed": 950,
+  "levelShare": 0.45
+ },
+ {
+  "content": "xp_arena",
+  "gear": "bare",
+  "diff": 0,
+  "level": 30,
+  "hero": {
+   "tier": 5,
+   "atk": 119,
+   "def": 42,
+   "hp": 771,
+   "power": 565
+  },
+  "entered": true,
+  "errors": [],
+  "enemies": [
+   {
+    "hp": 1125,
+    "atk": 53,
+    "def": 19
+   }
+  ],
+  "status": "won",
+  "wave": 1,
+  "diffRun": 0,
+  "gameSec": 3.6,
+  "hpLeft": 695,
+  "xpPrize": 1282,
+  "levelNeed": 2850,
+  "levelShare": 0.45
+ },
+ {
+  "content": "xp_arena",
+  "gear": "bare",
+  "diff": 1,
+  "level": 30,
+  "hero": {
+   "tier": 5,
+   "atk": 119,
+   "def": 42,
+   "hp": 771,
+   "power": 565
+  },
+  "entered": true,
+  "errors": [],
+  "enemies": [
+   {
+    "hp": 1800,
+    "atk": 72,
+    "def": 19
+   }
+  ],
+  "status": "won",
+  "wave": 1,
+  "diffRun": 1,
+  "gameSec": 6.6,
+  "hpLeft": 600,
+  "xpPrize": 1602,
+  "levelNeed": 2850,
+  "levelShare": 0.56
+ },
+ {
+  "content": "xp_arena",
+  "gear": "bare",
+  "diff": 1,
+  "level": 50,
+  "hero": {
+   "tier": 6,
+   "atk": 179,
+   "def": 62,
+   "hp": 1151,
+   "power": 860
+  },
+  "entered": true,
+  "errors": [],
+  "enemies": [
+   {
+    "hp": 2856,
+    "atk": 115,
+    "def": 31
+   }
+  ],
+  "status": "won",
+  "wave": 1,
+  "diffRun": 1,
+  "gameSec": 7.3,
+  "hpLeft": 779,
+  "xpPrize": 2671,
+  "levelNeed": 4750,
+  "levelShare": 0.56
+ },
+ {
+  "content": "xp_arena",
+  "gear": "bare",
+  "diff": 2,
+  "level": 80,
+  "hero": {
+   "tier": 7,
+   "atk": 269,
+   "def": 92,
+   "hp": 1721,
+   "power": 1304
+  },
+  "entered": true,
+  "errors": [],
+  "enemies": [
+   {
+    "hp": 6660,
+    "atk": 233,
+    "def": 49
+   }
+  ],
+  "status": "won",
+  "wave": 1,
+  "diffRun": 2,
+  "gameSec": 12.5,
+  "hpLeft": 928,
+  "xpPrize": 5130,
+  "levelNeed": 7600,
+  "levelShare": 0.68
+ },
+ {
+  "content": "xp_arena",
+  "gear": "bare",
+  "diff": 2,
+  "level": 110,
+  "hero": {
+   "tier": 8,
+   "atk": 359,
+   "def": 122,
+   "hp": 2291,
+   "power": 1747
+  },
+  "entered": true,
+  "errors": [],
+  "enemies": [
+   {
+    "hp": 9036,
+    "atk": 317,
+    "def": 67
+   }
+  ],
+  "status": "won",
+  "wave": 1,
+  "diffRun": 2,
+  "gameSec": 12.3,
+  "hpLeft": 923,
+  "xpPrize": 7053,
+  "levelNeed": 10450,
+  "levelShare": 0.67
+ },
+ {
+  "content": "xp_arena",
+  "gear": "bare",
+  "diff": 3,
+  "level": 150,
+  "hero": {
+   "tier": 10,
+   "atk": 479,
+   "def": 162,
+   "hp": 3051,
+   "power": 2338
+  },
+  "entered": true,
+  "errors": [],
+  "enemies": [
+   {
+    "hp": 17798,
+    "atk": 539,
+    "def": 91
+   }
+  ],
+  "status": "won",
+  "wave": 1,
+  "diffRun": 3,
+  "gameSec": 17.2,
+  "hpLeft": 177,
+  "xpPrize": 11541,
+  "levelNeed": 14250,
+  "levelShare": 0.81
+ },
+ {
+  "content": "xp_arena",
+  "gear": "bare",
+  "diff": 3,
+  "level": 200,
+  "hero": {
+   "tier": 12,
+   "atk": 629,
+   "def": 212,
+   "hp": 4001,
+   "power": 3077
+  },
+  "entered": true,
+  "errors": [],
+  "enemies": [
+   {
+    "hp": 23573,
+    "atk": 715,
+    "def": 121
+   }
+  ],
+  "status": "won",
+  "wave": 1,
+  "diffRun": 3,
+  "gameSec": 17.9,
+  "hpLeft": 152,
+  "xpPrize": 15390,
+  "levelNeed": 19000,
+  "levelShare": 0.81
+ }
+]

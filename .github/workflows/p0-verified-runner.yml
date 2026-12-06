@@ -1,0 +1,101 @@
+name: P0 verified runner (DNS-independent)
+on:
+  push:
+    branches: [handoff/claude-v30-20261207]
+    paths:
+      - '.github/workflows/p0-verified-runner.yml'
+      - 'qa/P0-Q01-Gate-Safe-Wait/**'
+      - 'online/client/**'
+      - 'online/test/client-*.test.js'
+permissions:
+  contents: read
+jobs:
+  p0:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            online
+            qa/P0-Q01-Gate-Safe-Wait
+            qa/P0-Q01-Dogal-Zincir
+            releases/P0-V30a-Yoldas-Gelisim
+          sparse-checkout-cone-mode: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Actual Node client tests
+        working-directory: online
+        run: node --test test/client-http-receipts.test.js test/client-p0-integrity.test.js test/client-account-scope.test.js
+      - name: Verify V30a full source and apply candidate
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/km-p0
+          cd releases/P0-V30a-Yoldas-Gelisim
+          echo '8a38c101fe4013dd54ba5b406119e986233650011bfbe5eb8e33425610f1d5de  Kirik_Muhur_P0_V30a_TEST.zip.part00' | sha256sum -c -
+          echo '9eb6821da1392ba8e292c4bdc4d9ae2f0dc357c3e55c698539daf12b8864295d  Kirik_Muhur_P0_V30a_TEST.zip.part01' | sha256sum -c -
+          cat Kirik_Muhur_P0_V30a_TEST.zip.part00 Kirik_Muhur_P0_V30a_TEST.zip.part01 > /tmp/km-p0/source.zip
+          echo 'eabc32594f27ea62fc496649d474568c8905393546678d0da6b2d9606d682466  /tmp/km-p0/source.zip' | sha256sum -c -
+          unzip -t /tmp/km-p0/source.zip
+          unzip -p /tmp/km-p0/source.zip index.html > /tmp/km-p0/index.html
+          echo '7815ef66317328ad2419f8733a9d024656a0596effb5a584c7cda938e36f7b7d  /tmp/km-p0/index.html' | sha256sum -c -
+          cd ../..
+          python3 qa/P0-Q01-Gate-Safe-Wait/patch_gate_wait.py /tmp/km-p0/index.html /tmp/km-p0/candidate.html --extract /tmp/km-p0/js
+      - name: Verify candidate with real Node
+        run: KM_GATE_JS=/tmp/km-p0/js/after.js node --test qa/P0-Q01-Gate-Safe-Wait/gate_wait.test.js
+      - name: Package candidate without deployment
+        run: |
+          mkdir -p /tmp/km-p0/package
+          cp /tmp/km-p0/candidate.html /tmp/km-p0/package/index.html
+          cd /tmp/km-p0/package
+          zip -q -9 /tmp/km-p0/Kirik_Muhur_V30a_P0_TEST.zip index.html
+          unzip -t /tmp/km-p0/Kirik_Muhur_V30a_P0_TEST.zip
+          sha256sum index.html /tmp/km-p0/Kirik_Muhur_V30a_P0_TEST.zip
+      - name: Save candidate hashes and CRC
+        run: |
+          cd /tmp/km-p0
+          sha256sum package/index.html Kirik_Muhur_V30a_P0_TEST.zip > SHA256SUMS.txt
+          unzip -v Kirik_Muhur_V30a_P0_TEST.zip > ZIP-CRC.txt
+      - name: Preserve full single-HTML package
+        uses: actions/upload-artifact@v4
+        with:
+          name: V30a-P0-SafeWait-full-ZIP
+          path: |
+            /tmp/km-p0/Kirik_Muhur_V30a_P0_TEST.zip
+            /tmp/km-p0/SHA256SUMS.txt
+            /tmp/km-p0/ZIP-CRC.txt
+          if-no-files-found: error
+          retention-days: 30
+      - name: Verify RED reproduction under real Node
+        shell: bash
+        run: |
+          mkdir -p /tmp/km-p0/qa
+          set +e
+          KM_GATE_JS=/tmp/km-p0/js/before.js node --test qa/P0-Q01-Gate-Safe-Wait/gate_wait.test.js > /tmp/km-p0/qa/red-node.tap 2>&1
+          rc=$?
+          set -e
+          cat /tmp/km-p0/qa/red-node.tap
+          test "$rc" -eq 1
+          grep -q '^# tests 15$' /tmp/km-p0/qa/red-node.tap
+          grep -q '^# fail 7$' /tmp/km-p0/qa/red-node.tap
+      - name: Install Chromium test dependency
+        run: |
+          python3 -m pip install --user playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Real browser mission 13 regression
+        run: python3 qa/P0-Q01-Gate-Safe-Wait/browser_gate_wait.py /tmp/km-p0/index.html /tmp/km-p0/candidate.html /tmp/km-p0/qa/gate
+      - name: Natural story through mission 14 (no state injection)
+        run: |
+          export CHROME="$(python3 -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
+          python3 qa/P0-Q01-Dogal-Zincir/natural_chain.py /tmp/km-p0/candidate.html 360 /tmp/km-p0/qa/natural 14 20 4
+      - name: Preserve actual QA evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: V30a-P0-browser-evidence
+          path: /tmp/km-p0/qa/
+          if-no-files-found: warn
+          retention-days: 30

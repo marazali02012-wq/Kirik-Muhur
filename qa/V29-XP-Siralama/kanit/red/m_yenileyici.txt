@@ -1,0 +1,2 @@
+FAIL 2.3 ayrıntı: "günlük sınır yok", eski "her gün +10" ve "/bütçe" yok {"a":false,"b":false,"c":"Normal av XP\n0/9007199254740991 bugün","i":839,"seg":"Öldürme başına\n36 XP · koşu tavanı yok · süre boyunca dalga\nNormal av XP\n0/9007199254740991 bugün\nSeviye sınırı\nGünlük sınır yok · en yüksek Sv 500\nZorluk\nNormal · düşman can ×1 · saldırı ×1\n\nHak girişte düşer. Süre bitince ayaktaysan öldürdüğün kadar XP alırsın; ölüm ve çıkışta XP yok. Boss bileti "}
+SONUC 360 24/25

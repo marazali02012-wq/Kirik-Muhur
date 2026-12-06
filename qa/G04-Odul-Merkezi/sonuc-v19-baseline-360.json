@@ -1,0 +1,37 @@
+{
+ "width": 360,
+ "baseline": true,
+ "steps": {
+  "ui": {
+   "all": null,
+   "sum": [],
+   "exp": [],
+   "body": "GÜNLÜK PLAN · 7 hazır ödül\nETKİNLİK\n×\nGünlük\nTakvim\nÖdüller\nSefer\nGünlük yenilenme\n01:15:13\nHaftalık\n25:15:13\nGünlük ödüller\nGünlük giriş\n◆ 30 altın · ❖ 3 ruh tozu · ⇪ 1 Uçan Ayakkabı\nAl\n40 etkinlik puanı\n◆ 40 altın · ❖ 4 ruh tozu\nAl\n80 etkinlik puanı\n◆ 80 altın · ❖ 8 ruh tozu\nAl\n100 etkinlik puanı\n◆ 100 altın · ❖ 10 ruh tozu\nAl\nHaftalık ödüller\n\nGiriş 0/7 · Puan 100/700\n\nHaftalık 3 giriş\n◆ 120 altın · ❖ 12 ruh tozu\nKilitli\nHaftalık 5 giriş\n◆ 200 altın · ❖ 20 ruh tozu\nKilitli\nHaftalık 240 etkinlik puanı\n◆ 160 altın · ❖ 16 ruh tozu\nKilitli\nGörev ödülleri\nGünlük av\n◆ 40 altın · ❖ 4 ruh tozu\n12/12 · 40 puan\nAl\nGörev teslimi\n◆ 50 altın · ❖ 5 ruh tozu\n2/2 · 40 puan\nAl\nMücadele zaferi\n◆ 60 altın · ❖ 6 ruh tozu\n1/1 · 20 puan\nAl\n\nHikâye ve boss zafer ödülleri burada tekrar alınmaz. Alınmamış günlük/haftalık ödüller dönem sonunda sona erer.\n\nOYUNA DÖN",
+   "overflow": false
+  },
+  "ui2": {
+   "all": null,
+   "sum": [],
+   "exp": [],
+   "body": "GÜNLÜK PLAN · 1 hazır ödül\nETKİNLİK\n×\nGünlük\nTakvim\nÖdüller\nSefer\nGünlük yenilenme\n01:15:08\nHaftalık\n01:15:08\nGünlük ödüller\nGünlük giriş\n◆ 30 altın · ❖ 3 ruh tozu · ⇪ 1 Uçan Ayakkabı\nAl\n40 etkinlik puanı\n◆ 40 altın · ❖ 4 ruh tozu\nKilitli\n80 etkinlik puanı\n◆ 80 altın · ❖ 8 ruh tozu\nKilitli\n100 etkinlik puanı\n◆ 100 altın · ❖ 10 ruh tozu\nKilitli\nHaftalık ödüller\n\nGiriş 0/7 · Puan 100/700\n\nHaftalık 3 giriş\n◆ 120 altın · ❖ 12 ruh tozu\nKilitli\nHaftalık 5 giriş\n◆ 200 altın · ❖ 20 ruh tozu\nKilitli\nHaftalık 240 etkinlik puanı\n◆ 160 altın · ❖ 16 ruh tozu\nKilitli\nGörev ödülleri\nGünlük av\n◆ 40 altın · ❖ 4 ruh tozu\n0/12 · 40 puan\nKilitli\nGörev teslimi\n◆ 50 altın · ❖ 5 ruh tozu\n0/2 · 40 puan\nKilitli\nMücadele zaferi\n◆ 60 altın · ❖ 6 ruh tozu\n0/1 · 20 puan\nKilitli\n\nHikâye ve boss zafer ödülleri burada tekrar alınmaz. Alınmamış günlük/haftalık ödüller dönem sonunda sona erer.\n\nOYUNA DÖN",
+   "overflow": false
+  }
+ },
+ "errors": [],
+ "pass": 3,
+ "total": 3,
+ "results": [
+  {
+   "name": "V19 RED: no claim-all, no expired list",
+   "pass": true
+  },
+  {
+   "name": "V19 RED: yesterday unclaimed rewards vanish without record",
+   "pass": true
+  },
+  {
+   "name": "no page errors",
+   "pass": true
+  }
+ ]
+}

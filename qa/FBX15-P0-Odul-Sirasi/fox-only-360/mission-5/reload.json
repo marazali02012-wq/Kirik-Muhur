@@ -1,0 +1,41 @@
+{
+  "mission": 6,
+  "phase": "hunt",
+  "zone": "arena",
+  "kills": 0,
+  "coins": 959,
+  "receipts": [
+    "mission-0",
+    "side324-regions",
+    "mission-1",
+    "mission-2",
+    "side324-shadows",
+    "mission-3",
+    "mission-4",
+    "mission-5",
+    "lv335-5"
+  ],
+  "shown": [],
+  "rewardQueue": [],
+  "rewardOpen": false,
+  "modalHidden": true,
+  "modal": "KIRIK MÜHÜR",
+  "reveal": null,
+  "petOpen": true,
+  "suspended": false,
+  "target": {
+    "x": 690,
+    "y": 799
+  },
+  "pos": [
+    472,
+    743
+  ],
+  "auto": true,
+  "intro": false,
+  "manual": false,
+  "paused": false,
+  "hp": 256,
+  "bosses": [],
+  "reward": null
+}

@@ -1,0 +1,56 @@
+﻿loot_id,boss_id,roll_group,item_id,probability,quantity_min,quantity_max,condition,evidence,status
+bz1,B1 (8 aile),gear,"ekipman (yuva eşit, 10 yuva)",0.3,1,1,bağımsız zar,KM27_LOOT,KOD
+bz1,B1,"rarity (ağırlıklı, ekipman düştüyse)",Sıradan,0.4,1,1,gear düştüyse,KM27_LOOT.rar,KOD
+bz1,B1,"rarity (ağırlıklı, ekipman düştüyse)",Nadir,0.3,1,1,gear düştüyse,KM27_LOOT.rar,KOD
+bz1,B1,"rarity (ağırlıklı, ekipman düştüyse)",Destansı,0.18,1,1,gear düştüyse,KM27_LOOT.rar,KOD
+bz1,B1,"rarity (ağırlıklı, ekipman düştüyse)",Efsanevi,0.09,1,1,gear düştüyse,KM27_LOOT.rar,KOD
+bz1,B1,"rarity (ağırlıklı, ekipman düştüyse)",Kadim,0.03,1,1,gear düştüyse,KM27_LOOT.rar,KOD
+bz1,B1,gold,altın,1,floor(Sv·1),floor(Sv·1),garanti,km27Loot,KOD
+bz1,B1,dust,ruh tozu,1,1+floor(Sv/50)·1,,garanti,km27Loot,KOD
+bz2,B2 (8 aile),gear,"ekipman (yuva eşit, 10 yuva)",0.4,1,1,bağımsız zar,KM27_LOOT,KOD
+bz2,B2,"rarity (ağırlıklı, ekipman düştüyse)",Sıradan,0.4,1,1,gear düştüyse,KM27_LOOT.rar,KOD
+bz2,B2,"rarity (ağırlıklı, ekipman düştüyse)",Nadir,0.3,1,1,gear düştüyse,KM27_LOOT.rar,KOD
+bz2,B2,"rarity (ağırlıklı, ekipman düştüyse)",Destansı,0.18,1,1,gear düştüyse,KM27_LOOT.rar,KOD
+bz2,B2,"rarity (ağırlıklı, ekipman düştüyse)",Efsanevi,0.09,1,1,gear düştüyse,KM27_LOOT.rar,KOD
+bz2,B2,"rarity (ağırlıklı, ekipman düştüyse)",Kadim,0.03,1,1,gear düştüyse,KM27_LOOT.rar,KOD
+bz2,B2,gold,altın,1,floor(Sv·0.5),floor(Sv·0.5),garanti,km27Loot,KOD
+bz2,B2,dust,ruh tozu,1,2+floor(Sv/50)·2,,garanti,km27Loot,KOD
+bz2,B2 aile havuzu (KM29_B2X),extra (her malzeme ayrı zar),2 malzeme/aile,0.35,0,2,"bağımsız, malzeme başına",KM27_LOOT.ex,KOD
+bz3,B3 (8 aile),gear,"ekipman (yuva eşit, 10 yuva)",0.7,1,1,bağımsız zar,KM27_LOOT,KOD
+bz3,B3,"rarity (ağırlıklı, ekipman düştüyse)",Sıradan,0.3,1,1,gear düştüyse,KM27_LOOT.rar,KOD
+bz3,B3,"rarity (ağırlıklı, ekipman düştüyse)",Nadir,0.3,1,1,gear düştüyse,KM27_LOOT.rar,KOD
+bz3,B3,"rarity (ağırlıklı, ekipman düştüyse)",Destansı,0.22,1,1,gear düştüyse,KM27_LOOT.rar,KOD
+bz3,B3,"rarity (ağırlıklı, ekipman düştüyse)",Efsanevi,0.13,1,1,gear düştüyse,KM27_LOOT.rar,KOD
+bz3,B3,"rarity (ağırlıklı, ekipman düştüyse)",Kadim,0.05,1,1,gear düştüyse,KM27_LOOT.rar,KOD
+bz3,B3,gold,altın,1,floor(Sv·2),floor(Sv·2),garanti,km27Loot,KOD
+bz3,B3,dust,ruh tozu,1,3+floor(Sv/50)·2,,garanti,km27Loot,KOD
+star_R3,Kadim eşya düştüyse,stars (ağırlıklı),1★ 1.0000,,1,1,R3,KM27_STAR/KM27_STARMIN,KOD
+star_R4,Kadim eşya düştüyse,stars (ağırlıklı),1★ 0.6471 / 2★ 0.3529,,1,1,R4,KM27_STAR/KM27_STARMIN,KOD
+star_R5,Kadim eşya düştüyse,stars (ağırlıklı),1★ 0.5670 / 2★ 0.3093 / 3★ 0.1237,,1,1,R5,KM27_STAR/KM27_STARMIN,KOD
+star_R10,Kadim eşya düştüyse,stars (ağırlıklı),1★ 0.5670 / 2★ 0.3093 / 3★ 0.1237,,1,1,R10,KM27_STAR/KM27_STARMIN,KOD
+star_R12,Kadim eşya düştüyse,stars (ağırlıklı),1★ 0.5517 / 2★ 0.3009 / 3★ 0.1204 / 4★ 0.0271,,1,1,"R12 — boss aileleri R≤10, bu satır boss için ulaşılamaz",KM27_STAR/KM27_STARMIN,KOD
+star_R20,Kadim eşya düştüyse,stars (ağırlıklı),1★ 0.5500 / 2★ 0.3000 / 3★ 0.1200 / 4★ 0.0270 / 5★ 0.0030,,1,1,"R20 — boss aileleri R≤10, bu satır boss için ulaşılamaz",KM27_STAR/KM27_STARMIN,KOD
+bz1_b020,KM-B020,ÖLÇÜM,R4 ekipman 0.2990; Kadim 0.0102; 1★ 0.0063; 2★ 0.0039; 3★ 0.0000; 4★ 0.0000; 5★ 0.0000,,,,"n=10000, mulberry32 tohum",km27Loot (oyun işlevi),ÖLÇÜLDÜ
+bz1_b035,KM-B035,ÖLÇÜM,R5 ekipman 0.2984; Kadim 0.0095; 1★ 0.0055; 2★ 0.0031; 3★ 0.0009; 4★ 0.0000; 5★ 0.0000,,,,"n=10000, mulberry32 tohum",km27Loot (oyun işlevi),ÖLÇÜLDÜ
+bz1_b050,KM-B050,ÖLÇÜM,R6 ekipman 0.3046; Kadim 0.0106; 1★ 0.0056; 2★ 0.0035; 3★ 0.0015; 4★ 0.0000; 5★ 0.0000,,,,"n=10000, mulberry32 tohum",km27Loot (oyun işlevi),ÖLÇÜLDÜ
+bz1_b065,KM-B065,ÖLÇÜM,R6 ekipman 0.3009; Kadim 0.0099; 1★ 0.0053; 2★ 0.0027; 3★ 0.0019; 4★ 0.0000; 5★ 0.0000,,,,"n=10000, mulberry32 tohum",km27Loot (oyun işlevi),ÖLÇÜLDÜ
+bz1_b080,KM-B080,ÖLÇÜM,R7 ekipman 0.2999; Kadim 0.0098; 1★ 0.0056; 2★ 0.0033; 3★ 0.0009; 4★ 0.0000; 5★ 0.0000,,,,"n=10000, mulberry32 tohum",km27Loot (oyun işlevi),ÖLÇÜLDÜ
+bz1_b100,KM-B100,ÖLÇÜM,R8 ekipman 0.3037; Kadim 0.0085; 1★ 0.0051; 2★ 0.0027; 3★ 0.0007; 4★ 0.0000; 5★ 0.0000,,,,"n=10000, mulberry32 tohum",km27Loot (oyun işlevi),ÖLÇÜLDÜ
+bz1_b125,KM-B125,ÖLÇÜM,R9 ekipman 0.3008; Kadim 0.0097; 1★ 0.0054; 2★ 0.0033; 3★ 0.0010; 4★ 0.0000; 5★ 0.0000,,,,"n=10000, mulberry32 tohum",km27Loot (oyun işlevi),ÖLÇÜLDÜ
+bz1_b150,KM-B150,ÖLÇÜM,R10 ekipman 0.3022; Kadim 0.0087; 1★ 0.0052; 2★ 0.0026; 3★ 0.0009; 4★ 0.0000; 5★ 0.0000,,,,"n=10000, mulberry32 tohum",km27Loot (oyun işlevi),ÖLÇÜLDÜ
+bz2_b020,KM-B020,ÖLÇÜM,R4 ekipman 0.4022; Kadim 0.0126; 1★ 0.0079; 2★ 0.0047; 3★ 0.0000; 4★ 0.0000; 5★ 0.0000; upgrade_stone 0.3551; pet_evo 0.3556,,,,"n=10000, mulberry32 tohum",km27Loot (oyun işlevi),ÖLÇÜLDÜ
+bz2_b035,KM-B035,ÖLÇÜM,R5 ekipman 0.3961; Kadim 0.0124; 1★ 0.0069; 2★ 0.0043; 3★ 0.0012; 4★ 0.0000; 5★ 0.0000; upgrade_stone 0.3502; gem 0.3510,,,,"n=10000, mulberry32 tohum",km27Loot (oyun işlevi),ÖLÇÜLDÜ
+bz2_b050,KM-B050,ÖLÇÜM,R6 ekipman 0.4017; Kadim 0.0105; 1★ 0.0063; 2★ 0.0030; 3★ 0.0012; 4★ 0.0000; 5★ 0.0000; wing_essence 0.3466; upgrade_stone 0.3512,,,,"n=10000, mulberry32 tohum",km27Loot (oyun işlevi),ÖLÇÜLDÜ
+bz2_b065,KM-B065,ÖLÇÜM,R6 ekipman 0.3971; Kadim 0.0133; 1★ 0.0068; 2★ 0.0041; 3★ 0.0024; 4★ 0.0000; 5★ 0.0000; upgrade_stone 0.3581; mount_evo 0.3452,,,,"n=10000, mulberry32 tohum",km27Loot (oyun işlevi),ÖLÇÜLDÜ
+bz2_b080,KM-B080,ÖLÇÜM,R7 ekipman 0.3998; Kadim 0.0105; 1★ 0.0057; 2★ 0.0030; 3★ 0.0018; 4★ 0.0000; 5★ 0.0000; pet_evo 0.3510; gem 0.3578,,,,"n=10000, mulberry32 tohum",km27Loot (oyun işlevi),ÖLÇÜLDÜ
+bz2_b100,KM-B100,ÖLÇÜM,R8 ekipman 0.3954; Kadim 0.0111; 1★ 0.0062; 2★ 0.0034; 3★ 0.0015; 4★ 0.0000; 5★ 0.0000; upgrade_stone 0.3488; wing_essence 0.3491,,,,"n=10000, mulberry32 tohum",km27Loot (oyun işlevi),ÖLÇÜLDÜ
+bz2_b125,KM-B125,ÖLÇÜM,R9 ekipman 0.4101; Kadim 0.0132; 1★ 0.0075; 2★ 0.0048; 3★ 0.0009; 4★ 0.0000; 5★ 0.0000; gem 0.3465; mount_evo 0.3545,,,,"n=10000, mulberry32 tohum",km27Loot (oyun işlevi),ÖLÇÜLDÜ
+bz2_b150,KM-B150,ÖLÇÜM,R10 ekipman 0.4024; Kadim 0.0135; 1★ 0.0075; 2★ 0.0042; 3★ 0.0018; 4★ 0.0000; 5★ 0.0000; pet_evo 0.3519; wing_essence 0.3475,,,,"n=10000, mulberry32 tohum",km27Loot (oyun işlevi),ÖLÇÜLDÜ
+bz3_b020,KM-B020,ÖLÇÜM,R4 ekipman 0.7022; Kadim 0.0367; 1★ 0.0236; 2★ 0.0131; 3★ 0.0000; 4★ 0.0000; 5★ 0.0000,,,,"n=10000, mulberry32 tohum",km27Loot (oyun işlevi),ÖLÇÜLDÜ
+bz3_b035,KM-B035,ÖLÇÜM,R5 ekipman 0.7012; Kadim 0.0329; 1★ 0.0176; 2★ 0.0096; 3★ 0.0057; 4★ 0.0000; 5★ 0.0000,,,,"n=10000, mulberry32 tohum",km27Loot (oyun işlevi),ÖLÇÜLDÜ
+bz3_b050,KM-B050,ÖLÇÜM,R6 ekipman 0.7037; Kadim 0.0322; 1★ 0.0187; 2★ 0.0094; 3★ 0.0041; 4★ 0.0000; 5★ 0.0000,,,,"n=10000, mulberry32 tohum",km27Loot (oyun işlevi),ÖLÇÜLDÜ
+bz3_b065,KM-B065,ÖLÇÜM,R6 ekipman 0.7034; Kadim 0.0398; 1★ 0.0246; 2★ 0.0112; 3★ 0.0040; 4★ 0.0000; 5★ 0.0000,,,,"n=10000, mulberry32 tohum",km27Loot (oyun işlevi),ÖLÇÜLDÜ
+bz3_b080,KM-B080,ÖLÇÜM,R7 ekipman 0.6980; Kadim 0.0340; 1★ 0.0198; 2★ 0.0100; 3★ 0.0042; 4★ 0.0000; 5★ 0.0000,,,,"n=10000, mulberry32 tohum",km27Loot (oyun işlevi),ÖLÇÜLDÜ
+bz3_b100,KM-B100,ÖLÇÜM,R8 ekipman 0.7000; Kadim 0.0328; 1★ 0.0200; 2★ 0.0097; 3★ 0.0031; 4★ 0.0000; 5★ 0.0000,,,,"n=10000, mulberry32 tohum",km27Loot (oyun işlevi),ÖLÇÜLDÜ
+bz3_b125,KM-B125,ÖLÇÜM,R9 ekipman 0.7063; Kadim 0.0342; 1★ 0.0213; 2★ 0.0095; 3★ 0.0034; 4★ 0.0000; 5★ 0.0000,,,,"n=10000, mulberry32 tohum",km27Loot (oyun işlevi),ÖLÇÜLDÜ
+bz3_b150,KM-B150,ÖLÇÜM,R10 ekipman 0.6997; Kadim 0.0397; 1★ 0.0222; 2★ 0.0130; 3★ 0.0045; 4★ 0.0000; 5★ 0.0000,,,,"n=10000, mulberry32 tohum",km27Loot (oyun işlevi),ÖLÇÜLDÜ

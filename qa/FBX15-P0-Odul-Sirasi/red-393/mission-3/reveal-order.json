@@ -1,0 +1,96 @@
+{
+  "timelinePaid": {
+    "seconds": 7.99,
+    "state": {
+      "mission": 4,
+      "phase": "ready",
+      "zone": "forest",
+      "kills": 0,
+      "coins": 595,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3"
+      ],
+      "shown": [
+        "side324-shadows"
+      ],
+      "rewardQueue": [
+        "mission-3"
+      ],
+      "rewardOpen": false,
+      "modalHidden": true,
+      "modal": "✦ YAN HEDEF TAMAMLANDI",
+      "reveal": "Ruh Tilkisi",
+      "petOpen": true,
+      "suspended": false,
+      "target": null,
+      "pos": [
+        391,
+        746
+      ],
+      "auto": false,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 223,
+      "bosses": [],
+      "reward": {
+        "id": "side324-shadows",
+        "coins": 55,
+        "title": "Gölge Avcısı",
+        "npc": "Yan hedef"
+      }
+    }
+  },
+  "timelinePopup": {
+    "seconds": 15.92,
+    "state": {
+      "mission": 4,
+      "phase": "ready",
+      "zone": "forest",
+      "kills": 0,
+      "coins": 595,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3"
+      ],
+      "shown": [
+        "side324-shadows",
+        "mission-3"
+      ],
+      "rewardQueue": [],
+      "rewardOpen": true,
+      "modalHidden": false,
+      "modal": "✦ GÖREV TAMAMLANDI",
+      "reveal": null,
+      "petOpen": true,
+      "suspended": false,
+      "target": null,
+      "pos": [
+        391,
+        746
+      ],
+      "auto": false,
+      "intro": false,
+      "manual": false,
+      "paused": true,
+      "hp": 223,
+      "bosses": [],
+      "reward": {
+        "id": "mission-3",
+        "coins": 90,
+        "title": "GÖZCÜNÜN İMDAT ÇAĞRISI",
+        "npc": "Gözcü Nera"
+      }
+    }
+  },
+  "delaySeconds": 7.93
+}

@@ -1,0 +1,310 @@
+TAP version 13
+# Subtest: zero XP is not presented as an earned reward
+ok 1 - zero XP is not presented as an earned reward
+  ---
+  duration_ms: 4.52048
+  type: 'test'
+  ...
+# Subtest: level reward subtitle does not repeat generic heading
+ok 2 - level reward subtitle does not repeat generic heading
+  ---
+  duration_ms: 0.988428
+  type: 'test'
+  ...
+# Subtest: nonzero quest XP, NPC, title and other reward cards remain
+ok 3 - nonzero quest XP, NPC, title and other reward cards remain
+  ---
+  duration_ms: 1.10058
+  type: 'test'
+  ...
+# Subtest: failed save keeps gear drop available and rolls back gear sequence, inventory and definitions
+ok 4 - failed save keeps gear drop available and rolls back gear sequence, inventory and definitions
+  ---
+  duration_ms: 275.81976
+  type: 'test'
+  ...
+# Subtest: normal gear pickup commits once and full inventory routes to mail
+ok 5 - normal gear pickup commits once and full inventory routes to mail
+  ---
+  duration_ms: 581.151184
+  type: 'test'
+  ...
+# Subtest: existing gear identifier is never overwritten
+ok 6 - existing gear identifier is never overwritten
+  ---
+  duration_ms: 270.243353
+  type: 'test'
+  ...
+# Subtest: dungeon temporary loot retains existing route
+ok 7 - dungeon temporary loot retains existing route
+  ---
+  duration_ms: 283.119676
+  type: 'test'
+  ...
+# Subtest: dust drop remains when strict save fails then grants exactly once
+ok 8 - dust drop remains when strict save fails then grants exactly once
+  ---
+  duration_ms: 504.095733
+  type: 'test'
+  ...
+# Subtest: first relic rolls back on failed save and grants once on retry
+ok 9 - first relic rolls back on failed save and grants once on retry
+  ---
+  duration_ms: 470.349392
+  type: 'test'
+  ...
+# Subtest: duplicate relic still converts to one dust
+ok 10 - duplicate relic still converts to one dust
+  ---
+  duration_ms: 435.562238
+  type: 'test'
+  ...
+# Subtest: overflowing dust balance is not modified or consumed
+ok 11 - overflowing dust balance is not modified or consumed
+  ---
+  duration_ms: 464.71033
+  type: 'test'
+  ...
+# Subtest: temporary dungeon dust behavior stays unchanged
+ok 12 - temporary dungeon dust behavior stays unchanged
+  ---
+  duration_ms: 433.996406
+  type: 'test'
+  ...
+# Subtest: inactive equipment supplies no base, upgrade, gem or set bonus: level
+ok 13 - inactive equipment supplies no base, upgrade, gem or set bonus: level
+  ---
+  duration_ms: 296.330193
+  type: 'test'
+  ...
+# Subtest: inactive equipment supplies no base, upgrade, gem or set bonus: class
+ok 14 - inactive equipment supplies no base, upgrade, gem or set bonus: class
+  ---
+  duration_ms: 285.285951
+  type: 'test'
+  ...
+# Subtest: inactive equipment supplies no base, upgrade, gem or set bonus: missing
+ok 15 - inactive equipment supplies no base, upgrade, gem or set bonus: missing
+  ---
+  duration_ms: 294.650189
+  type: 'test'
+  ...
+# Subtest: inactive equipment supplies no base, upgrade, gem or set bonus: duplicate
+ok 16 - inactive equipment supplies no base, upgrade, gem or set bonus: duplicate
+  ---
+  duration_ms: 324.544239
+  type: 'test'
+  ...
+# Subtest: inactive equipment supplies no base, upgrade, gem or set bonus: depot
+ok 17 - inactive equipment supplies no base, upgrade, gem or set bonus: depot
+  ---
+  duration_ms: 287.972928
+  type: 'test'
+  ...
+# Subtest: inactive equipment supplies no base, upgrade, gem or set bonus: mail
+ok 18 - inactive equipment supplies no base, upgrade, gem or set bonus: mail
+  ---
+  duration_ms: 290.814171
+  type: 'test'
+  ...
+# Subtest: inactive equipment supplies no base, upgrade, gem or set bonus: slot
+ok 19 - inactive equipment supplies no base, upgrade, gem or set bonus: slot
+  ---
+  duration_ms: 298.186964
+  type: 'test'
+  ...
+# Subtest: valid item keeps existing base, strengthening and gem/set benefits
+ok 20 - valid item keeps existing base, strengthening and gem/set benefits
+  ---
+  duration_ms: 399.268155
+  type: 'test'
+  ...
+# Subtest: ineligible equipment cannot consume upgrade resources: level
+ok 21 - ineligible equipment cannot consume upgrade resources: level
+  ---
+  duration_ms: 313.028961
+  type: 'test'
+  ...
+# Subtest: ineligible equipment cannot consume upgrade resources: class
+ok 22 - ineligible equipment cannot consume upgrade resources: class
+  ---
+  duration_ms: 325.340179
+  type: 'test'
+  ...
+# Subtest: inactive equipment cannot count for forge quest: level
+ok 23 - inactive equipment cannot count for forge quest: level
+  ---
+  duration_ms: 384.803436
+  type: 'test'
+  ...
+# Subtest: inactive equipment cannot count for forge quest: class
+ok 24 - inactive equipment cannot count for forge quest: class
+  ---
+  duration_ms: 357.324268
+  type: 'test'
+  ...
+# Subtest: inactive equipment cannot count for forge quest: duplicate
+ok 25 - inactive equipment cannot count for forge quest: duplicate
+  ---
+  duration_ms: 368.14662
+  type: 'test'
+  ...
+# Subtest: inactive equipment cannot count for forge quest: depot
+ok 26 - inactive equipment cannot count for forge quest: depot
+  ---
+  duration_ms: 377.375929
+  type: 'test'
+  ...
+# Subtest: inactive equipment cannot count for forge quest: mail
+ok 27 - inactive equipment cannot count for forge quest: mail
+  ---
+  duration_ms: 307.579084
+  type: 'test'
+  ...
+# Subtest: eligible equipment still spends exactly one upgrade and counts at +10
+ok 28 - eligible equipment still spends exactly one upgrade and counts at +10
+  ---
+  duration_ms: 319.785187
+  type: 'test'
+  ...
+# Subtest: strict stone identifier, not a coerced array or object
+ok 29 - strict stone identifier, not a coerced array or object
+  ---
+  duration_ms: 103.05866
+  type: 'test'
+  ...
+# Subtest: existing craft and merge recipes expose exact source and output
+ok 30 - existing craft and merge recipes expose exact source and output
+  ---
+  duration_ms: 125.358399
+  type: 'test'
+  ...
+# Subtest: recipe availability rejects insufficient inputs and full output
+ok 31 - recipe availability rejects insufficient inputs and full output
+  ---
+  duration_ms: 85.337119
+  type: 'test'
+  ...
+# Subtest: source to crafting to merging to equipment conserves quantities and cost
+ok 32 - source to crafting to merging to equipment conserves quantities and cost
+  ---
+  duration_ms: 88.86989
+  type: 'test'
+  ...
+# Subtest: failed craft restores resources, bag and journal
+ok 33 - failed craft restores resources, bag and journal
+  ---
+  duration_ms: 85.562155
+  type: 'test'
+  ...
+# Subtest: stale stone identity cannot remove a different stone
+ok 34 - stale stone identity cannot remove a different stone
+  ---
+  duration_ms: 91.301911
+  type: 'test'
+  ...
+# Subtest: material catalog uses the same gem recipe, including input identity
+ok 35 - material catalog uses the same gem recipe, including input identity
+  ---
+  duration_ms: 84.674199
+  type: 'test'
+  ...
+# Subtest: material sources include real world hunt and loot
+ok 36 - material sources include real world hunt and loot
+  ---
+  duration_ms: 88.276756
+  type: 'test'
+  ...
+# Subtest: invalid candidate must not replace equipped gear: duplicate
+ok 37 - invalid candidate must not replace equipped gear: duplicate
+  ---
+  duration_ms: 181.65826
+  type: 'test'
+  ...
+# Subtest: invalid candidate must not replace equipped gear: depot
+ok 38 - invalid candidate must not replace equipped gear: depot
+  ---
+  duration_ms: 196.623617
+  type: 'test'
+  ...
+# Subtest: invalid candidate must not replace equipped gear: mail
+ok 39 - invalid candidate must not replace equipped gear: mail
+  ---
+  duration_ms: 169.811175
+  type: 'test'
+  ...
+# Subtest: comparison reflects capped combat attributes, not raw star difference
+ok 40 - comparison reflects capped combat attributes, not raw star difference
+  ---
+  duration_ms: 184.968333
+  type: 'test'
+  ...
+# Subtest: ineligible candidate has no hypothetical bonus
+ok 41 - ineligible candidate has no hypothetical bonus
+  ---
+  duration_ms: 185.42843
+  type: 'test'
+  ...
+# Subtest: valid comparison equals actual change in combat stats and equip succeeds
+ok 42 - valid comparison equals actual change in combat stats and equip succeeds
+  ---
+  duration_ms: 172.70791
+  type: 'test'
+  ...
+# Subtest: fusion never reuses reserved identity in inv
+ok 43 - fusion never reuses reserved identity in inv
+  ---
+  duration_ms: 377.502404
+  type: 'test'
+  ...
+# Subtest: fusion never reuses reserved identity in depot
+ok 44 - fusion never reuses reserved identity in depot
+  ---
+  duration_ms: 396.869162
+  type: 'test'
+  ...
+# Subtest: fusion never reuses reserved identity in mail200
+ok 45 - fusion never reuses reserved identity in mail200
+  ---
+  duration_ms: 349.845545
+  type: 'test'
+  ...
+# Subtest: fusion never reuses reserved identity in equipment
+ok 46 - fusion never reuses reserved identity in equipment
+  ---
+  duration_ms: 359.965219
+  type: 'test'
+  ...
+# Subtest: invalid or exhausted gear sequence rejects before spending: -1
+ok 47 - invalid or exhausted gear sequence rejects before spending: -1
+  ---
+  duration_ms: 363.425191
+  type: 'test'
+  ...
+# Subtest: invalid or exhausted gear sequence rejects before spending: 1.5
+ok 48 - invalid or exhausted gear sequence rejects before spending: 1.5
+  ---
+  duration_ms: 319.347674
+  type: 'test'
+  ...
+# Subtest: invalid or exhausted gear sequence rejects before spending: 9007199254740991
+ok 49 - invalid or exhausted gear sequence rejects before spending: 9007199254740991
+  ---
+  duration_ms: 343.70855
+  type: 'test'
+  ...
+# Subtest: failed save rolls back skipped identity and all inputs
+ok 50 - failed save rolls back skipped identity and all inputs
+  ---
+  duration_ms: 314.794061
+  type: 'test'
+  ...
+1..50
+# tests 50
+# suites 0
+# pass 50
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 7377.98296

@@ -1,0 +1,84 @@
+{
+ "width": 360,
+ "visibleDraws": 200,
+ "clippedCount": 16,
+ "questOverlap": 0,
+ "errors": [],
+ "clippedSample": [
+  {
+   "zone": "forest",
+   "px": 350,
+   "py": 650,
+   "q": {
+    "left": 2,
+    "right": 140,
+    "top": 431,
+    "bottom": 618
+   },
+   "txt": "FENER KÖYÜ",
+   "left": -36.416237216602426,
+   "right": 55.916236036430504,
+   "y": 412.7499750196937
+  },
+  {
+   "zone": "forest",
+   "px": 350,
+   "py": 650,
+   "q": {
+    "left": 2,
+    "right": 140,
+    "top": 431,
+    "bottom": 618
+   },
+   "txt": "FENER KÖYÜ",
+   "left": -38.582903752138876,
+   "right": 53.749569500894054,
+   "y": 404.0833088775479
+  },
+  {
+   "zone": "forest",
+   "px": 400,
+   "py": 650,
+   "q": {
+    "left": 2,
+    "right": 140,
+    "top": 431,
+    "bottom": 618
+   },
+   "txt": "FENER KÖYÜ",
+   "left": -89.49956733724547,
+   "right": 2.832905915787464,
+   "y": 412.7499750196937
+  },
+  {
+   "zone": "forest",
+   "px": 1050,
+   "py": 560,
+   "q": {
+    "left": 2,
+    "right": 140,
+    "top": 431,
+    "bottom": 618
+   },
+   "txt": "KIRIK TAPINAK",
+   "left": 354.352070025385,
+   "right": 458.14788080078375,
+   "y": 365.0833112378919
+  },
+  {
+   "zone": "forest",
+   "px": 1050,
+   "py": 560,
+   "q": {
+    "left": 2,
+    "right": 140,
+    "top": 431,
+    "bottom": 618
+   },
+   "txt": "KIRIK TAPINAK",
+   "left": 350.01873695431215,
+   "right": 453.8145477297109,
+   "y": 355.33331182797787
+  }
+ ]
+}

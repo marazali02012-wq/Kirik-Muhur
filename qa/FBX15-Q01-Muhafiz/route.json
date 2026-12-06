@@ -1,0 +1,910 @@
+[
+  {
+    "seconds": 0.0,
+    "state": {
+      "mission": 1,
+      "phase": "travel",
+      "zone": "village",
+      "kills": 0,
+      "coins": 133,
+      "receipts": [
+        "mission-0"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 199,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 2.49,
+    "state": {
+      "mission": 1,
+      "phase": "travel",
+      "zone": "forest",
+      "kills": 0,
+      "coins": 133,
+      "receipts": [
+        "mission-0"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 199,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 3.25,
+    "state": {
+      "mission": 1,
+      "phase": "travel",
+      "zone": "forest",
+      "kills": 0,
+      "coins": 133,
+      "receipts": [
+        "mission-0"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 194,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 5.62,
+    "state": {
+      "mission": 1,
+      "phase": "travel",
+      "zone": "forest",
+      "kills": 0,
+      "coins": 133,
+      "receipts": [
+        "mission-0"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 188,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 7.2,
+    "state": {
+      "mission": 1,
+      "phase": "travel",
+      "zone": "forest",
+      "kills": 0,
+      "coins": 133,
+      "receipts": [
+        "mission-0"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 182,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 8.37,
+    "state": {
+      "mission": 1,
+      "phase": "travel",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 178,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 182,
+      "bosses": [
+        [
+          "boss1",
+          572
+        ]
+      ],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 8.63,
+    "state": {
+      "mission": 1,
+      "phase": "hunt",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 178,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 182,
+      "bosses": [
+        [
+          "boss1",
+          572
+        ]
+      ],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 12.24,
+    "state": {
+      "mission": 1,
+      "phase": "hunt",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 178,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 169,
+      "bosses": [
+        [
+          "boss1",
+          549
+        ]
+      ],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 12.55,
+    "state": {
+      "mission": 1,
+      "phase": "hunt",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 178,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 169,
+      "bosses": [
+        [
+          "boss1",
+          486
+        ]
+      ],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 13.32,
+    "state": {
+      "mission": 1,
+      "phase": "hunt",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 178,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 169,
+      "bosses": [
+        [
+          "boss1",
+          463
+        ]
+      ],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 13.83,
+    "state": {
+      "mission": 1,
+      "phase": "hunt",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 178,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 156,
+      "bosses": [
+        [
+          "boss1",
+          463
+        ]
+      ],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 14.08,
+    "state": {
+      "mission": 1,
+      "phase": "hunt",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 178,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 156,
+      "bosses": [
+        [
+          "boss1",
+          440
+        ]
+      ],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 14.85,
+    "state": {
+      "mission": 1,
+      "phase": "hunt",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 178,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 156,
+      "bosses": [
+        [
+          "boss1",
+          417
+        ]
+      ],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 15.38,
+    "state": {
+      "mission": 1,
+      "phase": "hunt",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 178,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 143,
+      "bosses": [
+        [
+          "boss1",
+          417
+        ]
+      ],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 15.64,
+    "state": {
+      "mission": 1,
+      "phase": "hunt",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 178,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 143,
+      "bosses": [
+        [
+          "boss1",
+          394
+        ]
+      ],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 16.16,
+    "state": {
+      "mission": 1,
+      "phase": "hunt",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 178,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 143,
+      "bosses": [
+        [
+          "boss1",
+          371
+        ]
+      ],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 16.94,
+    "state": {
+      "mission": 1,
+      "phase": "hunt",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 178,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 130,
+      "bosses": [
+        [
+          "boss1",
+          348
+        ]
+      ],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 17.45,
+    "state": {
+      "mission": 1,
+      "phase": "hunt",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 178,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 130,
+      "bosses": [
+        [
+          "boss1",
+          285
+        ]
+      ],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 18.22,
+    "state": {
+      "mission": 1,
+      "phase": "hunt",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 178,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 130,
+      "bosses": [
+        [
+          "boss1",
+          262
+        ]
+      ],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 18.74,
+    "state": {
+      "mission": 1,
+      "phase": "hunt",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 178,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 165,
+      "bosses": [
+        [
+          "boss1",
+          262
+        ]
+      ],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 19.0,
+    "state": {
+      "mission": 1,
+      "phase": "hunt",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 178,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 165,
+      "bosses": [
+        [
+          "boss1",
+          239
+        ]
+      ],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 19.51,
+    "state": {
+      "mission": 1,
+      "phase": "hunt",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 178,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 165,
+      "bosses": [
+        [
+          "boss1",
+          216
+        ]
+      ],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 20.27,
+    "state": {
+      "mission": 1,
+      "phase": "hunt",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 178,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 152,
+      "bosses": [
+        [
+          "boss1",
+          216
+        ]
+      ],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 20.53,
+    "state": {
+      "mission": 1,
+      "phase": "hunt",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 178,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 152,
+      "bosses": [
+        [
+          "boss1",
+          193
+        ]
+      ],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 21.04,
+    "state": {
+      "mission": 1,
+      "phase": "hunt",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 178,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 152,
+      "bosses": [
+        [
+          "boss1",
+          170
+        ]
+      ],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 21.8,
+    "state": {
+      "mission": 1,
+      "phase": "hunt",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 178,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 139,
+      "bosses": [
+        [
+          "boss1",
+          147
+        ]
+      ],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 22.32,
+    "state": {
+      "mission": 1,
+      "phase": "hunt",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 178,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 139,
+      "bosses": [
+        [
+          "boss1",
+          84
+        ]
+      ],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 23.1,
+    "state": {
+      "mission": 1,
+      "phase": "hunt",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 178,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 139,
+      "bosses": [
+        [
+          "boss1",
+          61
+        ]
+      ],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 23.6,
+    "state": {
+      "mission": 1,
+      "phase": "hunt",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 178,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 126,
+      "bosses": [
+        [
+          "boss1",
+          61
+        ]
+      ],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 23.86,
+    "state": {
+      "mission": 1,
+      "phase": "hunt",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 178,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 126,
+      "bosses": [
+        [
+          "boss1",
+          38
+        ]
+      ],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 24.63,
+    "state": {
+      "mission": 1,
+      "phase": "hunt",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 178,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 126,
+      "bosses": [
+        [
+          "boss1",
+          15
+        ]
+      ],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 25.14,
+    "state": {
+      "mission": 1,
+      "phase": "hunt",
+      "zone": "arena",
+      "kills": 0,
+      "coins": 178,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 113,
+      "bosses": [
+        [
+          "boss1",
+          15
+        ]
+      ],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 25.9,
+    "state": {
+      "mission": 1,
+      "phase": "return",
+      "zone": "arena",
+      "kills": 1,
+      "coins": 208,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 113,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 30.0,
+    "state": {
+      "mission": 1,
+      "phase": "return",
+      "zone": "village",
+      "kills": 1,
+      "coins": 208,
+      "receipts": [
+        "mission-0",
+        "side324-regions"
+      ],
+      "shown": [],
+      "auto": true,
+      "intro": false,
+      "manual": false,
+      "paused": false,
+      "hp": 113,
+      "bosses": [],
+      "reward": null
+    }
+  },
+  {
+    "seconds": 31.54,
+    "state": {
+      "mission": 2,
+      "phase": "ready",
+      "zone": "village",
+      "kills": 0,
+      "coins": 348,
+      "receipts": [
+        "mission-0",
+        "side324-regions",
+        "mission-1"
+      ],
+      "shown": [
+        "mission-1"
+      ],
+      "auto": false,
+      "intro": false,
+      "manual": false,
+      "paused": true,
+      "hp": 218,
+      "bosses": [],
+      "reward": {
+        "id": "mission-1",
+        "coins": 140,
+        "title": "KIRIK MÜHÜR MUHAFIZI",
+        "npc": "Bilge Işın"
+      }
+    }
+  }
+]

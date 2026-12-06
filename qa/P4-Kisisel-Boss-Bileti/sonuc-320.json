@@ -1,0 +1,229 @@
+{
+ "width": 320,
+ "steps": {
+  "p0": {
+   "dis": false,
+   "status": "Günlük hak: 3/3",
+   "wallet": "Boss bileti: 6/6 • Yenileme kartı: 0",
+   "text": "BOSS\n‹\n×\nBireysel\nElit\nDünya\nMühür Denemesi\n\nSeviye 3 · 05:00 savaş\n\nGünlük hak: 3/3\n\nGiriş: 2 bilet · Günlük 3 hak\n\nZAFER ÖDÜLLERİ\n◆\n35\nAltın\n❖\n3\nRuh tozu\n⛑\nÇırak Miğfer\nNadir · K1 · Sv1\n\nSaldırılar: MÜHÜR PATLAMASI • Kırmızı alandan uzaklaş.\n\nGünlük ilk zafer: 1 yenileme kartı.\n\nÇanta doluysa ekipman Ödül postasına gider.\n\nBoss bileti: 6/6 • Yenileme kartı: 0\n\nMÜCADELE ET",
+   "h": 44,
+   "overflow": false
+  },
+  "b0": {
+   "c": 5459,
+   "m": 27,
+   "inv": 5,
+   "mail": 0,
+   "left": 3,
+   "tickets": 6,
+   "cards": 0,
+   "wins": 0,
+   "allowed": true,
+   "ticketOK": true
+  },
+  "inRun": {
+   "t": 4,
+   "l": 2
+  },
+  "win1": {
+   "s": "won",
+   "r": {
+    "gold": 35,
+    "dust": 3,
+    "slot": "helm",
+    "mailed": false,
+    "converted": false,
+    "item": "g3"
+   }
+  },
+  "b1": {
+   "c": 5494,
+   "m": 30,
+   "inv": 6,
+   "mail": 0,
+   "left": 2,
+   "tickets": 4,
+   "cards": 1,
+   "wins": 1,
+   "allowed": true,
+   "ticketOK": true
+  },
+  "p1": {
+   "dis": false,
+   "status": "Günlük hak: 2/3",
+   "wallet": "Boss bileti: 4/6 • Yenileme kartı: 1",
+   "text": "BOSS\n‹\n×\nBireysel\nElit\nDünya\nMühür Denemesi\n\nSeviye 3 · 05:00 savaş\n\nGünlük hak: 2/3\n\nGiriş: 2 bilet · Günlük 3 hak\n\nZAFER ÖDÜLLERİ\n◆\n35\nAltın\n❖\n3\nRuh tozu\n⛑\nÇırak Miğfer\nNadir · K1 · Sv1\n\nSaldırılar: MÜHÜR PATLAMASI • Kırmızı alandan uzaklaş.\n\nGünlük ilk zafer: 1 yenileme kartı.\n\nÇanta doluysa ekipman Ödül postasına gider.\n\nBoss bileti: 4/6 • Yenileme kartı: 1\n\nMÜCADELE ET",
+   "h": 44,
+   "overflow": false
+  },
+  "win2": {
+   "s": "won",
+   "r": {
+    "gold": 35,
+    "dust": 3,
+    "slot": "helm",
+    "mailed": true,
+    "converted": false,
+    "item": "g58"
+   }
+  },
+  "b3": {
+   "c": 5529,
+   "m": 33,
+   "inv": 60,
+   "mail": 1,
+   "left": 1,
+   "tickets": 2,
+   "cards": 1,
+   "wins": 2,
+   "allowed": true,
+   "ticketOK": true
+  },
+  "bagText": [
+   "Çanta doluysa ekipman Ödül postasına gider."
+  ],
+  "lost": {
+   "s": "lost",
+   "r": null
+  },
+  "b4": {
+   "c": 5529,
+   "m": 33,
+   "inv": 60,
+   "mail": 1,
+   "left": 0,
+   "tickets": 0,
+   "cards": 1,
+   "wins": 2,
+   "allowed": false,
+   "ticketOK": false
+  },
+  "p2": {
+   "dis": true,
+   "status": "Günlük hak: 0/3 • 13:59:45",
+   "wallet": "Boss bileti: 0/6 • Yenileme kartı: 1",
+   "text": "BOSS\n‹\n×\nBireysel\nElit\nDünya\nMühür Denemesi\n\nSeviye 3 · 05:00 savaş\n\nGünlük hak: 0/3 • 13:59:45\n\nGiriş: 2 bilet · Günlük 3 hak\n\nZAFER ÖDÜLLERİ\n◆\n35\nAltın\n❖\n3\nRuh tozu\n⛑\nÇırak Miğfer\nNadir · K1 · Sv1\n\nSaldırılar: MÜHÜR PATLAMASI • Kırmızı alandan uzaklaş.\n\nGünlük ilk zafer: 1 yenileme kartı.\n\nÇanta doluysa ekipman Ödül postasına gider.\n\nBoss bileti: 0/6 • Yenileme kartı: 1\n\nMÜCADELE ET",
+   "h": 44,
+   "overflow": false
+  },
+  "forced0": false,
+  "n0": {
+   "c": 5529,
+   "m": 33,
+   "inv": 60,
+   "mail": 1,
+   "left": 3,
+   "tickets": 6,
+   "cards": 1,
+   "wins": 2,
+   "allowed": true,
+   "ticketOK": true
+  },
+  "p3": {
+   "dis": true,
+   "status": "Giriş bileti yetersiz",
+   "wallet": "Boss bileti: 1/6 • Yenileme kartı: 1",
+   "text": "BOSS\n‹\n×\nBireysel\nElit\nDünya\nMühür Denemesi\n\nSeviye 3 · 05:00 savaş\n\nGiriş bileti yetersiz\n\nGiriş: 2 bilet · Günlük 3 hak\n\nZAFER ÖDÜLLERİ\n◆\n35\nAltın\n❖\n3\nRuh tozu\n⛑\nÇırak Miğfer\nNadir · K1 · Sv1\n\nSaldırılar: MÜHÜR PATLAMASI • Kırmızı alandan uzaklaş.\n\nGünlük ilk zafer: 1 yenileme kartı.\n\nÇanta doluysa ekipman Ödül postasına gider.\n\nBoss bileti: 1/6 • Yenileme kartı: 1\n\nMÜCADELE ET",
+   "h": 44,
+   "overflow": false
+  },
+  "forced1": false,
+  "forced2": false,
+  "elite": {
+   "s": "won",
+   "r": {
+    "gold": 90,
+    "dust": 8,
+    "slot": "armor",
+    "mailed": true,
+    "converted": false,
+    "item": "g59"
+   }
+  },
+  "pe2": {
+   "dis": true,
+   "status": "Yeniden doğma: 59:58",
+   "wallet": "Boss bileti: 6/6 • Yenileme kartı: 1",
+   "text": "BOSS\n‹\n×\nBireysel\nElit\nDünya\nKül Lordu\n\nSeviye 15 · 08:00 savaş\n\nYeniden doğma: 59:58\n\nYeniden doğma: 60 dk\n\nZAFER ÖDÜLLERİ\n◆\n90\nAltın\n❖\n8\nRuh tozu\n▣\nMühürlü Zırh\nDestansı · K2 · Sv6\nRUH DONANIMI\n34. ana görev ödülü sonrası açılır.\n\nSaldırılar: KÜL YARIĞI · MÜHÜR PATLAMASI • Kırmızı alandan uzaklaş.\n\nÇanta doluysa ekipman Ödül postasına gider.\n\nBoss bileti: 6/6 • Yenileme kartı: 1\n\nYENİLE (1 KART)MÜCADELE ET",
+   "h": 44,
+   "overflow": false
+  },
+  "card": {
+   "cd0": 3598,
+   "cd1": 0,
+   "cards0": 1,
+   "cards1": 0,
+   "status": "Yeniden doğma: 59:58"
+  },
+  "cardAgain": false,
+  "back": {
+   "ok": false,
+   "rb": true,
+   "label": "Cihaz saatini kontrol et"
+  }
+ },
+ "errors": [],
+ "checks": [
+  [
+   "start of day: 3/3 rights, 6/6 tickets, screen says \"Giriş: 2 bilet · Günlük 3 hak\", button open, 44 px, no overflow",
+   true
+  ],
+  [
+   "entry spends 2 tickets and 1 right at once (before the fight)",
+   true
+  ],
+  [
+   "win: shown loot paid (35 gold, 3 dust, helm), 1 renewal card (first win of the day)",
+   true
+  ],
+  [
+   "second win same day: no second card; bag full -> helm goes to Ödül postası (no conversion)",
+   true
+  ],
+  [
+   "screen text matches the real bag-full rule (Ödül postası)",
+   true
+  ],
+  [
+   "defeat: right and 2 tickets spent, no gold/dust/item",
+   true
+  ],
+  [
+   "no right, no ticket: button closed with the reset countdown, forced start refused, nothing changes",
+   true
+  ],
+  [
+   "next day 00.00 TSİ: 3/3 rights and 6/6 tickets again",
+   true
+  ],
+  [
+   "1 ticket with 3 rights: \"Giriş bileti yetersiz\", button closed, forced start refused, ticket and right kept",
+   true
+  ],
+  [
+   "6 tickets with 0 rights: refused, tickets kept (rights and tickets are separate limits)",
+   true
+  ],
+  [
+   "Kül Lordu real win -> ~60 min respawn; YENİLE (1 KART) spends one card and makes it ready",
+   true
+  ],
+  [
+   "no cooldown left: card button cannot be used again",
+   true
+  ],
+  [
+   "clock moved back: refused with \"Cihaz saatini kontrol et\", records unchanged",
+   true
+  ],
+  [
+   "reload: rights, tickets, cards, wins persist",
+   true
+  ],
+  [
+   "no page errors",
+   true
+  ]
+ ],
+ "passed": true
+}

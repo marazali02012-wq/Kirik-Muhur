@@ -1,0 +1,84 @@
+{
+ "width": 393,
+ "steps": {
+  "migration": {
+   "legs": null,
+   "hasKey": true,
+   "en": 0,
+   "unsafe": false
+  },
+  "dropPool": {
+   "t1": false,
+   "t2": true
+  },
+  "base": {
+   "atk": 79,
+   "def": 27,
+   "power": 381
+  },
+  "item": {
+   "slot": "legs",
+   "name": "Mühürlü Bacaklık",
+   "tier": 2,
+   "rarity": 3,
+   "atk": 0,
+   "def": 9,
+   "req": 6
+  },
+  "equipped": {
+   "ok": true,
+   "legs": "g1",
+   "atk": 79,
+   "def": 36,
+   "power": 395
+  },
+  "forge": {
+   "r": true,
+   "lv": 3,
+   "gold": 240,
+   "dust": 6,
+   "def": 41
+  },
+  "gemTypes": [
+   "def",
+   "hp"
+  ],
+  "gem": {
+   "craft": true,
+   "equip": true,
+   "atkAllowed": false,
+   "slot": "def1",
+   "defGain": 2
+  },
+  "fusion": {
+   "need": 3,
+   "open": true,
+   "out": true,
+   "consumed": true,
+   "newSlot": "legs",
+   "newRar": 2
+  },
+  "setSlots": [
+   "weapon",
+   "helm",
+   "armor",
+   "gloves",
+   "boots",
+   "talisman"
+  ],
+  "unequip": {
+   "legs": null,
+   "drop": 16
+  },
+  "reload": {
+   "legs": "g1",
+   "en": 3,
+   "gem": "def1",
+   "def": 43,
+   "atk": 79
+  },
+  "heroSlot": true
+ },
+ "errors": [],
+ "passed": true
+}

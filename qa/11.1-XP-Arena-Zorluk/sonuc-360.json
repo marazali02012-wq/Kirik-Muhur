@@ -1,0 +1,270 @@
+{
+ "width": 360,
+ "steps": {
+  "table": "Görev ödülü · Av · Boss ve kule zaferi · Zindan ilk zaferi · Arena ilk zaferi · Eşya eritme · Etkinlik ve gelişim ödülü | Görev ödülü · Dünya ganimeti · Boss ve kule zaferi · Zindan ilk zaferi · Arena ilk zaferi · Eşya eritme · Etkinlik ve gelişim ödülü",
+  "detail0": {
+   "buttons": [
+    {
+     "i": 0,
+     "on": "true",
+     "dis": false,
+     "t": "Normal XP ×1"
+    },
+    {
+     "i": 1,
+     "on": "false",
+     "dis": false,
+     "t": "Zor İlk zafer ödülü"
+    },
+    {
+     "i": 2,
+     "on": "false",
+     "dis": true,
+     "t": "Kâbus Sv 80"
+    },
+    {
+     "i": 3,
+     "on": "false",
+     "dis": true,
+     "t": "Cehennem Sv 150"
+    }
+   ],
+   "facts": "Giriş şartı\nSv 2 · 1 ana görev\nGünlük hak\n3/3 · 00.00 yenilenir\nSüre\n01:30\nZafer ödülü\n1496 XP · tavanla sınırlı\nNormal av XP\n0/95 bugün\nZorluk\nNormal · düşman can ×1 · saldırı ×1",
+   "enter": false,
+   "note": "Hak girişte düşer. Yenilgi, süre dolması ve çıkışta XP verilmez. Boss bileti kullanılmaz. Dört zorluk aynı günlük hakkı kullanır.",
+   "title": "ARENA / DENEYİM\nXP Arena\n×\n✦\nTek rakip · PvE\n\nOtomatik savaş · Gerçek oyuncu yok\n\nGünlük hak: 3/3\nNormal\nXP ×1\nZor\nİlk zafer ödülü\nKâbus\nSv 80\nCehennem\nSv 150\nG",
+   "overflow": false
+  },
+  "detail1": {
+   "buttons": [
+    {
+     "i": 0,
+     "on": "false",
+     "dis": false,
+     "t": "Normal XP ×1"
+    },
+    {
+     "i": 1,
+     "on": "true",
+     "dis": false,
+     "t": "Zor İlk zafer ödülü"
+    },
+    {
+     "i": 2,
+     "on": "false",
+     "dis": true,
+     "t": "Kâbus Sv 80"
+    },
+    {
+     "i": 3,
+     "on": "false",
+     "dis": true,
+     "t": "Cehennem Sv 150"
+    }
+   ],
+   "facts": "Giriş şartı\nSv 2 · 1 ana görev\nGünlük hak\n3/3 · 00.00 yenilenir\nSüre\n01:30\nZafer ödülü\n1870 XP · tavanla sınırlı\nNormal av XP\n0/95 bugün\nZorluk\nZor · düşman can ×1,6 · saldırı ×1,35\nİlk zafer\n+200 altın · +15 ruh tozu · bir kez",
+   "enter": false,
+   "note": "Hak girişte düşer. Yenilgi, süre dolması ve çıkışta XP verilmez. Boss bileti kullanılmaz. Dört zorluk aynı günlük hakkı kullanır.",
+   "title": "ARENA / DENEYİM\nXP Arena\n×\n✦\nTek rakip · PvE\n\nOtomatik savaş · Gerçek oyuncu yok\n\nGünlük hak: 3/3\nNormal\nXP ×1\nZor\nİlk zafer ödülü\nKâbus\nSv 80\nCehennem\nSv 150\nG",
+   "overflow": false
+  },
+  "run1": {
+   "info": {
+    "diff": 1,
+    "hp": [
+     2064
+    ],
+    "atk": [
+     82
+    ],
+    "lv": 35
+   },
+   "res": {
+    "status": "won",
+    "reward": {
+     "xp": 0,
+     "failed": true
+    },
+    "coins": 1950,
+    "mat": 124,
+    "firstA": false,
+    "firstD": false,
+    "left": 2,
+    "leftD": 2,
+    "text": "XP Arena · Zor\nZAFER\n✦\nKayıt başarısız\n\nAna dünya ilerlemesi korunur\n\nGünlük hak: 2/3\n\nTEKRAR DENEİÇERİK MENÜSÜNE DÖN"
+   },
+   "base": {
+    "c": 1950,
+    "m": 124,
+    "left": 3,
+    "leftD": 2
+   }
+  },
+  "run2": {
+   "info": {
+    "diff": 1,
+    "hp": [
+     2064
+    ],
+    "atk": [
+     82
+    ],
+    "lv": 35
+   },
+   "res": {
+    "status": "won",
+    "reward": {
+     "xp": 1870,
+     "levels": 0,
+     "diff": 1,
+     "first": {
+      "gold": 200,
+      "dust": 15
+     }
+    },
+    "coins": 2150,
+    "mat": 139,
+    "firstA": true,
+    "firstD": false,
+    "left": 1,
+    "leftD": 2,
+    "text": "XP Arena · Zor\nZAFER\n✦\n+1870 XP\n\nAna dünya ilerlemesi korunur\n\nİlk Zor zaferi: +200 altın · +15 ruh tozu\n\nGünlük hak: 1/3\n\nTEKRAR DENEİÇERİK MENÜSÜNE DÖN"
+   }
+  },
+  "detail3": {
+   "buttons": [
+    {
+     "i": 0,
+     "on": "false",
+     "dis": false,
+     "t": "Normal XP ×1"
+    },
+    {
+     "i": 1,
+     "on": "true",
+     "dis": false,
+     "t": "Zor XP ×1,25"
+    },
+    {
+     "i": 2,
+     "on": "false",
+     "dis": true,
+     "t": "Kâbus Sv 80"
+    },
+    {
+     "i": 3,
+     "on": "false",
+     "dis": true,
+     "t": "Cehennem Sv 150"
+    }
+   ],
+   "facts": "Giriş şartı\nSv 2 · 1 ana görev\nGünlük hak\n1/3 · 00.00 yenilenir\nSüre\n01:30\nZafer ödülü\n1870 XP · tavanla sınırlı\nNormal av XP\n0/95 bugün\nZorluk\nZor · düşman can ×1,6 · saldırı ×1,35",
+   "enter": false,
+   "note": "Hak girişte düşer. Yenilgi, süre dolması ve çıkışta XP verilmez. Boss bileti kullanılmaz. Dört zorluk aynı günlük hakkı kullanır.",
+   "title": "ARENA / DENEYİM\nXP Arena\n×\n✦\nTek rakip · PvE\n\nOtomatik savaş · Gerçek oyuncu yok\n\nGünlük hak: 1/3\nNormal\nXP ×1\nZor\nXP ×1,25\nKâbus\nSv 80\nCehennem\nSv 150\nGiriş şa",
+   "overflow": false
+  },
+  "forced": {
+   "ok": true,
+   "diff": 0
+  },
+  "reload": {
+   "before": {
+    "c": 2150,
+    "m": 139,
+    "first": true,
+    "lv": 35,
+    "xp": 1870,
+    "left": 0
+   },
+   "after": {
+    "c": 2150,
+    "m": 139,
+    "first": true,
+    "lv": 35,
+    "xp": 1870,
+    "left": 0
+   }
+  }
+ },
+ "errors": [],
+ "checks": [
+  [
+   "material table names arena first win (and still the dungeon one)",
+   true
+  ],
+  [
+   "XP Arena screen opened by taps",
+   true
+  ],
+  [
+   "4 difficulties; Sv35 opens Normal+Zor only",
+   true
+  ],
+  [
+   "shared daily right is stated",
+   true
+  ],
+  [
+   "locked Kâbus cannot be chosen",
+   true
+  ],
+  [
+   "Zor selected, prize x1.25 and arena first-win 200 gold + 15 dust",
+   true
+  ],
+  [
+   "arena choice is separate from the dungeon choice",
+   true
+  ],
+  [
+   "no horizontal overflow",
+   true
+  ],
+  [
+   "run fixed at Zor; rival HP x1.6 and ATK x1.35",
+   true
+  ],
+  [
+   "save failure at victory: no bonus, no first flag",
+   true
+  ],
+  [
+   "first win still pending after rollback",
+   true
+  ],
+  [
+   "Zor win: XP x1.25 and one-time 200 gold + 15 dust",
+   true
+  ],
+  [
+   "arena first win does not mark the dungeon one; dungeon rights untouched",
+   true
+  ],
+  [
+   "result screen names difficulty and bonus",
+   true
+  ],
+  [
+   "arena keeps its own rights (3 -> 1 after two entries)",
+   true
+  ],
+  [
+   "Zor no longer offers the first win",
+   true
+  ],
+  [
+   "locked choice falls back to Normal",
+   true
+  ],
+  [
+   "persist after reload (first flag, wallet, XP, rights)",
+   true
+  ],
+  [
+   "no page errors",
+   true
+  ]
+ ],
+ "passed": true
+}
