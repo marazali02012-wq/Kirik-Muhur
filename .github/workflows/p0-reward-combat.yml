@@ -62,7 +62,7 @@ jobs:
           set -euo pipefail
           timeout 750 python3 qa/P0-Gorev-Kayit-Regresyon/run_legacy.py "qa/$SCRIPT" /tmp/km-p0/candidate.html qa/G01-Etkinlik-Takvimi/seed.json /tmp/km-p0/evidence $EXTRA 2>&1 | tee /tmp/km-p0/evidence/run.log
           test -s /tmp/km-p0/evidence/kanit.json
-          python3 -c 'import json; d=json.load(open("/tmp/km-p0/evidence/page-errors.json")); assert d==[],d'
+          python3 -c 'import json,pathlib; p=pathlib.Path("/tmp/km-p0/evidence"); k=json.load(open(p/"kanit.json")); e=p/"page-errors.json"; d=json.load(open(e)) if e.exists() else k["errors"]; assert d==[],d'
       - name: Preserve regression evidence
         if: always()
         uses: actions/upload-artifact@v4
