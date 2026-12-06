@@ -63,6 +63,7 @@ def run(prof, vip, sc, n=10000, seed=20261206):
     fam_res = np.array(P['yeniden_dogma_mevcut'] + (P['yeniden_dogma_plan'] if S['yeni_bolgeler'] else []), dtype=float)
     b2r = P['b2_hak_vip'][str(vip)]; b3r = 2
     N = S.get('parca_N'); PITY = S.get('garanti_P'); toff = S['kule_yildiz_eksi']
+    KB = S.get('kule_biriktir', 1); bank = np.zeros(n, np.int64)                # kule hakkı kaç gün birikebilir (1 = biriktirmez, mevcut)
     # durum
     eq_t = np.ones((n, 10), np.int64); eq_r = np.ones((n, 10), np.int64); eq_s = np.zeros((n, 10), np.int64)
     spare = np.zeros((n, 10, 6), np.int64); spare_t = np.zeros(n, np.int64)                 # yalnız güncel kademe
@@ -126,10 +127,13 @@ def run(prof, vip, sc, n=10000, seed=20261206):
         b3c = (np.full(n, b3r) * pm * (has & (L >= 20))).astype(np.int64)
         boss_drops(b3c, L3['gear'] / 100, L3['rar'], sw, btier, has & (L >= 20), 'b3')
         # kule günlük: kademe = kat Sv (oyuncu Sv − gecikme), yıldız = yasal en yüksek − senaryo farkı
-        tw = (L >= 20) & (pm > 0)
         tt = TIER_OF[np.clip(np.where(dd >= xs[-1] + 30, 500, L - P['kule_gecikme_sv']), 1, 500)]   # Sv500'den 30 gün sonra kat 500
         tst = np.maximum(0, MAXSTAR[tt] - toff)
-        drops.append((idx[tw], np.full(tw.sum(), day % 10), tt[tw], np.where(tst[tw] > 0, 5, 3), tst[tw], 'kule'))
+        bank = np.where(L >= 20, np.minimum(KB, bank + 1), 0)
+        for j in range(KB):                                                          # oynanan gün: biriken hakların hepsi alınır
+            tw = (pm > 0) & (bank > j)
+            drops.append((idx[tw], np.full(tw.sum(), (day - j) % 10), tt[tw], np.where(tst[tw] > 0, 5, 3), tst[tw], 'kule'))
+        bank = np.where(pm > 0, 0, bank)
         # B2 evrim özleri
         if S['yoldas_plan']:
             ess += rng.binomial(b2r, 0.35, (n, 3)) * (pm * (has & (L >= 20)))[:, None] * np.array(P['oz_aile_payi'])[None, :]
@@ -238,7 +242,7 @@ def run(prof, vip, sc, n=10000, seed=20261206):
 
 
 if __name__ == '__main__':
-    jobs = json.load(open(os.path.join(HERE, 'isler.json'))) if len(sys.argv) < 3 else [dict(profil=sys.argv[1], vip=int(sys.argv[2]), senaryo=sys.argv[3])]
+    jobs = json.load(open(os.environ.get('KM_JOBS', os.path.join(HERE, 'isler.json')))) if len(sys.argv) < 3 else [dict(profil=sys.argv[1], vip=int(sys.argv[2]), senaryo=sys.argv[3])]
     n = int(os.environ.get('KM_N', 10000)); res = []
     for j in jobs:
         r = run(j['profil'], j['vip'], j['senaryo'], n=n); res.append(r)

@@ -180,6 +180,15 @@
    "yoldas_plan": true,
    "parca_N": 5,
    "garanti_P": 200
+  },
+  "S8_kule2_B_N5_P120_bir7": {
+   "yeni_bolgeler": true,
+   "kule_yildiz_eksi": 2,
+   "yoldas_plan": true,
+   "parca_N": 5,
+   "garanti_P": 120,
+   "kule_biriktir": 7,
+   "aciklama": "S4 + kule hakkı 7 güne kadar birikir (düzensiz oyuncu)"
   }
  }
 }
