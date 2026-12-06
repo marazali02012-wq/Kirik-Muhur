@@ -24,13 +24,15 @@ Referans oyundan yalnız döngü mantığı alınır (günlük 20 tur, aktiflik,
 
 | Bölge | Sv | Harita (yeni ortam) | Ana zincir (görev) | Yan zincir | Yeni mekanik | Boss ailesi (B1/B2/B3) |
 |---|---|---|---|---|---|---|
-| 1 Acemi Ovası | 1–50 | mevcut (köy, orman, arena, kül geçidi, sis vadisi) | mevcut 34 + **Sv36–50 köprü 10** | Ahır/yoldaş 4 | eşlik (NPC'yi koru) | mevcut 3 (Sv20/35/50) |
-| 2 Demir Sınır | 51–150 | Demir Kale avlusu, sur dibi | 30 | zanaat 6, kervan 6 | kervan eşliği, iki aşamalı kuşatma | mevcut 5 (Sv65–150) |
-| 3 Kül Yaylası | 151–200 | kül tarlaları, lav köprüsü | 24 | maden 6 | zamanlı köprü (alan hasarı) | 3 yeni (Sv160/180/200) |
-| 4 Kristal Derin | 201–300 | kristal mağara, yankı salonu | 30 | ışık bulmacası 8 | ışık yansıtma (inceleme sırası) | 4 yeni (Sv220–300) |
-| 5 Sis Kalesi | 301–400 | kale bahçesi, kuleler | 30 | gizli muhafız 8 | gizlenme (görüş konisi) | 4 yeni (Sv320–400) |
-| 6 Son Mühür | 401–500 | mühür tapınağı, kırık gök | 36 | Peri hazırlığı 10 | mühür onarımı (çok noktalı) | 4 yeni (Sv420–500) |
-| 7 Peri Diyarı | Peri 1–100 | yüzen adalar | 40 (Peri) | kanat/yoldaş evrimi 10 | uçuş geçidi (mevcut uçan ayakkabı) | 4 yeni (Peri) |
+| 1 Acemi Ovası | 1–50 | mevcut (köy, orman, arena, kül geçidi, sis vadisi) · KFS yönü: orman alanı | mevcut 34 + **Sv36–50 köprü 10** | Ahır/yoldaş 4 | eşlik (NPC'yi koru) | mevcut 3 (Sv20/35/50) |
+| 2 Demir Sınır | 51–150 | Demir Kale avlusu, sur dibi · KFS yönü: beyaz taş avlu + mavi-gri kiremit | 30 | zanaat 6, kervan 6 | kervan eşliği, iki aşamalı kuşatma | mevcut 5 (Sv65–150) |
+| 3 Kül Yaylası | 151–200 | kül tarlaları, lav köprüsü · kor çatlakları | 24 | maden 6 | zamanlı köprü (alan hasarı) | 3 yeni (Sv160/180/200) |
+| 4 Kristal Derin | 201–300 | kristal mağara, yankı salonu · soğuk su paleti | 30 | ışık bulmacası 8 | ışık yansıtma (inceleme sırası) | 4 yeni (Sv220–300) |
+| 5 Sis Kalesi | 301–400 | kale bahçesi, kuleler · avlu + sis | 30 | gizli muhafız 8 | gizlenme (görüş konisi) | 4 yeni (Sv320–400) |
+| 6 Son Mühür | 401–500 | mühür tapınağı, kırık gök · KFS yönü: dairesel arena | 36 | Peri hazırlığı 10 | mühür onarımı (çok noktalı) | 4 yeni (Sv420–500) |
+| 7 Peri Diyarı | Peri 1–100 | yüzen adalar · KFS yönü: lotus su + basamak taşları | 40 (Peri) | kanat/yoldaş evrimi 10 | uçuş geçidi (mevcut uçan ayakkabı) | 4 yeni (Peri) |
+
+Harita yönü ve eskizler: [V29c GORSEL_ICERIK](../V29-Gorsel-Icerik/GORSEL_ICERIK.md) (Kung Fu Saga görsel dili, özgün çizim).
 
 Toplam ≈ 210 ana + 66 yan yeni görev. Takvim: bölge başına içerik paketi = harita + görev verisi + boss ailesi + test; sıra 1→2→3 (bölge 2 bosları hazır olduğu için önce hikâye, sonra 3).
 

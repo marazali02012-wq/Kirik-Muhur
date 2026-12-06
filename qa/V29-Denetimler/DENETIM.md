@@ -13,11 +13,11 @@
 
 | Bölge | Sv | Mevcut aile | Gereken (E08 önerisi) | Önerilen seviye yuvaları | B2 malzeme havuzu | Görsel / model | Durum |
 |---|---|---|---|---|---|---|---|
-| 3 Kül Yaylası | 151–200 | 0 | 3 | Sv160, 180, 200 | Önerilmedi | Yok | EKSİK |
-| 4 Kristal Derin | 201–300 | 0 | 4 | Sv220, 245, 270, 300 | Önerilmedi | Yok | EKSİK |
-| 5 Sis Kalesi | 301–400 | 0 | 4 | Sv320, 345, 370, 400 | Önerilmedi | Yok | EKSİK |
-| 6 Son Mühür | 401–500 | 0 | 4 | Sv420, 445, 470, 500 | Önerilmedi | Yok | EKSİK |
-| 7 Peri Diyarı | Peri 1–100 | 0 | 4 | Peri 10, 40, 70, 100 | Önerilmedi | Yok | EKSİK |
+| 3 Kül Yaylası | 151–200 | 0 | 3 | Sv160, 180, 200 | Önerilmedi | Model yok; yön: kor çatlaklı kabuk ([V29c](../V29-Gorsel-Icerik/GORSEL_ICERIK.md)) | EKSİK |
+| 4 Kristal Derin | 201–300 | 0 | 4 | Sv220, 245, 270, 300 | Önerilmedi | Model yok; yön: kristal, soğuk iç ışık ([V29c](../V29-Gorsel-Icerik/GORSEL_ICERIK.md)) | EKSİK |
+| 5 Sis Kalesi | 301–400 | 0 | 4 | Sv320, 345, 370, 400 | Önerilmedi | Model yok; yön: sisli kiremit-zırh ([V29c](../V29-Gorsel-Icerik/GORSEL_ICERIK.md)) | EKSİK |
+| 6 Son Mühür | 401–500 | 0 | 4 | Sv420, 445, 470, 500 | Önerilmedi | Model yok; yön: arena, mühür parçası ([V29c](../V29-Gorsel-Icerik/GORSEL_ICERIK.md)) | EKSİK |
+| 7 Peri Diyarı | Peri 1–100 | 0 | 4 | Peri 10, 40, 70, 100 | Önerilmedi | Model yok; yön: su/lotus vurgu ([V29c](../V29-Gorsel-Icerik/GORSEL_ICERIK.md)) | EKSİK |
 
 **Toplam: 19 aile eksik.**
 - Ara seviye yuvaları (245, 270, 345…) bu denetimin önerisidir; E08 yalnız bant uçlarını verdi.
