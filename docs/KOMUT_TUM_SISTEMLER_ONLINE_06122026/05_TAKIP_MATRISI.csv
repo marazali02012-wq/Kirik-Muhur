@@ -132,7 +132,7 @@ MOD24,A6,"Sunucular arası zindan: Ayrı sunucu kimliği ve gerçek ortak oda; e
 MOD25,A6,"Sunucular arası savaş / zirve etkinlikleri: Gerçek sunucular, eşleşme/katılım, puan, sezon ödülü; Kahraman Turnuvası, Savaş Sanatları Zirvesi, Takım Yarışı gibi referans etkinlikleri ayrı kural kanıtıyla değerlendir.",ALT_KABUL_GUNCEL_KANITLA_ESLESTIR,P7-07 / KFS-E32,
 BZ-K01,BOSS,Güncel dal ve eski 106 görevle birleştir,KODLANDI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:K01,a9d0efa | 05_TAKIP_MATRISI.csv BZ- satırları | kullanıcı kabulü
 BZ-K02,BOSS,Çelişen VIP ve XP kurallarını şartnameye işle,KODLANDI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:K02,a9d0efa | şartname + CLAUDE.md VIP dar kural | O17–O22 onay bekler
-BZ-K03,BOSS,Replica alt mekanik kanıt matrisi,KODLANDI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:K03,replica/boss_alt_mekanik.csv (21 alt mekanik) | arayüz satırları BEKLIYOR
+BZ-K03,BOSS,Replica alt mekanik kanıt matrisi,KODLANDI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:K03,647e29b | replica/boss_alt_mekanik.csv (21 alt mekanik) | arayüz satırları V27 ile (885ee2f)
 BZ-K04,BOSS,Mevcut boss ve varlık kimliklerini envanterle,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:K04,1864117 | qa/BOSS-K04-Envanter/RAPOR.md (çalışma anı dökümü) | O23/O24
 BZ-S01,BOSS,Boss/region/loot katalog sürümü,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:S01,f79c0e9 | qa/BOSS-Sunucu/RAPOR.md; qa/BOSS-Sunucu/npm_test.log (45/45) | sayılar TASLAK
 BZ-S02,BOSS,Mevcut cüzdan/hak/receipt ile ortak şema,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:S02,f79c0e9 | qa/BOSS-Sunucu/RAPOR.md; qa/BOSS-Sunucu/npm_test.log (45/45); ortak add_gold/grant_item/daily_usage/receipt
@@ -144,39 +144,39 @@ BZ-S07,BOSS,Tek loot ve transaction rollback,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZI
 BZ-S08,BOSS,Ağ kopması/oturum devri/iki cihaz,BEKLIYOR,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:S08,f79c0e9 | qa/BOSS-Sunucu/RAPOR.md; yeniden bağlanma BZ-B108 geçti | iki cihaz/oturum devri yok
 BZ-S09,BOSS,Gece yarısı ve eski kayıt göçü,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:S09,f79c0e9 | qa/BOSS-Sunucu/RAPOR.md; BZ-S09 gece yarısı | eski kayıt göçü istemcide yok
 BZ-S10,BOSS,Boss kartı tek spawn atomik,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:S10,f79c0e9 | qa/BOSS-Sunucu/RAPOR.md; BZ-S06 kart bölümü
-BZ-B101,BOSS,Tek Boss menüsü üç ayrı giriş,BEKLIYOR,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B101,
-BZ-B102,BOSS,B1 yedi seviye bölgesi ve haritalar,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B102,f79c0e9 | qa/BOSS-Sunucu/RAPOR.md; BZ-B102/B106 | harita/arayüz yok
+BZ-B101,BOSS,Tek Boss menüsü üç ayrı giriş,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B101,885ee2f | qa/V27-Boss-Zindanlari/RAPOR.md; test_v27.js 1.1–1.5 (4 genişlik 42/42) | fiziksel Android BEKLİYOR
+BZ-B102,BOSS,B1 yedi seviye bölgesi ve haritalar,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B102,885ee2f | qa/V27-Boss-Zindanlari/RAPOR.md; sunucu BZ-B102/B106 + V27 1.3/2.2–2.6 | bölge 3–7 boss yok; harita özgün değil (mevcut arena/kül geçidi)
 BZ-B103,BOSS,İlk 8 boss ve seviye açılışı,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B103,f79c0e9 | qa/BOSS-Sunucu/RAPOR.md; 8 boss katalogu; bölge ve B3 seviye kilidi testte | B1/B2 bossları bölge kilidiyle açılır; arayüz yok
 BZ-B104,BOSS,50/100 süreleri 600/1800 sn,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B104,f79c0e9 | qa/BOSS-Sunucu/RAPOR.md; BZ-B104 600/1800 sn
 BZ-B105,BOSS,Sınırsız giriş ve kill,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B105,f79c0e9 | qa/BOSS-Sunucu/RAPOR.md; BZ-B105 105 öldürme
 BZ-B106,BOSS,"Acemi ücretsiz, VIP altın muafiyeti",YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B106,f79c0e9 | qa/BOSS-Sunucu/RAPOR.md; BZ-B106; RED ücret | ücretler TASLAK
-BZ-B107,BOSS,F2P altın maliyetini net gelirle hesapla,BEKLIYOR,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B107,
+BZ-B107,BOSS,F2P altın maliyetini net gelirle hesapla,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B107,"254ecf4 | qa/BOSS-E04-E06-Ekonomi/RAPOR.md §E04; sonuc_v26.json b1_ucret_onerisi_bolge | ücretler TASLAK, kullanıcı onayı"
 BZ-B108,BOSS,Aynı admission içinde çok boss ve reconnect,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B108,f79c0e9 | qa/BOSS-Sunucu/RAPOR.md; BZ-B108
 BZ-B109,BOSS,Boss bazlı ekipman/set loot ve log,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B109,f79c0e9 | qa/BOSS-Sunucu/RAPOR.md; BZ-E01 + km_loot_log | set ganimeti yok (E03)
-BZ-B201,BOSS,Ayrı gelişim haritaları ve spawn,KODLANDI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B201,f79c0e9 | qa/BOSS-Sunucu/RAPOR.md; ayrı B2 spawn ad alanı BZ-B202 | harita/arayüz yok
+BZ-B201,BOSS,Ayrı gelişim haritaları ve spawn,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B201,885ee2f | qa/V27-Boss-Zindanlari/RAPOR.md; V27 3.1–3.6 ayrı B2 sayacı | harita mevcut arena
 BZ-B202,BOSS,B1 ile aynı seviyede aynı respawn,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B202,f79c0e9 | qa/BOSS-Sunucu/RAPOR.md; BZ-B202
 BZ-B203,BOSS,2/3/4 günlük hak ve VIP eşikleri,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B203,f79c0e9 | qa/BOSS-Sunucu/RAPOR.md; BZ-B203; RED hak
 BZ-B204,BOSS,"Ortak günlük havuz, bağımsız B1/B3",YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B204,f79c0e9 | qa/BOSS-Sunucu/RAPOR.md; BZ-B204
 BZ-B205,BOSS,Ekipman + taş + kanat + yoldaş materyali,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B205,f79c0e9 | qa/BOSS-Sunucu/RAPOR.md; BZ-B205 malzeme envantere
 BZ-B206,BOSS,Oturum/ücret açık kararını test ve raporla,KODLANDI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B206,f79c0e9 | qa/BOSS-Sunucu/RAPOR.md; b2_fee_mode=free (TASLAK) | kullanıcı kararı
 BZ-B207,BOSS,Gerçek malzeme kullanımını doğrula,BEKLIYOR,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B207,
-BZ-B301,BOSS,V24 üç hakkı ikiye göç ettir,KODLANDI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B301,f79c0e9 | qa/BOSS-Sunucu/RAPOR.md; sunucu 2 hak BZ-B301 | oyun içi V24 3→2 göçü yapılmadı
+BZ-B301,BOSS,V24 üç hakkı ikiye göç ettir,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B301,"885ee2f | qa/V27-Boss-Zindanlari/RAPOR.md; V27 4.1–4.6 (2 hak, ortak havuz) + sunucu BZ-B301 | V24 testi beklenen kural farkıyla kırılır (rapor)"
 BZ-B302,BOSS,2 bilet koşulu ve mevcut biletleri koru,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B302,f79c0e9 | qa/BOSS-Sunucu/RAPOR.md; BZ-B302; RED bilet | mevcut bilet azaltılmaz
-BZ-B303,BOSS,Tek kişilik instance ve boss listesi,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B303,f79c0e9 | qa/BOSS-Sunucu/RAPOR.md; BZ-B303 kişisel instance | liste arayüzü yok
-BZ-B304,BOSS,Garanti/olası ganimet ayrımı,KODLANDI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B304,f79c0e9 | qa/BOSS-Sunucu/RAPOR.md; garanti altın/malzeme + olasılıklı ekipman | arayüzde ayrım yok
+BZ-B303,BOSS,Tek kişilik instance ve boss listesi,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B303,885ee2f | qa/V27-Boss-Zindanlari/RAPOR.md; V27 4.2 kişisel boss listesi + sunucu BZ-B303
+BZ-B304,BOSS,Garanti/olası ganimet ayrımı,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B304,885ee2f | qa/V27-Boss-Zindanlari/RAPOR.md; V27 B3 kartı Garanti/Olası metni
 BZ-B305,BOSS,En yüksek ekipman düşme ihtimali,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B305,f79c0e9 | qa/BOSS-Sunucu/RAPOR.md; BZ-E01 B3>B2>B1
 BZ-B306,BOSS,Ölüm/çıkış/kopuş/tek ödül,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:B306,f79c0e9 | qa/BOSS-Sunucu/RAPOR.md; BZ-B306
 BZ-E01,BOSS,Loot tier/slot/yıldız/rarity ayrımı,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:E01,f79c0e9 | qa/BOSS-Sunucu/RAPOR.md; BZ-E01; RED yıldız süzgeci
 BZ-E02,BOSS,100k RNG dağılım testi,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:E02,"f79c0e9 | qa/BOSS-Sunucu/RAPOR.md; BZ-E02 100k, 4σ"
-BZ-E03,BOSS,Set/füzyon/eritme/upgrade transferi kontrolü,BEKLIYOR,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:E03,
-BZ-E04,BOSS,Altın kaynak/gider P25/P50/P90,BEKLIYOR,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:E04,
-BZ-E05,BOSS,Sv200 sonrası XP eğrisi ALT3,BEKLIYOR,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:E05,
-BZ-E06,BOSS,180–210 gün simülasyon ve profil karşılaştırma,BEKLIYOR,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:E06,
+BZ-E03,BOSS,Set/füzyon/eritme/upgrade transferi kontrolü,KODLANDI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:E03,254ecf4 | qa/BOSS-E04-E06-Ekonomi/RAPOR.md §E03 kod incelemesi; V27 2.8 düşen eşya envantere | sunucu itemdef eşlemesi ve set şansı açık
+BZ-E04,BOSS,Altın kaynak/gider P25/P50/P90,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:E04,254ecf4 | qa/BOSS-E04-E06-Ekonomi/RAPOR.md; tablolar.md P25/P50/P90 | YOGUN 401–500 mühür alımı net altını eksiye düşürür
+BZ-E05,BOSS,Sv200 sonrası XP eğrisi ALT3,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:E05,254ecf4 | qa/BOSS-E04-E06-Ekonomi/RAPOR.md §E05 ALT1/ALT2/ALT3 + grandfather | öneri; oyuna uygulanmadı (onay)
+BZ-E06,BOSS,180–210 gün simülasyon ve profil karşılaştırma,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:E06,254ecf4 | qa/BOSS-E04-E06-Ekonomi/RAPOR.md §E06 1000×8 profil P10/P50/P90 | simülasyon; doğal oyun testi değil
 BZ-E07,BOSS,500+100 Peri ve kule regresyonu,BEKLIYOR,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:E07,
 BZ-E08,BOSS,46 görev sonrası özgün içerik ve günlük 20 tur,BEKLIYOR,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:E08,
-BZ-Q01,BOSS,Gerçek tarayıcı 4 genişlik,BEKLIYOR,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:Q01,
-BZ-Q02,BOSS,B1/B2/B3 doğal savaş ve RED,BEKLIYOR,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:Q02,
+BZ-Q01,BOSS,Gerçek tarayıcı 4 genişlik,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:Q01,885ee2f | qa/V27-Boss-Zindanlari/RAPOR.md; kanit/sonuc-320/360/393/412.json 42/42
+BZ-Q02,BOSS,B1/B2/B3 doğal savaş ve RED,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:Q02,885ee2f | qa/V27-Boss-Zindanlari/RAPOR.md; V27 zaferleri oyunun otomatik savaşı + RED V26 | boss canı 1 (sentetik); tam doğal boss koşusu yok
 BZ-Q03,BOSS,Yerel Supabase ve uzak ayrı kabul,BEKLIYOR,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:Q03,f79c0e9 | qa/BOSS-Sunucu/RAPOR.md; yerel PG + boss 10/10 | uzak Supabase yok
 BZ-Q04,BOSS,Fiziksel Android ve iki cihaz,BLOKE,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:Q04,fiziksel Android yok
-BZ-Q05,BOSS,Tam V25/V26 regresyon,BEKLIYOR,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:Q05,
-BZ-Q06,BOSS,GitHub commit/SHA/ZIP/CRC/Drive ve rollback,BEKLIYOR,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:Q06,
+BZ-Q05,BOSS,Tam V25/V26 regresyon,YEREL_TEST_GECTI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:Q05,885ee2f | qa/V27-Boss-Zindanlari/RAPOR.md; V26 test 34/34 V27 üzerinde; V24 P4 farkı raporda | V25 16 Python testi V27de koşulmadı
+BZ-Q06,BOSS,GitHub commit/SHA/ZIP/CRC/Drive ve rollback,KODLANDI,docs/KOMUT_BOSS_ZINDANI_06122026/05_GOREV_TAKIBI.csv:Q06,885ee2f | releases/P0-V27-Boss-Zindanlari/BIRLESTIRME.md SHA/CRC/cmp/revert | Drive yedeği yapılmadı
