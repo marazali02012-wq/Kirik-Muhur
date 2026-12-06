@@ -1,0 +1,192 @@
+[
+  {
+    "width": 360,
+    "proposal": "lost",
+    "status": "lost",
+    "operation": "abort",
+    "xp": [
+      17,
+      17
+    ],
+    "used": 1,
+    "observed": {
+      "status": "lost",
+      "frame": 13,
+      "left": 149.4800000000001,
+      "wave": 1,
+      "hp": 0,
+      "alive": 2,
+      "seed": 1611878630
+    },
+    "sameReceiptAfterReload": true,
+    "mutatedRewardRejected": true,
+    "mutatedHealthRejected": true,
+    "errors": []
+  },
+  {
+    "width": 360,
+    "status": "lost",
+    "operation": "done",
+    "xp": [
+      17,
+      17
+    ],
+    "used": 1,
+    "observed": {
+      "status": "lost",
+      "frame": 13,
+      "left": 149.4800000000001,
+      "wave": 1,
+      "hp": 0,
+      "alive": 2,
+      "seed": 3922441300
+    },
+    "sameReceiptAfterReload": true,
+    "mutatedRewardRejected": true,
+    "mutatedHealthRejected": true,
+    "errors": []
+  },
+  {
+    "width": 360,
+    "proposal": "lost",
+    "status": "timeout",
+    "operation": "race",
+    "xp": [
+      17,
+      17
+    ],
+    "used": 1,
+    "observed": {
+      "status": "timeout",
+      "frame": 3750,
+      "left": 0,
+      "wave": 1,
+      "hp": 237,
+      "alive": 2,
+      "seed": 1106331242
+    },
+    "sameReceiptAfterReload": true,
+    "mutatedRewardRejected": true,
+    "mutatedHealthRejected": true,
+    "errors": []
+  },
+  {
+    "width": 360,
+    "proposal": "timeout",
+    "status": "timeout",
+    "operation": "done",
+    "xp": [
+      17,
+      17
+    ],
+    "used": 1,
+    "observed": {
+      "status": "timeout",
+      "frame": 3750,
+      "left": 0,
+      "wave": 1,
+      "hp": 237,
+      "alive": 2,
+      "seed": 1423395550
+    },
+    "sameReceiptAfterReload": true,
+    "mutatedRewardRejected": true,
+    "mutatedHealthRejected": true,
+    "errors": []
+  },
+  {
+    "width": 393,
+    "proposal": "lost",
+    "status": "lost",
+    "operation": "close",
+    "xp": [
+      17,
+      17
+    ],
+    "used": 1,
+    "observed": {
+      "status": "lost",
+      "frame": 13,
+      "left": 149.4800000000001,
+      "wave": 1,
+      "hp": 0,
+      "alive": 2,
+      "seed": 3251490920
+    },
+    "sameReceiptAfterReload": true,
+    "mutatedRewardRejected": true,
+    "mutatedHealthRejected": true,
+    "errors": []
+  },
+  {
+    "width": 393,
+    "proposal": "timeout",
+    "status": "timeout",
+    "operation": "abort",
+    "xp": [
+      17,
+      17
+    ],
+    "used": 1,
+    "observed": {
+      "status": "timeout",
+      "frame": 3750,
+      "left": 0,
+      "wave": 1,
+      "hp": 237,
+      "alive": 2,
+      "seed": 73977702
+    },
+    "sameReceiptAfterReload": true,
+    "mutatedRewardRejected": true,
+    "mutatedHealthRejected": true,
+    "errors": []
+  },
+  {
+    "width": 393,
+    "status": "timeout",
+    "operation": "close",
+    "xp": [
+      17,
+      17
+    ],
+    "used": 1,
+    "observed": {
+      "status": "timeout",
+      "frame": 3750,
+      "left": 0,
+      "wave": 1,
+      "hp": 237,
+      "alive": 2,
+      "seed": 1009166860
+    },
+    "sameReceiptAfterReload": true,
+    "mutatedRewardRejected": true,
+    "mutatedHealthRejected": true,
+    "errors": []
+  },
+  {
+    "width": 393,
+    "proposal": "timeout",
+    "status": "lost",
+    "operation": "race",
+    "xp": [
+      17,
+      17
+    ],
+    "used": 1,
+    "observed": {
+      "status": "lost",
+      "frame": 13,
+      "left": 149.4800000000001,
+      "wave": 1,
+      "hp": 0,
+      "alive": 2,
+      "seed": 1903345201
+    },
+    "sameReceiptAfterReload": true,
+    "mutatedRewardRejected": true,
+    "mutatedHealthRejected": true,
+    "errors": []
+  }
+]

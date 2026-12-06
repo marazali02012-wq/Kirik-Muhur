@@ -1,0 +1,35 @@
+{
+  "ordinary": {
+    "width": 393,
+    "mode": "ordinary no-query original route",
+    "reward": 304,
+    "qa_receipt": false,
+    "stock_retry_button": true,
+    "js_errors": []
+  },
+  "previousWinQA": {
+    "width": 393,
+    "mode": "done",
+    "level": 4,
+    "beforeXP": 17,
+    "afterXP": 321,
+    "dailyUsed": 1,
+    "fromFrame": 378,
+    "observed": {
+      "wave": 3,
+      "step": 720,
+      "clock": 121.20000000000331,
+      "seed": 586277384,
+      "foes": 4,
+      "alive": 0
+    },
+    "sameReceiptAfterReload": true,
+    "changedOnly": [
+      "savedAt",
+      "xp",
+      "dungeonInterrupted",
+      "bossLife"
+    ],
+    "errors": []
+  }
+}

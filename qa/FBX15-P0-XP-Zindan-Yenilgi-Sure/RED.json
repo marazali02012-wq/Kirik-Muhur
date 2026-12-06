@@ -1,0 +1,122 @@
+[
+  {
+    "attempted": "lost",
+    "fixture": "initial",
+    "match": false,
+    "start": {
+      "hp": 237,
+      "foes": [
+        126,
+        126
+      ],
+      "left": 150,
+      "seed": 2744747679,
+      "frame": 0
+    },
+    "out": {
+      "hp": 54,
+      "foes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alive": 0,
+      "left": 121.44000000000335,
+      "seed": 1567786520,
+      "frame": 714,
+      "status": "won",
+      "wave": 3
+    },
+    "ms": 28.300000000279397
+  },
+  {
+    "attempted": "timeout",
+    "fixture": "initial",
+    "match": false,
+    "start": {
+      "hp": 237,
+      "foes": [
+        126,
+        126
+      ],
+      "left": 150,
+      "seed": 2212174123,
+      "frame": 0
+    },
+    "out": {
+      "hp": 144,
+      "foes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alive": 0,
+      "left": 121.44000000000335,
+      "seed": 2520468528,
+      "frame": 714,
+      "status": "won",
+      "wave": 3
+    },
+    "ms": 20.799999999813735
+  },
+  {
+    "attempted": "lost",
+    "fixture": "controlled",
+    "match": true,
+    "start": {
+      "hp": 237,
+      "foes": [
+        126,
+        126
+      ],
+      "left": 150,
+      "seed": 3087130466,
+      "frame": 0
+    },
+    "out": {
+      "hp": 0,
+      "foes": [
+        126,
+        96
+      ],
+      "alive": 2,
+      "left": 149.4800000000001,
+      "seed": 4267052052,
+      "frame": 13,
+      "status": "lost",
+      "wave": 1
+    },
+    "ms": 6.199999999720603
+  },
+  {
+    "attempted": "timeout",
+    "fixture": "controlled",
+    "match": true,
+    "start": {
+      "hp": 237,
+      "foes": [
+        126,
+        126
+      ],
+      "left": 150,
+      "seed": 1110405501,
+      "frame": 0
+    },
+    "out": {
+      "hp": 237,
+      "foes": [
+        126,
+        126
+      ],
+      "alive": 2,
+      "left": 0,
+      "seed": 1110405501,
+      "frame": 3750,
+      "status": "timeout",
+      "wave": 1
+    },
+    "ms": 31.299999999813735
+  }
+]
