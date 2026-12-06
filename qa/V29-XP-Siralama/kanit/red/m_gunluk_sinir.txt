@@ -1,0 +1,4 @@
+FAIL 1.1 sınır = Sv500 (günlük sınır yok), v=29 {"born":20794,"bank":0,"v":29,"cap":20}
+FAIL 1.2 tek günde Sv19→150: tamamı işlenir, banka yok {"r":{"xp":41919,"levels":1,"capped":true},"lv":20,"xp":2745,"bank":36603}
+FAIL 1.3 yeniden açılış: aynı seviye/XP, v=29 (çift ölçekleme yok) {"lv":20,"xp":2745,"cap":{"born":20794,"bank":36603,"v":29}}
+SONUC 360 22/25

@@ -42,8 +42,12 @@ Onay gelene kadar mevcut davranış korunur.
 | O27 | Sınav Mührü altın fiyatı Sv×40/Sv×80 yüksek Sv'de geliri aşıyor (YOGUN 401–500 net eksi) | Aynı rapor bulgu 5 | Bant tavanı önerisi | Altın ekonomisi |
 | O28 | V27 test adayının ana `index.html`'e alınması | [V27 raporu](../qa/V27-Boss-Zindanlari/RAPOR.md), [paket](../releases/P0-V27-Boss-Zindanlari/BIRLESTIRME.md): 4 genişlik 44/44, regresyon | Kişisel boss hakkı 3→2, bilet 6→4 oyuncuya görünür değişiklik | Sürüm |
 | O29 | E08 içerik planı: bölge/harita/boss adları, günlük 20 tur ödülleri, Peri hedef süresi | [E08 planı](../qa/BOSS-E08-Icerik/PLAN.md) | Plan; uygulama onaydan sonra | İçerik |
+| O30 | V29 test adayı (tavansız XP, zindan öldürme başı K_z, V29 eğrisi) ana `index.html`'e alınsın mı? O22/O26/O27 V28 önerileri bu komutla **iptal** | [V29 raporu](../qa/V29-XP-Siralama/RAPOR.md), [paket](../releases/P0-V29-XP-Siralama/BIRLESTIRME.md): 4 genişlik 25/25, RED 5/5, regresyon | Onay ya da düzeltme isteği | Tüm oyuncular |
+| O31 | Seviye sıralaması ödül miktarları (açılış ilk 3: unvan/binek/kanat/pet/sandık; haftalık: unvan + sandık) | [SIRALAMA.md](../qa/V29-XP-Siralama/SIRALAMA.md) §5 | Ekonomi simülasyonu sonrası; şimdilik TASLAK kodlar | Ekonomi |
+| O32 | ALT3: 24 saat oynayan profil (Sv500 32 gün) sıralamayı ele geçirir. Önerilen: av XP'si sunucuda doğrulansın (B); haftalıkta azalan getiri (C) | SIRALAMA.md §8 | Ödüllü sıralama canlıya açılmadan karar | Adalet |
+| O33 | Sıralama ekranının oyuna eklenmesi | SIRALAMA.md | 3A–3E aşama kabulünden sonra | Arayüz |
 
 Bekleyen dış koşullar:
 - **Fiziksel Android:** BEKLİYOR. Cihaz erişimi yok; emülasyon sonucu fiziksel test sayılmaz.
 - **Gerçek sunucu / iki cihaz senkronu:** Yerel Supabase yığınında test edildi (iki istemci, tek yazıcı oturum). Bulut projesi ve iki fiziksel cihaz olmadan tamamlandı denmez.
-- **Drive yedeği (V26, V27):** Yapılmadı. 53 MB'lık paket Drive bağlantı aracına içerik olarak geçirilemiyor. Paket GitHub dalında.
+- **Drive yedeği (V26, V27, V29):** Yapılmadı. 53 MB'lık paket Drive bağlantı aracına içerik olarak geçirilemiyor. Paket GitHub dalında.

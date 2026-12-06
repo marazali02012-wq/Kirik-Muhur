@@ -1,0 +1,3 @@
+FAIL 2.1 eski kayıttaki dolu av bütçesi (2850/2850) engellemez: 400×20 XP tamamı {"r":{"g":0,"lv":40,"xp":0,"used":2850,"budget":2850},"o":{"lv":40,"xp":8000}}
+FAIL 2.2 av sayacı istatistik olarak sürer {"g":0,"lv":40,"xp":0,"used":2850,"budget":2850}
+SONUC 360 23/25

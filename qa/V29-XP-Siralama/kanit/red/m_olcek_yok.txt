@@ -1,0 +1,2 @@
+FAIL 3.1 V27 Sv80 kaydı: XP+banka bir kez ölçeklenir, banka seviyeye işlenir (toplam korunur), v=29 {"c":{"lv":80,"xp":3000,"cap":{"born":20693,"bank":12559,"v":29}},"ex":7535,"eb":12559}
+SONUC 360 24/25
