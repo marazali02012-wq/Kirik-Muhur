@@ -1,7 +1,7 @@
 # Kırık Mühür — Güncel çalışma listesi
 
 **Tek güncel iş sırası.** Kullanıcının kesin şartnamesi ve daha yeni açık talimatları üstündür. Tarihsel adaylar üretim kabulü değildir.  
-Aktif dal: `handoff/claude-v30-20261207`. Son doğrulanan geliştirme commit: [01da999](https://github.com/marazali02012-wq/Kirik-Muhur/commit/01da9992471000ca5fae40e6e8ae935c9244931b). Bu dosyanın kendi commit'i oyun sürümünü değiştirmez.
+Aktif dal: `handoff/claude-v30-20261207`. Son QA geliştirme commit: [9b43b10](https://github.com/marazali02012-wq/Kirik-Muhur/commit/9b43b10eecf23d15293e507656b80f6714062776). Bu dosyanın kendi commit'i oyun sürümünü değiştirmez.
 
 | Sıra | Sistem | Durum |
 |---|---|---|
@@ -17,7 +17,7 @@ Aktif dal: `handoff/claude-v30-20261207`. Son doğrulanan geliştirme commit: [0
 | 10 | Savaş Vadisi, kuşatma, lonca ve sunucular arası savaş | BEKLİYOR |
 
 ## Şu an yapılacak tek iş
-1. [Run 47713389883](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/47713389883) gerçek Node 38+15 geçti; RED 7 hata yeniden doğrulandı. Ancak Chromium görev 13 testi başarısız; doğal zincir çalışmadı. Testin seviye ödülü/makbuz başlangıç koşullarını düzelt ve tekrar çalıştır; oyun kodu yalnız gerçek hata bulunursa değişir.
+1. [Run 47713389883](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/47713389883) gerçek Node 38+15 geçti; RED 7 hata yeniden doğrulandı. Ancak Chromium görev 13 testi başarısız; doğal zincir çalışmadı. İlk Chromium kanıtında 360/412 px aday köye canlı girdi (160/180 HP); 4 koşunun da yanlış başarısızlık nedeni Sv9 test kurulumundan gelen gerçek lv335-5 makbuzu ve +150 altın. 9b43b10 ile test düzeltilip dört genişliğe (320/360/393/412) çıkarıldı: yalnız gerçek +150 altın ve tek seviye makbuzuna izin, görev 13 makbuzları değişmez, Bilge Işın'a 48 birimden yakın varış ve rota tamamlanmış olmalı. [Yeni koşu 47715138898](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/47715138898) başlatıldı; 38+15 Node ve RED kontrolü tekrar geçti, gerçek Chromium ve doğal zincir sonucu henüz açık. Oyun HTML'i değişmedi. Yeni koşu başarısızsa gerçek hatayı ayır, düzelt, yeniden test et.
 2. Görev 13 güvenli rota, doğal görev zinciri, ölüm/dirilme, savaş devamı ve kayıt/ödül regresyonu. Fiziksel Android ve gerçek sunucu kabulü açık.
 3. Aşama 1 kabul edilmeden aşama 2'ye geçme.
 
