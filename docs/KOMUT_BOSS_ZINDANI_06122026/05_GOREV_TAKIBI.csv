@@ -1,7 +1,7 @@
 ﻿ID,Gorev,Durum,Commit,Test_kaniti,Acik_risk
 K01,Güncel dal ve eski 106 görevle birleştir,KODLANDI,a9d0efa,05_TAKIP_MATRISI.csv BZ- satırları,kullanıcı kabulü
 K02,Çelişen VIP ve XP kurallarını şartnameye işle,KODLANDI,a9d0efa,şartname + CLAUDE.md VIP dar kural,O17–O22 onay bekler
-K03,Replica alt mekanik kanıt matrisi,BEKLIYOR,,,
+K03,Replica alt mekanik kanıt matrisi,KODLANDI,bu commit,replica/boss_alt_mekanik.csv (21 alt mekanik; kaynak/kanıt düzeyi/kural/kod/fark/test/durum),arayüz ve istemci eşleme satırları BEKLIYOR
 K04,Mevcut boss ve varlık kimliklerini envanterle,YEREL_TEST_GECTI,1864117,qa/BOSS-K04-Envanter/RAPOR.md (çalışma anı dökümü),O23/O24
 S01,Boss/region/loot katalog sürümü,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; qa/BOSS-Sunucu/npm_test.log (45/45),sayılar TASLAK
 S02,Mevcut cüzdan/hak/receipt ile ortak şema,YEREL_TEST_GECTI,f79c0e9,qa/BOSS-Sunucu/RAPOR.md; qa/BOSS-Sunucu/npm_test.log (45/45); ortak add_gold/grant_item/daily_usage/receipt,
