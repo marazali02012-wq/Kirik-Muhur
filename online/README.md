@@ -99,3 +99,8 @@ node test/bench-local.js
 
 - **İstemci:** `KMOnline.create({ enabled:false })` varsayılandır. Bu durumda hiçbir ağ çağrısı yapılmaz ve yerel oyun aynen çalışır.
 - **Test veritabanı:** sırasıyla `db/0004_down.sql`, `db/0003_down.sql`, `db/0002_down.sql`, `db/0001_foundation.down.sql` (zincir 06.12.2026'da dolu veritabanında denendi; 0004 geri alınınca şema 0003 ile birebir aynı). Hepsi oyuncu verisini siler; canlıda çalıştırılmaz.
+
+
+## İstemci v1.3 — hesap ve proje kapsamı (07.12.2026)
+Çevrim içi adaptör etkinleştirilirken `accountId` doğrulanmış Supabase Auth kullanıcı UUID'si ve `url` proje adresi sağlanır. `getAccessToken` aynı hesabın güncel JWT'sini döndürmelidir. Örnek: KMOnline.create({enabled:true, accountId:session.user.id, url:projectUrl, publishableKey, getAccessToken:async()=> (await supabase.auth.getSession()).data.session?.access_token}). Hesap/çıkış değişiminde eski adaptörün UI bağını kes ve yeni oturum için yeni adaptör oluştur. Yerel JWT sub karşılaştırması yalnız yanlış hesapta işlem gönderimini önler; sunucunun imza/kimlik/RLS doğrulamasının yerini almaz.
+Bekleyen işlemler eski anahtardan türetilmiş, URL ve UUID kapsamlı ayrı anahtarda saklanır. Eski sahipsiz ve boş olmayan kuyruk otomatik aktarılmaz, silinmez: KM_LEGACY_PENDING; sahip ve makbuz doğrulanarak ayrı kurtarma gerekir. Boş eski kuyruk engel değildir. Bu değişiklik gerçek Auth ve HTML bağlantısında henüz sınanmadı. Aynı hesapta iki sekmenin eşzamanlı storage yazımları ayrı açık iş.
