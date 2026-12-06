@@ -22,8 +22,7 @@ start() {
 apply() {
   local psql=(psql -h /tmp -p "$PORT" -U postgres -v ON_ERROR_STOP=1 -q)
   "${psql[@]}" -d postgres -c "drop database if exists km_test" -c "create database km_test"
-  for f in "$HERE/db/local/00_supabase_auth_stub.sql" "$HERE"/db/migrations/[0-9]*[0-9]_*.sql "$HERE/db/local/10_seed_test.sql"; do
-    case "$f" in *.down.sql) continue;; esac
+  for f in "$HERE/db/local/00_supabase_auth_stub.sql" "$HERE"/supabase/migrations/*.sql "$HERE/supabase/seed.sql"; do
     "${psql[@]}" -d km_test -f "$f"
   done
 }

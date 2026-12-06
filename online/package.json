@@ -12,7 +12,8 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "pg": "^8.23.1"
+    "pg": "^8.23.1",
+    "supabase": "^3.5.0"
   },
   "private": true
 }

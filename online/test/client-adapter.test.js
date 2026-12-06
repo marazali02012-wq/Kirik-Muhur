@@ -55,7 +55,7 @@ test('kapalı bayrak: hiçbir ağ çağrısı yapılmaz (yerel oyun varsayılan�
 test('N11 yanıt kayboldu (sunucu işledi): ödül dondurulur, makbuzla aynı sonuç, altın bir kez', async () => {
   const uid = await user();
   const ok = mk(uid);
-  const ch = (await ok.createCharacter(1, 'Ayla', 'okcu', 'kadin')).character_id;
+  const ch = (await ok.createCharacter(1, 'Ayla', 'scout', 'f')).character_id;
   const faults = { dropResponse: 1 };
   const c = mk(uid, faults);
   await assert.rejects(c.claimMission(ch, 1), /KM_UNKNOWN/);
@@ -68,7 +68,7 @@ test('N11 yanıt kayboldu (sunucu işledi): ödül dondurulur, makbuzla aynı so
 
 test('N11 istek ulaşmadı: makbuz yok → aynı anahtarla yeniden gönderilir, tek ödül', async () => {
   const uid = await user();
-  const ch = (await mk(uid).createCharacter(1, 'Doruk', 'savasci', 'erkek')).character_id;
+  const ch = (await mk(uid).createCharacter(1, 'Doruk', 'guardian', 'm')).character_id;
   const c = mk(uid, { dropRequest: 1 });
   await assert.rejects(c.claimMission(ch, 1), /KM_UNKNOWN/);
   const [r] = await c.resolvePending();
@@ -79,7 +79,7 @@ test('N11 istek ulaşmadı: makbuz yok → aynı anahtarla yeniden gönderilir, 
 
 test('otomatik yeniden deneme aynı idempotency anahtarını kullanır', async () => {
   const uid = await user();
-  const ch = (await mk(uid).createCharacter(1, 'Eren', 'buyucu', 'erkek')).character_id;
+  const ch = (await mk(uid).createCharacter(1, 'Eren', 'weaver', 'm')).character_id;
   const c = mk(uid, { dropResponse: 1 }, { retries: 2 });
   const r = await c.claimMission(ch, 1);
   assert.equal(r.replayed, true); // 2. deneme sunucudaki ilk makbuzu aldı
@@ -88,7 +88,7 @@ test('otomatik yeniden deneme aynı idempotency anahtarını kullanır', async (
 
 test('kesin sunucu reddi yeniden denenmez ve bekleyen kuyruğa kalmaz', async () => {
   const uid = await user();
-  const ch = (await mk(uid).createCharacter(1, 'Sena', 'okcu', 'kadin')).character_id;
+  const ch = (await mk(uid).createCharacter(1, 'Sena', 'scout', 'f')).character_id;
   const f = bridge(uid);
   const c = KMOnline.create({ enabled: true, url: 'u', publishableKey: 'k', getAccessToken: async () => 't', fetch: f, retries: 3 });
   await assert.rejects(c.claimMission(ch, 2), (e) => e.code === 'KM_LOCKED');
@@ -97,13 +97,42 @@ test('kesin sunucu reddi yeniden denenmez ve bekleyen kuyruğa kalmaz', async ()
 
 test('N13 aynı hesap iki cihaz: aynı görevi eşzamanlı teslim → tek ödül, diğeri KM_ALREADY', async () => {
   const uid = await user();
-  const ch = (await mk(uid).createCharacter(1, 'Toprak', 'savasci', 'erkek')).character_id;
+  const ch = (await mk(uid).createCharacter(1, 'Toprak', 'guardian', 'm')).character_id;
   const d1 = mk(uid), d2 = mk(uid);
   const res = await Promise.allSettled([d1.claimMission(ch, 1), d2.claimMission(ch, 1)]);
   assert.equal(res.filter((r) => r.status === 'fulfilled').length, 1);
   assert.equal(res.find((r) => r.status === 'rejected').reason.code, 'KM_ALREADY');
-  // Cihaz 2 profili eski revizyonla yazamaz.
+  // Tek yazıcı: cihaz 2 oturumu devralınca cihaz 1'in profil yazımı reddedilir.
+  await d1.sessionOpen('cihaz-telefon-01');
   const rev = Number((await pool.query('select revision from public.km_character where id = $1', [ch])).rows[0].revision);
   assert.equal((await d1.saveProfile(ch, rev, { tema: 'koyu' })).ok, true);
+  await d2.sessionOpen('cihaz-tablet-002');
+  assert.equal((await d1.saveProfile(ch, rev + 1, { tema: 'acik' })).error, 'KM_SESSION');
   assert.equal((await d2.saveProfile(ch, rev, { tema: 'acik' })).error, 'KM_STALE');
+  assert.equal((await d2.saveProfile(ch, rev + 1, { tema: 'acik' })).ok, true);
+});
+
+test('Koşu izleyici: ara kayıt yanıtı kaybolsa da olay iki kez sayılmaz; devam sunucu durumundan', async () => {
+  await pool.query(`insert into km_private.clock(id, offset_s) values (true, 0) on conflict (id) do update set offset_s = 0`);
+  const uid = await user();
+  const ch = (await mk(uid).createCharacter(1, 'Kaan', 'guardian', 'm')).character_id;
+  const faults = { dropResponse: 0 };
+  const c = mk(uid, faults);
+  const run = await c.runReserve(ch, 'xp_zindan', 1);
+  const tr = c.runTracker(run.run_id);
+  const setClock = (s) => pool.query(`update km_private.clock set offset_s = $1`, [s]);
+  tr.push({ w: 1, i: 0, t: 1700 }); tr.push({ w: 1, i: 1, t: 1700 });
+  await setClock(5);
+  faults.dropResponse = 1;
+  await assert.rejects(tr.flush());                // sunucu kabul etti ama yanıt kayboldu
+  tr.push({ w: 2, i: 0, t: 4000 }); tr.push({ w: 2, i: 1, t: 4000 }); tr.push({ w: 2, i: 2, t: 4000 });
+  const r = await tr.flush();                       // önce durumu sorar, yalnız yeni 3 olayı gönderir
+  assert.equal(r.rejected_reason, null); assert.equal(r.kills, 5); assert.equal(tr.acked, 5);
+  // Uygulama kapandı → yeni izleyici sunucu durumundan devam eder
+  const st = await c.runState(run.run_id);
+  assert.deepEqual([st.kills, st.wave, st.status], [5, 3, 'active']);
+  await setClock(150);
+  const f = await c.runFinish(run.run_id, 'victory', []);
+  assert.equal(f.kills, 5); assert.equal(Number(f.xp_added), 5 * 8);
+  await setClock(0);
 });

@@ -8,7 +8,7 @@
 })(typeof self !== 'undefined' ? self : this, function () {
   'use strict';
   const PENDING_KEY = 'kirikMuhurOnlinePendingV1'; // oyun kayıt anahtarlarından ayrı
-  const MUTATING = new Set(['km_create_character', 'km_claim_mission', 'km_run_reserve', 'km_run_finish']);
+  const MUTATING = new Set(['km_create_character', 'km_claim_mission', 'km_run_reserve', 'km_run_finish', 'km_peri_ascend', 'km_import_commit']);
 
   function uuid() {
     if (typeof crypto !== 'undefined' && crypto.randomUUID) return crypto.randomUUID();
@@ -85,6 +85,37 @@
       return out;
     }
 
+    let sessionEpoch = null;
+
+    // Koşu izleyici: öldürme olayları ({w,i,t}) oyun içinde biriktirilir, ara kayıtla gerçek zamanda gönderilir.
+    // Sunucu olayları sırayla doğrular ve kabul ettiği sayıyı döndürür; gönderilemeyen olaylar bir sonraki
+    // gönderime kalır. Bağlantı belirsizse sunucu durumundan (kills) devam edilir → aynı olay iki kez sayılmaz.
+    function runTracker(runId) {
+      const events = []; let acked = 0; let unsure = false; let rejected = null;
+      async function sync() {
+        if (unsure) { const st = await raw('km_run_state', { p_run: runId }); acked = Math.min(events.length, st.kills); unsure = false; }
+      }
+      return {
+        push(e) { events.push({ w: e.w, i: e.i, t: Math.max(0, Math.round(e.t)) }); },
+        get acked() { return acked; },
+        get rejected() { return rejected; },
+        async flush() {
+          await sync();
+          const batch = events.slice(acked, acked + 400);
+          if (!batch.length) return { accepted: 0 };
+          try {
+            const r = await raw('km_run_checkpoint', { p_run: runId, p_events: batch });
+            acked += r.accepted; if (r.rejected_reason) { rejected = r.rejected_reason; events.length = acked; }
+            return r;
+          } catch (e) { if (!e.definitive) unsure = true; throw e; }
+        },
+        async finish(outcome) {
+          await sync();
+          return call('km_run_finish', { p_run: runId, p_outcome: outcome, p_events: events.slice(acked, acked + 400) });
+        },
+      };
+    }
+
     return {
       get status() { return status; },
       get enabled() { return o.enabled; },
@@ -93,11 +124,19 @@
       createCharacter: (slot, name, cls, gender) => call('km_create_character', { p_slot: slot, p_name: name, p_class: cls, p_gender: gender }),
       claimMission: (characterId, missionId) => call('km_claim_mission', { p_character: characterId, p_mission: missionId }),
       runReserve: (characterId, code, difficulty) => call('km_run_reserve', { p_character: characterId, p_code: code, p_difficulty: difficulty }),
-      runFinish: (runId, outcome, kills) => call('km_run_finish', { p_run: runId, p_outcome: outcome, p_kills: kills }),
-      saveProfile: (characterId, expectedRevision, profile) => raw('km_save_profile', { p_character: characterId, p_expected_revision: expectedRevision, p_profile: profile }),
+      runFinish: (runId, outcome, events) => call('km_run_finish', { p_run: runId, p_outcome: outcome, p_events: events || [] }),
+      runCheckpoint: (runId, events) => raw('km_run_checkpoint', { p_run: runId, p_events: events }),
+      runState: (runId) => raw('km_run_state', { p_run: runId }),
+      runTracker,
+      periAscend: (characterId) => call('km_peri_ascend', { p_character: characterId }),
+      importPreview: (save) => raw('km_import_preview', { p_save: save }),
+      importCommit: (slot, save) => call('km_import_commit', { p_slot: slot, p_save: save }),
+      async sessionOpen(deviceId) { const r = await raw('km_session_open', { p_device: deviceId }); sessionEpoch = r.epoch; return r; },
+      get sessionEpoch() { return sessionEpoch; },
+      saveProfile: (characterId, expectedRevision, profile) => raw('km_save_profile', { p_character: characterId, p_expected_revision: expectedRevision, p_profile: profile, p_session_epoch: sessionEpoch }),
       resolvePending,
       pendingCount: () => Object.keys(pending()).length,
     };
   }
-  return { create, PENDING_KEY, version: 1 };
+  return { create, PENDING_KEY, version: '1.1' };
 });

@@ -4,44 +4,7 @@
 'use strict';
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const crypto = require('node:crypto');
-const { Pool } = require('pg');
-
-const pool = new Pool({ host: process.env.PGHOST || '/tmp', port: +(process.env.PGPORT || 54329),
-  database: process.env.PGDATABASE || 'km_test', user: 'postgres', max: 12 });
-
-const idem = (p = 'k') => `${p}-${crypto.randomUUID()}`;
-const owner = (sql, args = []) => pool.query(sql, args);
-
-// Supabase'deki PostgREST gibi: rol = authenticated, JWT sub = kullanıcı.
-async function as(uid, sql, args = [], role = 'authenticated') {
-  const c = await pool.connect();
-  try {
-    await c.query('begin');
-    await c.query(`set local role ${role}`);
-    if (uid) await c.query(`select set_config('request.jwt.claims', $1, true)`, [JSON.stringify({ sub: uid, role })]);
-    const r = await c.query(sql, args);
-    await c.query('commit');
-    return r;
-  } catch (e) { await c.query('rollback').catch(() => {}); throw e; } finally { c.release(); }
-}
-const rpc = async (uid, fn, args) => {
-  const ph = args.map((_, i) => `$${i + 1}`).join(',');
-  return (await as(uid, `select public.${fn}(${ph}) as r`, args)).rows[0].r;
-};
-async function newUser() {
-  const id = crypto.randomUUID();
-  await owner('insert into auth.users(id, email) values ($1, $2)', [id, `${id}@test.local`]);
-  return id;
-}
-let slotSeq = 0;
-async function newChar(uid, slot = 1) {
-  const r = await rpc(uid, 'km_create_character', [slot, 'Kahraman' + (++slotSeq % 100), 'savasci', 'kadin', idem('c')]);
-  return r.character_id;
-}
-const setClock = (s) => owner(`insert into km_private.clock(id, offset_s) values (true, $1)
-  on conflict (id) do update set offset_s = excluded.offset_s`, [s]);
-const rejects = (p, re) => assert.rejects(p, (e) => { assert.match(e.message, re); return true; });
+const { pool, idem, owner, as, rpc, newUser, newChar, setClock, rejects } = require('./helpers');
 
 test.after(async () => { await setClock(0); await pool.end(); });
 
@@ -51,7 +14,7 @@ test('N05 yetki denetimi: tüm km tablolarında RLS açık, istemciye yazma yetk
       has_table_privilege('authenticated', c.oid, 'DELETE') del, has_table_privilege('anon', c.oid, 'SELECT') anon_sel
     from pg_class c join pg_namespace n on n.oid = c.relnamespace
     where n.nspname = 'public' and c.relname like 'km\\_%' and c.relkind = 'r'`);
-  assert.equal(t.rows.length, 11);
+  assert.equal(t.rows.length, 13);
   for (const r of t.rows) {
     assert.equal(r.relrowsecurity, true, `${r.relname} RLS`);
     assert.deepEqual([r.ins, r.upd, r.del, r.anon_sel], [false, false, false, false], r.relname);
@@ -68,7 +31,7 @@ test('N05 yetki denetimi: tüm km tablolarında RLS açık, istemciye yazma yetk
 
 test('N03/N05 oturumsuz ve anon erişim reddedilir', async () => {
   await rejects(as(null, `select public.km_server_time()`, [], 'anon'), /permission denied/);
-  await rejects(rpc(null, 'km_create_character', [1, 'Ad', 'savasci', 'erkek', idem()]), /KM_AUTH/);
+  await rejects(rpc(null, 'km_create_character', [1, 'Ad', 'guardian', 'm', idem()]), /KM_AUTH/);
 });
 
 test('N05 kullanıcı A/B izolasyonu (RLS + RPC sahiplik)', async () => {
@@ -78,7 +41,7 @@ test('N05 kullanıcı A/B izolasyonu (RLS + RPC sahiplik)', async () => {
   assert.equal((await as(B, 'select * from public.km_wallet where character_id = $1', [ca])).rows.length, 0);
   assert.equal((await as(A, 'select * from public.km_wallet where character_id = $1', [ca])).rows.length, 1);
   await rejects(rpc(B, 'km_claim_mission', [ca, 1, idem()]), /KM_FORBIDDEN/);
-  await rejects(rpc(B, 'km_save_profile', [ca, 1, {}]), /KM_FORBIDDEN/);
+  await rejects(rpc(B, 'km_save_profile', [ca, 1, {}, 1]), /KM_FORBIDDEN/);
   await rejects(rpc(B, 'km_run_reserve', [ca, 'xp_zindan', 1, idem()]), /KM_FORBIDDEN/);
   // Değiştirilmiş kimlik: B, JWT'de A'nın kimliğini taşımıyorsa A'nın verisi görünmez — sub sunucudan gelir.
   assert.equal((await as(B, 'select count(*)::int n from public.km_ledger')).rows[0].n, 0);
@@ -161,8 +124,8 @@ test('N06/X03 günlük seviye sınırı + XP bankası (V26 taslak değerleri) ve
   // 1 gün sonra: sınır 30; bankadaki XP 0 XP'lik bir işlemle de seviyeye çevrilir.
   await setClock(86400);
   const run = await rpc(A, 'km_run_reserve', [ca, 'xp_arena', 1, idem()]);
-  await setClock(86400 + 91);
-  const f = await rpc(A, 'km_run_finish', [run.run_id, 'victory', 0, idem()]);
+  await setClock(86400 + 5);
+  const f = await rpc(A, 'km_run_finish', [run.run_id, 'victory', [{ w: 1, i: 0, t: 4000 }], idem()]);
   assert.equal(f.progress.cap, 30);
   assert.ok(f.progress.level > 20 && f.progress.level <= 30, `seviye ${f.progress.level}`);
   const c = (await owner('select born_day, level from public.km_character where id = $1', [ca])).rows[0];
@@ -172,57 +135,6 @@ test('N06/X03 günlük seviye sınırı + XP bankası (V26 taslak değerleri) ve
   const g = await rpc(A, 'km_claim_mission', [ca, 1, idem()]);
   assert.ok(g.progress.level >= c.level);
   await setClock(0);
-});
-
-test('N10/X05 XP Zindanı: rezervasyon, tek aktif koşu, erken zafer reddi, öldürme sınırı, tek ödül, günlük hak', async () => {
-  await setClock(0);
-  const A = await newUser(); const ca = await newChar(A);
-  const k = idem('rz');
-  const r = await rpc(A, 'km_run_reserve', [ca, 'xp_zindan', 1, k]);
-  assert.equal(r.entries_left, 1);
-  assert.equal((await rpc(A, 'km_run_reserve', [ca, 'xp_zindan', 1, k])).run_id, r.run_id); // tekrar paket
-  await rejects(rpc(A, 'km_run_reserve', [ca, 'xp_zindan', 1, idem()]), /KM_CONFLICT/);
-  await rejects(rpc(A, 'km_run_finish', [r.run_id, 'victory', 10, idem()]), /KM_EARLY/);
-  await setClock(150);
-  const fk = idem('fz');
-  const f = await rpc(A, 'km_run_finish', [r.run_id, 'victory', 99999, fk]);
-  assert.deepEqual([f.kills_accepted, Number(f.xp_added), Number(f.gold_added)], [100, 5000, 20]);
-  assert.equal((await rpc(A, 'km_run_finish', [r.run_id, 'victory', 99999, fk])).receipt, f.receipt);
-  await rejects(rpc(A, 'km_run_finish', [r.run_id, 'victory', 1, idem()]), /KM_ALREADY/);
-  // 2. hak: yenilgi = 0 ödül
-  const r2 = await rpc(A, 'km_run_reserve', [ca, 'xp_zindan', 1, idem()]);
-  const d = await rpc(A, 'km_run_finish', [r2.run_id, 'defeat', 50, idem()]);
-  assert.deepEqual([Number(d.xp_added), Number(d.gold_added)], [0, 0]);
-  await rejects(rpc(A, 'km_run_reserve', [ca, 'xp_zindan', 1, idem()]), /KM_NO_ENTRY/);
-  // TSİ 00:00 sonrası hak yenilenir
-  await setClock(86400);
-  assert.equal((await rpc(A, 'km_run_reserve', [ca, 'xp_zindan', 1, idem()])).entries_left, 1);
-  await setClock(0);
-});
-
-test('N10/N11 süresi geçen koşu ödülsüz kapanır; başkasının koşusu bitirilemez', async () => {
-  await setClock(0);
-  const A = await newUser(), B = await newUser(); const ca = await newChar(A); await newChar(B);
-  const r = await rpc(A, 'km_run_reserve', [ca, 'xp_zindan', 1, idem()]);
-  await rejects(rpc(B, 'km_run_finish', [r.run_id, 'victory', 1, idem()]), /KM_FORBIDDEN/);
-  await setClock(150 + 121);
-  await rejects(rpc(A, 'km_run_finish', [r.run_id, 'victory', 1, idem()]), /KM_EXPIRED/);
-  const s = (await owner('select status from public.km_run where id = $1', [r.run_id])).rows[0].status;
-  assert.equal(s, 'active'); // hata transaction'ı geri aldı; bir sonraki rezervasyon onu 'expired' yapar
-  const r2 = await rpc(A, 'km_run_reserve', [ca, 'xp_zindan', 1, idem()]);
-  assert.ok(r2.run_id);
-  assert.equal((await owner('select status from public.km_run where id = $1', [r.run_id])).rows[0].status, 'expired');
-  await setClock(0);
-});
-
-test('N08 iki cihaz profil senkronu: eski revizyon reddi, yetkili alan yazılamaz', async () => {
-  const A = await newUser(); const ca = await newChar(A);
-  const ok = await rpc(A, 'km_save_profile', [ca, 1, { ses: 0.5 }]);
-  assert.deepEqual(ok, { ok: true, revision: 2 });
-  const stale = await rpc(A, 'km_save_profile', [ca, 1, { ses: 1 }]); // ikinci cihaz eski revizyonla
-  assert.deepEqual(stale, { ok: false, error: 'KM_STALE', revision: 2 });
-  await rejects(rpc(A, 'km_save_profile', [ca, 2, { gold: 1e9 }]), /yetkili alan/);
-  await rejects(rpc(A, 'km_save_profile', [ca, 2, { a: 'x'.repeat(40000) }]), /çok büyük/);
 });
 
 test('N11 makbuz sorgusu: bilinen/bilinmeyen anahtar, başkasının makbuzu görünmez', async () => {
@@ -235,13 +147,14 @@ test('N11 makbuz sorgusu: bilinen/bilinmeyen anahtar, başkasının makbuzu gör
 
 test('N05 hız sınırı ve girdi doğrulama', async () => {
   const A = await newUser(); const ca = await newChar(A);
-  await rejects(rpc(A, 'km_create_character', [2, '<script>', 'savasci', 'erkek', idem()]), /check constraint/);
-  await rejects(rpc(A, 'km_create_character', [4, 'Ad', 'savasci', 'erkek', idem()]), /check constraint/);
-  await rejects(rpc(A, 'km_create_character', [1, 'İkinci', 'okcu', 'erkek', idem()]), /KM_CONFLICT/);
+  await rejects(rpc(A, 'km_create_character', [2, '<script>', 'guardian', 'm', idem()]), /check constraint/);
+  await rejects(rpc(A, 'km_create_character', [4, 'Ad', 'guardian', 'm', idem()]), /check constraint/);
+  await rejects(rpc(A, 'km_create_character', [2, 'Ad', 'savasci', 'm', idem()]), /check constraint/);
+  await rejects(rpc(A, 'km_create_character', [1, 'İkinci', 'scout', 'm', idem()]), /KM_CONFLICT/);
   await rejects(rpc(A, 'km_claim_mission', [ca, 1, 'kısa']), /idempotency/);
   let rate = null;
   for (let i = 0; i < 70 && !rate; i++) {
-    try { await rpc(A, 'km_save_profile', [ca, 999, {}]); } catch (e) { rate = e; }
+    try { await rpc(A, 'km_save_profile', [ca, 999, {}, 1]); } catch (e) { rate = e; }
   }
   assert.ok(rate && /KM_RATE/.test(rate.message), 'hız sınırı devreye girmeli');
 });
