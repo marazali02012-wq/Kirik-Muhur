@@ -2,7 +2,7 @@
 
 **Durum:** GELISTIRILIYOR. Yerel testler geçti; gerçek bir Supabase test projesi yok.
 
-- Birim ve DB testleri: 33/33, yerel PostgreSQL 16 üzerinde.
+- Birim ve DB testleri: 35/35, yerel PostgreSQL 16 üzerinde.
 - Uçtan uca testler: 7/7, **gerçek yerel Supabase yığını** üzerinde (GoTrue, PostgREST, Kong) ve HTTP ile.
 - Bulut test projesi, iki fiziksel cihaz ve oyun HTML'ine bağlantı henüz yok; bu yüzden A0 kapanmadı.
 
@@ -66,7 +66,7 @@ Bu klasör oyunu değiştirmez. `index.html` ve kayıt anahtarları dokunulmadan
 ```bash
 cd online
 npm ci
-npm test              # geçici yerel PG16 (port 54329) + migration + seed, 33 test
+npm test              # geçici yerel PG16 (port 54329) + migration + seed, 35 test
 npx supabase start    # Docker gerekir; gerçek yerel Supabase yığını (API 54321)
 npx supabase db reset # migration + seed.sql
 npm run test:e2e      # yalnız publishable anahtar ile HTTP testleri, 7 test
@@ -77,6 +77,19 @@ node test/bench-local.js
 - Migration'lar `supabase/migrations/` altındadır. Bir test projesine yalnız bunlar uygulanır.
 - `supabase/seed.sql` ve `db/local/*` yalnız testte kullanılır; canlıya uygulanmaz.
 - `test-v1` içerik satırları gerçek oyun içeriği değildir.
+
+## İçerik dışa aktarımı (N16 hazırlığı)
+
+`node tools/export-missions.js <index.html> <content_version> [--json]`
+
+- Oyundaki hikâye görev tablosunu okur: `KM323_STORY` ve sonraki `push` eklemeleri. Seviye kapısını `KM3130_GATES[görevSırası]` tablosundan alır.
+- Çıktı, sunucu içerik tablosuna (`km_content_mission`) yazılacak SQL'dir.
+- HTML değişmez. Dizi metni global'siz bir `vm` bağlamında değerlendirilir.
+- V26 çıktısı: [content/v26-a01dd0bf.missions.sql](content/v26-a01dd0bf.missions.sql).
+  - 46 görev, 14 seviye kapısı.
+  - Tarayıcıda oyunun çalışma anındaki tabloyla 46/46 eşit.
+- Şemada henüz olmayan iki alan SQL yorumunda kalır: ruh tozu (`material`) ve güç kapısı (`power`).
+- Bu dosya bir içerik sürümü oluşturur ama **etkinleştirmez** (`active` kalmaz). Etkinleştirmek bir yayın kararıdır.
 
 ## Geri dönüş
 

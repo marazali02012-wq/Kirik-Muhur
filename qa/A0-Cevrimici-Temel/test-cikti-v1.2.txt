@@ -7,207 +7,235 @@ TAP version 13
 # Subtest: kapalı bayrak: hiçbir ağ çağrısı yapılmaz (yerel oyun varsayılanı)
 ok 1 - kapalı bayrak: hiçbir ağ çağrısı yapılmaz (yerel oyun varsayılanı)
   ---
-  duration_ms: 1.400897
+  duration_ms: 1.389351
   type: 'test'
   ...
 # Subtest: N11 yanıt kayboldu (sunucu işledi): ödül dondurulur, makbuzla aynı sonuç, altın bir kez
 ok 2 - N11 yanıt kayboldu (sunucu işledi): ödül dondurulur, makbuzla aynı sonuç, altın bir kez
   ---
-  duration_ms: 28.865747
+  duration_ms: 25.42551
   type: 'test'
   ...
 # Subtest: N11 istek ulaşmadı: makbuz yok → aynı anahtarla yeniden gönderilir, tek ödül
 ok 3 - N11 istek ulaşmadı: makbuz yok → aynı anahtarla yeniden gönderilir, tek ödül
   ---
-  duration_ms: 9.60578
+  duration_ms: 7.381264
   type: 'test'
   ...
 # Subtest: otomatik yeniden deneme aynı idempotency anahtarını kullanır
 ok 4 - otomatik yeniden deneme aynı idempotency anahtarını kullanır
   ---
-  duration_ms: 8.539634
+  duration_ms: 6.788611
   type: 'test'
   ...
 # Subtest: kesin sunucu reddi yeniden denenmez ve bekleyen kuyruğa kalmaz
 ok 5 - kesin sunucu reddi yeniden denenmez ve bekleyen kuyruğa kalmaz
   ---
-  duration_ms: 5.688114
+  duration_ms: 4.464076
   type: 'test'
   ...
 # Subtest: N13 aynı hesap iki cihaz: aynı görevi eşzamanlı teslim → tek ödül, diğeri KM_ALREADY
 ok 6 - N13 aynı hesap iki cihaz: aynı görevi eşzamanlı teslim → tek ödül, diğeri KM_ALREADY
   ---
-  duration_ms: 21.170483
+  duration_ms: 28.411742
   type: 'test'
   ...
 # Subtest: Koşu izleyici: ara kayıt yanıtı kaybolsa da olay iki kez sayılmaz; devam sunucu durumundan
 ok 7 - Koşu izleyici: ara kayıt yanıtı kaybolsa da olay iki kez sayılmaz; devam sunucu durumundan
   ---
-  duration_ms: 25.20823
+  duration_ms: 31.484883
+  type: 'test'
+  ...
+# usage: export-missions.js <index.html> <content_version> [--json]
+# /home/user/km/online/tools/export-missions.js:38
+#   for (const f of ['xp', 'coin']) if (!Number.isSafeInteger(m[f]) || m[f] < 0) throw Error(`görev ${k + 1}: geçersiz ${f}`);
+#                                                                                ^
+# Error: görev 1: geçersiz xp
+#     at /home/user/km/online/tools/export-missions.js:38:86
+#     at Array.map (<anonymous>)
+#     at Object.<anonymous> (/home/user/km/online/tools/export-missions.js:37:20)
+#     at Module._compile (node:internal/modules/cjs/loader:1781:14)
+#     at Object..js (node:internal/modules/cjs/loader:1913:10)
+#     at Module.load (node:internal/modules/cjs/loader:1505:32)
+#     at Function._load (node:internal/modules/cjs/loader:1309:12)
+#     at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+#     at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+#     at node:internal/main/run_main_module:36:49
+# Node.js v22.23.5
+# Subtest: N16 dışa aktarım: taban + push + kapılar doğru sırayla, dizgi içindeki parantezler bozmaz
+ok 8 - N16 dışa aktarım: taban + push + kapılar doğru sırayla, dizgi içindeki parantezler bozmaz
+  ---
+  duration_ms: 100.313158
+  type: 'test'
+  ...
+# Subtest: N16 dışa aktarım: üretilen SQL uygulanır, tekrar uygulanabilir; sunucu ödülü ve seviye kapısı tablodan
+ok 9 - N16 dışa aktarım: üretilen SQL uygulanır, tekrar uygulanabilir; sunucu ödülü ve seviye kapısı tablodan
+  ---
+  duration_ms: 62.152918
   type: 'test'
   ...
 # Subtest: N05 yetki denetimi: tüm km tablolarında RLS açık, istemciye yazma yetkisi yok, definer fonksiyonlarda sabit search_path
-ok 8 - N05 yetki denetimi: tüm km tablolarında RLS açık, istemciye yazma yetkisi yok, definer fonksiyonlarda sabit search_path
+ok 10 - N05 yetki denetimi: tüm km tablolarında RLS açık, istemciye yazma yetkisi yok, definer fonksiyonlarda sabit search_path
   ---
-  duration_ms: 14.032355
+  duration_ms: 17.273632
   type: 'test'
   ...
 # Subtest: N03/N05 oturumsuz ve anon erişim reddedilir
-ok 9 - N03/N05 oturumsuz ve anon erişim reddedilir
+ok 11 - N03/N05 oturumsuz ve anon erişim reddedilir
   ---
-  duration_ms: 5.405443
+  duration_ms: 5.802313
   type: 'test'
   ...
 # Subtest: N05 kullanıcı A/B izolasyonu (RLS + RPC sahiplik)
-ok 10 - N05 kullanıcı A/B izolasyonu (RLS + RPC sahiplik)
+ok 12 - N05 kullanıcı A/B izolasyonu (RLS + RPC sahiplik)
   ---
-  duration_ms: 16.457948
+  duration_ms: 16.764519
   type: 'test'
   ...
 # Subtest: N05/K09 doğrudan wallet/XP/eşya yazma ve özel fonksiyon çağrısı reddedilir
-ok 11 - N05/K09 doğrudan wallet/XP/eşya yazma ve özel fonksiyon çağrısı reddedilir
+ok 13 - N05/K09 doğrudan wallet/XP/eşya yazma ve özel fonksiyon çağrısı reddedilir
   ---
-  duration_ms: 8.221599
+  duration_ms: 7.936141
   type: 'test'
   ...
 # Subtest: N09 görev teslimi: sunucu ödülü, tek makbuz, tekrar paket aynı makbuz, ikinci teslim reddi
-ok 12 - N09 görev teslimi: sunucu ödülü, tek makbuz, tekrar paket aynı makbuz, ikinci teslim reddi
+ok 14 - N09 görev teslimi: sunucu ödülü, tek makbuz, tekrar paket aynı makbuz, ikinci teslim reddi
   ---
-  duration_ms: 22.175023
+  duration_ms: 20.741247
   type: 'test'
   ...
 # Subtest: N09 görev kapıları: önceki görev ve seviye şartı
-ok 13 - N09 görev kapıları: önceki görev ve seviye şartı
+ok 15 - N09 görev kapıları: önceki görev ve seviye şartı
   ---
-  duration_ms: 9.37828
+  duration_ms: 9.842866
   type: 'test'
   ...
 # Subtest: N08/N13 yarış: aynı görev için 6 eşzamanlı farklı istek → tam 1 ödül
-ok 14 - N08/N13 yarış: aynı görev için 6 eşzamanlı farklı istek → tam 1 ödül
+ok 16 - N08/N13 yarış: aynı görev için 6 eşzamanlı farklı istek → tam 1 ödül
   ---
-  duration_ms: 21.524483
+  duration_ms: 17.686767
   type: 'test'
   ...
 # Subtest: N08/N13 yarış: aynı idempotency anahtarıyla 6 eşzamanlı istek → aynı makbuz, tek ödül
-ok 15 - N08/N13 yarış: aynı idempotency anahtarıyla 6 eşzamanlı istek → aynı makbuz, tek ödül
+ok 17 - N08/N13 yarış: aynı idempotency anahtarıyla 6 eşzamanlı istek → aynı makbuz, tek ödül
   ---
-  duration_ms: 16.888919
+  duration_ms: 16.301777
   type: 'test'
   ...
 # Subtest: N09/K04 atomiklik: ödülün ortasında hata → kısmi XP/altın/makbuz kalmaz
-ok 16 - N09/K04 atomiklik: ödülün ortasında hata → kısmi XP/altın/makbuz kalmaz
+ok 18 - N09/K04 atomiklik: ödülün ortasında hata → kısmi XP/altın/makbuz kalmaz
   ---
-  duration_ms: 10.068402
+  duration_ms: 13.094824
   type: 'test'
   ...
 # Subtest: N06/X03 günlük seviye sınırı + XP bankası (V26 taslak değerleri) ve gün geçişi
-ok 17 - N06/X03 günlük seviye sınırı + XP bankası (V26 taslak değerleri) ve gün geçişi
+ok 19 - N06/X03 günlük seviye sınırı + XP bankası (V26 taslak değerleri) ve gün geçişi
   ---
-  duration_ms: 21.14809
+  duration_ms: 23.416681
   type: 'test'
   ...
 # Subtest: N11 makbuz sorgusu: bilinen/bilinmeyen anahtar, başkasının makbuzu görünmez
-ok 18 - N11 makbuz sorgusu: bilinen/bilinmeyen anahtar, başkasının makbuzu görünmez
+ok 20 - N11 makbuz sorgusu: bilinen/bilinmeyen anahtar, başkasının makbuzu görünmez
   ---
-  duration_ms: 6.952546
+  duration_ms: 7.75008
   type: 'test'
   ...
 # Subtest: N05 hız sınırı ve girdi doğrulama
-ok 19 - N05 hız sınırı ve girdi doğrulama
+ok 21 - N05 hız sınırı ve girdi doğrulama
   ---
-  duration_ms: 74.646961
+  duration_ms: 95.900586
   type: 'test'
   ...
 # Subtest: X05 öldürme başına XP: sunucu formülü 1–500 × 4 zorlukta istemci V26 formülüyle aynı
-ok 20 - X05 öldürme başına XP: sunucu formülü 1–500 × 4 zorlukta istemci V26 formülüyle aynı
+ok 22 - X05 öldürme başına XP: sunucu formülü 1–500 × 4 zorlukta istemci V26 formülüyle aynı
   ---
-  duration_ms: 22.589949
+  duration_ms: 26.360813
   type: 'test'
   ...
 # Subtest: Savaş doğrulaması: gerçekçi olaylar kabul, sunucu öldürme sayısını kendisi sayar, XP = öldürme × V26 değeri
-ok 21 - Savaş doğrulaması: gerçekçi olaylar kabul, sunucu öldürme sayısını kendisi sayar, XP = öldürme × V26 değeri
+ok 23 - Savaş doğrulaması: gerçekçi olaylar kabul, sunucu öldürme sayısını kendisi sayar, XP = öldürme × V26 değeri
   ---
-  duration_ms: 35.564444
+  duration_ms: 38.604448
   type: 'test'
   ...
 # Subtest: Savaş doğrulaması: uydurma olaylar reddedilir (çok hızlı, tekrar, dalga atlama, gelecekteki zaman, olmayan düşman)
-ok 22 - Savaş doğrulaması: uydurma olaylar reddedilir (çok hızlı, tekrar, dalga atlama, gelecekteki zaman, olmayan düşman)
+ok 24 - Savaş doğrulaması: uydurma olaylar reddedilir (çok hızlı, tekrar, dalga atlama, gelecekteki zaman, olmayan düşman)
   ---
-  duration_ms: 52.926036
+  duration_ms: 66.834552
   type: 'test'
   ...
 # Subtest: Savaş doğrulaması: 99999 öldürme iddiası → yalnız doğrulanabilen kadar; olay göndermeyen 0 XP alır
-ok 23 - Savaş doğrulaması: 99999 öldürme iddiası → yalnız doğrulanabilen kadar; olay göndermeyen 0 XP alır
+ok 25 - Savaş doğrulaması: 99999 öldürme iddiası → yalnız doğrulanabilen kadar; olay göndermeyen 0 XP alır
   ---
-  duration_ms: 215.189748
+  duration_ms: 262.799156
   type: 'test'
   ...
 # Subtest: Savaş doğrulaması: üst sınır seviyeye göre — Sv1 kahraman 150 sn'de en çok N dalga temizleyebilir
-ok 24 - Savaş doğrulaması: üst sınır seviyeye göre — Sv1 kahraman 150 sn'de en çok N dalga temizleyebilir
+ok 26 - Savaş doğrulaması: üst sınır seviyeye göre — Sv1 kahraman 150 sn'de en çok N dalga temizleyebilir
   ---
-  duration_ms: 10.280552
+  duration_ms: 11.91981
   type: 'test'
   ...
 # Subtest: X05 kurallar: erken zafer reddi, yenilgi/çıkış 0, tekrar paket aynı makbuz, iki hak, TSİ gün geçişi
-ok 25 - X05 kurallar: erken zafer reddi, yenilgi/çıkış 0, tekrar paket aynı makbuz, iki hak, TSİ gün geçişi
+ok 27 - X05 kurallar: erken zafer reddi, yenilgi/çıkış 0, tekrar paket aynı makbuz, iki hak, TSİ gün geçişi
   ---
-  duration_ms: 32.536591
+  duration_ms: 41.532335
   type: 'test'
   ...
 # Subtest: X06 XP Arenası: rakibin doğrulanmış ölümü olmadan zafer yok; zafer ödülü V25 formülü
-ok 26 - X06 XP Arenası: rakibin doğrulanmış ölümü olmadan zafer yok; zafer ödülü V25 formülü
+ok 28 - X06 XP Arenası: rakibin doğrulanmış ölümü olmadan zafer yok; zafer ödülü V25 formülü
   ---
-  duration_ms: 9.249216
+  duration_ms: 13.554796
   type: 'test'
   ...
 # Subtest: Süresi geçen koşu ödülsüz; başkasının koşusuna ara kayıt/sonuç gönderilemez
-ok 27 - Süresi geçen koşu ödülsüz; başkasının koşusuna ara kayıt/sonuç gönderilemez
+ok 29 - Süresi geçen koşu ödülsüz; başkasının koşusuna ara kayıt/sonuç gönderilemez
   ---
-  duration_ms: 16.499768
+  duration_ms: 15.189442
   type: 'test'
   ...
 # Subtest: N06 haftalık sınır: Pazartesi TSİ 00:00 sıfırlanır, gün geçişi haftalık hakkı açmaz
-ok 28 - N06 haftalık sınır: Pazartesi TSİ 00:00 sıfırlanır, gün geçişi haftalık hakkı açmaz
+ok 30 - N06 haftalık sınır: Pazartesi TSİ 00:00 sıfırlanır, gün geçişi haftalık hakkı açmaz
   ---
-  duration_ms: 18.973699
+  duration_ms: 23.463782
   type: 'test'
   ...
 # Subtest: Peri: dönüşümsüz Sv500 XP kırpılır; dönüşüm Sv500 ister ve bir kez; Peri 47500+(l-1)×950, tavan 100
-ok 29 - Peri: dönüşümsüz Sv500 XP kırpılır; dönüşüm Sv500 ister ve bir kez; Peri 47500+(l-1)×950, tavan 100
+ok 31 - Peri: dönüşümsüz Sv500 XP kırpılır; dönüşüm Sv500 ister ve bir kez; Peri 47500+(l-1)×950, tavan 100
   ---
-  duration_ms: 17.321742
+  duration_ms: 24.000826
   type: 'test'
   ...
 # Subtest: N07 kayıt aktarımı: dry-run değiştirmez; doğrulanamayan altın kırpılır; görevler ödülsüz sayılır; tek sefer
-ok 30 - N07 kayıt aktarımı: dry-run değiştirmez; doğrulanamayan altın kırpılır; görevler ödülsüz sayılır; tek sefer
+ok 32 - N07 kayıt aktarımı: dry-run değiştirmez; doğrulanamayan altın kırpılır; görevler ödülsüz sayılır; tek sefer
   ---
-  duration_ms: 18.190412
+  duration_ms: 25.88436
   type: 'test'
   ...
 # Subtest: N08 iki cihaz: tek yazıcı oturum devri + eski revizyon reddi + yetkili alan reddi
-ok 31 - N08 iki cihaz: tek yazıcı oturum devri + eski revizyon reddi + yetkili alan reddi
+ok 33 - N08 iki cihaz: tek yazıcı oturum devri + eski revizyon reddi + yetkili alan reddi
   ---
-  duration_ms: 16.187807
+  duration_ms: 21.066405
   type: 'test'
   ...
 # Subtest: X07 Sınav Mührü: günde 2 altın alımı (Sv×40, Sv×80), yetersiz altın, bilet girişi yalnız ücretsiz haklar bitince, günde 2
-ok 32 - X07 Sınav Mührü: günde 2 altın alımı (Sv×40, Sv×80), yetersiz altın, bilet girişi yalnız ücretsiz haklar bitince, günde 2
+ok 34 - X07 Sınav Mührü: günde 2 altın alımı (Sv×40, Sv×80), yetersiz altın, bilet girişi yalnız ücretsiz haklar bitince, günde 2
   ---
-  duration_ms: 42.406371
+  duration_ms: 61.879394
   type: 'test'
   ...
 # Subtest: Sv500 Peri dönüşümü olmadan XP içeriği kapalı (oyundaki km3165CanXP)
-ok 33 - Sv500 Peri dönüşümü olmadan XP içeriği kapalı (oyundaki km3165CanXP)
+ok 35 - Sv500 Peri dönüşümü olmadan XP içeriği kapalı (oyundaki km3165CanXP)
   ---
-  duration_ms: 7.677606
+  duration_ms: 9.804631
   type: 'test'
   ...
-1..33
-# tests 33
+1..35
+# tests 35
 # suites 0
-# pass 33
+# pass 35
 # fail 0
 # cancelled 0
 # skipped 0
 # todo 0
-# duration_ms 1024.820184
+# duration_ms 1414.241438

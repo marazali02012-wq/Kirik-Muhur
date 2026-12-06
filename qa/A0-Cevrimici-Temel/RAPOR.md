@@ -9,7 +9,7 @@
 
 | Ortam | Ne | Sonuç | Kanıt |
 |---|---|---|---|
-| Yerel PostgreSQL 16 + auth saplaması | `npm test`: DB ve adaptör testleri | **33/33** | [test-cikti-v1.2.txt](test-cikti-v1.2.txt) |
+| Yerel PostgreSQL 16 + auth saplaması | `npm test`: DB, adaptör ve içerik dışa aktarım testleri | **35/35** | [test-cikti-v1.2.txt](test-cikti-v1.2.txt) |
 | **Gerçek yerel Supabase yığını**: Docker, CLI 3.5.0, postgres 17, GoTrue, PostgREST, Kong | `npm run test:e2e`: yalnız publishable anahtar, gerçek HTTP | **7/7** | [e2e-supabase-yerel.txt](e2e-supabase-yerel.txt), [imajlar](supabase-yerel-imajlar.txt) |
 | Aynı yığın | `supabase db lint`, `supabase db advisors` | Hata yok, uyarı yok | [supabase-lint-advisors.txt](supabase-lint-advisors.txt) |
 | Yerel PG16 | Geri alma zinciri: `0003_down` → `0002_down` → `0001_down`, ardından yeniden kurulum | Sonuç aşağıda | Bu rapor |
@@ -64,14 +64,14 @@
 | N06 | KONTROLLU_TEST_GECTI (yerel) | Günlük sınır, TSİ gün dönümü ve pazartesi TSİ 00.00 haftalık sıfırlama. Gün geçişi haftalık hakkı açmaz. |
 | N07 | KONTROLLU_TEST_GECTI (yerel Supabase) | Kayıt aktarımı: dry-run önizleme hiçbir şeyi değiştirmez; aktarım tek seferlik. Doğrulanamayan altın kırpılır, görevler ödülsüz sayılır. **Politika TASLAK.** |
 | N08 | KONTROLLU_TEST_GECTI (yerel) | İki cihaz: tek yazıcı oturum epoch'u, eski revizyon reddi, yetkili alan reddi. Gerçek iki fiziksel cihaz yok. |
-| N09 | KONTROLLU_TEST_GECTI (yerel Supabase) | `test-v1` içerik tohumu. Gerçek görev tablosu henüz HTML'den dışa aktarılmadı. |
+| N09 | KONTROLLU_TEST_GECTI (yerel Supabase) | Gerçek görev tablosu V26 HTML'den dışa aktarıldı: 46 görev, 14 seviye kapısı; çalışma anındaki tabloyla 46/46 eşit ([n16-icerik-esitlik.txt](n16-icerik-esitlik.txt)). Testler hâlâ `test-v1` tohumunu kullanıyor. |
 | N10 | KONTROLLU_TEST_GECTI (yerel Supabase) | Olay tabanlı savaş doğrulaması, ara kayıt, devam ve tek ödül. Değerler TASLAK. |
 | N11 | KONTROLLU_TEST_GECTI (yerel) | Yanıt ve istek kaybı adaptörde enjekte edildi. Telefonda uygulamayı öldürme testi yok. |
 | N12 | BEKLIYOR | Sohbet yok. |
 | N13 | KONTROLLU_TEST_GECTI (yerel Supabase) | Aynı hesap iki "cihaz"dan eşzamanlı istek gönderdi: tek ödül. Gerçek ortak test ortamı yok. |
 | N14 | GELISTIRILIYOR | Yalnız v1 için yerel ölçüm yapıldı ([bench-yerel.jsonl](bench-yerel.jsonl)). |
 | N15 | GELISTIRILIYOR | Migration, seed, geri alma, test ve sözleşme GitHub'da. Bulut staging ENGELLI. |
-| N16 | BEKLIYOR | Oyun HTML'ine bağlanmadı. Adaptör hazır ve varsayılan olarak kapalı. |
+| N16 | GELISTIRILIYOR | İçerik sözleşmesi hazır: `online/tools/export-missions.js` → `content_version = v26-a01dd0bf`. Üretilen SQL iki kez uygulanabiliyor ve `km_claim_mission` bu içerikle test edildi. Oyun HTML'ine adaptör bağlantısı yok; adaptör varsayılan olarak kapalı. Ruh tozu ve güç kapısı şemada yok. |
 | X05 / X06 | KONTROLLU_TEST_GECTI (yerel) | Sunucu XP Zindanı ve XP Arenası kuralları. |
 | X07 | KONTROLLU_TEST_GECTI (yerel Supabase) | Sınav Mührü: günde 2 altın alımı ve biletle giriş. |
 | Peri | KONTROLLU_TEST_GECTI (yerel) | Sv500 dönüşümü bir kez; Peri ihtiyacı `47500+(l−1)·950`, tavan 100. Dönüşüm yapılmamış Sv500'de XP içeriği kapalı (oyundaki `km3165CanXP`). |
