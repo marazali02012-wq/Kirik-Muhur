@@ -1,0 +1,172 @@
+{
+ "html": "index.html",
+ "sec": 90,
+ "rows": [
+  {
+   "zone": "forest",
+   "kills": 38,
+   "types": {
+    "thorn": 16,
+    "shade": 22
+   },
+   "coins": 315,
+   "xp": 715,
+   "mat": 28,
+   "sec": 92.21909999999998,
+   "lvEnd": 20,
+   "lv": 20,
+   "deaths": 0,
+   "killsPerMin": 24.72,
+   "coinsPerMin": 204.9
+  },
+  {
+   "zone": "ashpass",
+   "kills": 44,
+   "types": {
+    "wisp": 44
+   },
+   "coins": 396,
+   "xp": 968,
+   "mat": 36,
+   "sec": 92.04819999999995,
+   "lvEnd": 20,
+   "lv": 20,
+   "deaths": 0,
+   "killsPerMin": 28.68,
+   "coinsPerMin": 258.1
+  },
+  {
+   "zone": "forest",
+   "kills": 50,
+   "types": {
+    "thorn": 21,
+    "shade": 29
+   },
+   "coins": 342,
+   "xp": 855,
+   "mat": 44,
+   "sec": 92.00780000000005,
+   "lvEnd": 60,
+   "lv": 60,
+   "deaths": 0,
+   "killsPerMin": 32.61,
+   "coinsPerMin": 223
+  },
+  {
+   "zone": "ashpass",
+   "kills": 59,
+   "types": {
+    "wisp": 59
+   },
+   "coins": 531,
+   "xp": 1298,
+   "mat": 54,
+   "sec": 92.01909999999998,
+   "lvEnd": 60,
+   "lv": 60,
+   "deaths": 0,
+   "killsPerMin": 38.47,
+   "coinsPerMin": 346.2
+  },
+  {
+   "zone": "forest",
+   "kills": 65,
+   "types": {
+    "thorn": 29,
+    "shade": 36
+   },
+   "coins": 448,
+   "xp": 1120,
+   "mat": 61,
+   "sec": 91.99469999999995,
+   "lvEnd": 150,
+   "lv": 150,
+   "deaths": 0,
+   "killsPerMin": 42.39,
+   "coinsPerMin": 292.2
+  },
+  {
+   "zone": "ashpass",
+   "kills": 76,
+   "types": {
+    "wisp": 76
+   },
+   "coins": 684,
+   "xp": 1672,
+   "mat": 71,
+   "sec": 92.02090000000014,
+   "lvEnd": 150,
+   "lv": 150,
+   "deaths": 0,
+   "killsPerMin": 49.55,
+   "coinsPerMin": 446
+  },
+  {
+   "zone": "forest",
+   "kills": 69,
+   "types": {
+    "thorn": 33,
+    "shade": 36
+   },
+   "coins": 480,
+   "xp": 1200,
+   "mat": 59,
+   "sec": 92.05929999999981,
+   "lvEnd": 300,
+   "lv": 300,
+   "deaths": 0,
+   "killsPerMin": 44.97,
+   "coinsPerMin": 312.8
+  },
+  {
+   "zone": "ashpass",
+   "kills": 77,
+   "types": {
+    "wisp": 77
+   },
+   "coins": 693,
+   "xp": 1694,
+   "mat": 71,
+   "sec": 92.027,
+   "lvEnd": 300,
+   "lv": 300,
+   "deaths": 0,
+   "killsPerMin": 50.2,
+   "coinsPerMin": 451.8
+  },
+  {
+   "zone": "forest",
+   "kills": 64,
+   "types": {
+    "thorn": 29,
+    "shade": 35
+   },
+   "coins": 442,
+   "xp": 1105,
+   "mat": 57,
+   "sec": 92.0311000000001,
+   "lvEnd": 480,
+   "lv": 480,
+   "deaths": 0,
+   "killsPerMin": 41.73,
+   "coinsPerMin": 288.2
+  },
+  {
+   "zone": "ashpass",
+   "kills": 77,
+   "types": {
+    "wisp": 77
+   },
+   "coins": 693,
+   "xp": 1694,
+   "mat": 67,
+   "sec": 92.01230000000005,
+   "lvEnd": 480,
+   "lv": 480,
+   "deaths": 0,
+   "killsPerMin": 50.21,
+   "coinsPerMin": 451.9
+  }
+ ],
+ "errors": []
+}
