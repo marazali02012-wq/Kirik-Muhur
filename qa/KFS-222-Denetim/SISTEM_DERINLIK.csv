@@ -12,9 +12,9 @@ S10,"Rol ekranı, temel/üstün özellikler",KISMİ,1,1,1,-,0,1,1,1,6/7,Rol ekra
 S11,İtibar/ustalık ilerlemesi (Wuxun) ve kahraman jetonu,KISMİ,1,0,0,0,0,0,1,0,2/8,İtibar/Wuxun yalnız iz; jeton kazanımı/füzyonu yok.
 S12,"Dekor koleksiyonu (kıyafet, silah görünümü, formasyon, çerçeve, balon, pelerin)",KISMİ,1,1,1,1,0,0,1,1,6/8,"Kostüm/silah görünümü yalnız görünüm; koleksiyon gücü yok (B=0), tüketim yok."
 S13,Unvanlar,YOK,1,0,0,0,0,0,0,0,1/8,Yer tutucu görünür.
-S14,"Pet (yoldaş): seviye, yıldız, beceri, şekil, evrim/ekipman",KISMİ,1,1,1,1,1,1,1,0,7/8,Pet Sv1–10; evrim yok → Sv10 sonrası U=0 (V30 planı: Sv/5 tavan + 9 evrim).
-S15,"Binek: kazanım, sürüş, seviye, ekipman, evrim",KISMİ,1,1,1,1,1,1,1,0,7/8,"Binek Sv1–10, geyik özü toz ikamesi; evrim/ekipman yok."
-S16,"Kanat: kazanım, yükseltme, gizle, şekil, beceri, boss şekilleri",KISMİ,1,1,1,1,1,1,1,0,7/8,Kanat 3 tür × 10; kanat özü tüketir; şekil/beceri yok.
+S14,"Pet (yoldaş): seviye, yıldız, beceri, şekil, evrim/ekipman",KISMİ,1,1,1,1,1,1,1,0,7/8,"Pet Sv1–10; evrim yok → Sv10 sonrası U=0. V30a TEST adayında çözüldü (Sv/5 tavan ≤100 + 9 evrim kapısı, yoldas_test Y01–Y10); ana oyuna girmedi → O41."
+S15,"Binek: kazanım, sürüş, seviye, ekipman, evrim",KISMİ,1,1,1,1,1,1,1,0,7/8,"Binek Sv1–10, geyik özü toz ikamesi; evrim/ekipman yok. V30a adayı: tavan 100, hız Sv10'da donar, can azalan → O41."
+S16,"Kanat: kazanım, yükseltme, gizle, şekil, beceri, boss şekilleri",KISMİ,1,1,1,1,1,1,1,0,7/8,"Kanat 3 tür × 10; kanat özü tüketir; şekil/beceri yok. V30a adayı: tür başı tavan 100, azalan bonus → O41."
 S17,"Şekil koleksiyonları (büyü, kadim asker, savaşçı özü)",YOK,0,0,0,0,0,0,0,0,0/8,Yer tutucu.
 S18,Birinci dönüş / sınıf ilerlemesi ve sınıf değiştirme,KISMİ,1,1,0,1,0,1,1,0,5/8,9 terfi; sınıf değiştirme yok; ikinci dönüş ileri aşaması yok.
 S19,"Aktif beceriler, otomatik sıra, yetenek ağacı",KISMİ,1,1,1,1,1,1,1,0,7/8,"4 beceri × 10, yetenek 45 puan → U=0; H01 iç etiket."

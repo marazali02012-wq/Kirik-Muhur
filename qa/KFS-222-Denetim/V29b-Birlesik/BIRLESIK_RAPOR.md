@@ -59,6 +59,12 @@ Doğrusu şu: tüketici pet ya da binek Sv10'a ulaşınca biter, ama kaynak (B2)
 
 ## 4. ALT3 — paket 05 §1 ganimet modelleri
 
+> **V30 DÜZELTMESİ (06.12.2026):** Bu bölümdeki "B3 Kadim 1★ P50 176 gün" ölçümü yalnız boss kaynağını sayıyor ve yanıltıcı.
+> - Kule günlük ekipmanı (`km3163DailyGear`) aynı yuvaya ≤10 günde 2★ Kadim veriyor.
+> - Gerçek sorun tersi: **kule baskın, boss ekipmanı neredeyse etkisiz.** Mevcut kuralla tam 5★ 1s oyuncuda P50 gün ≈285'te geliyor.
+> - N=3/5 ve garanti eşiği 120/200 sonucu ≤4 gün değiştiriyor. Belirleyici kol kule yıldız kuralı.
+> - Ölçüm: [EKONOMI_V30.md](../V30-Ekonomi/EKONOMI_V30.md), 10 000 oyuncu × 730 gün.
+
 Bu bölüm **TASLAK**; uygulanmadı ve kullanıcı onayı ister. Referans oranı kopyalanmadı.
 
 Ölçüm `araclar/ganimet_modelleri.py` ile yapıldı (`kanit/ganimet_modelleri.json`):

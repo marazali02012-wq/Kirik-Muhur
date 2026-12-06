@@ -127,6 +127,13 @@ Merkezin iç durum işlevi `km3126Status`, yetenek ağacını (`talent`) ve kost
 
 ### Bulgular
 
+> **V30 DÜZELTMESİ (06.12.2026):** Bu bölüm av altınını saymıyordu.
+> - E04 ölçümü: ≈8,1 altın/öldürme, 25–50 öldürme/dk.
+> - Simülasyonda altın kaynağı: av %42–47, sabit %39–44, boss %9–19.
+> - Bu yüzden "açığı yalnız B1 kapatıyor" ve "Sv300 kademeli yol ≈1204 gün" iddiaları **yanlış**. Altın açığı yok.
+> - Gerçek dengesizlik: ruh tozu fazlası (730. günde ≈970 bin, tüketimsiz).
+> - O36 buna göre yeniden yazıldı. Ayrıntı: [EKONOMI_V30.md](V30-Ekonomi/EKONOMI_V30.md) §6.
+
 1. **Demirci gideri ile sabit gelir oranı yükseldikçe bozuluyor.**
    - Sv50'de ~204 gün kabul edilebilir.
    - Sv300'de ~3,3 yıl, Sv400'de ~5 yıl.

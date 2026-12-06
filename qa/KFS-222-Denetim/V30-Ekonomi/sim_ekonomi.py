@@ -12,7 +12,8 @@ Model (oyuncu başına, günlük adım, 10 yuva):
   parça (B)   : kuşanılmayan ve füzyona yetmeyen Kadim parça → aynı yıldızın parçası ; N parça → hedef yuvaya o yıldız
   garanti (C) : her B3 girişinde sayaç ; Kadim düşmeden P girişe ulaşınca hedef yuvaya Kadim (yasal en yüksek−1 yıldız)
   altın/toz   : av (ölçüm) + günlük sabit (KM3131/mahzenler) + boss ; gider: B1 ücreti, füzyon, güçlendirme, yoldaş
-  yoldaş      : pet/binek/kanat seviye 40·l altın, 2·l toz ; plan: tavan Sv/5 (en çok 100) + her 10 seviyede evrim (öz)
+  yoldaş      : mevcut 40·l altın, 2·l toz, tavan 10 ; plan (V30a ile birebir): tavan Sv/5 (≤100), evrim kapısı 3·evre öz,
+                altın 40·l·(1+⌊l/10⌋) (kanat 60·n·…), toz 2l+(l−9)² (kanat 5n+(n−9)²)
 Çıktı: 30/90/180/365/730. gün P10/P50/P90 ve darboğazlar."""
 import json, math, os, sys
 import numpy as np
@@ -194,7 +195,8 @@ def run(prof, vip, sc, n=10000, seed=20261206):
                 ess[evo, c_] -= need_e[evo]; comp_evo[evo, c_] += 1
                 for _ in range(3):
                     can = (comp_l[:, c_] < np.minimum(cap, 10 * (comp_evo[:, c_] + 1))) & (comp_l[:, c_] < L)
-                    cg = 40 * comp_l[:, c_]; cd = 2 * comp_l[:, c_]
+                    l_ = comp_l[:, c_]; ga, da = (60, 5) if c_ == 2 else (40, 2)   # V30a km334Cost / km3134Price
+                    cg = ga * l_ * (1 + l_ // 10); cd = da * l_ + np.maximum(0, l_ - 9) ** 2
                     ok = can & (gold > cg + P['yoldas_altin_rezerv']) & (dust > cd)
                     gold -= np.where(ok, cg, 0); dust -= np.where(ok, cd, 0); comp_l[ok, c_] += 1; sinks['yoldas'] += cg[ok].sum()
         else:
