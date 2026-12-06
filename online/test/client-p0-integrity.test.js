@@ -3,8 +3,8 @@ const test=require('node:test');
 const assert=require('node:assert/strict');
 const KM=require('../client/km-online.js');
 const reply=(body)=>({ok:true,status:200,json:async()=>body});
-const opt=(fetch,storage)=>({enabled:true,url:'test',publishableKey:'test',getAccessToken:async()=> 'token',fetch,retries:0,storage});
-const store=(initial)=>{let v=initial;return {getItem:()=>v,setItem:(_,x)=>{v=x},value:()=>v};};
+const opt=(fetch,storage)=>({enabled:true,url:'test',publishableKey:'test',accountId:'11111111-1111-4111-8111-111111111111',getAccessToken:async()=> 'e30.eyJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEifQ.mock',fetch,retries:0,storage});
+const store=(initial)=>{const m=new Map([[KM.PENDING_KEY,initial]]);return {getItem:k=>m.get(k)||null,setItem:(k,v)=>m.set(k,v),value:()=>m.get(KM.PENDING_KEY)};};
 test('corrupt pending JSON is preserved; no network',async()=>{
  const s=store('{bad');let n=0;const c=KM.create(opt(async()=>{n++;return reply({ok:true})},s));
  await assert.rejects(c.claimMission('x',1),/KM_STORAGE/);assert.equal(n,0);assert.equal(s.value(),'{bad');assert.equal(c.rewardsFrozen(),true);
