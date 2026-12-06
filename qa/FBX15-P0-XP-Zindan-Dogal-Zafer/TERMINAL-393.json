@@ -1,0 +1,30 @@
+{
+  "width": 393,
+  "case": "close",
+  "midFrame": 391,
+  "midPending": [
+    "km3132-3-1",
+    "km3132-3-0"
+  ],
+  "used": 1,
+  "before": 17,
+  "after": 321,
+  "award": 304,
+  "fromFrame": 719,
+  "observed": {
+    "wave": 3,
+    "step": 720,
+    "clock": 121.20000000000331,
+    "seed": 2692896549,
+    "foes": 4,
+    "alive": 0
+  },
+  "twoReopens": true,
+  "diff": [
+    "bossLife",
+    "dungeonInterrupted",
+    "savedAt",
+    "xp"
+  ],
+  "errors": []
+}
