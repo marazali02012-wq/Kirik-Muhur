@@ -1,0 +1,48 @@
+ok 1 - BZ-S05 güvenlik: yeni tablolarda RLS, istemci VIP/spawn/giriş/kart yazamaz, özel fonksiyon kapalı, anon RPC yok
+ok 2 - BZ-B102/B106 B1 bölgeleri: Sv50 bölge1, Sv51/150 bölge2, Sv151 bölge3; acemi ücretsiz, VIP0 altın, VIP4/5 muaf; VIP seviyeyi aşamaz
+ok 3 - BZ-B104/B105/B108 B1: Sv50 600 sn ve Sv100 1800 sn yeniden doğma; tek girişte çok boss; 100+ öldürme sınırı yok; yeniden bağlanma ücretsiz
+ok 4 - BZ-B203/B204 B2: VIP0–3 2, VIP4–5 3, VIP6–7 4 hak; tüm bölgelerde ortak havuz; 3. izinsiz giriş red; VIP düşüşü negatif hak üretmez
+ok 5 - BZ-B202/B205 B2 ve B1 aynı seviyede aynı yeniden doğma, ayrı ganimet; B2 gelişim malzemesi gerçek envantere yazılır
+ok 6 - BZ-B301/B302/B303/B306 B3: 2 hak (VIP7 dahil 3. red), 2 bilet + 1 hak, giriş başına tek savaş, yenilgide ödül yok, tek ödül, ilk zafer kartı
+ok 7 - BZ-S06 savaş doğrulaması RED: anında zafer, süre aşımı, aynı spawn generation iki kez, kart yalnız ölü spawn ve atomik
+ok 8 - BZ-S07 atomiklik: ganimet yazımında hata → altın/malzeme/eşya/spawn/makbuz değişmez; sonra normal zafer
+ok 9 - BZ-S09 gece yarısı: 23:59 giriş, 00:00 sonrası zafer → tek ödül, eski giriş kendi gününe bağlı; yeni günde yeni hak
+ok 10 - BZ-E01/E02 ganimet: 100 000 tohumlu çekiliş, oranlar tabloya uygun, yasak yıldız yok, B3 > B2 > B1, aynı çekiliş aynı sonuç
+ok 11 - kapalı bayrak: hiçbir ağ çağrısı yapılmaz (yerel oyun varsayılanı)
+ok 12 - N11 yanıt kayboldu (sunucu işledi): ödül dondurulur, makbuzla aynı sonuç, altın bir kez
+ok 13 - N11 istek ulaşmadı: makbuz yok → aynı anahtarla yeniden gönderilir, tek ödül
+ok 14 - otomatik yeniden deneme aynı idempotency anahtarını kullanır
+ok 15 - kesin sunucu reddi yeniden denenmez ve bekleyen kuyruğa kalmaz
+ok 16 - N13 aynı hesap iki cihaz: aynı görevi eşzamanlı teslim → tek ödül, diğeri KM_ALREADY
+ok 17 - Koşu izleyici: ara kayıt yanıtı kaybolsa da olay iki kez sayılmaz; devam sunucu durumundan
+ok 18 - N16 dışa aktarım: taban + push + kapılar doğru sırayla, dizgi içindeki parantezler bozmaz
+ok 19 - N16 dışa aktarım: üretilen SQL uygulanır, tekrar uygulanabilir; sunucu ödülü ve seviye kapısı tablodan
+ok 20 - N05 yetki denetimi: tüm km tablolarında RLS açık, istemciye yazma yetkisi yok, definer fonksiyonlarda sabit search_path
+ok 21 - N03/N05 oturumsuz ve anon erişim reddedilir
+ok 22 - N05 kullanıcı A/B izolasyonu (RLS + RPC sahiplik)
+ok 23 - N05/K09 doğrudan wallet/XP/eşya yazma ve özel fonksiyon çağrısı reddedilir
+ok 24 - N09 görev teslimi: sunucu ödülü, tek makbuz, tekrar paket aynı makbuz, ikinci teslim reddi
+ok 25 - N09 görev kapıları: önceki görev ve seviye şartı
+ok 26 - N08/N13 yarış: aynı görev için 6 eşzamanlı farklı istek → tam 1 ödül
+ok 27 - N08/N13 yarış: aynı idempotency anahtarıyla 6 eşzamanlı istek → aynı makbuz, tek ödül
+ok 28 - N09/K04 atomiklik: ödülün ortasında hata → kısmi XP/altın/makbuz kalmaz
+ok 29 - N06/X03 günlük seviye sınırı + XP bankası (V26 taslak değerleri) ve gün geçişi
+ok 30 - N11 makbuz sorgusu: bilinen/bilinmeyen anahtar, başkasının makbuzu görünmez
+ok 31 - N05 hız sınırı ve girdi doğrulama
+ok 32 - X05 öldürme başına XP: sunucu formülü 1–500 × 4 zorlukta istemci V26 formülüyle aynı
+ok 33 - Savaş doğrulaması: gerçekçi olaylar kabul, sunucu öldürme sayısını kendisi sayar, XP = öldürme × V26 değeri
+ok 34 - Savaş doğrulaması: uydurma olaylar reddedilir (çok hızlı, tekrar, dalga atlama, gelecekteki zaman, olmayan düşman)
+ok 35 - Savaş doğrulaması: 99999 öldürme iddiası → yalnız doğrulanabilen kadar; olay göndermeyen 0 XP alır
+ok 36 - Savaş doğrulaması: üst sınır seviyeye göre — Sv1 kahraman 150 sn'de en çok N dalga temizleyebilir
+ok 37 - X05 kurallar: erken zafer reddi, yenilgi/çıkış 0, tekrar paket aynı makbuz, iki hak, TSİ gün geçişi
+ok 38 - X06 XP Arenası: rakibin doğrulanmış ölümü olmadan zafer yok; zafer ödülü V25 formülü
+ok 39 - Süresi geçen koşu ödülsüz; başkasının koşusuna ara kayıt/sonuç gönderilemez
+ok 40 - N06 haftalık sınır: Pazartesi TSİ 00:00 sıfırlanır, gün geçişi haftalık hakkı açmaz
+ok 41 - Peri: dönüşümsüz Sv500 XP kırpılır; dönüşüm Sv500 ister ve bir kez; Peri 47500+(l-1)×950, tavan 100
+ok 42 - N07 kayıt aktarımı: dry-run değiştirmez; doğrulanamayan altın kırpılır; görevler ödülsüz sayılır; tek sefer
+ok 43 - N08 iki cihaz: tek yazıcı oturum devri + eski revizyon reddi + yetkili alan reddi
+ok 44 - X07 Sınav Mührü: günde 2 altın alımı (Sv×40, Sv×80), yetersiz altın, bilet girişi yalnız ücretsiz haklar bitince, günde 2
+ok 45 - Sv500 Peri dönüşümü olmadan XP içeriği kapalı (oyundaki km3165CanXP)
+# tests 45
+# pass 45
+# fail 0

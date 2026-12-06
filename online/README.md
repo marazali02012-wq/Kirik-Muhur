@@ -1,8 +1,8 @@
-# Kırık Mühür: A0 çevrim içi temel (API v1.2)
+# Kırık Mühür: A0 çevrim içi temel (API v1.3)
 
 **Durum:** GELISTIRILIYOR. Yerel testler geçti; gerçek bir Supabase test projesi yok.
 
-- Birim ve DB testleri: 35/35, yerel PostgreSQL 16 üzerinde.
+- Birim ve DB testleri: 45/45, yerel PostgreSQL 16 üzerinde (boss: 10 test + 8 mutasyon RED kanıtı).
 - Uçtan uca testler: 7/7, **gerçek yerel Supabase yığını** üzerinde (GoTrue, PostgREST, Kong) ve HTTP ile.
 - Bulut test projesi, iki fiziksel cihaz ve oyun HTML'ine bağlantı henüz yok; bu yüzden A0 kapanmadı.
 
@@ -34,7 +34,7 @@ Bu klasör oyunu değiştirmez. `index.html` ve kayıt anahtarları dokunulmadan
 
 **TASLAK değerler** (onay bekliyor: `docs/ONAY_BEKLEYENLER.md`): `combat_ceiling` (`gear_mult` 3, `min_wave_ms` 1500, vb.) ve `import` politikası.
 
-## API v1.2 (Supabase RPC: `POST /rest/v1/rpc/<ad>`)
+## API v1.3 (Supabase RPC: `POST /rest/v1/rpc/<ad>`)
 
 | RPC | Not |
 |---|---|
@@ -52,12 +52,16 @@ Bu klasör oyunu değiştirmez. `index.html` ve kayıt anahtarları dokunulmadan
 | `km_session_open(p_device)` | Yeni tek yazıcı epoch'u. |
 | `km_save_profile(p_character, p_expected_revision, p_profile, p_session_epoch)` | Yalnız yetkisiz profil alanları yazılır. Eski revizyonda `KM_STALE`, eski oturumda `KM_SESSION` döner. |
 | `km_receipt_lookup(p_idem)` | Sonucu bilinmeyen işlemin makbuzunu döner. |
+| `km_boss_admit(p_character, p_dungeon b1/b2/b3, p_target, p_idem)` | v1.3. B1/B2'de hedef bölge no, B3'te boss kimliği. B1: günlük sınır yok; 1. bölge ücretsiz, diğerleri giriş başına bir kez oyun altını (VIP4 2. bölgeyi, VIP5 3. bölgeyi… ücretsiz yapar). B2: günlük hak VIP0–3 2, VIP4–5 3, VIP6–7 4, tüm bölgelerde ortak. B3: günde 2 hak + 2 bilet. Kopuşta aynı giriş ücretsiz geri döner. |
+| `km_boss_fight_start(p_admission, p_boss_id)` | Boss doğmuş olmalı (sunucu saati, `ready_at`). |
+| `km_boss_fight_finish(p_fight, p_outcome, p_idem)` | Zafer, boss canı ÷ sınıf/seviye DPS tavanından kısa sürede gelirse `KM_TOO_FAST`. Ganimet sunucu RNG'si ile tek makbuzda; zar değerleri `km_loot_log`'da. Boss yeniden doğma sayacı başlar (Sv50 600 sn, Sv100 1800 sn). |
+| `km_boss_leave(p_admission)` / `km_boss_card_use(p_character, p_dungeon, p_boss_id, p_idem)` | Girişi kapatır / yenileme kartıyla B1/B2 bossunu hemen doğurur (tek kullanım, atomik). |
 
 **İdempotency anahtarı (`p_idem`):** 8–80 karakter, `[A-Za-z0-9_.:-]`.
 - Aynı anahtar ve aynı argümanla gelen istek aynı makbuzu döner.
 - Aynı anahtar farklı argümanla gelirse `KM_IDEM_CONFLICT` döner.
 
-**Hata kodları:** `KM_AUTH, KM_FORBIDDEN, KM_INPUT, KM_LOCKED, KM_ALREADY, KM_CONFLICT, KM_CONTENT, KM_NO_ENTRY, KM_EARLY, KM_EXPIRED, KM_NOT_WON, KM_RATE, KM_IDEM_CONFLICT, KM_STALE, KM_SESSION, KM_LIMIT, KM_GOLD, KM_NO_TICKET, KM_FREE_LEFT`.
+**Hata kodları:** `KM_AUTH, KM_FORBIDDEN, KM_INPUT, KM_LOCKED, KM_ALREADY, KM_CONFLICT, KM_CONTENT, KM_NO_ENTRY, KM_EARLY, KM_EXPIRED, KM_NOT_WON, KM_RATE, KM_IDEM_CONFLICT, KM_STALE, KM_SESSION, KM_LIMIT, KM_GOLD, KM_NO_TICKET, KM_FREE_LEFT, KM_TOO_FAST, KM_NOT_READY`.
 
 İstemci tarafında ayrıca iki kod var: `KM_UNKNOWN` (sonuç bilinmiyor) ve `KM_OFFLINE` (adaptör kapalı).
 
@@ -66,7 +70,7 @@ Bu klasör oyunu değiştirmez. `index.html` ve kayıt anahtarları dokunulmadan
 ```bash
 cd online
 npm ci
-npm test              # geçici yerel PG16 (port 54329) + migration + seed, 35 test
+npm test              # geçici yerel PG16 (port 54329) + migration + seed, 45 test
 npx supabase start    # Docker gerekir; gerçek yerel Supabase yığını (API 54321)
 npx supabase db reset # migration + seed.sql
 npm run test:e2e      # yalnız publishable anahtar ile HTTP testleri, 7 test
@@ -94,4 +98,4 @@ node test/bench-local.js
 ## Geri dönüş
 
 - **İstemci:** `KMOnline.create({ enabled:false })` varsayılandır. Bu durumda hiçbir ağ çağrısı yapılmaz ve yerel oyun aynen çalışır.
-- **Test veritabanı:** sırasıyla `db/0002_down.sql`, ardından `db/0001_foundation.down.sql`. İkisi de oyuncu verisini siler; canlıda çalıştırılmaz.
+- **Test veritabanı:** sırasıyla `db/0004_down.sql`, `db/0003_down.sql`, `db/0002_down.sql`, `db/0001_foundation.down.sql` (zincir 06.12.2026'da dolu veritabanında denendi; 0004 geri alınınca şema 0003 ile birebir aynı). Hepsi oyuncu verisini siler; canlıda çalıştırılmaz.
