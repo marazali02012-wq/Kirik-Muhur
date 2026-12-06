@@ -1,0 +1,254 @@
+{
+ "width": 360,
+ "checks": [
+  [
+   "olum-penceresi-acildi",
+   true,
+   {
+    "mode": "dead",
+    "hp": 0,
+    "modal": true,
+    "respawn": true,
+    "zone": "forest"
+   }
+  ],
+  [
+   "oyuncu-yolu-ile-olu-takili-kalmaz",
+   true,
+   []
+  ],
+  [
+   "yeniden-dogmadan-dirilmez",
+   true,
+   [
+    [
+     "km3118QuestFold",
+     {
+      "mode": "game",
+      "hp": 180,
+      "modal": false,
+      "respawn": true,
+      "zone": "village"
+     }
+    ],
+    [
+     "trackBtn",
+     {
+      "mode": "game",
+      "hp": 180,
+      "modal": true,
+      "respawn": false,
+      "zone": "village"
+     }
+    ],
+    [
+     "km329Side",
+     {
+      "mode": "game",
+      "hp": 180,
+      "modal": true,
+      "respawn": false,
+      "zone": "village"
+     }
+    ]
+   ]
+  ],
+  [
+   "kapat-ac-sonrasi-oynanabilir",
+   true,
+   {
+    "mode": "game",
+    "hp": 180,
+    "modal": false,
+    "respawn": false,
+    "zone": "village"
+   }
+  ],
+  [
+   "yeniden-dog-koy",
+   true,
+   {
+    "mode": "game",
+    "hp": 180,
+    "modal": false,
+    "respawn": true,
+    "zone": "village"
+   }
+  ],
+  [
+   "js-hata-yok",
+   true,
+   []
+  ]
+ ],
+ "errors": [],
+ "die_debug": {
+  "zone": "forest",
+  "en": 11,
+  "mode": "dead",
+  "paused": false
+ },
+ "tried": [
+  [
+   "arka-plan",
+   {
+    "mode": "dead",
+    "hp": 0,
+    "modal": true,
+    "respawn": true,
+    "zone": "forest"
+   }
+  ],
+  [
+   "escape",
+   {
+    "mode": "dead",
+    "hp": 0,
+    "modal": true,
+    "respawn": true,
+    "zone": "forest"
+   }
+  ],
+  [
+   "geri",
+   {
+    "mode": "dead",
+    "hp": 0,
+    "modal": true,
+    "respawn": true,
+    "zone": "forest"
+   }
+  ],
+  [
+   "mapBtn",
+   {
+    "mode": "dead",
+    "hp": 0,
+    "modal": true,
+    "respawn": true,
+    "zone": "forest"
+   }
+  ],
+  [
+   "bagBtn",
+   {
+    "mode": "dead",
+    "hp": 0,
+    "modal": true,
+    "respawn": true,
+    "zone": "forest"
+   }
+  ],
+  [
+   "characterBtn",
+   {
+    "mode": "dead",
+    "hp": 0,
+    "modal": true,
+    "respawn": true,
+    "zone": "forest"
+   }
+  ],
+  [
+   "skillsBtn",
+   {
+    "mode": "dead",
+    "hp": 0,
+    "modal": true,
+    "respawn": true,
+    "zone": "forest"
+   }
+  ],
+  [
+   "questsBtn",
+   {
+    "mode": "dead",
+    "hp": 0,
+    "modal": true,
+    "respawn": true,
+    "zone": "forest"
+   }
+  ],
+  [
+   "km3118QuestFold",
+   {
+    "mode": "game",
+    "hp": 180,
+    "modal": false,
+    "respawn": true,
+    "zone": "village"
+   }
+  ],
+  [
+   "trackBtn",
+   {
+    "mode": "game",
+    "hp": 180,
+    "modal": true,
+    "respawn": false,
+    "zone": "village"
+   }
+  ],
+  [
+   "km329Side",
+   {
+    "mode": "game",
+    "hp": 180,
+    "modal": true,
+    "respawn": false,
+    "zone": "village"
+   }
+  ],
+  [
+   "km3106BossBtn",
+   {
+    "mode": "game",
+    "hp": 180,
+    "modal": true,
+    "respawn": false,
+    "zone": "village"
+   }
+  ],
+  [
+   "km3106DungeonBtn",
+   {
+    "mode": "game",
+    "hp": 180,
+    "modal": true,
+    "respawn": false,
+    "zone": "village"
+   }
+  ],
+  [
+   "km3124ArenaBtn",
+   {
+    "mode": "game",
+    "hp": 180,
+    "modal": true,
+    "respawn": false,
+    "zone": "village"
+   }
+  ],
+  [
+   "km3124EventBtn",
+   {
+    "mode": "game",
+    "hp": 180,
+    "modal": true,
+    "respawn": false,
+    "zone": "village"
+   }
+  ],
+  [
+   "flowerMenu",
+   {
+    "mode": "game",
+    "hp": 180,
+    "modal": true,
+    "respawn": false,
+    "zone": "village"
+   }
+  ]
+ ],
+ "passed": true
+}

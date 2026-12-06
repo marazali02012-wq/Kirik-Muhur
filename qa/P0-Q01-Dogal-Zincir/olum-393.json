@@ -1,0 +1,223 @@
+{
+ "width": 393,
+ "checks": [
+  [
+   "olum-penceresi-acildi",
+   true,
+   {
+    "mode": "dead",
+    "hp": 0,
+    "modal": true,
+    "respawn": true,
+    "zone": "forest"
+   }
+  ],
+  [
+   "oyuncu-yolu-ile-olu-takili-kalmaz",
+   true,
+   []
+  ],
+  [
+   "yeniden-dogmadan-dirilmez",
+   true,
+   []
+  ],
+  [
+   "kapat-ac-sonrasi-oynanabilir",
+   true,
+   {
+    "mode": "game",
+    "hp": 180,
+    "modal": false,
+    "respawn": false,
+    "zone": "village"
+   }
+  ],
+  [
+   "yeniden-dog-koy",
+   true,
+   {
+    "mode": "game",
+    "hp": 180,
+    "modal": false,
+    "respawn": true,
+    "zone": "village"
+   }
+  ],
+  [
+   "js-hata-yok",
+   true,
+   []
+  ]
+ ],
+ "errors": [],
+ "die_debug": {
+  "zone": "forest",
+  "en": 11,
+  "mode": "dead",
+  "paused": false
+ },
+ "tried": [
+  [
+   "arka-plan",
+   {
+    "mode": "dead",
+    "hp": 0,
+    "modal": true,
+    "respawn": true,
+    "zone": "forest"
+   }
+  ],
+  [
+   "escape",
+   {
+    "mode": "dead",
+    "hp": 0,
+    "modal": true,
+    "respawn": true,
+    "zone": "forest"
+   }
+  ],
+  [
+   "geri",
+   {
+    "mode": "dead",
+    "hp": 0,
+    "modal": true,
+    "respawn": true,
+    "zone": "forest"
+   }
+  ],
+  [
+   "mapBtn",
+   {
+    "mode": "dead",
+    "hp": 0,
+    "modal": true,
+    "respawn": true,
+    "zone": "forest"
+   }
+  ],
+  [
+   "bagBtn",
+   {
+    "mode": "dead",
+    "hp": 0,
+    "modal": true,
+    "respawn": true,
+    "zone": "forest"
+   }
+  ],
+  [
+   "characterBtn",
+   {
+    "mode": "dead",
+    "hp": 0,
+    "modal": true,
+    "respawn": true,
+    "zone": "forest"
+   }
+  ],
+  [
+   "skillsBtn",
+   {
+    "mode": "dead",
+    "hp": 0,
+    "modal": true,
+    "respawn": true,
+    "zone": "forest"
+   }
+  ],
+  [
+   "questsBtn",
+   {
+    "mode": "dead",
+    "hp": 0,
+    "modal": true,
+    "respawn": true,
+    "zone": "forest"
+   }
+  ],
+  [
+   "km3118QuestFold",
+   {
+    "mode": "dead",
+    "hp": 0,
+    "modal": true,
+    "respawn": true,
+    "zone": "forest"
+   }
+  ],
+  [
+   "trackBtn",
+   {
+    "mode": "dead",
+    "hp": 0,
+    "modal": true,
+    "respawn": true,
+    "zone": "forest"
+   }
+  ],
+  [
+   "km329Side",
+   {
+    "mode": "dead",
+    "hp": 0,
+    "modal": true,
+    "respawn": true,
+    "zone": "forest"
+   }
+  ],
+  [
+   "km3106BossBtn",
+   {
+    "mode": "dead",
+    "hp": 0,
+    "modal": true,
+    "respawn": true,
+    "zone": "forest"
+   }
+  ],
+  [
+   "km3106DungeonBtn",
+   {
+    "mode": "dead",
+    "hp": 0,
+    "modal": true,
+    "respawn": true,
+    "zone": "forest"
+   }
+  ],
+  [
+   "km3124ArenaBtn",
+   {
+    "mode": "dead",
+    "hp": 0,
+    "modal": true,
+    "respawn": true,
+    "zone": "forest"
+   }
+  ],
+  [
+   "km3124EventBtn",
+   {
+    "mode": "dead",
+    "hp": 0,
+    "modal": true,
+    "respawn": true,
+    "zone": "forest"
+   }
+  ],
+  [
+   "flowerMenu",
+   {
+    "mode": "dead",
+    "hp": 0,
+    "modal": true,
+    "respawn": true,
+    "zone": "forest"
+   }
+  ]
+ ],
+ "passed": true
+}
