@@ -79,7 +79,10 @@ Yukarıdaki sonuçlar düzeltme öncesi yapıya (`a6243aac…`) aittir. Düzelti
   - dungeon_ticket: 19/19
   - offline_training: 20/20
   - xp_difficulty: 17/19
-- **P0 test_resume:** 15/17. Kalan R1/R2 farkı, V26'da zaferin süre sonunda gelmesinden kaynaklanıyor.
+- **P0 test_resume:** 15/17.
+  - R1'in devam kontrolleri geçiyor: teklif çıkıyor, aynı dalgadan dönülüyor, can ve süre korunuyor, yeni hak harcanmıyor.
+  - Kırılan yalnız `win()` çağrısı. V25 zaferi dalgalar temizlenince verirdi; V26'da zafer süre sonunda gelir.
+  - R2'de günlük hak 1'den 2'ye çıkıyor, çünkü R1 koşusu bittiği için R2 yeni bir koşu açıyor. Bu, devamın hak harcaması değil.
 
 **Yeni hata yok.** Kalan farkların hepsi V26 tasarımından (süreli dalga, öldürme başı XP, günlük sınır) ya da test kısayolundan kaynaklanıyor.
 
