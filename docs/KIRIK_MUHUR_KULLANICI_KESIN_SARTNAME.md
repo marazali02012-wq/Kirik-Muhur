@@ -242,3 +242,34 @@ Test etmediğin işlevi başarılı gösterme. Fiziksel Android testi yapılmad�
 
 ## Güncel kullanıcı kararı — ücretli yükselme
 26.11.2026 — Kullanıcının güncel ve önceki ücretli yükselme kararını açıklayan son talimatı: Ödeme sürekli olmayacak; ücretsiz oynanış ve doğal gelişim ile belirli aşamalardaki ücretli yükselme arasında denge kurulacak. Tamamen ücretsiz yükselme garantisi yoktur; ancak her seviye, görev, ekipman geliştirme veya sistem açılışına ödeme şartı konulmayacaktır. Ücretli eşikler, sıklık, fiyat, ürün ve VIP/abonelik henüz belirlenmedi. Kabul ölçütü: seviye bantları boyunca doğal kaynak, kazanım hızı, ödeme noktası sıklığı ve toplam maliyet, güç farkı ve içerik erişimi birlikte ölçülür; tekrar tekrar ödeme gerektiren zincirler ve gereksiz ödeme duvarları önlenir. Ücret koşulları önceden açık gösterilir; gerçek ödeme doğrulaması ve güvenli teslim gerekir. 500+100 seviye, hikâye, mevcut sistemler ve diğer kabul koşulları korunur.
+
+## Kullanıcının kesin boss kararları (06.12.2026)
+
+Kaynak: `docs/KOMUT_BOSS_ZINDANI_06122026/` (paket SHA-256 `38554b80…`). Çelişen eski boss ve XP kurallarında bu karar geçerlidir. Ayrıntı ve taslak değerler `01_BOSS_KESIN_SARTNAME.md` ile `02_DENGE_VE_XP.md` içindedir.
+
+**Kesin (kullanıcı kuralı):**
+- **Menü:** Tek Boss menüsünden üç ayrı içerik açılır: Ekipman Boss Zindanı (B1), Gelişim Boss Zindanı (B2) ve Kişisel Boss (B3). XP Arenası, XP Zindanı, kule ve kaynak zindanları ayrı kalır.
+- **Ödeme:** Tüm ücretler normal oyun altınıyla ödenir.
+- **B1:**
+  - Günlük giriş ya da boss kesme sınırı yok.
+  - Acemi bölgesi (Sv1–50) ücretsiz; diğer bölgeler altınla açılır.
+  - VIP4 bölge 2'de, VIP5 bölge 3'te ücretsizdir ve eşik bölge başına artar. VIP yalnız ücret muafiyetidir; erişim şartı ya da ganimet bonusu değildir.
+- **B2:**
+  - B1'den ayrı zindan. Aynı seviyedeki bosslarda yeniden doğma süresi B1 ile eşit.
+  - Ganimet havuzunda ekipman da var.
+  - Günlük hak: VIP0–3 için 2, VIP4–5 için 3, VIP6–7 için 4.
+  - Hak bütün B2 bölgelerinde ortak; B1 ile paylaşılmaz.
+- **B3:**
+  - Tek kişilik instans, günde toplam 2 hak.
+  - Ekipman düşme ihtimali en yüksek içerik.
+  - VIP ek hakkı yok.
+  - 2 bilet koşulu korunur; eski biletler silinmez.
+- **Boss aileleri:** 150. seviyeye kadar 8 boss ailesi. Yeniden doğma süresi Sv50 için 10 dk, Sv100 için 30 dk.
+- **İlerleme hızı:** Sv200 sonrasında XP belirgin dikleşir. Düzenli ücretsiz oyuncu Sv500'e yaklaşık 6–7 ayda (180–210 gün) ulaşır. Peri ayrı 100 seviyedir.
+- **VIP kapsamı:** VIP burada yalnız oyun kuralı olarak modellenir. Gerçek para, ödeme ve VIP satışı onaysız açılmaz.
+
+**Taslak (bizim önerimiz, onay ve ölçüm gerekir):**
+- Diğer boss süreleri, altın tutarları ve drop oranları.
+- Sınıf ve zorluk gereksinimleri, 3. ve sonraki bölge aralıkları.
+- B2 ücreti ve oturum süresi, VIP8 ve üstü haklar.
+

@@ -79,3 +79,13 @@ Kullanıcı onayı ("DEVAM VE KURULUM ONAYI").
 - Testler: `test_v26.js` 4 genişlikte 34/34; V25 regresyonu ayrıca raporda.
 - Testlerin bulduğu 4 gerçek hata düzeltildi.
 - Ana `index.html` ve kayıt anahtarı değişmedi. Ana dala alınması kullanıcı onayı bekliyor (O12).
+## 06.12.2026 — Boss zindanı komutu (üç ayrı boss sistemi)
+Komut paketi `docs/KOMUT_BOSS_ZINDANI_06122026/` (00–05, paket SHA-256 `38554b80…`). Boss ve XP kurallarında önceki komutlarla çeliştiği yerde bu paket geçerlidir. Önceki görevler silinmedi.
+
+**Kayıtlar:**
+- Kesin kurallar `docs/KIRIK_MUHUR_KULLANICI_KESIN_SARTNAME.md` sonunda.
+- VIP dar kapsam kuralı `CLAUDE.md`'de: yalnız boss kuralı olarak modellenir; ödeme ya da satış izni değildir.
+- 50 yeni görev, `BZ-` önekiyle 106 görevlik matrise eklendi (`05_TAKIP_MATRISI.csv`).
+- Açık kararlar O17–O22 olarak `docs/ONAY_BEKLEYENLER.md`'de.
+
+**Dal durumu:** `kirik-muhur-3-224-superpowers-qa` dalı ayrı bir QA prototipidir (XP Zindanı kapanma ve yeniden açılma kanıtları, son commit `e7c720e`). P0-01 gereği üretim kabulü sayılmaz ve bu dala birleştirilmedi.

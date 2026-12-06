@@ -29,6 +29,12 @@ Onay gelene kadar mevcut davranış korunur.
 | O14 | Kayıt aktarımı politikası (`import`, TASLAK) | A0 raporu, N07 | Doğrulanamayan altın kırpılır; görevler ödülsüz tamamlandı sayılır; tek sefer. Seçenekler: kırpma sınırı, eşya aktarımı. | Eski oyuncunun ilerlemesi |
 | O15 | Supabase bulut test projesi | A0 raporu "Engeller" | Ücretsiz katmanda ayrı `kirik-muhur-test` projesi + yalnız o projeye anahtar (ortam ayarına; depoya değil). | A0 kapanışı |
 | O16 | GitHub / Supabase / Context7 MCP kimlik doğrulaması | [ARAC_DURUMU](ARAC_DURUMU_06122026.md) | OAuth ya da belirteç, ortam ayarlarına. | Araçlar |
+| O17 | B2 Gelişim Boss girişi: ayrı altın ücreti olsun mu, VIP ücret muafiyeti olsun mu? | [Boss komutu 01 §3](KOMUT_BOSS_ZINDANI_06122026/01_BOSS_KESIN_SARTNAME.md) "Açık karar" | Ücretli ve ücretsiz varyant simülasyonla karşılaştırılacak; test adayında açık config. | B2 ekonomisi |
+| O18 | B2 oturum süresi (süresiz / 20–40 dk) | Aynı | Ölçüm sonrası öneri; onaysız zorunlu süre eklenmez. | B2 ekonomisi |
+| O19 | Bölge 3–7 seviye aralıkları ve VIP8+ B2 hakları | Boss komutu 01 §1, §3 | Taslak; VIP üst sınırı belirlenmeden açılmaz. | VIP kuralları |
+| O20 | Boss süreleri (Sv50 10 dk ve Sv100 30 dk dışındakiler), giriş altını, drop/yıldız oranları | Boss komutu 01 §5, 02 §A–B | Simülasyon raporuyla öneri. | Ekonomi |
+| O21 | Kişisel boss eksik kuponu altınla karşılama | Boss komutu 01 §4 | Ayrı config olarak test; onay gerekli. | B3 ekonomisi |
+| O22 | V26 günlük seviye sınırının 180–210 gün hedefine göre yeniden ayarlanması | Boss komutu 02 §C: V26 sınırı Sv500'e 49. günde izin veriyor | Simülasyon + ALT3 eğri önerisi; mevcut kayıt seviyesi düşürülmez. | İlerleme temposu |
 
 Bekleyen dış koşullar:
 - **Fiziksel Android:** BEKLİYOR. Cihaz erişimi yok; emülasyon sonucu fiziksel test sayılmaz.
