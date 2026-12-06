@@ -30,7 +30,7 @@
     async function raw(fn, args) {
       if (!o.enabled) throw Object.assign(new Error('KM_OFFLINE: çevrim içi kapalı'), { code: 'KM_OFFLINE' });
       const token = await o.getAccessToken();
-      if (!token) throw Object.assign(new Error('KM_AUTH: oturum yok'), { code: 'KM_AUTH', definitive: true });
+      if (!token) throw Object.assign(new Error('KM_AUTH: oturum yok'), { code: 'KM_AUTH', definitive: false });
       const ctl = typeof AbortController !== 'undefined' ? new AbortController() : null;
       const timer = ctl && setTimeout(() => ctl.abort(), o.timeoutMs);
       try {
@@ -39,10 +39,19 @@
           headers: { 'content-type': 'application/json', apikey: o.publishableKey, authorization: `Bearer ${token}` },
           body: JSON.stringify(args),
         });
-        const body = await res.json().catch(() => null);
+        let body;
+        try { body = await res.json(); } catch (cause) {
+          throw Object.assign(new Error(`KM_HTTP: okunamayan yanıt (${res.status})`), { code: 'KM_HTTP', definitive: false, cause });
+        }
         if (!res.ok) {
-          const msg = (body && body.message) || `HTTP ${res.status}`;
-          throw Object.assign(new Error(msg), { code: (msg.match(/^KM_[A-Z_]+/) || ['KM_HTTP'])[0], definitive: true });
+          const msg = (body && typeof body.message === 'string' && body.message) || `HTTP ${res.status}`;
+          const domain = msg.match(/^KM_[A-Z_]+/);
+          // Gateway, timeout, rate limit and auth errors do not prove a previous request failed.
+          const definitive = !!domain && res.status >= 400 && res.status < 500 && ![401, 403, 408, 409, 425, 429].includes(res.status);
+          throw Object.assign(new Error(msg), { code: domain ? domain[0] : 'KM_HTTP', definitive, httpStatus: res.status });
+        }
+        if (MUTATING.has(fn) && (!body || typeof body !== 'object')) {
+          throw Object.assign(new Error('KM_HTTP: geçersiz işlem yanıtı'), { code: 'KM_HTTP', definitive: false });
         }
         return body;
       } finally { if (timer) clearTimeout(timer); }
@@ -56,6 +65,7 @@
       const p_idem = args.p_idem || `${fn}.${uuid()}`;
       p[p_idem] = { fn, args: Object.assign({}, args, { p_idem }), at: Date.now() };
       savePending(p);
+      status = 'unknown';
       let lastErr;
       for (let i = 0; i <= o.retries; i++) {
         try {
@@ -65,7 +75,7 @@
           return r;
         } catch (e) {
           lastErr = e;
-          if (e.definitive) { const q = pending(); delete q[p_idem]; savePending(q); throw e; } // sunucu kesin reddetti
+          if (e.definitive) { const q = pending(); delete q[p_idem]; savePending(q); status = Object.keys(q).length ? 'unknown' : 'online'; throw e; } // sunucu kesin reddetti
         }
       }
       status = 'unknown';
@@ -75,6 +85,7 @@
     // N11: sonucu bilinmeyen işlemleri makbuzla çöz. Sunucu kaydetmediyse aynı anahtarla yeniden gönder.
     async function resolvePending() {
       const out = [];
+      if (Object.keys(pending()).length) status = 'unknown';
       for (const [k, v] of Object.entries(pending())) {
         const r = await raw('km_receipt_lookup', { p_idem: k });
         if (r && r.ok) { out.push({ idem: k, result: r }); }
