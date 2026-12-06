@@ -24,8 +24,23 @@
     const doFetch = o.fetch || (typeof fetch !== 'undefined' ? fetch.bind(globalThis) : null);
     let status = 'offline'; // offline | online | unknown (sonucu bilinmeyen işlem var → çevrim içi ödül dondurulur)
 
-    const pending = () => { try { return JSON.parse(store.getItem(PENDING_KEY) || '{}'); } catch (e) { return {}; } };
-    const savePending = (p) => store.setItem(PENDING_KEY, JSON.stringify(p));
+    const pending = () => {
+      try {
+        const p = JSON.parse(store.getItem(PENDING_KEY) || '{}');
+        if (!p || typeof p !== 'object' || Array.isArray(p)) throw new Error('invalid queue');
+        for (const [k,v] of Object.entries(p)) {
+          if (!v || !MUTATING.has(v.fn) || !v.args || v.args.p_idem !== k) throw new Error('invalid entry');
+        }
+        return p;
+      } catch (cause) {
+        status = 'unknown';
+        throw Object.assign(new Error('KM_STORAGE: bekleyen işlemler okunamadı; kayıt korunuyor'), {code:'KM_STORAGE', cause});
+      }
+    };
+    const savePending = (p) => {
+      try { store.setItem(PENDING_KEY, JSON.stringify(p)); }
+      catch (cause) { status = 'unknown'; throw Object.assign(new Error('KM_STORAGE: bekleyen işlem kaydedilemedi'), {code:'KM_STORAGE', cause}); }
+    };
 
     async function raw(fn, args) {
       if (!o.enabled) throw Object.assign(new Error('KM_OFFLINE: çevrim içi kapalı'), { code: 'KM_OFFLINE' });
@@ -50,7 +65,7 @@
           const definitive = !!domain && res.status >= 400 && res.status < 500 && ![401, 403, 408, 409, 425, 429].includes(res.status);
           throw Object.assign(new Error(msg), { code: domain ? domain[0] : 'KM_HTTP', definitive, httpStatus: res.status });
         }
-        if (MUTATING.has(fn) && (!body || typeof body !== 'object')) {
+        if (MUTATING.has(fn) && (!body || typeof body !== 'object' || Array.isArray(body) || body.ok !== true)) {
           throw Object.assign(new Error('KM_HTTP: geçersiz işlem yanıtı'), { code: 'KM_HTTP', definitive: false });
         }
         return body;
@@ -62,11 +77,14 @@
       if (!MUTATING.has(fn)) return raw(fn, args);
       if (!o.enabled) throw Object.assign(new Error('KM_OFFLINE: çevrim içi kapalı'), { code: 'KM_OFFLINE' });
       const p = pending();
+      if (Object.keys(p).length) throw Object.assign(new Error('KM_UNKNOWN: önce bekleyen işlemi çöz'), {code:'KM_UNKNOWN'});
       const p_idem = args.p_idem || `${fn}.${uuid()}`;
       p[p_idem] = { fn, args: Object.assign({}, args, { p_idem }), at: Date.now() };
       savePending(p);
       status = 'unknown';
       let lastErr;
+      active.add(p_idem);
+      try {
       for (let i = 0; i <= o.retries; i++) {
         try {
           const r = await raw(fn, p[p_idem].args);
@@ -80,16 +98,30 @@
       }
       status = 'unknown';
       throw Object.assign(new Error('KM_UNKNOWN: işlem sonucu bilinmiyor; makbuz sorgulanacak'), { code: 'KM_UNKNOWN', idem: p_idem, cause: lastErr });
+      } finally { active.delete(p_idem); }
     }
 
     // N11: sonucu bilinmeyen işlemleri makbuzla çöz. Sunucu kaydetmediyse aynı anahtarla yeniden gönder.
-    async function resolvePending() {
+    const active = new Set();
+    let resolving = null;
+    function resolvePending() {
+      if (resolving) return resolving;
+      resolving = reconcile().finally(() => { resolving = null; });
+      return resolving;
+    }
+    async function reconcile() {
       const out = [];
       if (Object.keys(pending()).length) status = 'unknown';
       for (const [k, v] of Object.entries(pending())) {
+        if (active.has(k)) continue;
         const r = await raw('km_receipt_lookup', { p_idem: k });
-        if (r && r.ok) { out.push({ idem: k, result: r }); }
-        else { try { out.push({ idem: k, result: await raw(v.fn, v.args) }); } catch (e) { if (!e.definitive) throw e; out.push({ idem: k, error: e.code }); } }
+        if (r && r.ok === true) { out.push({ idem: k, result: r }); }
+        else if (r && r.ok === false && r.error === 'KM_UNKNOWN') {
+          try { out.push({ idem: k, result: await raw(v.fn, v.args) }); }
+          catch (e) { if (!e.definitive) throw e; out.push({ idem: k, error: e.code }); }
+        } else {
+          throw Object.assign(new Error('KM_UNKNOWN: geçersiz makbuz yanıtı'), {code:'KM_UNKNOWN', idem:k});
+        }
         const q = pending(); delete q[k]; savePending(q);
       }
       status = Object.keys(pending()).length ? 'unknown' : 'online';
@@ -103,26 +135,44 @@
     // gönderime kalır. Bağlantı belirsizse sunucu durumundan (kills) devam edilir → aynı olay iki kez sayılmaz.
     function runTracker(runId) {
       const events = []; let acked = 0; let unsure = false; let rejected = null;
+      let tail = Promise.resolve(); let finishing = null; let finished = false;
+      const enqueue = (fn) => { const result = tail.then(fn); tail = result.catch(() => {}); return result; };
       async function sync() {
-        if (unsure) { const st = await raw('km_run_state', { p_run: runId }); acked = Math.min(events.length, st.kills); unsure = false; }
+        if (unsure) {
+          const st = await raw('km_run_state', { p_run: runId });
+          if (!st || !Number.isSafeInteger(st.kills) || st.kills < acked || st.kills > events.length) throw new Error('KM_UNKNOWN: savaş durumu uyuşmuyor');
+          acked = st.kills; unsure = false;
+        }
       }
       return {
-        push(e) { events.push({ w: e.w, i: e.i, t: Math.max(0, Math.round(e.t)) }); },
+        push(e) { if (finishing || finished) throw new Error('KM_RUN_CLOSED: savaş kapanıyor'); events.push({ w: e.w, i: e.i, t: Math.max(0, Math.round(e.t)) }); },
         get acked() { return acked; },
         get rejected() { return rejected; },
-        async flush() {
+        flush() {
+          if (finishing || finished) return Promise.reject(new Error('KM_RUN_CLOSED: savaş kapanıyor'));
+          return enqueue(async () => {
           await sync();
           const batch = events.slice(acked, acked + 400);
           if (!batch.length) return { accepted: 0 };
           try {
             const r = await raw('km_run_checkpoint', { p_run: runId, p_events: batch });
+            if (!r || r.ok !== true || !Number.isSafeInteger(r.accepted) || r.accepted < 0 || r.accepted > batch.length || r.kills !== acked + r.accepted) throw new Error('KM_UNKNOWN: geçersiz savaş ara kaydı');
             acked += r.accepted; if (r.rejected_reason) { rejected = r.rejected_reason; events.length = acked; }
             return r;
           } catch (e) { if (!e.definitive) unsure = true; throw e; }
+          });
         },
-        async finish(outcome) {
-          await sync();
-          return call('km_run_finish', { p_run: runId, p_outcome: outcome, p_events: events.slice(acked, acked + 400) });
+        finish(outcome) {
+          if (finishing) return finishing;
+          if (finished) return Promise.reject(new Error('KM_RUN_CLOSED: savaş kapalı'));
+          finishing = enqueue(async () => {
+            await sync();
+            if (events.length - acked > 400) throw new Error('KM_RUN_FLUSH_REQUIRED: önce ara kayıt gönder');
+            const result = await call('km_run_finish', { p_run: runId, p_outcome: outcome, p_events: events.slice(acked, acked + 400) });
+            finished = true;
+            return result;
+          }).finally(() => { finishing = null; });
+          return finishing;
         },
       };
     }
@@ -130,7 +180,7 @@
     return {
       get status() { return status; },
       get enabled() { return o.enabled; },
-      rewardsFrozen: () => status !== 'online',
+      rewardsFrozen: () => { if (status !== 'online') return true; try { return Object.keys(pending()).length !== 0; } catch (_) { return true; } },
       serverTime: () => raw('km_server_time', {}),
       createCharacter: (slot, name, cls, gender) => call('km_create_character', { p_slot: slot, p_name: name, p_class: cls, p_gender: gender }),
       claimMission: (characterId, missionId) => call('km_claim_mission', { p_character: characterId, p_mission: missionId }),
