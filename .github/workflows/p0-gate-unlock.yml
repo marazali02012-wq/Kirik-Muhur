@@ -1,0 +1,60 @@
+name: P0 gate unlock isolated candidate
+on:
+  push:
+    branches: [handoff/claude-v30-20261207]
+    paths:
+      - '.github/workflows/p0-gate-unlock.yml'
+      - 'qa/P0-Q01-Gate-Unlock/**'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            qa/P0-Q01-Gate-Safe-Wait
+            qa/P0-Q01-Gate-Unlock
+            releases/P0-V30a-Yoldas-Gelisim
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reconstruct and verify exact sources
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/km-unlock/evidence
+          cd releases/P0-V30a-Yoldas-Gelisim
+          cat Kirik_Muhur_P0_V30a_TEST.zip.part00 Kirik_Muhur_P0_V30a_TEST.zip.part01 > /tmp/km-unlock/source.zip
+          echo 'eabc32594f27ea62fc496649d474568c8905393546678d0da6b2d9606d682466  /tmp/km-unlock/source.zip' | sha256sum -c -
+          unzip -t /tmp/km-unlock/source.zip
+          unzip -p /tmp/km-unlock/source.zip index.html > /tmp/km-unlock/source.html
+          cd ../..
+          python3 qa/P0-Q01-Gate-Safe-Wait/patch_gate_wait.py /tmp/km-unlock/source.html /tmp/km-unlock/before.html
+          python3 qa/P0-Q01-Gate-Unlock/patch_gate_unlock.py /tmp/km-unlock/before.html /tmp/km-unlock/after.html /tmp/km-unlock/js
+      - name: RED and GREEN actual Node
+        run: |
+          set +e
+          KM_AUTO_JS=/tmp/km-unlock/js/before.js node --test qa/P0-Q01-Gate-Unlock/test_gate_unlock.js > /tmp/km-unlock/evidence/red.tap 2>&1
+          rc=$?
+          set -e
+          cat /tmp/km-unlock/evidence/red.tap
+          test "$rc" -eq 1
+          grep -q '^# tests 9$' /tmp/km-unlock/evidence/red.tap
+          grep -q '^# fail 1$' /tmp/km-unlock/evidence/red.tap
+          KM_AUTO_JS=/tmp/km-unlock/js/after.js node --test qa/P0-Q01-Gate-Unlock/test_gate_unlock.js | tee /tmp/km-unlock/evidence/green.tap
+      - name: Install real Chromium
+        run: |
+          python3 -m pip install --user playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Real browser gate unlock contrast
+        run: python3 qa/P0-Q01-Gate-Unlock/browser_unlock.py /tmp/km-unlock/before.html /tmp/km-unlock/after.html /tmp/km-unlock/evidence
+      - name: Preserve QA evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gate-unlock-evidence
+          path: /tmp/km-unlock/evidence
+          retention-days: 30
