@@ -154,6 +154,9 @@ const S = (o) => ({ ...base, ...o });
     check('3.4 B2 Sv50 zafer: toz ≥ 2+1 (taban) ve ≤ taban+ek', g.st === 'won' && m1.m - m0 >= 4 && m1.m - m0 <= 4 + 2 * 2 && m1.log.z === '2', { g, m0, m1 });
     const cd = await t.evaluate("km3101Status(KM3102_BOSSES.find(d=>d.id==='bz2_b050'),state.bossLife).cooldown");
     check('3.5 Sv50 yeniden doğma 600 sn, B1 sayacından ayrı', cd > 580 && cd <= 600 && (await t.evaluate("km3101Status(KM3102_BOSSES.find(d=>d.id==='bz1_b050'),state.bossLife).cooldown")) === 0, cd);
+    // B207: B2 malzemesi (ruh tozu) gerçek yükseltmede harcanır
+    const up = await t.evaluate("(()=>{state.coins=Math.max(state.coins,100000);const slot=KM332_SLOT_ORDER.find(k=>state.equipment[k]&&km218ForgePlan(state.equipment[k]));if(!slot)return {slot:null};km332Enhance(state.equipment[slot]);km325RewardQueue.length=0;const plan=km218ForgePlan(state.equipment[slot]),m0=state.materials,l0=km335Lv(slot);const r=km332Enhance(state.equipment[slot]);return {slot,cost:plan&&plan.wallet.dust,m0,m1:state.materials,l0,l1:km335Lv(slot),ok:!!r}})()");
+    check('3.7 B2 tozu yükseltmede harcanır (toz plan kadar azalır, yuva seviyesi +1; ilk yükseltmenin yan görev ödülü ayrı)', up.slot && up.ok && up.cost > 0 && up.m0 - up.m1 === up.cost && up.l1 === up.l0 + 1, up);
     await a.setAbs(14 * 3600000 + 1000);
     const nd = await t.evaluate('km27B2Left()'); check('3.6 ertesi gün hak 2', nd === 2, nd);
   });
@@ -185,6 +188,8 @@ const S = (o) => ({ ...base, ...o });
     const { t } = a; await a.boot();
     const w = await t.evaluate('km3103Wallet(state)');
     check('4.7 kazanılmış bilet silinmez: eski 6 bilet yeni günde 6 kalır', w.tickets === 6, w);
+    const cal = await t.evaluate("(()=>{const r0=km205Rows().find(r=>r.id==='seal_trial');const l=km3101San(state.bossLife);l.seal_trial={...km3101Status(KM388_DUNGEON,state.bossLife).row,used:2};state.bossLife=l;const r1=km205Rows().find(r=>r.id==='seal_trial');return {r0:{g:r0.group,t:r0.text},r1:{g:r1.group,t:r1.text}}})()");
+    check('4.8 takvim: Hak 2/2 · Bilet 6 (x/4 yok); hak bitince 6 biletle bile etkin değil', cal.r0.g === 'active' && /Hak 2\/2 · Bilet 6/.test(cal.r0.t) && !/\/4/.test(cal.r0.t) && cal.r1.g === 'done' && /Hak 0\/2/.test(cal.r1.t), cal);
   });
 
   // ---------------------------------------------------------------- 5: kayıt güvenliği, ganimet dağılımı

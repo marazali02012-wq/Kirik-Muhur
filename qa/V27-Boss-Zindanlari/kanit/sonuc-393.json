@@ -114,6 +114,10 @@
    "ok": true
   },
   {
+   "n": "3.7 B2 tozu yükseltmede harcanır (toz plan kadar azalır, yuva seviyesi +1; ilk yükseltmenin yan görev ödülü ayrı)",
+   "ok": true
+  },
+  {
    "n": "3.6 ertesi gün hak 2",
    "ok": true
   },
@@ -150,6 +154,10 @@
    "ok": true
   },
   {
+   "n": "4.8 takvim: Hak 2/2 · Bilet 6 (x/4 yok); hak bitince 6 biletle bile etkin değil",
+   "ok": true
+  },
+  {
    "n": "5.1 kurcalanmış bz27: geçersiz giriş silinir, eksi/aşırı değerler kırpılır",
    "ok": true
   },
@@ -171,5 +179,5 @@
   }
  ],
  "errors": [],
- "summary": "42/42"
+ "summary": "44/44"
 }

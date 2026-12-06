@@ -125,6 +125,8 @@ def edits():
  ("'Giriş: 2 bilet · Günlük 3 hak'", "'Giriş: 2 bilet · Günlük 2 hak (tüm kişisel bosslarda ortak)'"),
  ("w.tickets+'/6 • Yenileme kartı: '", "w.tickets+' (günlük 4, en çok 6) • Yenileme kartı: '"),
  (".tickets}/6 • Yenileme kartı:", ".tickets} (günlük 4, en çok 6) • Yenileme kartı:"),
+ ("else if(def.kind==='individual'){const w=km3103Wallet(state,now);if(w.tickets>=KM3103_COST){row.group='active';row.text='Bilet '+w.tickets+'/'+KM3103_DAILY_TICKETS+' · giriş '+KM3103_COST+' bilet';}else{row.group='done';row.text='Bilet '+w.tickets+'/'+KM3103_DAILY_TICKETS+' · yenilenme';row.at=reset;}}",
+  "else if(def.kind==='individual'){const w=km3103Wallet(state,now),x=km3101Status(def,state.bossLife,now),hk='Hak '+x.remaining+'/'+def.daily+' · Bilet '+w.tickets;if(w.tickets>=KM3103_COST&&x.remaining>0){row.group='active';row.text=hk+' · giriş '+KM3103_COST+' bilet';}else{row.group='done';row.text=hk+' · yenilenme';row.at=reset;}}"),
  ("source:'Günlük 6 bilet yenilenir'", "source:'Her gün 4 bilete tamamlanır (birikmiş bilet en çok 6)'"),
  ("tickets:Math.max(0,6-2*(old&&old.day>=day?old.used:0))", "tickets:Math.max(0,KM3103_DAILY_TICKETS-KM3103_COST*(old&&old.day>=day?old.used:0))"),
  ("if(now>=w.lastAt&&day>w.day){w.day=day;w.tickets=KM3103_DAILY_TICKETS;}", "if(now>=w.lastAt&&day>w.day){w.day=day;w.tickets=Math.min(6,Math.max(w.tickets,KM3103_DAILY_TICKETS));}"),

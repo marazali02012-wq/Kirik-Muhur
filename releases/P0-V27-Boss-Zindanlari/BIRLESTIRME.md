@@ -4,14 +4,14 @@ Paket tek bir `index.html` içerir.
 
 - **Zincir:** V26 (`a01dd0bf…`, [paket](../P0-V26-XP-Gunluk-Sinir/BIRLESTIRME.md)) üzerine [patch_v27_boss.py](../../qa/V27-Boss-Zindanlari/patch_v27_boss.py) uygulanır.
 - **Doğrulananlar:** ZIP CRC (`unzip -t`) temiz; parçalar birleşince ZIP ile bayt bayt aynı (`cmp`); ters yama V26'ya SHA eşit döner.
-- **HTML CRC32:** `5caed0f1`. **Rapor:** [RAPOR.md](../../qa/V27-Boss-Zindanlari/RAPOR.md).
+- **HTML CRC32:** `4656a936`. **Rapor:** [RAPOR.md](../../qa/V27-Boss-Zindanlari/RAPOR.md).
 
 | Dosya | Bayt | SHA-256 |
 |---|---:|---|
-| `index.html` | 71047744 | `d18a0218e0f0bbe3053e5691a2aabc2f2f1f18b35b831d06e4ed399e100c1f2d` |
-| `Kirik_Muhur_P0_V27_TEST.zip` | 53192496 | `533e2fda0b02b02ba80cc51f5e04ff10995437e08e7b71c0ab51af8cc1da6ab7` |
-| `…zip.part00` | 27000000 | `b3eb1aeb8e6827fa22e47f8a02db4d9a1853afac9211c632c8db859d1a30923b` |
-| `…zip.part01` | 26192496 | `d376ceaedf1b1acdfc440a4f8da3f35aed61c495cffaa5baa07f75d48fd1024d` |
+| `index.html` | 71047775 | `b7334fc14b631169209ba58073f4856a8c9837ba638be634384e160fba914741` |
+| `Kirik_Muhur_P0_V27_TEST.zip` | 53192518 | `6d5e26941668bbe7c066609cc68240f22c8acf3d17bd039f4a33c4315b3df1b1` |
+| `…zip.part00` | 27000000 | `7a9d47e8edf19bdc9c39522e28d83cc94ea0e53de928042f61aceab1ae1cc0f1` |
+| `…zip.part01` | 26192518 | `483d138bdfda7aa85111435e238f159da4de644421e7ec65a7b93acbe45d5bfd` |
 
 ## Kullanım
 - **Parçaları birleştirme:** `cat Kirik_Muhur_P0_V27_TEST.zip.part00 Kirik_Muhur_P0_V27_TEST.zip.part01 > Kirik_Muhur_P0_V27_TEST.zip` (her parça 30 MB altı).
