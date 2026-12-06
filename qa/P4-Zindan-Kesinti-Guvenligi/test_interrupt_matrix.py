@@ -66,6 +66,7 @@ with sync_playwright() as p:
     def same_reward(a, b): return all(a[k] == b[k] for k in ['c', 'm', 'xp', 'lv', 'inv', 'mail', 'wins', 'mi', 'qr', 'qa'])
     boot()
     t.evaluate("()=>{km3156Suspend();state.level=70;state.xp=0;state.missionIndex=Math.max(state.missionIndex,46);for(let i=0;i<46;i++)if(!state.questRewards.includes('mission-'+i))state.questRewards.push('mission-'+i);baseStats();state.player.hp=state.player.maxHp;syncUI();if(!save(false,null,true))throw Error('save')}")
+    t.evaluate("(async()=>await km390Checkpoint())()"); t.wait_for_timeout(300)  # durable (local + IndexedDB) before the reload
     # reload once so the baseline is the state the game itself normalises on boot (state.quest follows missionIndex 46 there)
     reload()
     for key, ex in DEFS:

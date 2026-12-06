@@ -32,3 +32,22 @@ Komut: [KOMUT_EKSIK_SISTEMLER_05122026.md](KOMUT_EKSIK_SISTEMLER_05122026.md), P
 - **Fiziksel Android:** yapılmadı.
 
 Durum: P0 karşılaştırma **KONTROLLU_TEST_GECTI değil, İNCELENDİ**. Kod alınmadı. Bu karar gerekçeli ve geri alınabilir.
+
+
+## Güncelleme 06.12.2026 — QA dalındaki yeni işler ve V25
+QA dalının başı `ed3524b`. Bu dalda olmayan yeni commit'ler:
+- `3431e27` / `5e78d70`: XP Arena doğal süre ve doğal sonuç.
+- `e9a26d7`: XP Zindanı aktif sekme kapanışı, stok RED.
+- `f6abfac`: XP Zindanı ilk sahne köprüsü.
+
+Karar değişmedi; QA köprüleri doğrudan alınmadı:
+- Hepsi `dcf04728…` tabanında ve yalnız `?qa=xp-initial` / `?qa=xp-dungeon-initial` sentetik modunda çalışıyor.
+- Raporları "oynanabilir devam değildir" diyor.
+
+**Kullanılanlar:**
+- Stok RED, V24'te aynen yeniden üretildi.
+- Ödül + dünya + aktif kaydın tek işlemde yazılması: V25'te tek kayıt JSON'u, zafer kaydı işaretsiz.
+- Aynı kabul kimliği: devam, girişteki `entry1104` kimliğini taşıyor.
+- Kör iade yok.
+
+**Kullanıcı kararı:** kullanıcı 06.12.2026'da "XP Zindanı aktif savaş sırasında kapanınca mücadele kayboluyor. Kök nedenini çöz." dedi. Böylece yukarıdaki 4. maddedeki karar ("Orta savaştan devam ... kullanıcı kararı") verilmiş oldu. Uygulama: [V25 rapor](../qa/P0-XP-Mucadele-Devam/RAPOR.md).

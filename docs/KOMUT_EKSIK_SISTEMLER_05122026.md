@@ -22,8 +22,8 @@ V19 ZIP SHA-256: `fdab1425135efe664df9b86be00e7944076143f8c9a1ebea914bc7ad911f07
 
 ## P0 — Güvenli temel ve sürüm birleştirme (önce)
 
-- [ ] Son Claude dalı ile QA dalındaki XP giriş/orta savaş/sonuç kayıt yamalarını karşılaştır; bağımsız testlerden geçen değişiklikleri ortak sürüme kontrollü al. Ayrı QA prototipini doğrudan üretim kabulü sayma.
-- [ ] XP Arena/Zindan: sekme kapanması, hak veya bilet kaybı, iki kayıt kopyası, tek ödül, çift istek, kazanç/yenilgi/süre dolumu, seviye atlama, gerçek savaşa geri dönüş. V16 giriş iadesi politikası kullanıcı onayı bekliyor; sınırsız ücretsiz iade açma.
+- [x] Son Claude dalı ile QA dalındaki XP giriş/orta savaş/sonuç kayıt yamalarını karşılaştır (06.12.2026: [karşılaştırma](P0_QA_DALI_KARSILASTIRMA_05122026.md) — QA köprüleri farklı taban/yalnız `?qa=` modu, doğrudan alınamaz; kanıtlanmış ilkeleri V25'te gerçek oyuna uygulandı); bağımsız testlerden geçen değişiklikleri ortak sürüme kontrollü al. Ayrı QA prototipini doğrudan üretim kabulü sayma.
+- [ ] XP Arena/Zindan: sekme kapanması, hak veya bilet kaybı, iki kayıt kopyası, tek ödül, çift istek, kazanç/yenilgi/süre dolumu, seviye atlama, gerçek savaşa geri dönüş. V16 giriş iadesi politikası kullanıcı onayı bekliyor; sınırsız ücretsiz iade açma. — 06.12.2026 V25: aktif savaşta sekme kapanması → aynı gün kaldığın yerden devam (yeni hak yok, tek ödül, yenilgi/süre dolumu anında kalıcı, kurcalanan kayıt reddi); 4 genişlik 17/17, tam regresyon geçti ([rapor](../qa/P0-XP-Mucadele-Devam/RAPOR.md)). Açık: fiziksel Android; V16 iade politikası onayı.
 - [ ] Görev başlatma/durdurma/devam, otomatik rota, NPC teslimi, çanta doluyken ödül, kayıt başarısızlığında geri alma, yeni oyun ve sürüm göçü; önceki güvenlik mekanizmaları korunacak.
 - [ ] T01–T08 ortak erişim, geçerli bölge, önkoşul, kaynak/ödül kimliği ve kayıt güvenliği. Eski sürüme dönüşte yanlış kayıt canlandırma engellenecek. Gerçek sunucu yokken iki cihaz senkronu tamamlandı denmeyecek.
 - [ ] Q01–Q04 doğal ana/yan görev, tüm sınıf/cinsiyetler, beceri, ölüm/dirilme, portal, zindan dönüşü. Mevcut geçilmiş testleri tekrar üretimde regresyon olarak çalıştır; yeni açıkları kapat.

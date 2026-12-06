@@ -1,0 +1,565 @@
+{
+ "width": 360,
+ "steps": {
+  "R1": {
+   "b0": {
+    "xp": 0,
+    "lv": 70,
+    "c": 5459,
+    "m": 27,
+    "used": 0,
+    "wins": 0,
+    "left": 2,
+    "allowed": true,
+    "run": false,
+    "pend": null,
+    "mode": "game"
+   },
+   "enter": true,
+   "hit": true,
+   "w2": 2,
+   "disk": {
+    "di": true,
+    "e": {
+     "id": "xp_dungeon",
+     "day": 20794,
+     "at": 1796626806320,
+     "fought": 1,
+     "ticket": 0,
+     "prev": {
+      "row": null,
+      "wallet": {
+       "day": 20794,
+       "lastAt": 0,
+       "tickets": 6,
+       "cards": 0,
+       "giftDay": -1
+      },
+      "jade": null
+     },
+     "live": {
+      "wave": 3,
+      "left": 148,
+      "diff": 0,
+      "startLevel": 70,
+      "hp": 1531,
+      "mp": 434,
+      "x": 870,
+      "y": 460,
+      "en": [
+       {
+        "hp": 1022,
+        "dead": 0,
+        "x": 930,
+        "y": 445
+       },
+       {
+        "hp": 1022,
+        "dead": 0,
+        "x": 850,
+        "y": 445
+       },
+       {
+        "hp": 1022,
+        "dead": 0,
+        "x": 1000,
+        "y": 490
+       },
+       {
+        "hp": 1022,
+        "dead": 0,
+        "x": 850,
+        "y": 520
+       }
+      ]
+     }
+    },
+    "r": null
+   },
+   "offer": true,
+   "live": {
+    "wave": 3,
+    "left": 146.83,
+    "diff": 0,
+    "startLevel": 70,
+    "hp": 1402,
+    "mp": 418,
+    "x": 870,
+    "y": 460,
+    "en": [
+     {
+      "hp": 607,
+      "dead": 0,
+      "x": 921,
+      "y": 447
+     },
+     {
+      "hp": 607,
+      "dead": 0,
+      "x": 850,
+      "y": 445
+     },
+     {
+      "hp": 1022,
+      "dead": 0,
+      "x": 941,
+      "y": 476
+     },
+     {
+      "hp": 1022,
+      "dead": 0,
+      "x": 853,
+      "y": 511
+     }
+    ]
+   },
+   "offerBtn": {
+    "h": 44,
+    "w": 318,
+    "inView": true
+   },
+   "text": "YARIM KALAN MÜCADELE\n\nXP Zindanı · Normal · Dalga 3/3 · 147 sn kaldı\n\nCan 1402 · 4 rakip ayakta\n\nGiriş hakkı bu mücadele için zaten kullanıldı; devam etmek yeni hak harcamaz. Bırakırsan XP verilmez. Kayıt yalnız bugün geçerli.\n\nKALDIĞIN YERDEN DEVAM ET\nMÜCADELEYİ BIRAK",
+   "bOffer": {
+    "xp": 0,
+    "lv": 70,
+    "c": 5459,
+    "m": 27,
+    "used": 1,
+    "wins": 0,
+    "left": 1,
+    "allowed": true,
+    "run": false,
+    "pend": "xp_dungeon",
+    "mode": "game"
+   },
+   "resume": {
+    "ok": true,
+    "wave": 3,
+    "left": 146.83,
+    "diff": 0,
+    "hp": 1402,
+    "en": [
+     {
+      "hp": 607,
+      "max": 1022,
+      "dead": false
+     },
+     {
+      "hp": 607,
+      "max": 1022,
+      "dead": false
+     },
+     {
+      "hp": 1022,
+      "max": 1022,
+      "dead": false
+     },
+     {
+      "hp": 1022,
+      "max": 1022,
+      "dead": false
+     }
+    ],
+    "status": "active"
+   },
+   "bRes": {
+    "xp": 0,
+    "lv": 70,
+    "c": 5459,
+    "m": 27,
+    "used": 1,
+    "wins": 0,
+    "left": 1,
+    "allowed": true,
+    "run": true,
+    "pend": null,
+    "mode": "game"
+   },
+   "won": "won",
+   "reward": {
+    "xp": 5320,
+    "levels": 0,
+    "diff": 0,
+    "first": null
+   },
+   "b1": {
+    "xp": 5320,
+    "lv": 70,
+    "c": 5459,
+    "m": 27,
+    "used": 1,
+    "wins": 1,
+    "left": 1,
+    "allowed": true,
+    "run": false,
+    "pend": null,
+    "mode": "game"
+   },
+   "offerAgain": false,
+   "b2": {
+    "xp": 5320,
+    "lv": 70,
+    "c": 5459,
+    "m": 27,
+    "used": 1,
+    "wins": 1,
+    "left": 1,
+    "allowed": true,
+    "run": false,
+    "pend": null,
+    "mode": "game"
+   }
+  },
+  "R2": {
+   "c0": {
+    "xp": 5320,
+    "lv": 70,
+    "c": 5459,
+    "m": 27,
+    "used": 1,
+    "wins": 1,
+    "left": 1,
+    "allowed": true,
+    "run": false,
+    "pend": null,
+    "mode": "game"
+   },
+   "enter": true,
+   "offer1": true,
+   "r1": {
+    "ok": true,
+    "wave": 2,
+    "left": 147.05,
+    "diff": 0,
+    "hp": 1359,
+    "en": [
+     {
+      "hp": 1003,
+      "max": 1003,
+      "dead": false
+     },
+     {
+      "hp": 779,
+      "max": 1003,
+      "dead": false
+     },
+     {
+      "hp": 1003,
+      "max": 1003,
+      "dead": false
+     }
+    ],
+    "status": "active"
+   },
+   "mid": {
+    "s": "active",
+    "w": 3,
+    "left": 144.30009999999967,
+    "hp": 1058
+   },
+   "offer2": true,
+   "live2": {
+    "wave": 3,
+    "left": 144.28,
+    "diff": 0,
+    "startLevel": 70,
+    "hp": 1058,
+    "mp": 353,
+    "x": 855,
+    "y": 527,
+    "en": [
+     {
+      "hp": 941,
+      "dead": 0,
+      "x": 891,
+      "y": 487
+     },
+     {
+      "hp": 607,
+      "dead": 0,
+      "x": 852,
+      "y": 472
+     },
+     {
+      "hp": 1022,
+      "dead": 0,
+      "x": 913,
+      "y": 512
+     },
+     {
+      "hp": 383,
+      "dead": 0,
+      "x": 850,
+      "y": 520
+     }
+    ]
+   },
+   "resume2": {
+    "ok": true,
+    "wave": 3,
+    "left": 144.28,
+    "diff": 0,
+    "hp": 1058,
+    "en": [
+     {
+      "hp": 941,
+      "max": 1022,
+      "dead": false
+     },
+     {
+      "hp": 607,
+      "max": 1022,
+      "dead": false
+     },
+     {
+      "hp": 1022,
+      "max": 1022,
+      "dead": false
+     },
+     {
+      "hp": 383,
+      "max": 1022,
+      "dead": false
+     }
+    ],
+    "status": "active"
+   },
+   "c1": {
+    "xp": 3990,
+    "lv": 71,
+    "c": 5459,
+    "m": 27,
+    "used": 2,
+    "wins": 2,
+    "left": 0,
+    "allowed": false,
+    "run": false,
+    "pend": null,
+    "mode": "game"
+   }
+  },
+  "R3": {
+   "a0": {
+    "xp": 3990,
+    "lv": 71,
+    "c": 5459,
+    "m": 27,
+    "used": 0,
+    "wins": 0,
+    "left": 3,
+    "allowed": true,
+    "run": false,
+    "pend": null,
+    "mode": "game"
+   },
+   "enter": true,
+   "offer": true,
+   "a1": {
+    "xp": 3990,
+    "lv": 71,
+    "c": 5459,
+    "m": 27,
+    "used": 1,
+    "wins": 0,
+    "left": 2,
+    "allowed": true,
+    "run": false,
+    "pend": null,
+    "mode": "game"
+   },
+   "offerAgain": false,
+   "a2": {
+    "xp": 3990,
+    "lv": 71,
+    "c": 5459,
+    "m": 27,
+    "used": 1,
+    "wins": 0,
+    "left": 2,
+    "allowed": true,
+    "run": false,
+    "pend": null,
+    "mode": "game"
+   }
+  },
+  "R4": {
+   "d0": {
+    "xp": 3990,
+    "lv": 71,
+    "c": 5459,
+    "m": 27,
+    "used": 1,
+    "wins": 0,
+    "left": 2,
+    "allowed": true,
+    "run": false,
+    "pend": null,
+    "mode": "game"
+   },
+   "enter": true,
+   "status": "lost",
+   "disk": {
+    "di": false,
+    "e": null,
+    "r": null
+   },
+   "offer": false,
+   "d1": {
+    "xp": 3990,
+    "lv": 71,
+    "c": 5459,
+    "m": 27,
+    "used": 2,
+    "wins": 0,
+    "left": 1,
+    "allowed": true,
+    "run": false,
+    "pend": null,
+    "mode": "game"
+   }
+  },
+  "R5": {
+   "e0": {
+    "xp": 3990,
+    "lv": 71,
+    "c": 5459,
+    "m": 27,
+    "used": 2,
+    "wins": 0,
+    "left": 3,
+    "allowed": true,
+    "run": false,
+    "pend": null,
+    "mode": "game"
+   },
+   "offer": false,
+   "e1": {
+    "xp": 3990,
+    "lv": 71,
+    "c": 5459,
+    "m": 27,
+    "used": 1,
+    "wins": 0,
+    "left": 3,
+    "allowed": true,
+    "run": false,
+    "pend": null,
+    "mode": "game"
+   }
+  },
+  "R6": {
+   "offer": true,
+   "san": {
+    "real": true,
+    "wave9": null,
+    "enCount": null,
+    "left0": null,
+    "leftBig": null,
+    "hp0": null,
+    "allDead": null,
+    "notFought": null,
+    "otherId": null,
+    "diff9": null,
+    "hugeHp": 1000000000
+   },
+   "clamp": {
+    "ok": true,
+    "hp": 1016,
+    "max": 1016,
+    "atk": 72
+   },
+   "afterExit": {
+    "xp": 3990,
+    "lv": 71,
+    "c": 5459,
+    "m": 27,
+    "used": 1,
+    "wins": 2,
+    "left": 1,
+    "allowed": true,
+    "run": false,
+    "pend": null,
+    "mode": "game"
+   }
+  },
+  "R7": {
+   "btn": {
+    "h": 44,
+    "text": "KALDIĞIN YERDEN DEVAM ET"
+   },
+   "run": true
+  }
+ },
+ "errors": [],
+ "checks": [
+  [
+   "kurulum kaydı kalıcı (km390Checkpoint)",
+   true
+  ],
+  [
+   "kurulum yeniden açılışta korunuyor (Sv 70)",
+   true
+  ],
+  [
+   "R1 kayıtta devam noktası var (dalga ≥2, sayfa açıkken yazılmış)",
+   true
+  ],
+  [
+   "R1 açılışta teklif; hak aynı (yeni hak yok), XP yok",
+   true
+  ],
+  [
+   "R1 teklif düğmesi ≥44 px ve ekranda",
+   true
+  ],
+  [
+   "R1 DEVAM: aynı dalga, kayıttaki süre/can/düşman canı, yeni hak yok",
+   true
+  ],
+  [
+   "R1 zafer: ödül tam bir kez (oyun formülü)",
+   true
+  ],
+  [
+   "R1 yeniden açılış: teklif yok, XP/seviye aynı (çift ödül yok)",
+   true
+  ],
+  [
+   "R2 iki kez kapanış/devam: aynı koşu sürer, tek hak, tek ödül",
+   true
+  ],
+  [
+   "R3 arena BIRAK: hak harcanmış, XP yok, teklif bir daha gelmez",
+   true
+  ],
+  [
+   "R4 ölüm sonrası kapanış: teklif yok, XP yok, hak harcanmış, kayıtta devam noktası yok",
+   true
+  ],
+  [
+   "R5 gün geçti: teklif yok, yeni günün hakkı tam (3)",
+   true
+  ],
+  [
+   "R6 doğrulayıcı: gerçek kayıt kabul; dalga 9 / fazla düşman / süre 0 ya da aşırı / can 0 / hepsi ölü / savaşılmamış / başka içerik / zorluk 9 reddedilir",
+   true
+  ],
+  [
+   "R6 kurcalanmış düşman canı (1e9) maks. cana kırpılır, statlar oyunun kendi tablosundan",
+   true
+  ],
+  [
+   "R6 çıkış: bekleyen kayıt yok",
+   true
+  ],
+  [
+   "R7 içerik ekranındaki devam düğmesi gerçek (≥44 px, koşuya döner)",
+   true
+  ],
+  [
+   "sayfa hatası yok",
+   true
+  ]
+ ],
+ "passed": true
+}
