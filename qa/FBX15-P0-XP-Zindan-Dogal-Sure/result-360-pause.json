@@ -1,0 +1,21 @@
+{
+  "width": 360,
+  "case": "pause",
+  "pauseFrame": 35,
+  "last": {
+    "frame": 150,
+    "seed": 3320102150,
+    "clock": 144.0000000000012,
+    "wave": 2
+  },
+  "hp": 212,
+  "mp": 86,
+  "enemyHP": [
+    145,
+    145,
+    145
+  ],
+  "xp": 17,
+  "used": 1,
+  "error": []
+}
