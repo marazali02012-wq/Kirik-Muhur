@@ -1531,3 +1531,5 @@ FBX15-P0-Q03 NPC Kayıt TEST, taban `b988b6d8b252ff144f7aaf55477bde224105bcae`. 
 - [ ] **P0 XP Zindanı, gerçekten aktifken sekme kapanışı (stok RED):** 360/393 iki doğal ilk dalga, sayaç <149,2 sn; yeniden açılışta aktif savaş yok, kullanılan bir hak korunuyor ve XP artmıyor. Normal HTML ve tam ZIP aynı. [Kanıt ve üç dalgalı izole QA için sonraki adım](../qa/FBX15-P0-XP-Zindan-Aktif-Stok/RAPOR.md).
 
 - [ ] **P0 XP Zindanı ilk sahne köprüsü (yalnız QA):** 360/393 iki native tamamlandıktan sonra kapanışta aynı kimlik/tohum, iki düşman, 150 saniye ve tek hak. İki native abort eski dünyayı ve hakkı korudu. Arena kapsam dışı, sorgusuz normal Zindan değişmedi (2 sınır testi). [Kanıt ve özel QA ZIP](../qa/FBX15-P0-XP-Zindan-Ilk-Sahne/RAPOR.md). Oynanabilir dalga devamı, terminal ve Android açık.
+
+- [ ] **P0 XP Zindanı Dalga 3 sonucu (yalnız QA V3):** Gerçek üç dalga sonrası tek +304 XP (17→321, Sv4), tek günlük hak, native iptal/kapanış ve iki sekme yarışında atomik dünya kaydı ile aynı makbuz. [Kod, test ve görsel kanıt](../qa/FBX15-P0-XP-Zindan-Sonuc/RAPOR.md). Normal oyun ve ZIP değişmedi; doğal zamanlı devam, yenilgi/süre, diğer sınıflar ve Android açık.

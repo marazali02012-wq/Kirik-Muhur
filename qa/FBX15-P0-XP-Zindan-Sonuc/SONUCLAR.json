@@ -1,0 +1,152 @@
+[
+  {
+    "width": 360,
+    "mode": "done",
+    "level": 4,
+    "beforeXP": 17,
+    "afterXP": 321,
+    "dailyUsed": 1,
+    "fromFrame": 378,
+    "observed": {
+      "wave": 3,
+      "step": 720,
+      "clock": 121.20000000000331,
+      "seed": 3428157381,
+      "foes": 4,
+      "alive": 0
+    },
+    "sameReceiptAfterReload": true,
+    "changedOnly": [
+      "savedAt",
+      "xp",
+      "dungeonInterrupted",
+      "bossLife"
+    ],
+    "errors": []
+  },
+  {
+    "width": 393,
+    "mode": "close",
+    "level": 4,
+    "beforeXP": 17,
+    "afterXP": 321,
+    "dailyUsed": 1,
+    "fromFrame": 378,
+    "observed": {
+      "wave": 3,
+      "step": 720,
+      "clock": 121.20000000000331,
+      "seed": 1634296385,
+      "foes": 4,
+      "alive": 0
+    },
+    "sameReceiptAfterReload": true,
+    "changedOnly": [
+      "savedAt",
+      "xp",
+      "dungeonInterrupted",
+      "bossLife"
+    ],
+    "errors": []
+  },
+  {
+    "width": 360,
+    "mode": "abort",
+    "level": 4,
+    "beforeXP": 17,
+    "afterXP": 321,
+    "dailyUsed": 1,
+    "fromFrame": 378,
+    "observed": {
+      "wave": 3,
+      "step": 720,
+      "clock": 121.20000000000331,
+      "seed": 1724704725,
+      "foes": 4,
+      "alive": 0
+    },
+    "sameReceiptAfterReload": true,
+    "changedOnly": [
+      "savedAt",
+      "xp",
+      "dungeonInterrupted",
+      "bossLife"
+    ],
+    "errors": []
+  },
+  {
+    "width": 393,
+    "mode": "abort",
+    "level": 4,
+    "beforeXP": 17,
+    "afterXP": 321,
+    "dailyUsed": 1,
+    "fromFrame": 378,
+    "observed": {
+      "wave": 3,
+      "step": 720,
+      "clock": 121.20000000000331,
+      "seed": 2087268787,
+      "foes": 4,
+      "alive": 0
+    },
+    "sameReceiptAfterReload": true,
+    "changedOnly": [
+      "savedAt",
+      "xp",
+      "dungeonInterrupted",
+      "bossLife"
+    ],
+    "errors": []
+  },
+  {
+    "width": 360,
+    "mode": "race",
+    "level": 4,
+    "beforeXP": 17,
+    "afterXP": 321,
+    "dailyUsed": 1,
+    "fromFrame": 378,
+    "observed": {
+      "wave": 3,
+      "step": 720,
+      "clock": 121.20000000000331,
+      "seed": 3821837026,
+      "foes": 4,
+      "alive": 0
+    },
+    "sameReceiptAfterReload": true,
+    "changedOnly": [
+      "savedAt",
+      "xp",
+      "dungeonInterrupted",
+      "bossLife"
+    ],
+    "errors": []
+  },
+  {
+    "width": 393,
+    "mode": "race",
+    "level": 4,
+    "beforeXP": 17,
+    "afterXP": 321,
+    "dailyUsed": 1,
+    "fromFrame": 378,
+    "observed": {
+      "wave": 3,
+      "step": 720,
+      "clock": 121.20000000000331,
+      "seed": 52175981,
+      "foes": 4,
+      "alive": 0
+    },
+    "sameReceiptAfterReload": true,
+    "changedOnly": [
+      "savedAt",
+      "xp",
+      "dungeonInterrupted",
+      "bossLife"
+    ],
+    "errors": []
+  }
+]
