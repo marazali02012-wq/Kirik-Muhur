@@ -4,7 +4,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const KMOnline = require('../client/km-online.js');
 const reply = (status, body) => ({ok: status >= 200 && status < 300, status, json: async () => body});
-const opts = fetch => ({enabled:true,url:'https://test.invalid',publishableKey:'test',getAccessToken:async ()=>'test',fetch,retries:0});
+const opts = fetch => ({enabled:true,url:'https://test.invalid',publishableKey:'test',accountId:'11111111-1111-4111-8111-111111111111',getAccessToken:async ()=>'e30.eyJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEifQ.mock',fetch,retries:0});
 for (const status of [401,403,408,409,425,429,500,502,503,504]) {
   test('HTTP '+status+' retains receipt and freezes rewards', async () => {
     const c=KMOnline.create(opts(async()=>reply(status,{message:'KM_TEMP'})));
