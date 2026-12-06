@@ -1,0 +1,44 @@
+MISSION {"mission": 0, "sec": 14.2, "lv": 2, "coins": 133, "receipt": 1}
+MISSION {"mission": 1, "sec": 36.9, "lv": 3, "coins": 348, "receipt": 1}
+MISSION {"mission": 2, "sec": 17.3, "lv": 3, "coins": 426, "receipt": 1}
+RELOAD 3 {}
+MISSION {"mission": 3, "sec": 28.7, "lv": 4, "coins": 595, "receipt": 1}
+MISSION {"mission": 4, "sec": 13.4, "lv": 4, "coins": 691, "receipt": 1}
+MISSION {"mission": 5, "sec": 17.4, "lv": 5, "coins": 959, "receipt": 1}
+IDB-KOPYASI-YUKLENDI 6 ls None yuklenen 959
+RELOAD 6 {}
+MISSION {"mission": 6, "sec": 11.0, "lv": 5, "coins": 1089, "receipt": 1}
+XPRUN {"name": "XP Zindanı", "m": 7, "lv0": 5, "lv1": 6, "xp0": 173, "xp1": 78, "status": "won", "sec": 18.9}
+XPRUN {"name": "XP Zindanı", "m": 7, "lv0": 6, "lv1": 6, "xp0": 78, "xp1": 534, "status": "won", "sec": 19.4}
+XPRUN {"name": "XP Arenası", "m": 7, "lv0": 6, "lv1": 7, "xp0": 534, "xp1": 220, "status": "won", "sec": 6.3}
+MISSION {"mission": 7, "sec": 3.4, "lv": 7, "coins": 1183, "receipt": 1}
+MISSION {"mission": 8, "sec": 7.5, "lv": 7, "coins": 1294, "receipt": 1}
+IDB-KOPYASI-YUKLENDI 9 ls None yuklenen 1294
+RELOAD 9 {}
+MISSION {"mission": 9, "sec": 13.4, "lv": 8, "coins": 1459, "receipt": 1}
+XPRUN {"name": "XP Arenası", "m": 10, "lv0": 8, "lv1": 8, "xp0": 71, "xp1": 413, "status": "won", "sec": 3.9}
+XPRUN {"name": "XP Arenası", "m": 10, "lv0": 8, "lv1": 8, "xp0": 413, "xp1": 755, "status": "won", "sec": 4.3}
+GUN-SONU 1 görev 10 Sv 8
+MISSION {"mission": 10, "sec": 67.1, "lv": 9, "coins": 1743, "receipt": 1}
+MISSION {"mission": 11, "sec": 16.3, "lv": 10, "coins": 2245, "receipt": 1}
+RELOAD 12 {}
+MISSION {"mission": 12, "sec": 10.4, "lv": 10, "coins": 2415, "receipt": 1}
+OLUM 13 ashpass Sv 10
+XPRUN {"name": "XP Zindanı", "m": 13, "lv0": 10, "lv1": 11, "xp0": 435, "xp1": 245, "status": "won", "sec": 12.0}
+EKIPMAN 13 Güç 274 -> 300 / 300 altın 2485 -> 1925
+MISSION {"mission": 13, "sec": 10.7, "lv": 11, "coins": 2166, "receipt": 1}
+MISSION {"mission": 14, "sec": 18.1, "lv": 11, "coins": 2371, "receipt": 1}
+RELOAD 15 {}
+MISSION {"mission": 15, "sec": 18.4, "lv": 12, "coins": 2691, "receipt": 1}
+XPRUN {"name": "XP Zindanı", "m": 16, "lv0": 12, "lv1": 12, "xp0": 140, "xp1": 1052, "status": "won", "sec": 11.0}
+XPRUN {"name": "XP Arenası", "m": 16, "lv0": 12, "lv1": 13, "xp0": 1052, "xp1": 425, "status": "won", "sec": 3.4}
+XPRUN {"name": "XP Arenası", "m": 16, "lv0": 13, "lv1": 13, "xp0": 425, "xp1": 980, "status": "won", "sec": 3.3}
+XPRUN {"name": "XP Arenası", "m": 16, "lv0": 13, "lv1": 14, "xp0": 980, "xp1": 300, "status": "won", "sec": 3.3}
+MISSION {"mission": 16, "sec": 6.0, "lv": 14, "coins": 2871, "receipt": 1}
+MISSION {"mission": 17, "sec": 23.3, "lv": 14, "coins": 3091, "receipt": 1}
+RELOAD 18 {}
+MISSION {"mission": 18, "sec": 10.9, "lv": 15, "coins": 3867, "receipt": 1}
+MISSION {"mission": 19, "sec": 16.0, "lv": 15, "coins": 4077, "receipt": 1}
+GUN-SONU 2 görev 20 Sv 15
+MISSION {"mission": 20, "sec": 120.4, "lv": 16, "coins": 4749, "receipt": 1}
+PASS görev 21 Sv 16 12.3 dk

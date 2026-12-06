@@ -1,0 +1,30 @@
+# Kırık Mühür — Kullanıcı onayı bekleyen kararlar
+
+Tarih: 06.12.2026.
+
+Bu maddeler oyun dengesini, ekonomiyi ya da oyuncunun gördüğü metni değiştirir. Bu yüzden onaysız uygulanmadı.
+
+Her madde için şunlar kayıtlıdır:
+- kanıt;
+- öneri;
+- etkisi.
+
+Onay gelene kadar mevcut davranış korunur.
+
+| # | Karar | Kanıt | Öneri / seçenekler | Etki |
+|---|---|---|---|---|
+| O1 | XP Arenası zorluğu | [11.1-XP-Denge-Olcumu-V24](../qa/11.1-XP-Denge-Olcumu-V24/RAPOR.md): Arena ekipmanla 0,6–9,9 sn'de, çıplak kahramanla bile her zorlukta kazanılıyor. | A: yalnız Arena düşman canı ×4–6. B / C: raporda. | Arena XP hızı |
+| O2 | Günlük XP hızı | Aynı ölçüm: günde yaklaşık 3,0–5,3 seviye. | Raporda. | İlerleme temposu |
+| O3 | V16 XP giriş iadesi politikası | [FBX15-P0-XP-Giris-Iadesi](../qa/FBX15-P0-XP-Giris-Iadesi/) | Savaş başlamadan kapanınca hak iadesi. Sınırsız iade açılmaz. | Hak güvenliği |
+| O4 | V25 devam noktası yazma aralığı | [P0-XP-Mucadele-Devam](../qa/P0-XP-Mucadele-Devam/RAPOR.md): ani çökmede en fazla 2 sn geri dönülür. | 2 sn kalsın ya da 1 sn olsun (ölçüm p95 0,4 ms). | Kayıt sıklığı |
+| O5 | Devamın diğer zindanlara yayılması | V25 yalnız XP Arenası / XP Zindanı. | Boss / kule / kaynak zindanı için aynı model. | Kapsam |
+| O6 | Gelişim avı bölgesi | [P0-Q01-Dogal-Zincir](../qa/P0-Q01-Dogal-Zincir/RAPOR.md): görev 13 kapısında (Sv 9–11) "Gelişim avı" hep Ruh Ormanı'nda. Oradaki Gölge yaratıkları Sv 13; 7 doğal koşuda (4 genişlik, 3 sınıf) toplam 10 ölüm oldu: 6'sı Kül Geçidi'nde beklerken, 4'ü Ruh Ormanı avında; hepsi görev 13 kapısında. | Avı kahraman seviyesine uygun düşman/bölgeye yönlendirmek ya da bekleme süresinde ormanın Sv 13 grubuna saldırmamak. | Denge, ölüm sıklığı |
+| O7 | Hikâye kapısında tehlikeli bölgede bekleme | Görev 13 kilitliyken kahraman Kül Geçidi'nde (Sv 15 düşmanlar) bekliyor ve saldırıya uğrayıp ölüyor. | Kilit açılana kadar güvenli noktaya dönüş. | Denge / akış |
+| O8 | Açılış ekranı sürüm etiketi | Alt satırda "Yerel kayıt · 3.231-P0.8-FBX10 TEST" yazıyor; çalışan sürüm V25. | Etiketin güncellenmesi ya da kaldırılması. | Oyuncuya görünen metin |
+| O9 | "Test aşaması" / "Savaş beklemede" metinleri | Önceki turlardan. | Metin düzeltmesi. | Oyuncuya görünen metin |
+| O10 | P1 değerleri (günlük aktivite, kilometre taşları, Farm Kartı / EXP iksiri) | [KOMUT](KOMUT_EKSIK_SISTEMLER_05122026.md) P1 | Değer tablosu onayı. | Ekonomi |
+| O11 | 6'lı set bileşimi | KOMUT P2 | Onay gerekli (komutta belirtilmiş). | Ekipman |
+
+Bekleyen dış koşullar:
+- **Fiziksel Android:** BEKLİYOR. Cihaz erişimi yok; emülasyon sonucu fiziksel test sayılmaz.
+- **Gerçek sunucu / iki cihaz senkronu:** yok; tamamlandı denmez.

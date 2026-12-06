@@ -1,0 +1,571 @@
+{
+ "width": 412,
+ "missions": [
+  {
+   "mission": 0,
+   "sec": 17.0,
+   "lv": 2,
+   "coins": 133,
+   "receipt": 1
+  },
+  {
+   "mission": 1,
+   "sec": 36.8,
+   "lv": 3,
+   "coins": 348,
+   "receipt": 1
+  },
+  {
+   "mission": 2,
+   "sec": 17.9,
+   "lv": 3,
+   "coins": 426,
+   "receipt": 1
+  },
+  {
+   "mission": 3,
+   "sec": 30.7,
+   "lv": 4,
+   "coins": 595,
+   "receipt": 1
+  },
+  {
+   "mission": 4,
+   "sec": 14.2,
+   "lv": 4,
+   "coins": 691,
+   "receipt": 1
+  },
+  {
+   "mission": 5,
+   "sec": 18.0,
+   "lv": 5,
+   "coins": 959,
+   "receipt": 1
+  },
+  {
+   "mission": 6,
+   "sec": 11.9,
+   "lv": 5,
+   "coins": 1089,
+   "receipt": 1
+  },
+  {
+   "mission": 7,
+   "sec": 3.7,
+   "lv": 7,
+   "coins": 1183,
+   "receipt": 1
+  },
+  {
+   "mission": 8,
+   "sec": 8.9,
+   "lv": 7,
+   "coins": 1294,
+   "receipt": 1
+  },
+  {
+   "mission": 9,
+   "sec": 14.3,
+   "lv": 8,
+   "coins": 1459,
+   "receipt": 1
+  },
+  {
+   "mission": 10,
+   "sec": 24.9,
+   "lv": 9,
+   "coins": 1621,
+   "receipt": 1
+  },
+  {
+   "mission": 11,
+   "sec": 12.6,
+   "lv": 9,
+   "coins": 1823,
+   "receipt": 1
+  },
+  {
+   "mission": 12,
+   "sec": 11.2,
+   "lv": 9,
+   "coins": 1993,
+   "receipt": 1
+  },
+  {
+   "mission": 13,
+   "sec": 13.5,
+   "lv": 11,
+   "coins": 2012,
+   "receipt": 1
+  },
+  {
+   "mission": 14,
+   "sec": 19.8,
+   "lv": 11,
+   "coins": 2217,
+   "receipt": 1
+  },
+  {
+   "mission": 15,
+   "sec": 21.1,
+   "lv": 12,
+   "coins": 2537,
+   "receipt": 1
+  },
+  {
+   "mission": 16,
+   "sec": 6.4,
+   "lv": 14,
+   "coins": 2717,
+   "receipt": 1
+  },
+  {
+   "mission": 17,
+   "sec": 24.7,
+   "lv": 14,
+   "coins": 2937,
+   "receipt": 1
+  },
+  {
+   "mission": 18,
+   "sec": 13.3,
+   "lv": 15,
+   "coins": 3713,
+   "receipt": 1
+  },
+  {
+   "mission": 19,
+   "sec": 16.6,
+   "lv": 15,
+   "coins": 3923,
+   "receipt": 1
+  },
+  {
+   "mission": 20,
+   "sec": 150.3,
+   "lv": 16,
+   "coins": 4577,
+   "receipt": 1
+  }
+ ],
+ "reloads": [
+  {
+   "at": 3,
+   "diff": {}
+  },
+  {
+   "at": 6,
+   "diff": {}
+  },
+  {
+   "at": 9,
+   "diff": {}
+  },
+  {
+   "at": 12,
+   "diff": {}
+  },
+  {
+   "at": 15,
+   "diff": {}
+  },
+  {
+   "at": 18,
+   "diff": {}
+  }
+ ],
+ "actions": [
+  {
+   "m": 3,
+   "lv": 3,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 3,
+   "lv": 3,
+   "act": "gelisim-avi"
+  },
+  {
+   "m": 7,
+   "lv": 5,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 7,
+   "lv": 6,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 7,
+   "lv": 6,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 10,
+   "lv": 8,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 10,
+   "lv": 8,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 10,
+   "lv": 8,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 10,
+   "lv": 8,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 10,
+   "lv": 8,
+   "act": "gelisim-avi"
+  },
+  {
+   "m": 13,
+   "lv": 9,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 13,
+   "lv": 9,
+   "zone": "ashpass",
+   "act": "olum-yeniden-dog"
+  },
+  {
+   "m": 13,
+   "lv": 9,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": true
+  },
+  {
+   "m": 13,
+   "lv": 9,
+   "act": "gelisim-avi"
+  },
+  {
+   "m": 13,
+   "lv": 10,
+   "zone": "forest",
+   "act": "olum-yeniden-dog"
+  },
+  {
+   "m": 13,
+   "lv": 10,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": true
+  },
+  {
+   "m": 13,
+   "lv": 10,
+   "act": "gelisim-avi"
+  },
+  {
+   "m": 13,
+   "lv": 10,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 13,
+   "lv": 11,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 16,
+   "lv": 12,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 16,
+   "lv": 12,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 16,
+   "lv": 13,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 16,
+   "lv": 13,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 20,
+   "lv": 15,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 20,
+   "lv": 15,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 20,
+   "lv": 15,
+   "act": "gelisim-avi"
+  }
+ ],
+ "errors": [],
+ "fails": [],
+ "xp_runs": [
+  {
+   "name": "XP Zindanı",
+   "m": 7,
+   "lv0": 5,
+   "lv1": 6,
+   "xp0": 173,
+   "xp1": 78,
+   "status": "won",
+   "sec": 19.8
+  },
+  {
+   "name": "XP Zindanı",
+   "m": 7,
+   "lv0": 6,
+   "lv1": 6,
+   "xp0": 78,
+   "xp1": 534,
+   "status": "won",
+   "sec": 19.3
+  },
+  {
+   "name": "XP Arenası",
+   "m": 7,
+   "lv0": 6,
+   "lv1": 7,
+   "xp0": 534,
+   "xp1": 220,
+   "status": "won",
+   "sec": 7.8
+  },
+  {
+   "name": "XP Arenası",
+   "m": 10,
+   "lv0": 8,
+   "lv1": 8,
+   "xp0": 71,
+   "xp1": 413,
+   "status": "won",
+   "sec": 5.9
+  },
+  {
+   "name": "XP Arenası",
+   "m": 10,
+   "lv0": 8,
+   "lv1": 8,
+   "xp0": 413,
+   "xp1": 755,
+   "status": "won",
+   "sec": 6.3
+  },
+  {
+   "name": "XP Zindanı",
+   "m": 13,
+   "lv0": 10,
+   "lv1": 11,
+   "xp0": 435,
+   "xp1": 245,
+   "status": "won",
+   "sec": 18.1
+  },
+  {
+   "name": "XP Zindanı",
+   "m": 16,
+   "lv0": 12,
+   "lv1": 12,
+   "xp0": 140,
+   "xp1": 1052,
+   "status": "won",
+   "sec": 13.8
+  },
+  {
+   "name": "XP Arenası",
+   "m": 16,
+   "lv0": 12,
+   "lv1": 13,
+   "xp0": 1052,
+   "xp1": 425,
+   "status": "won",
+   "sec": 4.8
+  },
+  {
+   "name": "XP Arenası",
+   "m": 16,
+   "lv0": 13,
+   "lv1": 13,
+   "xp0": 425,
+   "xp1": 980,
+   "status": "won",
+   "sec": 4.8
+  },
+  {
+   "name": "XP Arenası",
+   "m": 16,
+   "lv0": 13,
+   "lv1": 14,
+   "xp0": 980,
+   "xp1": 300,
+   "status": "won",
+   "sec": 4.8
+  }
+ ],
+ "days": [
+  {
+   "day": 1,
+   "mission": 10,
+   "lv": 8
+  },
+  {
+   "day": 2,
+   "mission": 20,
+   "lv": 15
+  }
+ ],
+ "idb_load": [
+  {
+   "at": 3,
+   "ls": null,
+   "loaded": {
+    "m": 3,
+    "c": 426,
+    "lv": 3
+   }
+  },
+  {
+   "at": 6,
+   "ls": {
+    "m": 3,
+    "c": 426,
+    "lv": 3
+   },
+   "loaded": {
+    "m": 6,
+    "c": 959,
+    "lv": 5
+   }
+  }
+ ],
+ "deaths": [
+  {
+   "m": 13,
+   "lv": 9,
+   "zone": "ashpass",
+   "track": "GELİŞİM ŞARTLARI ›"
+  },
+  {
+   "m": 13,
+   "lv": 10,
+   "zone": "forest",
+   "track": "GELİŞİM ŞARTLARI ›"
+  }
+ ],
+ "gear": [
+  {
+   "m": 13,
+   "lv": 11,
+   "need": 300,
+   "power": [
+    280,
+    302
+   ],
+   "coins": [
+    2485,
+    1765
+   ],
+   "taps": 8
+  }
+ ],
+ "end": {
+  "m": 21,
+  "ph": "ready",
+  "zone": "arena",
+  "lv": 16,
+  "xp": 612,
+  "c": 4577,
+  "rc": [
+   "mission-0",
+   "side324-regions",
+   "mission-1",
+   "mission-2",
+   "side324-shadows",
+   "mission-3",
+   "mission-4",
+   "mission-5",
+   "lv335-5",
+   "mission-6",
+   "mission-7",
+   "mission-8",
+   "mission-9",
+   "mission-10",
+   "mission-11",
+   "mission-12",
+   "lv335-10",
+   "side324-forge",
+   "mission-13",
+   "mission-14",
+   "mission-15",
+   "mission-16",
+   "mission-17",
+   "mission-18",
+   "lv335-15",
+   "mission-19",
+   "mission-20"
+  ],
+  "auto": false,
+  "intro": false,
+  "train": false,
+  "paused": true,
+  "mode": "game",
+  "hp": 456,
+  "modal": true,
+  "title": "✦ GÖREV TAMAMLANDI",
+  "rw": true,
+  "trainBtn": null,
+  "track": "▶ GÖREVE BAŞLA",
+  "manual": false
+ },
+ "wall_min": 14.3,
+ "passed": true
+}
