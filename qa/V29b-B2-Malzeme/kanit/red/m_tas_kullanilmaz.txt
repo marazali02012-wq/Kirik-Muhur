@@ -1,0 +1,3 @@
+FAIL 3.1 ekipman: taş varken adım tozsuz (taş −1; ilk yükseltmenin yan görev tozu ayrı), taş bitince toz ödenir {"slot":"weapon","p1":{"dust":1,"stones":0},"p2":{"dust":2,"stones":0},"m0":524,"m1":524,"m2":522,"s0":1,"s1":1,"l0":0,"l2":2,"r1":true,"r2":true}
+FAIL 3.5 çanta satırı güncel (taş 0, öz 0) "Çanta: Geliştirme Taşı 1 · Kanat Özü 0 · Tilki Evrim Özü 0 · Geyik Evrim Özü 0"
+SONUC 360 17/19
