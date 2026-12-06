@@ -1,0 +1,58 @@
+[
+  {
+    "name": "RED: old code leaves locked hero without route",
+    "pass": true
+  },
+  {
+    "name": "locked mission starts normal village route",
+    "pass": true
+  },
+  {
+    "name": "route persists next tick",
+    "pass": true
+  },
+  {
+    "name": "manual pause respected",
+    "pass": true
+  },
+  {
+    "name": "existing manual map route respected",
+    "pass": true
+  },
+  {
+    "name": "side quest takes priority",
+    "pass": true
+  },
+  {
+    "name": "active training preserved",
+    "pass": true
+  },
+  {
+    "name": "level met but power locked stops training",
+    "pass": true
+  },
+  {
+    "name": "already safe village no route",
+    "pass": true
+  },
+  {
+    "name": "unreachable village no invalid route",
+    "pass": true
+  },
+  {
+    "name": "reward modal prevents auto retreat",
+    "pass": true
+  },
+  {
+    "name": "dead hero remains dead",
+    "pass": true
+  },
+  {
+    "name": "gate opens while retreating: resume quest",
+    "pass": true
+  },
+  {
+    "name": "daily gate not treated as growth",
+    "pass": true
+  }
+]
