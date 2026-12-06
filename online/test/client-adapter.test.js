@@ -133,6 +133,6 @@ test('Koşu izleyici: ara kayıt yanıtı kaybolsa da olay iki kez sayılmaz; de
   assert.deepEqual([st.kills, st.wave, st.status], [5, 3, 'active']);
   await setClock(150);
   const f = await c.runFinish(run.run_id, 'victory', []);
-  assert.equal(f.kills, 5); assert.equal(Number(f.xp_added), 5 * 8);
+  assert.equal(f.kills, 5); assert.equal(Number(f.xp_added), 5 * 1); // V29: Sv1 Normal öldürme başı floor(1·95·8·100/(1000·63)) = 1
   await setClock(0);
 });

@@ -6,39 +6,39 @@ const { pool, idem, owner, rpc, newUser, newChar, setClock, rejects, dungeonEven
 
 test.after(async () => { await setClock(0); await pool.end(); });
 
-// V26 istemci formülü (JS kayan nokta): floor(L*95*0.8/9*xp). Sunucu NUMERIC ile hesaplar.
+// Zindan öldürme başı formülü aşağıda (V29). Sunucu tam sayı aritmetiğiyle hesaplar.
 // Sunucu kuralına uygun dalga süresi: Sv/sınıf tavanından hızlı değil (hp/dps), en az 1,5 sn + 200 ms pay.
 const ATK = { guardian: 18, scout: 16, weaver: 15 };
 const legitWave = (lv, cls) => (w) => {
   const dps = (ATK[cls] + (lv - 1) * 3) * 3 * 4 * 1.5, hp = 55 + 19 * w + 13 * lv;
   return Math.max(1500, Math.ceil(hp * 1000 / dps)) + 200;
 };
-// V26 taslağının ilk hâli (kayan nokta): 1,8 çarpanında Sv245/490'da 1 eksik verir (bulgu, düzeltildi).
-const jsPerKillOld = (lv, tierLv, xpMul) => Math.max(1, Math.floor(Math.min(lv, tierLv ?? lv) * 95 * 0.8 / 9 * xpMul));
-// Düzeltilmiş istemci formülü: tam sayı aritmetiği (xp çarpanı yüzde olarak).
-const jsPerKill = (lv, tierLv, xpMul) => Math.max(1, Math.floor(Math.min(lv, tierLv ?? lv) * 95 * 8 * Math.round(xpMul * 100) / 9000));
+// V29 istemci formülü (tam sayı aritmetiği): floor(Lt·95·8·round(zXP·100) / (1000·K_z)), K = ölçülen tipik zafer öldürmesi.
+const KREF = [63, 76, 69, 49];
+const jsPerKill = (lv, tierLv, xpMul, diff) => Math.max(1, Math.floor(Math.min(lv, tierLv ?? lv) * 95 * 8 * Math.round(xpMul * 100) / (1000 * KREF[diff - 1])));
 
-test('X05 öldürme başına XP: sunucu formülü 1–500 × 4 zorlukta istemci V26 formülüyle aynı', async () => {
+test('X05 öldürme başına XP (V29): sunucu formülü 1–500 × 4 zorlukta istemci formülüyle aynı; koşu tavanı yok', async () => {
   const rows = (await owner(`select difficulty, rules from public.km_content_run where code = 'xp_zindan' order by difficulty`)).rows;
+  assert.deepEqual((await owner(`select km_private.cfg('xpdungeon')->'kref' k`)).rows[0].k, KREF);
   const diffs = [];
   for (const r of rows) {
-    const q = await owner(`select l, greatest(1, floor(km_private.tier_level($1::jsonb, l) * 95 * 0.8 * coalesce(($1::jsonb->>'xp_mul')::numeric, 1) / 9))::int v
-      from generate_series(1, 500) l`, [JSON.stringify(r.rules)]);
+    const q = await owner(`select l, km_private.xpd_per_kill($1::jsonb, l, $2)::int v from generate_series(1, 500) l`,
+      [JSON.stringify(r.rules), r.difficulty]);
     for (const { l, v } of q.rows) {
-      const js = jsPerKill(l, r.rules.tier_lv, r.rules.xp_mul);
+      const js = jsPerKill(l, r.rules.tier_lv, r.rules.xp_mul, r.difficulty);
       if (js !== v) diffs.push({ d: r.difficulty, l, js, sql: v });
     }
   }
   assert.deepEqual(diffs, [], 'fark: ' + JSON.stringify(diffs.slice(0, 5)));
-  // Eski taslak formülünün farkları belgelensin (yalnız bu iki nokta).
-  const old = [];
-  for (const r of rows) for (let l = 1; l <= 500; l++) {
-    if (jsPerKillOld(l, r.rules.tier_lv, r.rules.xp_mul) !== jsPerKill(l, r.rules.tier_lv, r.rules.xp_mul)) old.push([r.difficulty, l]);
+  // Kök neden kanıtı: tipik zaferde (K_z öldürme) koşu ≈ V25 koşu ödülü Lt·95·0,8·zXP (±%2 yuvarlama).
+  for (const r of rows) {
+    const lt = Math.min(150, r.rules.tier_lv ?? 150), K = KREF[r.difficulty - 1];
+    const run = K * jsPerKill(lt, r.rules.tier_lv, r.rules.xp_mul, r.difficulty), v25 = lt * 95 * 0.8 * r.rules.xp_mul;
+    assert.ok(Math.abs(run - v25) / v25 < 0.02, `zorluk ${r.difficulty}: ${run} vs ${v25}`);
   }
-  assert.deepEqual(old, [[4, 245], [4, 490]]);
 });
 
-test('Savaş doğrulaması: gerçekçi olaylar kabul, sunucu öldürme sayısını kendisi sayar, XP = öldürme × V26 değeri', async () => {
+test('Savaş doğrulaması: gerçekçi olaylar kabul, sunucu öldürme sayısını kendisi sayar, XP = öldürme × V29 değeri', async () => {
   await setClock(0);
   const A = await newUser(); const ca = await newChar(A);
   const r = await rpc(A, 'km_run_reserve', [ca, 'xp_zindan', 1, idem()]);
@@ -55,7 +55,7 @@ test('Savaş doğrulaması: gerçekçi olaylar kabul, sunucu öldürme sayısın
   const f = await rpc(A, 'km_run_finish', [r.run_id, 'victory', ev.filter((e) => e.t > 60000), idem()]);
   assert.equal(f.rejected_reason, null);
   assert.equal(f.kills, ev.length);
-  assert.equal(Number(f.xp_added), ev.length * jsPerKill(1, 30, 1));
+  assert.equal(Number(f.xp_added), ev.length * jsPerKill(1, 30, 1, 1));
 });
 
 test('Savaş doğrulaması: uydurma olaylar reddedilir (çok hızlı, tekrar, dalga atlama, gelecekteki zaman, olmayan düşman)', async () => {

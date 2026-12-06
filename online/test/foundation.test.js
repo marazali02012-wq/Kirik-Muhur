@@ -14,8 +14,9 @@ test('N05 yetki denetimi: tüm km tablolarında RLS açık, istemciye yazma yetk
       has_table_privilege('authenticated', c.oid, 'DELETE') del, has_table_privilege('anon', c.oid, 'SELECT') anon_sel
     from pg_class c join pg_namespace n on n.oid = c.relnamespace
     where n.nspname = 'public' and c.relname like 'km\\_%' and c.relkind = 'r'`);
-  // 0001–0003: 13 tablo; 0004 (boss): +8 tablo. Yeni tablo eklenince bu liste bilinçli güncellenir.
-  assert.equal(t.rows.length, 21);
+  // 0001–0003: 13 tablo; 0004 (boss): +8 tablo; 0005 (V29 sıralama): +3. Yeni tablo eklenince bu liste bilinçli güncellenir.
+  assert.equal(t.rows.length, 24);
+  for (const n of ['km_rank_season', 'km_rank_snapshot', 'km_rank_claim']) assert.ok(t.rows.some((r) => r.relname === n), n);
   for (const n of ['km_boss_region', 'km_boss_catalog', 'km_boss_loot', 'km_vip_entitlement', 'km_boss_admission',
     'km_boss_spawn', 'km_boss_fight', 'km_loot_log']) assert.ok(t.rows.some((r) => r.relname === n), n);
   for (const r of t.rows) {
@@ -66,7 +67,7 @@ test('N09 görev teslimi: sunucu ödülü, tek makbuz, tekrar paket aynı makbuz
   const k = idem('m');
   const r1 = await rpc(A, 'km_claim_mission', [ca, 1, k]);
   assert.equal(r1.ok, true);
-  assert.deepEqual([r1.progress.level, r1.progress.xp, r1.gold, r1.item_location], [3, 215, 100, 'bag']);
+  assert.deepEqual([r1.progress.level, r1.progress.xp, r1.gold, r1.item_location], [3, 500 - 95 - 194, 100, 'bag']); // V29 eğrisi: Sv1→2 95, Sv2→3 194
   const r2 = await rpc(A, 'km_claim_mission', [ca, 1, k]);
   assert.equal(r2.receipt, r1.receipt); assert.equal(r2.replayed, true);
   await rejects(rpc(A, 'km_claim_mission', [ca, 1, idem()]), /KM_ALREADY/);
@@ -116,27 +117,25 @@ test('N09/K04 atomiklik: ödülün ortasında hata → kısmi XP/altın/makbuz k
   assert.equal((await rpc(A, 'km_claim_mission', [ca, 1, idem()])).ok, true); // sonra normal teslim çalışır
 });
 
-test('N06/X03 günlük seviye sınırı + XP bankası (V26 taslak değerleri) ve gün geçişi', async () => {
+test('N06/X03 V29: günlük seviye sınırı yok, banka/kırpma yok; saat geri alınsa da seviye düşmez', async () => {
   await setClock(0);
   const A = await newUser(); const ca = await newChar(A);
   const born = (await owner('select born_day from public.km_character where id = $1', [ca])).rows[0].born_day;
   const r = await rpc(A, 'km_claim_mission', [ca, 4, idem()]);
-  const bankMax = Array.from({ length: 10 }, (_, i) => 95 * (20 + i)).reduce((a, b) => a + b, 0);
-  assert.deepEqual([r.progress.level, r.progress.cap, Number(r.progress.bank_xp), r.progress.xp], [20, 20, bankMax, 95 * 20 - 1]);
-  assert.ok(r.progress.clipped > 0);
-  // 1 gün sonra: sınır 30; bankadaki XP 0 XP'lik bir işlemle de seviyeye çevrilir.
-  await setClock(86400);
-  const run = await rpc(A, 'km_run_reserve', [ca, 'xp_arena', 1, idem()]);
-  await setClock(86400 + 5);
-  const f = await rpc(A, 'km_run_finish', [run.run_id, 'victory', [{ w: 1, i: 0, t: 4000 }], idem()]);
-  assert.equal(f.progress.cap, 30);
-  assert.ok(f.progress.level > 20 && f.progress.level <= 30, `seviye ${f.progress.level}`);
-  const c = (await owner('select born_day, level from public.km_character where id = $1', [ca])).rows[0];
-  assert.equal(c.born_day, born); // doğum günü değişmez
-  // Saat geri alınsa bile seviye düşmez.
-  await setClock(0);
+  assert.equal(r.progress.cap, 500);
+  assert.equal(Number(r.progress.bank_xp), 0);
+  assert.equal(Number(r.progress.clipped), 0);
+  // Görev 4 ödülü V26'da Sv20 günlük sınırında kırpılıyordu; V29'da tamamı seviyeye işlenir.
+  assert.ok(r.progress.level > 20, `seviye ${r.progress.level}`);
+  const need = (await owner(`select km_private.level_need(l)::bigint n from generate_series(1, $1::int - 1) l`, [r.progress.level])).rows
+    .reduce((a, x) => a + Number(x.n), 0);
+  const led = (await owner(`select coalesce(sum(delta), 0)::bigint s from public.km_ledger where character_id = $1 and kind = 'xp'`, [ca])).rows[0].s;
+  assert.equal(need + Number(r.progress.xp), Number(led), 'defterdeki XP = eğri toplamı + kalan');
+  await setClock(-86400 * 3);
   const g = await rpc(A, 'km_claim_mission', [ca, 1, idem()]);
-  assert.ok(g.progress.level >= c.level);
+  assert.ok(g.progress.level >= r.progress.level);
+  const c = (await owner('select born_day from public.km_character where id = $1', [ca])).rows[0];
+  assert.equal(c.born_day, born);
   await setClock(0);
 });
 
