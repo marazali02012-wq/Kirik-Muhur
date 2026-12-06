@@ -92,3 +92,6 @@
   - localStorage boş ya da eski bulunduğunda IndexedDB yüklemesi fark sayıldı.
   - Açılıştan sonraki av altını (+9) fark sayıldı.
 - **Sınıf:** İlk sınıf koşusu görünüm döndürme okunu (`#km3116Right`) sınıf seçimi sanıyordu. Durduruldu ve gerçek `data-pick` düğmesiyle yeniden koşuldu.
+
+## Yedek
+QA paketi (Q01 + satır 27/28 testleri, raporlar): Drive `Kirik_Muhur_V25_P0_QA_Q01_T01_06122026.tar.gz`, id `1PXVHAs8LDDrazkxoTSl2tNjpnVElBDlT`, 885.115 bayt (boyut doğrulandı), SHA-256 `174f1f2bbec82476087f6fa72e8a2cf9faf5bb139cdaaa64d5e6fb8adc4b5079`. Oyun HTMLi
