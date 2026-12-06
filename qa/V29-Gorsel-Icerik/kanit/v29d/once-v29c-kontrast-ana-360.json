@@ -1,0 +1,190 @@
+{
+ "total": 21,
+ "errors": [],
+ "report": {
+  "canta": [
+   {
+    "sel": ".km364head > button#closeModal.km364x",
+    "txt": "×",
+    "cr": 1,
+    "need": 3,
+    "fg": "rgba(0, 0, 0, 0)",
+    "bg": "rgb(60,48,51)"
+   },
+   {
+    "sel": ".km364name > b",
+    "txt": "Sv 1 • Sentetik",
+    "cr": 3.78,
+    "need": 4.5,
+    "fg": "rgb(38, 27, 32)",
+    "bg": "rgb(150,113,78)"
+   },
+   {
+    "sel": ".km3128wallet > b",
+    "txt": "4509",
+    "cr": 3.78,
+    "need": 4.5,
+    "fg": "rgb(38, 27, 32)",
+    "bg": "rgb(150,113,78)"
+   },
+   {
+    "sel": ".km3128wallet > b",
+    "txt": "3",
+    "cr": 3.78,
+    "need": 4.5,
+    "fg": "rgb(38, 27, 32)",
+    "bg": "rgb(150,113,78)"
+   }
+  ],
+  "kahraman": [],
+  "beceri": [
+   {
+    "sel": " > div.d",
+    "txt": "Önündeki en fazla 3 düşmana ",
+    "cr": 1.07,
+    "need": 4.5,
+    "fg": "rgb(220, 231, 239)",
+    "bg": "rgb(235,221,195)"
+   },
+   {
+    "sel": " > div.e",
+    "txt": "Etki: Hasar ×2.60 saldırı → ",
+    "cr": 1.09,
+    "need": 4.5,
+    "fg": "rgb(143, 231, 196)",
+    "bg": "rgb(235,221,195)"
+   }
+  ],
+  "gorev": [],
+  "harita": [],
+  "boss": [],
+  "zindan": [],
+  "arena": [],
+  "etkinlik": [],
+  "gelisim": [],
+  "bz_gelisim": [
+   {
+    "sel": ".km3106head > button#km3106Close",
+    "txt": "×",
+    "cr": 1,
+    "need": 3,
+    "fg": "rgba(0, 0, 0, 0)",
+    "bg": "rgb(73,55,40)"
+   },
+   {
+    "sel": ".km27card > button",
+    "txt": "Sv 51",
+    "cr": 2.29,
+    "need": 4.5,
+    "fg": "rgb(239, 229, 209)",
+    "bg": "rgb(159,152,142)"
+   },
+   {
+    "sel": ".km27card > button",
+    "txt": "Sv 151",
+    "cr": 2.29,
+    "need": 4.5,
+    "fg": "rgb(239, 229, 209)",
+    "bg": "rgb(159,152,142)"
+   },
+   {
+    "sel": ".km27card > button",
+    "txt": "Sv 201",
+    "cr": 2.29,
+    "need": 4.5,
+    "fg": "rgb(239, 229, 209)",
+    "bg": "rgb(159,152,142)"
+   },
+   {
+    "sel": ".km27card > button",
+    "txt": "Sv 301",
+    "cr": 2.29,
+    "need": 4.5,
+    "fg": "rgb(239, 229, 209)",
+    "bg": "rgb(159,152,142)"
+   },
+   {
+    "sel": ".km27card > button",
+    "txt": "Sv 401",
+    "cr": 2.29,
+    "need": 4.5,
+    "fg": "rgb(239, 229, 209)",
+    "bg": "rgb(159,152,142)"
+   },
+   {
+    "sel": ".km27card > button",
+    "txt": "Peri",
+    "cr": 2.29,
+    "need": 4.5,
+    "fg": "rgb(239, 229, 209)",
+    "bg": "rgb(159,152,142)"
+   }
+  ],
+  "bz_kisisel": [
+   {
+    "sel": ".km3106head > button#km3106Close",
+    "txt": "×",
+    "cr": 1,
+    "need": 3,
+    "fg": "rgba(0, 0, 0, 0)",
+    "bg": "rgb(73,55,40)"
+   },
+   {
+    "sel": ".km27card > button",
+    "txt": "Sv 20",
+    "cr": 2.29,
+    "need": 4.5,
+    "fg": "rgb(239, 229, 209)",
+    "bg": "rgb(159,152,142)"
+   },
+   {
+    "sel": ".km27card > button",
+    "txt": "Sv 35",
+    "cr": 2.29,
+    "need": 4.5,
+    "fg": "rgb(239, 229, 209)",
+    "bg": "rgb(159,152,142)"
+   },
+   {
+    "sel": ".km27card > button",
+    "txt": "Sv 50",
+    "cr": 2.29,
+    "need": 4.5,
+    "fg": "rgb(239, 229, 209)",
+    "bg": "rgb(159,152,142)"
+   },
+   {
+    "sel": ".km27card > button",
+    "txt": "Sv 65",
+    "cr": 2.29,
+    "need": 4.5,
+    "fg": "rgb(239, 229, 209)",
+    "bg": "rgb(159,152,142)"
+   },
+   {
+    "sel": ".km27card > button",
+    "txt": "Sv 80",
+    "cr": 2.29,
+    "need": 4.5,
+    "fg": "rgb(239, 229, 209)",
+    "bg": "rgb(159,152,142)"
+   },
+   {
+    "sel": ".km27card > button",
+    "txt": "Sv 100",
+    "cr": 2.29,
+    "need": 4.5,
+    "fg": "rgb(239, 229, 209)",
+    "bg": "rgb(159,152,142)"
+   },
+   {
+    "sel": ".km27card > button",
+    "txt": "Sv 125",
+    "cr": 2.29,
+    "need": 4.5,
+    "fg": "rgb(239, 229, 209)",
+    "bg": "rgb(159,152,142)"
+   }
+  ]
+ }
+}

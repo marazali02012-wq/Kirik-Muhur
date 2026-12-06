@@ -1,8 +1,26 @@
-# V29c — Kung Fu Saga görsel dili: bölge yönü ve boss menüsü (06.12.2026)
+# V29c/V29d — Kung Fu Saga görsel dili: bölge yönü, boss menüsü ve bütün iç menüler (06.12.2026)
 
 **Kullanıcı isteği:**
 - "Görselleri referans al depodaki biraz ona göre düzenle içeriği."
 - Düzeltme: "Bunlar değil kungfu saka olaması lazım bak dosyalara."
+- İkinci düzeltme: "Diğer dallara da bak, Drive'a da bak, bu kadar az değil, görselleri referans al hepsini." → V29d.
+
+### Tarama sonucu (06.12.2026)
+
+**Depo:** 22 uzak dalın hepsi ve tüm git geçmişi tarandı.
+- **Gerçek KFS görseli: 47 JPEG**, yalnız `claude/claude-onarim-komutu-3dd6oy` dalında (`f7f6033`, `referans/kullanici_gonderileri/1–4_tur`).
+- **Bu 47 ekranın tümü incelendi.** İlk turda bunların yalnız 23'üne bakılmıştı.
+
+**222 ekranın yazılı kayıtları:** `referans/kung-fu-saga` ve `referans/kung-fu-saga-01…10` dallarında.
+- Okunan dosyalar: `150_EKRAN_TAM_INCELEME`, `151_154`, `155`, `156`, `157_154`, `158_68`, `EKRAN_INCELEMESI`, `PARCA_*`.
+- Okunan analizler: `docs/KIRIK_MUHUR_KULLANICI_EKRAN_REFERANSI_ANALIZ(_2).md`.
+- Bu dallarda JPEG yok. README'ye göre 10 ZIP (177 MB + 72 MB) "yerel çalışma alanında hazır" kalmış; GitHub'a hiç yüklenmemiş.
+
+**Drive:** görsel, ZIP ve "Kung Fu Saga / KFS / kunfu / referans" aramaları yapıldı.
+- KFS ekran arşivi Drive'da **yok**. Bulunanlar Kırık Mühür ve Arena Forge test paketleri ile kendi önizlemelerimiz.
+- `TRIPO_*.md` ve `TRIPO_ONAYLI_TARZ_REFERANSI_KOLAJ` (05.12) da okundu. Bunlar Tripo'ya gidecek karakter çizimi kuralları: tek karakter, T-poz, efektsiz, şeffaf PNG. Arayüz referansı değil; karakter/boss modeli üretilirken uygulanacak.
+
+**Eksik (ENGELLİ):** 222 ekranın 175'inin orijinal görüntüsü hiçbir erişilebilir yerde yok. Bu ekranlar yalnız yazılı kayıtlarıyla kullanıldı. Kullanıcı ZIP'leri yüklerse görsel olarak da işlenecek.
 
 ## Kaynak
 
@@ -84,6 +102,61 @@ Adlar ve modeller hâlâ yok; O29 onayı bekleniyor. Ailelerin görünümü böl
 
 **Android:** fiziksel cihaz yok, **BEKLİYOR**.
 
+## 3b. V29d: bütün iç menüler (yalnız CSS)
+
+**Ekran tipleri (47 ekran + 222 yazılı kayıt) ve oyundaki karşılıkları:**
+
+| KFS ekran tipi | Görülen düzen | Kırık Mühür ekranları (V29d) |
+|---|---|---|
+| Parşömen iç panel | açık parşömen, koyu ahşap başlık bandı, sağ üstte kırmızı kapat | bütün `km231inventory` menüleri ve Demirci |
+| Ay penceresi vitrini | daire içinde açık merkez + kaide; model ortada | Kahraman, Çanta, Kostüm ve Kanat vitrini |
+| Liste kartı | açık kart, ince altın kenar; sağda turuncu eylem | Boss, Zindan, Görev, Etkinlik, Açılış yolu, Gelişim hedefleri |
+| Halka yuvalı yükseltme (Arıt/Kader/Elmas) | merkez eşya çevresinde yuvalar | Demirci halkası, Kader; renkler parşömene uyarlandı |
+| Izgara (çanta/depo) | açık gri-bej karo yuvalar | Çanta ve Depo ızgarası, kilitli yuva çizgili |
+| Alt sekme şeridi | koyu bant, yuvarlak düğmeler, seçili turuncu | Çanta/Depo/Posta/Demirci/İlahi şeridi |
+| Seviye/ödül satırları (Refah/Takvim) | satır kartı + sağda Al düğmesi | Etkinlik Ödüller ve Takvim |
+| Savaş HUD'ı | koyu yarı saydam | **değişmedi** (KFS'de de koyu) |
+| "Aldın" ödül gösterisi | koyu zemin, altın başlık | **değişmedi** (zaten koyu-altın) |
+
+**Yöntem:**
+1. Önce her ekrandaki koyu kutular otomatik listelendi (`araclar/koyu_kutu_bul.js`).
+2. Tema yazıldı.
+3. `araclar/kontrast_denetimi.js` her görünür metnin rengini ve gerçek zeminini ölçtü (WCAG: normal yazı 4.5, büyük yazı 3).
+4. Düşük kalan her öğe düzeltilip ölçüm yeniden yapıldı.
+
+**Sonuç:**
+
+| Ölçüm | V29c (önce) | V29d |
+|---|---:|---:|
+| 12 ana ekran, 360 genişlik, düşük kontrast | 21 | **0** |
+| 22 alt sekme, 360 genişlik | 22 | **0** |
+| 34 ekran × 320/360/393/412 | — | **0** (sayfa hatası 0) |
+
+V29d, V29b'den kalan okunmaz yazıları da düzeltti:
+- Beceri açıklama kartında açık zemin üzerinde açık yazı (1.07).
+- V29c'deki kilitli düğme yazısı (2.29).
+
+**Değişmeyen ekranlar:** Giriş ekranı ve dünya HUD'ında V29c'ye göre **0 piksel fark** var (`araclar/hud_piksel.js`; tuval maskeli, menü kapalı).
+
+**İşlev testleri (V29d):**
+- B2 `test_v29b.js` 19/19, ×4 genişlik.
+- XP `test_v29.js` 25/25 (360).
+- Boss `test_v27.js` 44/44 (360).
+
+**Kanıtlar:** `kanit/v29d/`.
+- Kontrast JSON'ları (ana/alt × 4 genişlik; önce V29c).
+- Ekran paftaları: `ana-ekranlar-360.jpg`, `alt-ekranlar-360.jpg`, `once-v29c-ana-*.jpg`.
+- Test sonuçları.
+
+**Yama:** `patch_v29d_kfs_tum.py`. Taban V29c `cc71d1ad…`, sonuç V29d `3bdb8a39…`.
+- Ters yama V29c'ye SHA eşit döner.
+- Paket: `releases/P0-V29d-KFS-Tum-Arayuz/`.
+
+**Sınırlar:**
+- Simge kutuları (beceri, kader taşı, demirci düğümü) koyu kaldı, yazıları açık. KFS'de de renkli yuvarlak simgeler var.
+- Harita resmi ve 3B modeller değişmedi.
+- Android fiziksel cihaz: **BEKLİYOR**.
+
 ## 4. Kopyalanmayanlar
 
 Referanstaki şunlar hiçbir dosyaya girmedi:
@@ -95,6 +168,7 @@ Panel köşelerindeki leke yalnız iki yumuşak radyal renk geçişidir; motif �
 
 ## 5. Sonraki (onay gerektirmeyen, sırada)
 
-- Aynı parşömen dilini öteki menülere yaymak: çanta, posta, beceri. Her biri ayrı test kopyasında ve görsel denetimle yapılacak.
+- ~~Aynı parşömen dilini öteki menülere yaymak~~ → V29d'de yapıldı.
+- 222 ekranın kayıp görüntüleri gelirse aynı denetim araçlarıyla ikinci tur.
 - Nadirlik renklerini eşya kartı çerçevesine bağlamak.
 - Bölge sahnelerinin oyun içi çizimi: harita kamerası değişikliği büyük iş. 3B harita kabulü (DENETIM 3B) ve O29 ile birlikte ele alınmalı.

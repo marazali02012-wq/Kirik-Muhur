@@ -1,0 +1,11 @@
+const { chromium } = require('playwright'); const fs=require('fs'),path=require('path');
+const [html, seed, out] = process.argv.slice(2);
+(async()=>{const fx=JSON.parse(fs.readFileSync(seed,'utf8'));const save=typeof fx.save==='string'?fx.save:JSON.stringify(fx.save);
+const br=await chromium.launch();const c=await br.newContext({viewport:{width:360,height:800},hasTouch:true,isMobile:true});
+await c.addInitScript(([k,v])=>{if(!localStorage.getItem('__s')){localStorage.setItem(k,v);localStorage.setItem('__s','1')}},[fx.key,save]);
+await c.addInitScript(()=>{let x=1;Math.random=()=>{x=(x*16807)%2147483647;return x/2147483647};const n0=Date.now();const p0=performance.now();});
+const t=await c.newPage();await t.goto('file://'+path.resolve(html));await t.waitForFunction("typeof km328Booted!=='undefined'&&km328Booted",null,{timeout:90000});
+await t.screenshot({path:out+'_giris.png'});
+await t.locator('#km3114Start').tap();await t.waitForFunction("state.mode==='game'");await t.waitForTimeout(600);
+await t.evaluate(()=>{for(let i=0;i<30;i++){const b=document.getElementById('km325RewardOk');if(b)b.click();else break}try{closeModal()}catch(e){};state.paused=true});await t.waitForTimeout(300);
+await t.screenshot({path:out+'_hud.png',mask:[t.locator('canvas')]});await br.close();})();

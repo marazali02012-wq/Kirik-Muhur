@@ -47,8 +47,10 @@ Onay gelene kadar mevcut davranış korunur.
 | O32 | ALT3: 24 saat oynayan profil (Sv500 32 gün) sıralamayı ele geçirir. Önerilen: av XP'si sunucuda doğrulansın (B); haftalıkta azalan getiri (C) | SIRALAMA.md §8 | Ödüllü sıralama canlıya açılmadan karar | Adalet |
 | O33 | Sıralama ekranının oyuna eklenmesi | SIRALAMA.md | 3A–3E aşama kabulünden sonra | Arayüz |
 | O34 | V29b: B2 zar başarısı ruh tozu yerine türlü malzeme (taş/kanat özü/evrim özü/mücevher) | [V29b raporu](../qa/V29b-B2-Malzeme/RAPOR.md), [paket](../releases/P0-V29b-B2-Malzeme/BIRLESTIRME.md): 4 genişlik 19/19, boss 44/44, XP 25/25 | Onay; malzeme değeri ekonomi simülasyonu açık | B2 ekonomisi |
+| O35 | V29c/V29d: Kung Fu Saga arayüz dili. Bütün iç menüler parşömen, boss menüsünde bölge renkleri; yalnız CSS | [GORSEL_ICERIK.md](../qa/V29-Gorsel-Icerik/GORSEL_ICERIK.md) §3–3b, [V29d paketi](../releases/P0-V29d-KFS-Tum-Arayuz/BIRLESTIRME.md): 34 ekran × 4 genişlik kontrast 0; B2 19/19 ×4, XP 25/25, boss 44/44; HUD 0 piksel fark | Onay ya da renk/ölçü düzeltmesi | Arayüz |
 
 Bekleyen dış koşullar:
 - **Fiziksel Android:** BEKLİYOR. Cihaz erişimi yok; emülasyon sonucu fiziksel test sayılmaz.
 - **Gerçek sunucu / iki cihaz senkronu:** Yerel Supabase yığınında test edildi (iki istemci, tek yazıcı oturum). Bulut projesi ve iki fiziksel cihaz olmadan tamamlandı denmez.
+- **KFS 222 ekranın görüntüleri:** 47'si depoda (`f7f6033`). Kalan 175'in ZIP'leri (`KFS_Referans_01–10.zip`, `kunfu referans.zip`) ne GitHub'da ne Drive'da var; yalnız yazılı kayıtları var. Yüklenirse aynı araçlarla ikinci görsel tur yapılır.
 - **Drive yedeği (V26, V27, V29):** Yapılmadı. 53 MB'lık paket Drive bağlantı aracına içerik olarak geçirilemiyor. Paket GitHub dalında.

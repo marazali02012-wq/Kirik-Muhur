@@ -1,0 +1,32 @@
+{
+ "total": 0,
+ "errors": [],
+ "report": {
+  "canta": [],
+  "__cls": {
+   "canta": "modal km364open | panel km364 km3143bag km231inventory",
+   "kahraman": "modal | panel km231inventory",
+   "beceri": "modal | panel km231inventory km3141skills",
+   "gorev": "modal | panel km231inventory",
+   "harita": "modal | panel km231inventory worldpanel",
+   "boss": "modal | panel km231inventory",
+   "zindan": "modal | panel km231inventory",
+   "arena": "modal | panel km231inventory",
+   "etkinlik": "modal | panel km231inventory",
+   "gelisim": "modal | panel km231inventory",
+   "bz_gelisim": "modal km3106open | panel km231inventory km3106body",
+   "bz_kisisel": "modal km3106open | panel km231inventory km3106body"
+  },
+  "kahraman": [],
+  "beceri": [],
+  "gorev": [],
+  "harita": [],
+  "boss": [],
+  "zindan": [],
+  "arena": [],
+  "etkinlik": [],
+  "gelisim": [],
+  "bz_gelisim": [],
+  "bz_kisisel": []
+ }
+}
