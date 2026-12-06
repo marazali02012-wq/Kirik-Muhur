@@ -41,7 +41,7 @@ async function user() {
   return id;
 }
 const mk = (uid, faults, extra) => KMOnline.create(Object.assign({ enabled: true, url: 'http://yerel', publishableKey: 'sb_publishable_TEST',
-  getAccessToken: async () => 'test-token', fetch: bridge(uid, faults), retries: 0 }, extra));
+  accountId: uid, getAccessToken: async () => 'e30.'+Buffer.from(JSON.stringify({sub:uid})).toString('base64url')+'.mock', fetch: bridge(uid, faults), retries: 0 }, extra));
 
 test('kapalı bayrak: hiçbir ağ çağrısı yapılmaz (yerel oyun varsayılanı)', async () => {
   const f = bridge(crypto.randomUUID());
@@ -90,7 +90,7 @@ test('kesin sunucu reddi yeniden denenmez ve bekleyen kuyruğa kalmaz', async ()
   const uid = await user();
   const ch = (await mk(uid).createCharacter(1, 'Sena', 'scout', 'f')).character_id;
   const f = bridge(uid);
-  const c = KMOnline.create({ enabled: true, url: 'u', publishableKey: 'k', getAccessToken: async () => 't', fetch: f, retries: 3 });
+  const c = KMOnline.create({ enabled: true, url: 'u', publishableKey: 'k', accountId: uid, getAccessToken: async () => 'e30.'+Buffer.from(JSON.stringify({sub:uid})).toString('base64url')+'.mock', fetch: f, retries: 3 });
   await assert.rejects(c.claimMission(ch, 2), (e) => e.code === 'KM_LOCKED');
   assert.equal(f.calls.length, 1); assert.equal(c.pendingCount(), 0);
 });
