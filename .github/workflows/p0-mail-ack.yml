@@ -73,10 +73,25 @@ jobs:
         run: |
           python3 qa/P0-T01-XP-Drop/patch.py /tmp/km-timeout/loss.html /tmp/km-timeout/drop.html
           sha256sum /tmp/km-timeout/drop.html | tee /tmp/km-timeout/evidence/drop.sha256
-      - name: Audit actual mailbox claim under native abort
+      - name: Build exact native mailbox candidate
         run: |
           echo '58ef55232f308921c4f563f4f6e617f0161b8c19d98e3da7104c0d3d68e04f1f  /tmp/km-timeout/drop.html' | sha256sum -c -
-          timeout 180 python3 -u qa/P0-T01-Mail-Ack/probe.py /tmp/km-timeout/drop.html /tmp/km-timeout/evidence/mail ${{ matrix.width }}
+          python3 qa/P0-T01-Mail-Ack/patch.py /tmp/km-timeout/drop.html /tmp/km-timeout/mail.html
+          sha256sum /tmp/km-timeout/mail.html | tee /tmp/km-timeout/evidence/mail.sha256
+      - name: Mailbox native abort RED GREEN
+        run: |
+          set +e
+          timeout 180 python3 -u qa/P0-T01-Mail-Ack/probe.py /tmp/km-timeout/drop.html /tmp/km-timeout/evidence/red ${{ matrix.width }}
+          rc=$?
+          set -e
+          test "$rc" -eq 1
+          python3 -c 'import json;d=json.load(open("/tmp/km-timeout/evidence/red/result.json"));assert d["safe"] is False and d["returned"] is True and d["after"]["aborts"]>0 and not d.get("exception") and not d["errors"]'
+          timeout 180 python3 -u qa/P0-T01-Mail-Ack/probe.py /tmp/km-timeout/mail.html /tmp/km-timeout/evidence/green ${{ matrix.width }} candidate
+          python3 -c 'import json;d=json.load(open("/tmp/km-timeout/evidence/green/result.json"));assert d["passed"] is True and d["retry_passed"] is True and not d["errors"]'
+      - name: XP abandon and victory regressions
+        run: |
+          timeout 180 python3 -u qa/P0-T01-XP-Drop/probe.py /tmp/km-timeout/mail.html /tmp/km-timeout/evidence/abandon ${{ matrix.width }} drop candidate
+          timeout 180 python3 -u qa/P0-T01-XP-Terminal/probe.py /tmp/km-timeout/mail.html /tmp/km-timeout/evidence/victory ${{ matrix.width }} candidate
       - name: Preserve evidence
         if: always()
         uses: actions/upload-artifact@v4
