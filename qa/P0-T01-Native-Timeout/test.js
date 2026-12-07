@@ -1,0 +1,11 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),test=require('node:test');
+const s=fs.readFileSync(process.env.KM_HTML,'utf8'),code=s.slice(s.indexOf('function kmWriteSnapshot(snapshot) {'),s.indexOf('\nfunction km328Open()'));
+function fixture(opts={}){let timer, result='pending',clears=0;const tx={abort(){if(opts.abortThrows)throw Error('already committing');this.aborted=true},commit(){this.committed=true},objectStore(){return {put(){if(opts.putThrows)throw Error('put')},delete(){}}}};const c=vm.createContext({km328Db:{transaction(){if(opts.noDB)throw Error('no DB');return tx}},KM328_STORE:'store',SAVE_V32:'save',KM_RESET_KEY:'reset',setTimeout:f=>{timer=f;return 1},clearTimeout:()=>clears++});vm.runInContext(code,c);const promise=c.kmWriteSnapshot('snapshot').then(v=>{result=v});return {tx,promise,timeout:()=>timer(),result:()=>result,clears:()=>clears}}
+const tick=()=>new Promise(r=>setImmediate(r));
+test('timeout while committing waits for completion',async()=>{const f=fixture({abortThrows:true});f.timeout();await tick();assert.equal(f.result(),'pending');f.tx.oncomplete();await f.promise;assert.equal(f.result(),true)});
+test('timeout with abort waits for native abort',async()=>{const f=fixture();f.timeout();await tick();assert.equal(f.tx.aborted,true);assert.equal(f.result(),'pending');f.tx.onabort();await f.promise;assert.equal(f.result(),false)});
+test('request error does not resolve before abort',async()=>{const f=fixture();f.tx.onerror();await tick();assert.equal(f.result(),'pending');f.tx.onabort();await f.promise;assert.equal(f.result(),false)});
+test('put exception aborts transaction before resolving',async()=>{const f=fixture({putThrows:true});await tick();assert.equal(f.tx.aborted,true);assert.equal(f.result(),'pending');f.tx.onabort();await f.promise;assert.equal(f.result(),false)});
+test('explicit native commit where supported',async()=>{const f=fixture();assert.equal(f.tx.committed,true);f.tx.oncomplete();await f.promise;assert.equal(f.result(),true)});
+test('transaction creation failure resolves false',async()=>{const f=fixture({noDB:true});await f.promise;assert.equal(f.result(),false)});
+test('normal completion resolves true once',async()=>{const f=fixture();f.tx.oncomplete();await f.promise;assert.equal(f.result(),true);f.tx.onabort();assert.equal(f.clears(),1)});

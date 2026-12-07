@@ -1,0 +1,66 @@
+name: P0 native timeout contrast
+on:
+  push:
+    branches: [handoff/claude-v30-20261207]
+    paths:
+      - '.github/workflows/p0-native-timeout.yml'
+      - 'qa/P0-T01-Native-Timeout/**'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            qa/P0-Q01-Gate-Safe-Wait
+            qa/P0-T01-Durable-Queue
+            qa/P0-T01-Durable-Handoff
+            qa/P0-T01-Native-Checkpoint
+            qa/P0-T01-Native-Timeout
+            releases/P0-V30a-Yoldas-Gelisim
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reconstruct exact source and patches
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/km-timeout/evidence
+          cd releases/P0-V30a-Yoldas-Gelisim
+          cat Kirik_Muhur_P0_V30a_TEST.zip.part00 Kirik_Muhur_P0_V30a_TEST.zip.part01 > /tmp/km-timeout/source.zip
+          echo 'eabc32594f27ea62fc496649d474568c8905393546678d0da6b2d9606d682466  /tmp/km-timeout/source.zip' | sha256sum -c -
+          unzip -t /tmp/km-timeout/source.zip
+          unzip -p /tmp/km-timeout/source.zip index.html > /tmp/km-timeout/source.html
+          cd ../..
+          python3 qa/P0-Q01-Gate-Safe-Wait/patch_gate_wait.py /tmp/km-timeout/source.html /tmp/km-timeout/safe.html
+          python3 qa/P0-T01-Durable-Queue/patch.py /tmp/km-timeout/safe.html /tmp/km-timeout/queue.html
+          python3 qa/P0-T01-Durable-Handoff/patch.py /tmp/km-timeout/queue.html /tmp/km-timeout/handoff.html
+          python3 qa/P0-T01-Native-Checkpoint/patch.py /tmp/km-timeout/handoff.html /tmp/km-timeout/before.html
+          python3 qa/P0-T01-Native-Timeout/patch.py /tmp/km-timeout/before.html /tmp/km-timeout/after.html
+      - name: Actual Node RED and GREEN
+        run: |
+          set +e
+          KM_HTML=/tmp/km-timeout/before.html node --test qa/P0-T01-Native-Timeout/test.js > /tmp/km-timeout/evidence/red.tap 2>&1
+          rc=$?
+          set -e
+          cat /tmp/km-timeout/evidence/red.tap
+          test "$rc" -eq 1
+          grep -q '^# tests 7$' /tmp/km-timeout/evidence/red.tap
+          grep -q '^# fail 6$' /tmp/km-timeout/evidence/red.tap
+          KM_HTML=/tmp/km-timeout/after.html node --test qa/P0-T01-Native-Timeout/test.js | tee /tmp/km-timeout/evidence/green.tap
+      - name: Install Chromium
+        run: |
+          python3 -m pip install --user playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Real native commit delayed notification
+        run: python3 qa/P0-T01-Native-Timeout/browser.py /tmp/km-timeout/before.html /tmp/km-timeout/after.html /tmp/km-timeout/evidence
+      - name: Preserve evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: native-timeout-evidence
+          path: /tmp/km-timeout/evidence
+          retention-days: 30
