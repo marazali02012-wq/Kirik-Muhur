@@ -9,6 +9,28 @@ with sync_playwright() as w:
  b=w.chromium.launch(args=['--no-sandbox'])
  c=b.new_context(viewport={'width':width,'height':round(width*2.2)},has_touch=True,is_mobile=True)
  page=c.new_page();page.on('pageerror',lambda e:errors.append(str(e)))
+ # Observe native writes without changing their ordering, return value or completion.
+ page.add_init_script("""()=>{
+  window.__bossWriteTrace=[];
+  const put=IDBObjectStore.prototype.put;
+  IDBObjectStore.prototype.put=function(v,k){
+   const result=put.apply(this,arguments);
+   try{if(typeof v==='string'){const x=JSON.parse(v);
+    if(Array.isArray(x.questRewards)&&Array.isArray(x.inv)){
+     const trace={coins:x.coins,materials:x.materials,inv:x.inv,questRewards:x.questRewards,level:x.level,stack:new Error().stack};
+     this.transaction.addEventListener('complete',()=>{if(window.__bossWriteTrace.length<100)window.__bossWriteTrace.push(trace)},{once:true});
+    }
+   }}catch(e){}
+   return result;
+  };
+ }""")
+ def checkpoint(name):
+  proof[name]=page.evaluate("""async()=>{
+   const r=await km328ReadIdb();
+   const summary=x=>x?{coins:x.coins,materials:x.materials,inv:x.inv,level:x.level,questRewards:x.questRewards,wins:x.bossLife?.seal_trial?.wins||0,interrupted:x.dungeonInterrupted}:null;
+   let local=null;try{local=JSON.parse(localStorage.getItem(SAVE_V32))}catch(e){}
+   return {disk:summary(r.ok&&r.raw?JSON.parse(r.raw):null),local:summary(local),memory:summary(state),mode:state.mode,writing:km328Writing,trace:window.__bossWriteTrace.slice()};
+  }""")
  def boot():
   page.wait_for_function("typeof km328Booted!=='undefined'&&km328Booted",timeout=60000)
   page.locator('#km3114Start').tap()
@@ -41,10 +63,19 @@ with sync_playwright() as w:
   assert y['wins']==x['wins']==prior['wins']+1 and not y['interrupted']
   if x['item']:assert (y['inv']+y['mail']).count(x['item'])==1
   page.screenshot(path=str(out/'confirmed.png'))
+  checkpoint('before_exit')
   page.locator('#km388Exit').tap()
-  page.reload(wait_until='domcontentloaded');boot()
+  checkpoint('after_exit')
+  page.wait_for_function("!km328Writing",timeout=15000)
+  checkpoint('before_reload')
+  page.reload(wait_until='domcontentloaded')
+  page.wait_for_function("typeof km328Booted!=='undefined'&&km328Booted",timeout=60000)
+  checkpoint('reload_before_start')
+  boot()
+  checkpoint('reload_after_start')
   proof['reopened']=page.evaluate("""()=>({coins:state.coins,materials:state.materials,inv:state.inv,mail:km200Mail(),wins:state.bossLife.seal_trial?.wins||0})""")
-  assert proof['reopened']=={k:v for k,v in y.items() if k!='interrupted'}
+  # Do not relax the original equality; emit stage evidence even if it fails.
+  assert proof['reopened']=={k:v for k,v in y.items() if k!='interrupted'},'Unexpected wallet/inventory change during exit or reload'
   assert not errors,errors
   proof['passed']=True
  except Exception as e:proof['exception']=str(e);proof['passed']=False
