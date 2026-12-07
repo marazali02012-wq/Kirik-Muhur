@@ -1,0 +1,87 @@
+name: P0 reward acknowledgement full regression
+on:
+  push:
+    branches: [handoff/claude-v30-20261207]
+    paths:
+      - '.github/workflows/p0-reward-ack-regression.yml'
+      - 'qa/P0-T01-Reward-Ack/**'
+      - 'qa/FBX15-P0-Q02-Kayit-Reddi/**'
+      - 'qa/FBX15-P0-Q03-Arena-Zindan-Goreve-Donus/**'
+      - 'qa/FBX15-P0-Q03-Dokunmatik-Gorevi-Durdur/**'
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {name: bag-mail, script: FBX15-P0-Q02-Dolu-Canta-Odul-Postasi/q02_full_bag_mail.py, extra: ''}
+          - {name: atomic-side, script: FBX15-P0-Q02-Kayit-Reddi/q02_atomic_side.py, extra: ''}
+          - {name: pve-resume, script: FBX15-P0-Q03-Arena-Zindan-Goreve-Donus/q03_resume_from_pve.py, extra: ''}
+          - {name: touch-pause, script: FBX15-P0-Q03-Dokunmatik-Gorevi-Durdur/q03_touch_suspend.py, extra: '--seed-arg'}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            qa/P0-Q01-Gate-Safe-Wait
+            qa/P0-T01-Durable-Queue
+            qa/P0-T01-Durable-Handoff
+            qa/P0-T01-Native-Checkpoint
+            qa/P0-T01-Native-Timeout
+            qa/P0-T01-Battle-Native
+            qa/P0-T01-Mark-Retry
+            qa/P0-T01-Reward-Ack
+            qa/P0-Gorev-Kayit-Regresyon
+            qa/G01-Etkinlik-Takvimi
+            qa/FBX15-P0-Q02-Dolu-Canta-Odul-Postasi
+            qa/FBX15-P0-Q02-Kayit-Reddi
+            qa/FBX15-P0-Q03-Arena-Zindan-Goreve-Donus
+            qa/FBX15-P0-Q03-Dokunmatik-Gorevi-Durdur
+            releases/P0-V30a-Yoldas-Gelisim
+      - name: Reconstruct hash-locked candidate
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/km-p0/evidence /tmp/km-p0/profiles
+          cd releases/P0-V30a-Yoldas-Gelisim
+          cat Kirik_Muhur_P0_V30a_TEST.zip.part00 Kirik_Muhur_P0_V30a_TEST.zip.part01 > /tmp/km-p0/source.zip
+          echo 'eabc32594f27ea62fc496649d474568c8905393546678d0da6b2d9606d682466  /tmp/km-p0/source.zip' | sha256sum -c -
+          unzip -t /tmp/km-p0/source.zip
+          unzip -p /tmp/km-p0/source.zip index.html > /tmp/km-p0/index.html
+          cd ../..
+          python3 qa/P0-Q01-Gate-Safe-Wait/patch_gate_wait.py /tmp/km-p0/index.html /tmp/km-p0/safe.html
+          python3 qa/P0-T01-Durable-Queue/patch.py /tmp/km-p0/safe.html /tmp/km-p0/queue.html
+          python3 qa/P0-T01-Durable-Handoff/patch.py /tmp/km-p0/queue.html /tmp/km-p0/handoff.html
+          python3 qa/P0-T01-Native-Checkpoint/patch.py /tmp/km-p0/handoff.html /tmp/km-p0/checkpoint.html
+          python3 qa/P0-T01-Native-Timeout/patch.py /tmp/km-p0/checkpoint.html /tmp/km-p0/timeout.html
+          python3 qa/P0-T01-Battle-Native/patch.py /tmp/km-p0/timeout.html /tmp/km-p0/battle.html
+          python3 qa/P0-T01-Mark-Retry/patch.py /tmp/km-p0/battle.html /tmp/km-p0/mark.html
+          python3 qa/P0-T01-Reward-Ack/patch.py /tmp/km-p0/mark.html /tmp/km-p0/candidate.html
+      - name: Install Chromium
+        run: |
+          python3 -m pip install --user playwright
+          python3 -m playwright install --with-deps chromium
+          echo "CHROME=$(python3 -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')" >> "$GITHUB_ENV"
+      - name: Real legacy regression on candidate
+        shell: bash
+        env:
+          SCRIPT: ${{ matrix.script }}
+          EXTRA: ${{ matrix.extra }}
+          KM_TMP: /tmp/km-p0/profiles
+          KM_OUTCOME_MODE: '1'
+        run: |
+          set -euo pipefail
+          timeout 750 python3 qa/P0-Gorev-Kayit-Regresyon/run_legacy.py "qa/$SCRIPT" /tmp/km-p0/candidate.html qa/G01-Etkinlik-Takvimi/seed.json /tmp/km-p0/evidence $EXTRA 2>&1 | tee /tmp/km-p0/evidence/run.log
+          test -s /tmp/km-p0/evidence/kanit.json
+          python3 -c 'import json,pathlib; p=pathlib.Path("/tmp/km-p0/evidence"); k=json.load(open(p/"kanit.json")); e=p/"page-errors.json"; d=json.load(open(e)) if e.exists() else k["errors"]; assert d==[],d'
+      - name: Preserve regression evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: P0-reward-ack-${{ matrix.name }}
+          path: /tmp/km-p0/evidence
+          if-no-files-found: warn
+          retention-days: 30
