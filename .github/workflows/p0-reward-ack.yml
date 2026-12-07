@@ -55,7 +55,7 @@ jobs:
           cat /tmp/km-timeout/evidence/red.tap
           test "$rc" -eq 1
           grep -q '^# tests 7$' /tmp/km-timeout/evidence/red.tap
-          grep -q '^# fail 5 /tmp/km-timeout/evidence/red.tap
+          grep -q '^# fail 5$' /tmp/km-timeout/evidence/red.tap
           KM_HTML=/tmp/km-timeout/after.html node --test qa/P0-T01-Reward-Ack/test.js | tee /tmp/km-timeout/evidence/green.tap
       - name: Install Chromium
         run: |
@@ -68,20 +68,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: reward-ack-evidence
-          path: /tmp/km-timeout/evidence
-          retention-days: 30
- /tmp/km-timeout/evidence/red.tap
-          KM_HTML=/tmp/km-timeout/after.html node --test qa/P0-T01-Reward-Ack/test.js | tee /tmp/km-timeout/evidence/green.tap
-      - name: Install Chromium
-        run: |
-          python3 -m pip install --user playwright
-          python3 -m playwright install --with-deps chromium
-      - name: Real native commit delayed notification
-        run: python3 qa/P0-T01-Reward-Ack/browser.py /tmp/km-timeout/before.html /tmp/km-timeout/after.html /tmp/km-timeout/evidence
-      - name: Preserve evidence
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: native-timeout-evidence
           path: /tmp/km-timeout/evidence
           retention-days: 30

@@ -1,0 +1,54 @@
+"""Actual admission and boss kill handler; controlled eligible fixture and native abort.
+No mocked loot, no natural combat or hardware-crash claim."""
+import sys,json
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+html,out=map(Path,sys.argv[1:3]);width=int(sys.argv[3]);out.mkdir(parents=True,exist_ok=True)
+errors=[];proof={}
+with sync_playwright() as w:
+ b=w.chromium.launch(args=['--no-sandbox'])
+ c=b.new_context(viewport={'width':width,'height':round(width*2.2)},has_touch=True,is_mobile=True)
+ page=c.new_page();page.on('pageerror',lambda e:errors.append(str(e)))
+ def boot():
+  page.wait_for_function("typeof km328Booted!=='undefined'&&km328Booted",timeout=60000)
+  page.locator('#km3114Start').tap()
+  for _ in range(4):
+   page.wait_for_timeout(300)
+   if page.locator('#km329Next').is_visible():page.locator('#km329Next').tap()
+  page.wait_for_function("state.mode==='game'",timeout=30000)
+ def read_disk():
+  return page.evaluate("""async()=>{const r=await km328ReadIdb();if(!r.ok||!r.raw)throw Error('native read failed');const v=JSON.parse(r.raw);return {coins:v.coins,materials:v.materials,inv:v.inv,mail:v.mail200,wins:v.bossLife.seal_trial?.wins||0,interrupted:v.dungeonInterrupted};}""")
+ try:
+  page.goto(html.resolve().as_uri());boot()
+  page.evaluate("""()=>{closeModal();stopMissionMovement();state.level=30;state.xp=0;state.coins=2500;state.autoPath=false;state.autoBattle=false;state.manual156=true;state.paused=false;baseStats();state.player.hp=state.player.maxHp;const x=km3103Wallet(state);x.tickets=6;state.bossWallet=x;if(!save(false,null,true))throw Error('fixture save');}""")
+  page.wait_for_function("!km328Writing&&km3180Idb",timeout=15000)
+  assert page.evaluate("km388Start(KM388_DUNGEON)")
+  page.wait_for_function("km388Run?.status==='active'&&state.enemies.length>0")
+  proof['before']=read_disk();assert proof['before']['interrupted']
+  proof['abort']=page.evaluate("""()=>{const put=IDBObjectStore.prototype.put;let aborts=0;IDBObjectStore.prototype.put=function(v,k){const z=put.call(this,v,k);if(k===SAVE_V32&&typeof v==='string'&&!JSON.parse(v).dungeonInterrupted){aborts++;this.transaction.abort()}return z;};try{for(const e of state.enemies.slice())if(!e.dead)km388Kill(e);}finally{IDBObjectStore.prototype.put=put;}return aborts;}""")
+  page.wait_for_function("km388Run?.kmP0BossCommit==='failed'",timeout=15000)
+  page.locator('#kmP0BossSaveRetry').wait_for(state='visible',timeout=15000)
+  proof['failed']=read_disk();assert proof['failed']==proof['before']
+  proof['staged']=page.evaluate("""()=>{const r=km388Run;return {coins:r.snapshot.coins,materials:r.snapshot.materials,wins:r.snapshot.bossLife.seal_trial.wins,item:r.reward.item,gold:r.reward.gold,dust:r.reward.dust,exit:km388Exit(true),again:km388Finish('won')};}""")
+  assert proof['abort']==1 and not proof['staged']['exit'] and not proof['staged']['again']
+  page.screenshot(path=str(out/'failed.png'))
+  page.locator('#kmP0BossSaveRetry').tap()
+  page.wait_for_function("km388Run?.kmP0BossCommit==='confirmed'",timeout=15000)
+  page.locator('#km388Exit').wait_for(state='visible',timeout=15000)
+  proof['saved']=read_disk();x=proof['staged'];y=proof['saved'];prior=proof['before']
+  assert y['coins']==x['coins']==prior['coins']+x['gold']
+  assert y['materials']==x['materials']==prior['materials']+x['dust']
+  assert y['wins']==x['wins']==prior['wins']+1 and not y['interrupted']
+  if x['item']:assert (y['inv']+y['mail']).count(x['item'])==1
+  page.screenshot(path=str(out/'confirmed.png'))
+  page.locator('#km388Exit').tap()
+  page.reload(wait_until='domcontentloaded');boot()
+  proof['reopened']=page.evaluate("""()=>({coins:state.coins,materials:state.materials,inv:state.inv,mail:km200Mail(),wins:state.bossLife.seal_trial?.wins||0})""")
+  assert proof['reopened']=={k:v for k,v in y.items() if k!='interrupted'}
+  assert not errors,errors
+  proof['passed']=True
+ except Exception as e:proof['exception']=str(e);proof['passed']=False
+ finally:
+  proof['errors']=errors;(out/'result.json').write_text(json.dumps(proof,ensure_ascii=False,indent=2));print(json.dumps(proof,ensure_ascii=False),flush=True)
+  c.close();b.close()
+sys.exit(0 if proof.get('passed') else 1)
