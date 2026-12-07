@@ -30,6 +30,20 @@ with sync_playwright() as p:
    ix=t.evaluate("([id,source])=>(source==='bag'?state.inv:km364Depot()).indexOf(id)",[id,source])
    assert ix>=0
    return t.locator(f'[data-source="{source}"][data-km364item="{ix}"]')
+  # Real layout acceptance: the character remains reachable and the bag has priority.
+  panel=t.locator('.kmRefInventoryCharacter')
+  assert panel.count()==1 and not panel.evaluate('e=>e.open')
+  assert panel.locator('.km364slot').count()==10
+  grid=t.locator('[data-grid="bag"]')
+  closed_height=grid.bounding_box()['height']
+  panel.locator('summary').tap()
+  assert panel.evaluate('e=>e.open') and panel.locator('.km364slot').first.is_visible()
+  t.screenshot(path=str(out/'character-expanded.png'))
+  expanded_height=grid.bounding_box()['height']
+  panel.locator('summary').tap()
+  assert not panel.evaluate('e=>e.open')
+  assert closed_height>=expanded_height+60,(closed_height,expanded_height)
+  proof['bag_layout']={'collapsed_grid_height':closed_height,'expanded_grid_height':expanded_height,'equipment_slots':10}
   metric('bag')
   assert t.locator('.km364slot').count()==10
   assert t.locator('[data-grid="bag"] .km364cell').count()==t.evaluate("KM332_CAP")
