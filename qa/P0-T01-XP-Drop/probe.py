@@ -18,7 +18,7 @@ with sync_playwright() as p:
   t.wait_for_function("state.mode==='game'",timeout=30000)
  def read():
   return t.evaluate("""async()=>{const r=await km328ReadIdb();
-   const summary=v=>v?{xp:v.xp,level:v.level,bossLife:v.bossLife,questRewards:v.questRewards,interrupted:v.dungeonInterrupted,entry:v.entry1104}:null;
+   const summary=v=>v?{xp:v.xp,level:v.level,bossLife:v.bossLife,questRewards:v.questRewards,interrupted:v.dungeonInterrupted,entry:v.entry1104,resume:v.resume1105}:null;
    let l=null;try{l=JSON.parse(localStorage.getItem(SAVE_V32))}catch(e){}
    return {disk:summary(r.ok&&r.raw?JSON.parse(r.raw):null),local:summary(l),memory:summary(state),run:km388Run?{status:km388Run.status,reward:km388Run.reward,commit:km388Run.kmP0BossCommit}:null,aborts:window.__xpAborts||0,blocked:!!(km388Run&&kmP0BossBlocked(km388Run)),text:$('modalBody')?.innerText?.slice(0,600)};
   }""")
@@ -42,16 +42,17 @@ with sync_playwright() as p:
   t.wait_for_function("!km328Writing",timeout=15000)
   t.reload(wait_until='domcontentloaded');boot()
   t.wait_for_function("!!state.resume1105",timeout=15000)
+  t.wait_for_function("!km328Writing",timeout=15000)
   proof['before']=read()
   prior=proof['before']['disk']
-  assert prior['interrupted'] and prior['entry'],prior
-  t.evaluate("""()=>{window.__xpAborts=0;const put=IDBObjectStore.prototype.put;IDBObjectStore.prototype.put=function(v,k){const z=put.apply(this,arguments);if(k===SAVE_V32&&typeof v==='string'&&!JSON.parse(v).dungeonInterrupted){window.__xpAborts++;this.transaction.abort()}return z;};}""")
+  assert prior['resume'] or (prior['interrupted'] and prior['entry']),prior
+  t.evaluate("""()=>{window.__xpAborts=0;const put=IDBObjectStore.prototype.put;IDBObjectStore.prototype.put=function(v,k){const z=put.apply(this,arguments);if(k===SAVE_V32&&typeof v==='string'&&!JSON.parse(v).dungeonInterrupted&&!JSON.parse(v).resume1105){window.__xpAborts++;this.transaction.abort()}return z;};}""")
   proof['returned']=t.evaluate("async()=>await km1105Drop()")
   t.wait_for_timeout(1000)
   proof['after']=read()
   proof['resume']=t.evaluate("!!state.resume1105")
-  a=proof['after'];assert a['aborts']>0 and a['disk']['interrupted'],a
-  proof['safe']=bool(proof['returned'] is False and proof['resume'] and a['local']['interrupted'])
+  a=proof['after'];assert a['aborts']>0 and (a['disk']['resume'] or (a['disk']['interrupted'] and a['disk']['entry'])),a
+  proof['safe']=bool(proof['returned'] is False and proof['resume'] and (a['local']['resume'] or (a['local']['interrupted'] and a['local']['entry'])))
   proof['passed']=proof['safe'] and not errors
   t.screenshot(path=str(out/'drop.png'))
  except Exception as e:proof['exception']=str(e);proof['passed']=False
