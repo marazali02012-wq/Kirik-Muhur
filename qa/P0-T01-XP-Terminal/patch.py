@@ -16,5 +16,6 @@ rep("if(ok)notify('Boss ödülünün güvenli kaydı doğrulandı');", "if(ok)no
 rep("if(!save(false,w,true)){Object.assign(w,old);run.reward={xp:0,failed:true};return false;}\n run.reward={xp:result.xp,levels:result.levels,diff:di,first,kills,capped:!!result.capped};return true;",
     "run.reward={xp:result.xp,levels:result.levels,diff:di,first,kills,capped:!!result.capped};run.kmP0BossCommit='ready';kmP0BossPersist(run);return true;")
 out=s.encode('utf-8')
+assert hashlib.sha256(out).hexdigest()=='c7f16dd892b7177b0da4170a1e67a7e3587080423dd614c683157220b67ce8d3'
 Path(sys.argv[2]).write_bytes(out)
 print('XP candidate SHA256',hashlib.sha256(out).hexdigest())
