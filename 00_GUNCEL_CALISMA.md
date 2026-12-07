@@ -36,3 +36,5 @@ Aktif dal: `handoff/claude-v30-20261207`. Son QA geliştirme commit: [9b43b10](h
 Her yeni gerçek geliştirmede bu dosyada yalnız aktif durum, kanıt, yeni commit ve sıradaki iş güncellenir. Tüm ayrıntılı şartnameler [README](README.md) üzerinden bulunur. Ücretli servis ve canlı yayın yok.
 
 - P0-T01 sekme devri: yerel önbellek başarısı tek başına yetki devretmez; IDB tamamlanması zorunlu. Yerel Node RED 5/7 GREEN 7/7. [Rapor](qa/P0-T01-Durable-Handoff/RAPOR.md). Gerçek posta ödülü anında yeniden yükleme 4 genişlik × 12 tur × iki varyant CI başlatıldı. Gerçek iki sekme devir testi, C03 ve fiziksel Android açık.
+
+- P0-T01 native checkpoint: km390Checkpoint önce yerel önbelleğe giriş rezervasyonu yazıyordu ve IDB reddinde kabul ediyordu. Aday önce native onay, sonra yerel kopya; Node RED 1/7 GREEN 7/7. [Rapor](qa/P0-T01-Native-Checkpoint/RAPOR.md). Kontrollü gerçek Chromium doğrulaması bekliyor; tam zindan/arena girişi, kmWriteSnapshot timeout belirsizliği, periyodik savaş kaydı ve ödül başarı bildirimi açık.

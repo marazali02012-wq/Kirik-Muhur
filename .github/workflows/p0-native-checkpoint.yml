@@ -1,0 +1,64 @@
+name: P0 native checkpoint contrast
+on:
+  push:
+    branches: [handoff/claude-v30-20261207]
+    paths:
+      - '.github/workflows/p0-native-checkpoint.yml'
+      - 'qa/P0-T01-Native-Checkpoint/**'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            qa/P0-Q01-Gate-Safe-Wait
+            qa/P0-T01-Durable-Queue
+            qa/P0-T01-Durable-Handoff
+            qa/P0-T01-Native-Checkpoint
+            releases/P0-V30a-Yoldas-Gelisim
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reconstruct exact source and patches
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/km-checkpoint/evidence
+          cd releases/P0-V30a-Yoldas-Gelisim
+          cat Kirik_Muhur_P0_V30a_TEST.zip.part00 Kirik_Muhur_P0_V30a_TEST.zip.part01 > /tmp/km-checkpoint/source.zip
+          echo 'eabc32594f27ea62fc496649d474568c8905393546678d0da6b2d9606d682466  /tmp/km-checkpoint/source.zip' | sha256sum -c -
+          unzip -t /tmp/km-checkpoint/source.zip
+          unzip -p /tmp/km-checkpoint/source.zip index.html > /tmp/km-checkpoint/source.html
+          cd ../..
+          python3 qa/P0-Q01-Gate-Safe-Wait/patch_gate_wait.py /tmp/km-checkpoint/source.html /tmp/km-checkpoint/safe.html
+          python3 qa/P0-T01-Durable-Queue/patch.py /tmp/km-checkpoint/safe.html /tmp/km-checkpoint/queue.html
+          python3 qa/P0-T01-Durable-Handoff/patch.py /tmp/km-checkpoint/queue.html /tmp/km-checkpoint/before.html
+          python3 qa/P0-T01-Native-Checkpoint/patch.py /tmp/km-checkpoint/before.html /tmp/km-checkpoint/after.html
+      - name: Actual Node RED and GREEN
+        run: |
+          set +e
+          KM_HTML=/tmp/km-checkpoint/before.html node --test qa/P0-T01-Native-Checkpoint/test.js > /tmp/km-checkpoint/evidence/red.tap 2>&1
+          rc=$?
+          set -e
+          cat /tmp/km-checkpoint/evidence/red.tap
+          test "$rc" -eq 1
+          grep -q '^# tests 7$' /tmp/km-checkpoint/evidence/red.tap
+          grep -q '^# fail 6$' /tmp/km-checkpoint/evidence/red.tap
+          KM_HTML=/tmp/km-checkpoint/after.html node --test qa/P0-T01-Native-Checkpoint/test.js | tee /tmp/km-checkpoint/evidence/green.tap
+      - name: Install Chromium
+        run: |
+          python3 -m pip install --user playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Real checkpoint abort and local quota
+        run: python3 qa/P0-T01-Native-Checkpoint/browser.py /tmp/km-checkpoint/before.html /tmp/km-checkpoint/after.html /tmp/km-checkpoint/evidence
+      - name: Preserve evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: native-checkpoint-evidence
+          path: /tmp/km-checkpoint/evidence
+          retention-days: 30
