@@ -49,7 +49,7 @@ with sync_playwright() as p:
    t.evaluate("()=>{window.__oldBossLoot=km27Loot;km27Loot=()=>{throw Error('random loot on preview')}}")
    picks.nth(1).tap();metric('selected')
    assert snap()==prior,(snap(),prior)
-   t.evaluate("km27Loot=window.__oldBossLoot")
+   t.evaluate("()=>{km27Loot=window.__oldBossLoot;return true}")
    if tab=='3':
     assert t.locator('[data-km27go]').is_enabled()
     t.locator('[data-km27go]').tap();t.wait_for_function("km388Run?.status==='active'",timeout=20000)
