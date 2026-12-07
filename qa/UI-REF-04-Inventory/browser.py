@@ -34,7 +34,11 @@ with sync_playwright() as p:
   assert t.locator('.km364slot').count()==10
   assert t.locator('[data-grid="bag"] .km364cell').count()==t.evaluate("KM332_CAP")
   assert t.locator('[data-grid="bag"] .km200locked').count()==t.evaluate("KM332_CAP-km200Cap('bag')")
-  item(ids['bag'],'bag').tap();t.locator('#km364Store').wait_for();t.screenshot(path=str(out/'item-detail.png'))
+  item(ids['bag'],'bag').tap();t.locator('#km364Store').wait_for()
+  contrast=t.evaluate("""()=>{const lum=c=>{const a=c.match(/[0-9.]+/g).slice(0,3).map(Number).map(v=>{v/=255;return v<=.04045?v/12.92:((v+.055)/1.055)**2.4});return .2126*a[0]+.7152*a[1]+.0722*a[2]};const panel=document.querySelector('.km364detail'),p=getComputedStyle(panel);return [...panel.querySelectorAll('h2,.info,.muted,.sep,.km3128compare b,.km3128compare span,.km3128compare small,.km-g01-gem'),...document.querySelectorAll('.km364cell.full small')].filter(e=>e.getBoundingClientRect().height>0).map(e=>{const q=getComputedStyle(e),bg=e.matches('.km364cell.full small,.km-g01-gem')?q.backgroundColor:e.closest('.km3128compare')?getComputedStyle(e.closest('.km3128compare')).backgroundColor:p.backgroundColor,x=lum(q.color),y=lum(bg);return {text:e.textContent.slice(0,80),ratio:(Math.max(x,y)+.05)/(Math.min(x,y)+.05)}})}""")
+  assert contrast and all(x['ratio']>=4.5 for x in contrast),contrast
+  proof['contrast']=contrast
+  t.screenshot(path=str(out/'item-detail.png'))
   t.locator('#km364Store').tap();t.wait_for_function("id=>km364Depot().includes(id)&&!state.inv.includes(id)",arg=ids['bag'])
   t.locator('[data-km364page="depot"]').tap();metric('depot')
   assert t.locator('[data-grid="depot"]').count()==1 and t.locator('[data-grid="bag"]').count()==1
