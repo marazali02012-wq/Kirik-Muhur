@@ -1,0 +1,50 @@
+"""Inventory reference layout; moves only existing nodes, preserves every data ID and callback."""
+from pathlib import Path
+import sys,hashlib
+s=Path(sys.argv[1]).read_text(encoding='utf-8')
+assert 'id="km-ref-ui-dungeon"' in s and 'async function km364Transfer' in s
+a='// Preserve every item button, index, handler, capacity and lock hint; style only.\nreturn result;};'
+assert s.count(a)==1
+s=s.replace(a,'''// Keep original nodes and handlers, fix the narrow navigation and capacity/scroll hierarchy.
+const scroll=body.querySelector('.km364body');
+if(scroll&&nav){
+ body.dataset.refInventory=km364Page;
+ const foot=scroll.querySelector('.km364foot');
+ if(foot)nav.before(foot);
+ for(const b of nav.querySelectorAll('button')){b.setAttribute('aria-current',b.classList.contains('on')?'page':'false');}
+ if(km364Page==='depot'){
+  const grids=scroll.querySelectorAll('.km364grid');
+  for(const g of grids){g.setAttribute('aria-label',g.dataset.grid==='depot'?'Depo yuvaları':'Çanta yuvaları');g.tabIndex=0;}
+ }
+}
+return result;};''',1)
+a='</head>';assert s.count(a)==1
+css="""<style id="km-ref-ui-inventory">
+#modalBody.km231inventory{min-width:0}
+#modalBody.km231inventory .km364head{min-height:44px!important;height:auto!important;justify-content:space-between!important;padding:4px 8px!important}
+#modalBody.km231inventory .km364head button{min-width:44px!important;min-height:44px!important}
+#modalBody.km231inventory .km364nav{width:100%!important;display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px!important;padding:4px!important;box-sizing:border-box}
+#modalBody.km231inventory .km364nav button{min-height:48px!important;max-width:none!important;min-width:0!important;width:100%!important;padding:3px 0!important;white-space:nowrap!important;overflow-wrap:normal!important;font-size:11px!important;line-height:1.15!important}
+#modalBody.km231inventory .km364nav button span{white-space:nowrap!important;overflow-wrap:normal!important;font-size:11px!important}
+#modalBody.km231inventory .km364body{min-width:0;gap:5px!important;padding:5px 7px!important}
+#modalBody.km231inventory .km364tabs{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px!important;flex-shrink:0}
+#modalBody.km231inventory[data-ref-inventory=depot] .km364tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+#modalBody.km231inventory .km364tabs button{min-height:44px!important;min-width:0!important;white-space:normal!important}
+#modalBody.km231inventory .km364grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:3px!important;padding:4px!important;min-width:0;scrollbar-width:thin}
+#modalBody.km231inventory .km364grid .km364cell{min-width:0!important;box-sizing:border-box}
+#modalBody.km231inventory .km364grid .km364cell.full small{font-size:9px!important;background:#211b18c9;border-radius:2px;padding:1px 2px;color:#fff2cc!important;text-shadow:none!important}
+#modalBody.km231inventory .km364grid .km364cell.full[data-km-s] small{color:var(--km-s)!important}
+#modalBody.km231inventory .km200cap{padding:5px 7px!important;line-height:1.3;flex-shrink:0}
+#modalBody.km231inventory .km200cap small{font-size:11px!important}
+#modalBody.km231inventory .km364foot{flex:none;display:grid!important;grid-template-columns:minmax(0,1fr) auto auto;gap:4px!important;padding:4px 7px!important;margin:0!important;min-height:44px!important}
+#modalBody.km231inventory .km364foot span{min-width:0;font-size:11px!important;line-height:1.3!important}
+#modalBody.km231inventory .km364foot button{min-height:44px!important;padding:4px 7px!important;min-width:54px!important}
+#modalBody.km231inventory[data-ref-inventory=depot] .km364body{overflow:auto!important}
+#modalBody.km231inventory[data-ref-inventory=depot] .km364grid{flex:1 0 100px!important;min-height:100px!important;max-height:29dvh!important;overflow-y:auto!important}
+#modalBody.km231inventory[data-ref-inventory=mail] .km364body{overflow:auto!important}
+#modalBody.km231inventory .km200mailrow{min-height:58px;flex-shrink:0}
+#modalBody.km231inventory .km200mailrow button{min-height:44px!important;min-width:44px!important}
+#modalBody.km231inventory .km364detail .acts button{min-height:44px!important}
+</style>"""
+s=s.replace(a,css+a,1)
+out=s.encode('utf-8');Path(sys.argv[2]).write_bytes(out);print('Inventory UI SHA256',hashlib.sha256(out).hexdigest())
