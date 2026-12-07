@@ -1,0 +1,23 @@
+name: Cross branch economy budget verification
+on:
+  push:
+    branches: [handoff/claude-v30-20261207]
+    paths:
+      - '.github/workflows/cross-branch-economy.yml'
+      - 'qa/KFS-222-Denetim/V30-Ekonomi/**'
+permissions:
+  contents: read
+jobs:
+  budget:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: qa/KFS-222-Denetim/V30-Ekonomi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy
+      - run: python qa/KFS-222-Denetim/V30-Ekonomi/test_budget_v30.py
