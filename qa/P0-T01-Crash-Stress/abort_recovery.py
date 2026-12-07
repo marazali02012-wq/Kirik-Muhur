@@ -59,9 +59,13 @@ with sync_playwright() as p:
   assert a['local']['xp']==prior['xp'] and a['local']['bossLife']==prior['bossLife']
   # Crash before retry: do not restore put, do not perform a normal page unload/save.
   crashed=[];t.on('crash',lambda _:crashed.append(True))
-  session=c.new_cdp_session(t)
-  try:session.send('Page.crash')
-  except Error:pass
+  # Use bounded navigation; the raw Page.crash CDP request can never reply.
+  try:
+   with t.expect_event('crash',timeout=8000):
+    try:t.goto('chrome://crash',wait_until='commit',timeout=5000)
+    except Error:pass
+  except Error:
+   if not crashed:raise
   assert crashed,'No renderer crash event'
   proof['renderer_crashed']=True
   t.close();t=c.new_page();t.on('pageerror',lambda e:errors.append(str(e)))
