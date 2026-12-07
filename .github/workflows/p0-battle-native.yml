@@ -1,10 +1,12 @@
-name: P0 native battle snapshot regression
+name: P0 native battle snapshot and retry regression
 on:
   push:
     branches: [handoff/claude-v30-20261207]
     paths:
       - '.github/workflows/p0-battle-native.yml'
       - 'qa/P0-T01-Battle-Native/**'
+      - 'qa/P0-T01-Mark-Retry/**'
+      - 'qa/P0-XP-Mucadele-Devam/**'
 permissions:
   contents: read
 jobs:
@@ -26,6 +28,7 @@ jobs:
             qa/P0-T01-Native-Checkpoint
             qa/P0-T01-Native-Timeout
             qa/P0-T01-Battle-Native
+            qa/P0-T01-Mark-Retry
             qa/P0-XP-Mucadele-Devam
             qa/G01-Etkinlik-Takvimi
             releases/P0-V30a-Yoldas-Gelisim
@@ -44,19 +47,26 @@ jobs:
           python3 qa/P0-T01-Durable-Handoff/patch.py /tmp/km-p0/queue.html /tmp/km-p0/handoff.html
           python3 qa/P0-T01-Native-Checkpoint/patch.py /tmp/km-p0/handoff.html /tmp/km-p0/checkpoint.html
           python3 qa/P0-T01-Native-Timeout/patch.py /tmp/km-p0/checkpoint.html /tmp/km-p0/before.html
-          python3 qa/P0-T01-Battle-Native/patch.py /tmp/km-p0/before.html /tmp/km-p0/candidate.html
+          python3 qa/P0-T01-Battle-Native/patch.py /tmp/km-p0/before.html /tmp/km-p0/battle.html
+          python3 qa/P0-T01-Mark-Retry/patch.py /tmp/km-p0/battle.html /tmp/km-p0/candidate.html
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - name: Actual Node RED GREEN
         run: |
           set +e
-          KM_HTML=/tmp/km-p0/before.html node --test qa/P0-T01-Battle-Native/test.js > /tmp/km-p0/evidence/red.tap 2>&1
+          KM_HTML=/tmp/km-p0/before.html node --test qa/P0-T01-Battle-Native/test.js > /tmp/km-p0/evidence/red-battle.tap 2>&1
           rc=$?
+          KM_HTML=/tmp/km-p0/battle.html node --test qa/P0-T01-Mark-Retry/test.js > /tmp/km-p0/evidence/red-mark.tap 2>&1
+          rc2=$?
           set -e
-          cat /tmp/km-p0/evidence/red.tap
+          cat /tmp/km-p0/evidence/red-battle.tap /tmp/km-p0/evidence/red-mark.tap
           test "$rc" -eq 1
-          grep -q '^# fail 6
+          test "$rc2" -eq 1
+          grep -q '^# fail 6$' /tmp/km-p0/evidence/red-battle.tap
+          grep -q '^# fail 3$' /tmp/km-p0/evidence/red-mark.tap
+          KM_HTML=/tmp/km-p0/battle.html node --test qa/P0-T01-Battle-Native/test.js | tee /tmp/km-p0/evidence/green-battle.tap
+          KM_HTML=/tmp/km-p0/candidate.html node --test qa/P0-T01-Mark-Retry/test.js | tee /tmp/km-p0/evidence/green-mark.tap
       - name: Install real browser
         run: |
           python3 -m pip install --user playwright
@@ -75,29 +85,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: P0-battle-native-${{ matrix.width }}
-          path: /tmp/km-p0/evidence
-          if-no-files-found: warn
-          retention-days: 30
- /tmp/km-p0/evidence/red.tap
-          KM_HTML=/tmp/km-p0/candidate.html node --test qa/P0-T01-Battle-Native/test.js | tee /tmp/km-p0/evidence/green.tap
-      - name: Install real browser
-        run: |
-          python3 -m pip install --user playwright
-          python3 -m playwright install --with-deps chromium
-          echo "CHROME=$(python3 -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')" >> "$GITHUB_ENV"
-      - name: Interrupted combat legacy acceptance (V25 expectations, V30a actual game)
-        shell: bash
-        env:
-          WIDTH: ${{ matrix.width }}
-        run: |
-          set -euo pipefail
-          timeout 1200 python3 qa/P0-XP-Mucadele-Devam/test_resume.py /tmp/km-p0/candidate.html qa/G01-Etkinlik-Takvimi/seed.json "$WIDTH" /tmp/km-p0/evidence 2>&1 | tee /tmp/km-p0/evidence/run.log
-          python3 -c 'import json; d=json.load(open("/tmp/km-p0/evidence/sonuc.json")); assert d["passed"] is True and d["checks"] and all(c[1] is True for c in d["checks"]) and not d["errors"]'
-      - name: Preserve screenshots, logs and test JSON
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: P0-combat-persistence-${{ matrix.width }}
           path: /tmp/km-p0/evidence
           if-no-files-found: warn
           retention-days: 30
