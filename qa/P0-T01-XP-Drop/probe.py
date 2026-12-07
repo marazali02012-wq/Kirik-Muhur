@@ -46,14 +46,42 @@ with sync_playwright() as p:
   proof['before']=read()
   prior=proof['before']['disk']
   assert prior['resume'] or (prior['interrupted'] and prior['entry']),prior
-  t.evaluate("""()=>{window.__xpAborts=0;const put=IDBObjectStore.prototype.put;IDBObjectStore.prototype.put=function(v,k){const z=put.apply(this,arguments);if(k===SAVE_V32&&typeof v==='string'&&!JSON.parse(v).dungeonInterrupted&&!JSON.parse(v).resume1105){window.__xpAborts++;this.transaction.abort()}return z;};}""")
+  t.evaluate("""()=>{window.__xpAborts=0;const put=IDBObjectStore.prototype.put;window.__xpOriginalPut=put;IDBObjectStore.prototype.put=function(v,k){const z=put.apply(this,arguments);if(k===SAVE_V32&&typeof v==='string'&&!JSON.parse(v).dungeonInterrupted&&!JSON.parse(v).resume1105){window.__xpAborts++;this.transaction.abort()}return z;};}""")
   proof['returned']=t.evaluate("async()=>await km1105Drop()")
   t.wait_for_timeout(1000)
   proof['after']=read()
   proof['resume']=t.evaluate("!!state.resume1105")
   a=proof['after'];assert a['aborts']>0 and (a['disk']['resume'] or (a['disk']['interrupted'] and a['disk']['entry'])),a
   proof['safe']=bool(proof['returned'] is False and proof['resume'] and (a['local']['resume'] or (a['local']['interrupted'] and a['local']['entry'])))
-  proof['passed']=proof['safe'] and not errors
+  if candidate:
+   assert proof['safe'],proof
+   assert a['local']['xp']==prior['xp'] and a['disk']['xp']==prior['xp']
+   assert a['local']['bossLife']==prior['bossLife']==a['disk']['bossLife']
+   t.evaluate("()=>{IDBObjectStore.prototype.put=window.__xpOriginalPut;return true;}")
+   # Hold a real native completion callback to verify duplicate input and ordinary save are blocked.
+   pending=t.evaluate("""async()=>{const db=km328Db,orig=db.transaction;let release=null;
+    db.transaction=function(...args){const tx=orig.apply(this,args);if(args[1]==='readwrite'){let cb;Object.defineProperty(tx,'oncomplete',{configurable:true,set(f){cb=f},get(){return cb}});tx.addEventListener('complete',()=>{release=()=>cb?.()},{once:true});}return tx;};
+    try{window.__dropPromise=km1105Drop();db.transaction=orig;
+     for(let i=0;i<100&&!release;i++)await new Promise(r=>setTimeout(r,20));
+     if(!release)throw Error('no completion');
+     const blocked={drop:await km1105Drop(),go:await km1105Go(),save:!!save(),resume:!!state.resume1105,guard:km390Entering};
+     release();return blocked;
+    }finally{db.transaction=orig;}
+   }""")
+   assert pending=={'drop':False,'go':False,'save':False,'resume':True,'guard':True},pending
+   assert t.evaluate("async()=>await window.__dropPromise")
+   proof['confirmed']=read()
+   for i in range(2):
+    t.reload(wait_until='domcontentloaded');boot()
+    t.wait_for_function("!km328Writing",timeout=15000)
+    q=read();proof['reload'+str(i)]=q
+    assert not t.evaluate("!!state.resume1105||!!km388Run")
+    for k in ['disk','local','memory']:
+     assert q[k]['xp']==prior['xp'] and q[k]['level']==prior['level']
+     assert q[k]['bossLife']==prior['bossLife']
+     assert not q[k]['resume'] and not q[k]['interrupted'] and not q[k]['entry']
+   proof['retry_passed']=True
+  proof['passed']=proof['safe'] and (not candidate or proof.get('retry_passed')) and not errors
   t.screenshot(path=str(out/'drop.png'))
  except Exception as e:proof['exception']=str(e);proof['passed']=False
  finally:
