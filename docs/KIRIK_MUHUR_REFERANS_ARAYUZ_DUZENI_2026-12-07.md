@@ -16,4 +16,20 @@ Durum: kullanıcı karmaşık düzeni sadeleştirmeyi istedi. P0 açık; arayüz
 3. Çanta/posta/depo/demirci; ekipman/karakter; dostlar; etkinlik; HUD. Her ekranı önce görsel ve işlev testinden geçir.
 4. P0'daki son depo adayı geçince görünüm yamasını onun üzerine yeniden uygula; test et, tam HTML ZIP yedekle. Arayüz adayını P0 kabulü veya canlı sürüm diye sunma.
 ## Kabul
-Önce/sonra gerçek ekran görüntüsü; taşma/çakışma yok; düğmeler ≥44px; geri/kapat çalışıyor; kilit/hak ve giriş/ödül değişmemiş; kayıt ve savaş regresyonu; fiziksel Android ayrı. Şu anda yalnız görsel inceleme ve düzen planı doğrulandı; uygulama ve gerçek mobil kabul açık.
+Önce/sonra gerçek ekran görüntüsü; taşma/çakışma yok; düğmeler ≥44px; geri/kapat çalışıyor; kilit/hak ve giriş/ödül değişmemiş; kayıt ve savaş regresyonu; fiziksel Android ayrı. Tarayıcı/görsel kabul aşağıdaki tabloda izlenir. Fiziksel Android kabulü, tam P0 ve yayın kabulü açık.
+
+## Güncel kabul tablosu
+| Sıra | Sistem | Durum | Kanıt |
+|---|---|---|---|
+| 1 | XP zindanı ve arena | Tarayıcı + görsel kabul | [47828095878](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/47828095878) |
+| 2 | Boss lobisi | Tarayıcı + görsel kabul | [47844538047](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/47844538047) |
+| 3 | Zindan ve kule | Tarayıcı + görsel kabul | [47848724751](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/47848724751) |
+| 4 | Çanta, depo ve posta | Test açık | [47849957032](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/47849957032) |
+| 5 | Karakter ve ekipman | Sırada | — |
+| 6 | Demirci ve geliştirme | Sırada | — |
+| 7 | Pet, binek, kanat | Sırada | — |
+| 8 | Lonca ve etkinlik | Sırada | — |
+| 9 | Ana ekran ve menüler | Sırada | — |
+| 10 | Genel görsel ve regresyon denetimi | Sırada | — |
+
+Not: Arayüz kabulü içerik ve sunucu kabulü değildir. Boss 3–7 bölgeleri, kayıt güvenliği ve fiziksel Android testi açık; on kule portresi görüntülendi ancak sanat kalitesi ayrı madde. Yeni yamalar kabul edilen zincire eklenir. Üretim ZIP'i henüz birleştirilip teslim edilmedi.
