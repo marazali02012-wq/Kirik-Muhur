@@ -37,7 +37,24 @@ with sync_playwright() as p:
    q=read();proof['unequip_abort']=q;assert q['aborts']>0 and q['native']==q['local']==q['memory'] and q['memory']['equipment']['gloves']==item
    t.evaluate("()=>{IDBObjectStore.prototype.put=window.__equipPut;km3124Category('gear',0)}")
    ix=t.evaluate('id=>state.inv.indexOf(id)',item);t.locator(f'[data-source="bag"][data-km364item="{ix}"]').tap();t.locator('#km364Equip').tap();t.wait_for_function('state.equipment.gloves===null');t.wait_for_function('!km390Entering');q=read();proof['unequipped']=q;assert q['native']==q['local']==q['memory'] and q['memory']['equipment']['gloves'] is None
-   t.screenshot(path=str(out/'unequipped.png'));proof['passed']=not proof['errors']
+   t.screenshot(path=str(out/'unequipped.png'))
+   # User acceptance: inspect actual star counts and neutral labels in the inventory.
+   # Fixtures only: never migrate existing player equipment or assume a new rarity table.
+   stars=t.evaluate("""()=>{const rows=[];for(let n=1;n<=5;n++){const tier=KM3164_STARS[n].tier,id=km332Make('helm',tier,5,n);state.inv.push(id);rows.push({id,n,tier,actual:km3164Star(itemdefs[id])})}km3124Category('gear',0);return rows}""")
+   proof['star_labels']=[]
+   for entry in stars:
+    assert entry['n']==entry['actual'],entry
+    ix=t.evaluate('id=>state.inv.indexOf(id)',entry['id'])
+    cell=t.locator(f'[data-source="bag"][data-km364item="{ix}"]')
+    cell.scroll_into_view_if_needed()
+    label=cell.locator('small')
+    result=label.evaluate("""e=>{const s=getComputedStyle(e),r=e.getBoundingClientRect();return {text:e.textContent,color:s.color,fill:s.webkitTextFillColor,visible:r.width>0&&r.height>0&&s.visibility==='visible'&&s.display!=='none'}}""")
+    proof['star_labels'].append({'star':entry['n'],**result})
+    assert result['visible'] and f"{entry['n']}★" in result['text'],(entry,result)
+   assert len({(x['color'],x['fill']) for x in proof['star_labels']})==1,proof['star_labels']
+   t.locator('[data-grid="bag"]').evaluate('e=>e.scrollTop=0')
+   t.screenshot(path=str(out/'star-labels.png'))
+   proof['passed']=not proof['errors']
  except Exception as e:proof['exception']=str(e)
  finally:
   (out/'result.json').write_text(json.dumps(proof,ensure_ascii=False,indent=2));print(json.dumps({k:v for k,v in proof.items() if k not in ('before','after_abort','confirmed','reload','unequip_abort','unequipped')},ensure_ascii=False),flush=True);c.close();b.close()
