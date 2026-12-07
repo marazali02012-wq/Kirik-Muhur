@@ -67,7 +67,7 @@ with sync_playwright() as p:
    assert target['xp']==a['disk']['xp']+xp
    assert target['bossLife']['xp_dungeon']['wins']==a['disk']['bossLife']['xp_dungeon']['wins']+1
    assert target['bossLife']['xp_dungeon']['used']==a['disk']['bossLife']['xp_dungeon']['used']
-   t.evaluate("IDBObjectStore.prototype.put=window.__xpOriginalPut")
+   t.evaluate("()=>{IDBObjectStore.prototype.put=window.__xpOriginalPut;return true;}")
    t.locator('#kmP0BossSaveRetry').tap()
    t.wait_for_function("km388Run?.kmP0BossCommit==='confirmed'",timeout=15000)
    assert t.evaluate("async()=>{const d=await km328ReadIdb();return d.ok&&d.raw===km388Run.kmP0BossRaw}")
