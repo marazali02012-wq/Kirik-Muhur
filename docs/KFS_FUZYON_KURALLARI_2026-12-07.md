@@ -52,3 +52,8 @@ Kaynaklar:
 
 ## Son kullanıcı görsel kararı — 07.12.2026
 Ekipmanın kendisi yıldız seviyesine göre renk alacak; yıldız simgeleri sabit tek renkte ve sayıları açıkça görünür olacak. Yalnız çerçeveyi, yazıyı veya yıldız simgesini renklendirmek yeterli değildir. Çanta, kuşanılan ekipman ve eşya ayrıntısı aynı ekipman görsel rengini ve gerçek yıldız sayısını göstermeli. Bu karar görsel sunumu düzeltir; kesinleşmemiş ileri füzyon tariflerini veya eski kayıtları değiştirmez. Eski 1–5 renk tablosu ile son kırmızı 2★/3★ kararı arasındaki çakışma ayrıca korunur; belirsiz renk eşlemesi uydurulmaz. Gerçek oyun ekranı ve 1–5 yıldız görsel testi olmadan kabul verilmez.
+
+## Kesin renk eşlemesi — 07.12.2026, son kullanıcı düzeltmesi
+- 2★ ekipmanın kendi görseli kırmızı; 3★ ekipmanın kendi görseli de kırmızı kalır. 2★ → 3★ geçişinde yıldız sayısı artar, ekipman rengi değişmez. Yıldız simgeleri sabit tek renktedir.
+- Bu karar eski 2★ turuncu eşlemesini geçersiz kılar. Diğer yıldızların renkleri bu konuşmada yeniden kesinleştirilmedi. Mevcut eşya verisi, ganimet ve füzyon kuralları korunur.
+- Görsel kabul: gerçek 2★ ve 3★ eşyaların kendisi kırmızı görünmeli; yıldız sayıları sırasıyla 2 ve 3 olarak ayırt edilmeli. Çanta, kuşanım ve detay ekranında doğrulanmalı. Kod ve görsel test henüz açık.
