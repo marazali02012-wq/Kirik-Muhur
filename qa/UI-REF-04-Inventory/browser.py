@@ -26,6 +26,9 @@ with sync_playwright() as p:
    assert len(m['buttons'])==5 and all(x['h']>=43.5 and x['w']>=43.5 and not x['overflow'] for x in m['buttons']),m
    assert all(x['columns']==6 and not x['overflow'] for x in m['grids']),m
    proof['checks'].append({'label':label,'metrics':m})
+   # Same navigation touch targets must not move horizontally when switching inventory tabs.
+   first=proof['checks'][0]['metrics']['nav']
+   assert abs(m['nav']['x']-first['x'])<=2 and abs(m['nav']['width']-first['width'])<=2, ('inventory navigation shifts',label,first,m['nav'])
   def item(id,source):
    ix=t.evaluate("([id,source])=>(source==='bag'?state.inv:km364Depot()).indexOf(id)",[id,source])
    assert ix>=0
