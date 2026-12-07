@@ -1,0 +1,146 @@
+name: Cross branch C01 C02 compatibility candidate
+on:
+  push:
+    branches: [handoff/claude-v30-20261207]
+    paths:
+      - '.github/workflows/cross-branch-c01-c02.yml'
+concurrency:
+  group: cross-branch-c01-c02-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        width: [360, 412]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            qa/P0-Q01-Gate-Safe-Wait
+            qa/P0-T01-Durable-Queue
+            qa/P0-T01-Durable-Handoff
+            qa/P0-T01-Native-Checkpoint
+            qa/P0-T01-Native-Timeout
+            qa/P0-T01-Battle-Native
+            qa/P0-T01-Mark-Retry
+            qa/P0-T01-Reward-Ack
+            qa/P0-T01-Boss-Ack
+            qa/P0-T01-XP-Terminal
+            qa/P0-T01-XP-Loss
+            qa/P0-T01-XP-Drop
+            qa/P0-T01-Mail-Ack
+            qa/P0-T01-Depot-Ack
+            qa/UI-REF-01-XP-Duzen
+            qa/P0-Gorev-Kayit-Regresyon
+            qa/G01-Etkinlik-Takvimi
+            releases/P0-V30a-Yoldas-Gelisim
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reconstruct exact source and patches
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/km-timeout/evidence
+          cd releases/P0-V30a-Yoldas-Gelisim
+          cat Kirik_Muhur_P0_V30a_TEST.zip.part00 Kirik_Muhur_P0_V30a_TEST.zip.part01 > /tmp/km-timeout/source.zip
+          echo 'eabc32594f27ea62fc496649d474568c8905393546678d0da6b2d9606d682466  /tmp/km-timeout/source.zip' | sha256sum -c -
+          unzip -t /tmp/km-timeout/source.zip
+          unzip -p /tmp/km-timeout/source.zip index.html > /tmp/km-timeout/source.html
+          cd ../..
+          python3 qa/P0-Q01-Gate-Safe-Wait/patch_gate_wait.py /tmp/km-timeout/source.html /tmp/km-timeout/safe.html
+          python3 qa/P0-T01-Durable-Queue/patch.py /tmp/km-timeout/safe.html /tmp/km-timeout/queue.html
+          python3 qa/P0-T01-Durable-Handoff/patch.py /tmp/km-timeout/queue.html /tmp/km-timeout/handoff.html
+          python3 qa/P0-T01-Native-Checkpoint/patch.py /tmp/km-timeout/handoff.html /tmp/km-timeout/before.html
+          python3 qa/P0-T01-Native-Timeout/patch.py /tmp/km-timeout/before.html /tmp/km-timeout/timeout.html
+          python3 qa/P0-T01-Battle-Native/patch.py /tmp/km-timeout/timeout.html /tmp/km-timeout/battle.html
+          python3 qa/P0-T01-Mark-Retry/patch.py /tmp/km-timeout/battle.html /tmp/km-timeout/before.html
+          python3 qa/P0-T01-Reward-Ack/patch.py /tmp/km-timeout/before.html /tmp/km-timeout/reward.html
+          python3 qa/P0-T01-Boss-Ack/patch.py /tmp/km-timeout/reward.html /tmp/km-timeout/after.html
+      - name: Install Chromium
+        run: |
+          python3 -m pip install --user playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Build guarded XP candidate
+        run: |
+          python3 qa/P0-T01-XP-Terminal/patch.py /tmp/km-timeout/after.html /tmp/km-timeout/xp.html
+          sha256sum /tmp/km-timeout/xp.html | tee /tmp/km-timeout/evidence/candidate.sha256
+          mkdir -p /tmp/km-timeout/evidence/red /tmp/km-timeout/evidence/green
+      - name: Build guarded loss candidate
+        run: |
+          python3 qa/P0-T01-XP-Loss/patch.py /tmp/km-timeout/xp.html /tmp/km-timeout/loss.html
+          sha256sum /tmp/km-timeout/loss.html | tee /tmp/km-timeout/evidence/loss.sha256
+      - name: Build native abandon candidate
+        run: |
+          python3 qa/P0-T01-XP-Drop/patch.py /tmp/km-timeout/loss.html /tmp/km-timeout/drop.html
+          sha256sum /tmp/km-timeout/drop.html | tee /tmp/km-timeout/evidence/drop.sha256
+      - name: Build exact native mailbox candidate
+        run: |
+          echo '58ef55232f308921c4f563f4f6e617f0161b8c19d98e3da7104c0d3d68e04f1f  /tmp/km-timeout/drop.html' | sha256sum -c -
+          python3 qa/P0-T01-Mail-Ack/patch.py /tmp/km-timeout/drop.html /tmp/km-timeout/mail.html
+          sha256sum /tmp/km-timeout/mail.html | tee /tmp/km-timeout/evidence/mail.sha256
+      - name: Pin independent Claude source without merging
+        uses: actions/checkout@v4
+        with:
+          ref: d44d4489f293d613a4a0435fd90c9bf0c14567ca
+          path: claude-source
+          persist-credentials: false
+          sparse-checkout: |
+            qa/C01-Ekipman-Fuzyon
+            qa/C02-Boss-Zindan
+            qa/09.1-Yoldas-Kanat
+            online/supabase/migrations
+      - name: Build isolated compatibility candidate on P0 depot baseline
+        run: |
+          set -euo pipefail
+          python3 qa/P0-T01-Depot-Ack/patch.py /tmp/km-timeout/mail.html /tmp/km-timeout/depot.html
+          echo 'c5cbe86ae4bcc9673f4169e057c0ddd74594a2a3fa97bb21ab183273a9d792cc  /tmp/km-timeout/depot.html' | sha256sum -c -
+          python3 - <<'PY'
+          import runpy,hashlib
+          from pathlib import Path
+          root=Path('/tmp/km-timeout')
+          def apply(script,src,dst):
+              mod=runpy.run_path(str(script)); fn=mod['apply']
+              # Only this compatibility experiment changes the base guard; original source and anchor/reverse checks stay intact.
+              fn.__globals__['BASE']=hashlib.sha256(src.read_bytes()).hexdigest()
+              fn(src,dst)
+          apply(Path('claude-source/qa/C01-Ekipman-Fuzyon/patch_c01.py'),root/'depot.html',root/'c01.html')
+          apply(Path('claude-source/qa/C02-Boss-Zindan/patch_c02.py'),root/'c01.html',root/'c02.html')
+          for name in ['depot','c01','c02']:
+              print(name,hashlib.sha256((root/(name+'.html')).read_bytes()).hexdigest())
+          PY
+      - name: Independent original core and catalog tests
+        run: |
+          node --test claude-source/qa/C01-Ekipman-Fuzyon/test/core.test.js
+          C02_HTML=/tmp/km-timeout/c02.html C02_TABAN=/tmp/km-timeout/c01.html node --test claude-source/qa/C02-Boss-Zindan/test/c02_parite.test.js
+      - name: Install pinned candidate test dependencies
+        run: |
+          cd claude-source
+          npm install --no-save playwright
+          npx playwright install chromium
+      - name: Original Claude browser tests against updated P0
+        run: |
+          mkdir -p /tmp/km-timeout/evidence/c01 /tmp/km-timeout/evidence/c02
+          timeout 360 node claude-source/qa/C01-Ekipman-Fuzyon/test/c01_browser.js /tmp/km-timeout/c01.html claude-source/qa/09.1-Yoldas-Kanat/seed.json /tmp/km-timeout/evidence/c01 ${{ matrix.width }}
+          timeout 360 node claude-source/qa/C02-Boss-Zindan/test/c02_browser.js /tmp/km-timeout/c02.html claude-source/qa/09.1-Yoldas-Kanat/seed.json /tmp/km-timeout/evidence/c02 ${{ matrix.width }}
+      - name: Verify preexisting P0 native record guarantees on C02
+        if: always()
+        run: |
+          test -f /tmp/km-timeout/c02.html
+          for dir in bag depot; do
+            timeout 180 python3 -u qa/P0-T01-Depot-Ack/probe.py /tmp/km-timeout/c02.html /tmp/km-timeout/evidence/depot-$dir ${{ matrix.width }} "$dir" candidate
+          done
+          timeout 180 python3 -u qa/P0-T01-Mail-Ack/probe.py /tmp/km-timeout/c02.html /tmp/km-timeout/evidence/mail ${{ matrix.width }} candidate
+          timeout 180 python3 -u qa/P0-T01-XP-Drop/probe.py /tmp/km-timeout/c02.html /tmp/km-timeout/evidence/xp-drop ${{ matrix.width }} drop candidate
+      - name: Preserve evidence (never publish candidate)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cross-branch-c01-c02-${{ matrix.width }}
+          path: /tmp/km-timeout/evidence
+          retention-days: 30
