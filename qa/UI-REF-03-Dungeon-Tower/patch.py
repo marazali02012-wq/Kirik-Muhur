@@ -13,16 +13,26 @@ assert s.count(a)==1
 s=s.replace(a,'''body.innerHTML=key==='dungeon'?`<section class="km3126screen kmRefDungeon" data-domain="${key}"><div class="km3126head"><div><h1>ZİNDANLAR</h1><small>Sv ${state.level} · Güç ${km324Power()}</small></div><button id="km3122Close" aria-label="Oyuna dön">×</button></div><div class="kmRefDungeonScroll">${html}</div><div class="kmRefDungeonFoot"><div class="km3126tabs" role="tablist">${g.tabs.map(([t],i)=>`<button role="tab" data-km3124-tab="${i}" aria-selected="${i===index}">${['TEK OYUNCU','KULE / DALGA','TAKIM'][i]}</button>`).join('')}</div><button class="outlined" id="km3122Back">OYUNA DÖN</button></div></section>`:`<section class="km3126screen" data-domain="${key}">${km3126Head(g,index)}${html}<button class="outlined" id="km3122Back">OYUNA DÖN</button></section>`;''',1)
 # The tower's soldiers use a different atlas from giant bosses. Reuse actual art without touching combat.
 rep('function km3106Menu(mode,kind=km3106Kind){',"""function kmRefTowerPortrait(def,cv){
- if(!def||!cv)return;
+ if(!def||!cv)return Promise.resolve(false);
  const v=def.visual||def.kind;
- const cast={'soldier:minion':'kemik-nobetcisi','soldier:rogue':'kule-golge-bicagi','soldier:mage':'kule-run-askeri','tower':'muhur-devi'}[v];
- if(cast&&KM_CAST_ART[cast]){kmCastPortrait(cv,cast,1);return;}
+ const cast={'soldier:minion':'kemik-nobetcisi','soldier:rogue':'kule-golge-bicagi','soldier:mage':'kule-run-askeri','tower':'muhur-devi'}[v]||kmCastBossName(v);
+ const paint=(im,sx,sy,w,h)=>{
+  const tmp=document.createElement('canvas');tmp.width=w;tmp.height=h;const ctx=tmp.getContext('2d');ctx.drawImage(im,sx,sy,w,h,0,0,w,h);
+  const px=ctx.getImageData(0,0,w,h).data;let x0=w,y0=h,x1=-1,y1=-1;
+  for(let y=0;y<h;y++)for(let x=0;x<w;x++)if(px[(y*w+x)*4+3]>32){x0=Math.min(x0,x);y0=Math.min(y0,y);x1=Math.max(x1,x);y1=Math.max(y1,y)}
+  if(x1<x0||y1<y0||!cv.isConnected)return false;
+  const bw=x1-x0+1,bh=y1-y0+1,k=Math.min((cv.width-12)/bw,(cv.height-12)/bh),g=cv.getContext('2d');
+  g.clearRect(0,0,cv.width,cv.height);g.imageSmoothingEnabled=true;g.imageSmoothingQuality='high';
+  g.drawImage(tmp,x0,y0,bw,bh,(cv.width-bw*k)/2,(cv.height-bh*k)/2,bw*k,bh*k);
+  cv.dataset.towerModel=v;return true;
+ };
+ const load=(im,draw)=>new Promise(resolve=>{if(im.complete){resolve(im.naturalWidth?draw():false);return;}im.addEventListener('load',()=>resolve(draw()),{once:true});im.addEventListener('error',()=>resolve(false),{once:true})});
+ if(cast&&KM_CAST_ART[cast]){const c=kmCastGet(cast,'idle');return load(c.img,()=>paint(c.img,c.m.w,0,c.m.w,c.m.w))}
  if(v.startsWith('soldier:')){
-  const k=v.slice(8),m=KM355_ATLAS[k]?.idle;if(!m)return;
-  const im=new Image(),paint=()=>{if(!cv.isConnected||!im.naturalWidth)return;const w=km09W(m),h=km09H(m),scale=Math.min((cv.width-8)/w,(cv.height-8)/h),g=cv.getContext('2d');g.clearRect(0,0,cv.width,cv.height);g.imageSmoothingEnabled=true;g.drawImage(im,w*2,0,w,h,(cv.width-w*scale)/2,(cv.height-h*scale)/2,w*scale,h*scale);cv.dataset.towerModel=k;};
-  im.onload=paint;im.src=m.src;return;
+  const k=v.slice(8),m=KM355_ATLAS[k]?.idle;if(!m)return Promise.resolve(false);
+  const im=new Image();im.src=m.src;const w=km09W(m),h=km09H(m);return load(im,()=>paint(im,w*2,0,w,h))
  }
- km3106Portrait({...def,kind:v},cv);
+ const im=km3111Model(v,'idle',0,1);return Promise.resolve(paint(im,0,0,im.width,im.height));
 }
 function km3106Menu(mode,kind=km3106Kind){""")
 # Legacy dungeon hub must use the real category rather than duplicate boss shortcuts.
@@ -72,6 +82,14 @@ css="""<style id="km-ref-ui-dungeon">
 #modalBody .kmRefTowerScroll .km3106floor{min-width:0;gap:3px;font-size:11px!important;padding:6px!important}
 .kmRefTowerRewards{border:1px solid #9c7943;border-radius:5px;margin:4px 0}
 .kmRefTowerRewards summary{min-height:44px;padding:0 8px;align-content:center;cursor:pointer;font-size:13px}
+/* Explicit foreground/background pairs: the old theme overrides button text and gradients. */
+#modalBody .kmRefDungeon .kmRefDungeonScroll button.km3126tile{background:#4b392b!important;background-image:none!important;color:#fff4e2!important;opacity:1!important}
+#modalBody .kmRefDungeon .kmRefDungeonScroll button.km3126tile[data-state=pending],#modalBody .kmRefDungeon .kmRefDungeonScroll button.km3126tile[data-state=online]{background:#514b43!important;background-image:none!important;border-color:#ac9c85!important}
+#modalBody .kmRefDungeon .kmRefDungeonScroll button.km3126tile[data-state=ready]{background:#3f4932!important;background-image:none!important;border-color:#a6d9a0!important}
+#modalBody .kmRefDungeon .kmRefDungeonScroll button.km3126tile b{color:#fff4e2!important}
+#modalBody .kmRefDungeon .kmRefDungeonScroll button.km3126tile small,#modalBody .kmRefDungeon .kmRefDungeonScroll button.km3126tile em{color:#f6ead8!important;opacity:1!important}
+#modalBody .kmRefDungeon .kmRefDungeonScroll button.km3126tile .km3126sig{color:#ffe0a0!important}
+#modalBody .kmRefTowerHero canvas{width:88px;height:100px;object-fit:contain}
 </style>"""
 rep('</head>',css+'</head>')
 out=s.encode();Path(sys.argv[2]).write_bytes(out);print('Dungeon and tower UI SHA256',hashlib.sha256(out).hexdigest())
