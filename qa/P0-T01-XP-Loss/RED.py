@@ -4,7 +4,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 html,out=map(Path,sys.argv[1:3]);width=int(sys.argv[3]);out.mkdir(parents=True,exist_ok=True)
 outcome=sys.argv[4];assert outcome in ('lost','timeout')
-proof={'outcome':outcome};errors=[]
+proof={'outcome':outcome};errors=[];candidate=len(sys.argv)>5 and sys.argv[5]=='candidate'
 with sync_playwright() as p:
  b=p.chromium.launch(args=['--no-sandbox'])
  c=b.new_context(viewport={'width':width,'height':round(width*2.2)},has_touch=True,is_mobile=True)
@@ -58,7 +58,35 @@ with sync_playwright() as p:
   assert a['disk']['xp']==prior['xp'] and a['disk']['level']==prior['level']
   assert a['disk']['bossLife']==prior['bossLife']
   proof['safe']=bool(a['blocked'] and a['local']['entry'] and a['local']['interrupted'] and not t.locator('#km388Exit,#km3132Exit').first.is_visible())
-  proof['passed']=proof['safe'] and not errors
+  if candidate:
+   assert proof['safe'] and a['run']['commit']=='failed',a
+   assert a['local']['bossLife']==a['disk']['bossLife']
+   assert not t.evaluate("km388Exit(true)")
+   staged=t.evaluate("km388Run.kmP0BossRaw")
+   target=json.loads(staged)
+   assert target['xp']==prior['xp'] and target['level']==prior['level']
+   assert target['bossLife']==prior['bossLife']
+   assert not target['entry1104'] and not target['dungeonInterrupted']
+   t.evaluate("()=>{IDBObjectStore.prototype.put=window.__xpOriginalPut;return true;}")
+   t.locator('#kmP0BossSaveRetry').tap()
+   t.wait_for_function("km388Run?.kmP0BossCommit==='confirmed'",timeout=15000)
+   assert t.evaluate("async()=>{const d=await km328ReadIdb();return d.ok&&d.raw===km388Run.kmP0BossRaw}")
+   assert t.evaluate("km388Run.kmP0BossRaw")==staged
+   assert not t.evaluate("km388Finish('won')")
+   proof['confirmed']=read()
+   t.screenshot(path=str(out/'confirmed.png'))
+   # Reload BEFORE clicking exit; terminal result must not offer the old battle again.
+   for i in range(2):
+    t.reload(wait_until='domcontentloaded');boot()
+    t.wait_for_function("!km328Writing",timeout=15000)
+    q=read();proof['reload'+str(i)]=q
+    for k in ['disk','local','memory']:
+     assert q[k]['xp']==target['xp'] and q[k]['level']==target['level'],q
+     assert q[k]['bossLife']==target['bossLife'],q
+    assert not q['disk']['interrupted'] and not q['disk']['entry'],q
+    assert not t.evaluate("!!state.resume1105||!!km388Run"),q
+   proof['retry_passed']=True
+  proof['passed']=proof['safe'] and (not candidate or proof.get('retry_passed')) and not errors
  except Exception as e:proof['exception']=str(e);proof['passed']=False
  finally:
   proof['errors']=errors
