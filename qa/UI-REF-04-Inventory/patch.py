@@ -69,6 +69,10 @@ css="""<style id="km-ref-ui-inventory">
 #app #modal:not(.km3114home):not(.km329create) #modalBody.km231inventory .km364detail .info .km-g01-gem{display:inline-block;background:#dcebd9!important;background-image:none!important;color:#233e2a!important;text-shadow:none!important;opacity:1!important;padding:2px 4px;border-radius:3px}
 #app #modal:not(.km3114home):not(.km329create) #modalBody.km231inventory .km364detail .acts button{background:#51402f!important;background-image:none!important;color:#fff4d6!important;text-shadow:none!important;min-height:44px!important}
 #app #modal:not(.km3114home):not(.km329create) #modalBody.km231inventory .km364detail .acts button:disabled{background:#d1c4ad!important;color:#514438!important;opacity:1!important}
+/* Popup action labels: win the legacy item-detail cascade, including WebKit text fill. */
+#app #modal #modalBody.km231inventory .km364detail .acts button:not(#km-ref-unused):not(:disabled){background:#51402f!important;background-image:none!important;color:#fff4d6!important;-webkit-text-fill-color:#fff4d6!important;opacity:1!important;text-shadow:none!important;min-height:44px!important;min-width:44px!important}
+#app #modal #modalBody.km231inventory .km364detail .acts button:not(#km-ref-unused):disabled{background:#d1c4ad!important;background-image:none!important;color:#514438!important;-webkit-text-fill-color:#514438!important;opacity:1!important;text-shadow:none!important;min-height:44px!important;min-width:44px!important}
+#app #modal #modalBody.km231inventory .km364detail .acts button:not(#km-ref-unused) *{color:inherit!important;-webkit-text-fill-color:inherit!important;text-shadow:none!important}
 </style>"""
 s=s.replace(a,css+a,1)
 out=s.encode('utf-8');Path(sys.argv[2]).write_bytes(out);print('Inventory UI SHA256',hashlib.sha256(out).hexdigest())
