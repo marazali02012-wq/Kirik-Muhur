@@ -1,0 +1,115 @@
+name: UI reference inventory
+on:
+  push:
+    branches: [handoff/claude-v30-20261207]
+    paths:
+      - '.github/workflows/ui-ref-04-inventory.yml'
+      - 'qa/UI-REF-04-Inventory/**'
+concurrency:
+  group: ui-ref-04-inventory-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        width: [320, 360, 393, 412]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            qa/P0-Q01-Gate-Safe-Wait
+            qa/P0-T01-Durable-Queue
+            qa/P0-T01-Durable-Handoff
+            qa/P0-T01-Native-Checkpoint
+            qa/P0-T01-Native-Timeout
+            qa/P0-T01-Battle-Native
+            qa/P0-T01-Mark-Retry
+            qa/P0-T01-Reward-Ack
+            qa/P0-T01-Boss-Ack
+            qa/P0-T01-XP-Terminal
+            qa/P0-T01-XP-Loss
+            qa/P0-T01-XP-Drop
+            qa/P0-T01-Mail-Ack
+            qa/P0-T01-Depot-Ack
+            qa/UI-REF-01-XP-Duzen
+            qa/UI-REF-02-Boss
+            qa/UI-REF-03-Dungeon-Tower
+            qa/UI-REF-04-Inventory
+            qa/P0-Gorev-Kayit-Regresyon
+            qa/G01-Etkinlik-Takvimi
+            releases/P0-V30a-Yoldas-Gelisim
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reconstruct exact source and patches
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/km-timeout/evidence
+          cd releases/P0-V30a-Yoldas-Gelisim
+          cat Kirik_Muhur_P0_V30a_TEST.zip.part00 Kirik_Muhur_P0_V30a_TEST.zip.part01 > /tmp/km-timeout/source.zip
+          echo 'eabc32594f27ea62fc496649d474568c8905393546678d0da6b2d9606d682466  /tmp/km-timeout/source.zip' | sha256sum -c -
+          unzip -t /tmp/km-timeout/source.zip
+          unzip -p /tmp/km-timeout/source.zip index.html > /tmp/km-timeout/source.html
+          cd ../..
+          python3 qa/P0-Q01-Gate-Safe-Wait/patch_gate_wait.py /tmp/km-timeout/source.html /tmp/km-timeout/safe.html
+          python3 qa/P0-T01-Durable-Queue/patch.py /tmp/km-timeout/safe.html /tmp/km-timeout/queue.html
+          python3 qa/P0-T01-Durable-Handoff/patch.py /tmp/km-timeout/queue.html /tmp/km-timeout/handoff.html
+          python3 qa/P0-T01-Native-Checkpoint/patch.py /tmp/km-timeout/handoff.html /tmp/km-timeout/before.html
+          python3 qa/P0-T01-Native-Timeout/patch.py /tmp/km-timeout/before.html /tmp/km-timeout/timeout.html
+          python3 qa/P0-T01-Battle-Native/patch.py /tmp/km-timeout/timeout.html /tmp/km-timeout/battle.html
+          python3 qa/P0-T01-Mark-Retry/patch.py /tmp/km-timeout/battle.html /tmp/km-timeout/before.html
+          python3 qa/P0-T01-Reward-Ack/patch.py /tmp/km-timeout/before.html /tmp/km-timeout/reward.html
+          python3 qa/P0-T01-Boss-Ack/patch.py /tmp/km-timeout/reward.html /tmp/km-timeout/after.html
+      - name: Install Chromium
+        run: |
+          python3 -m pip install --user playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Build guarded XP candidate
+        run: |
+          python3 qa/P0-T01-XP-Terminal/patch.py /tmp/km-timeout/after.html /tmp/km-timeout/xp.html
+          sha256sum /tmp/km-timeout/xp.html | tee /tmp/km-timeout/evidence/candidate.sha256
+          mkdir -p /tmp/km-timeout/evidence/red /tmp/km-timeout/evidence/green
+      - name: Build guarded loss candidate
+        run: |
+          python3 qa/P0-T01-XP-Loss/patch.py /tmp/km-timeout/xp.html /tmp/km-timeout/loss.html
+          sha256sum /tmp/km-timeout/loss.html | tee /tmp/km-timeout/evidence/loss.sha256
+      - name: Build native abandon candidate
+        run: |
+          python3 qa/P0-T01-XP-Drop/patch.py /tmp/km-timeout/loss.html /tmp/km-timeout/drop.html
+          sha256sum /tmp/km-timeout/drop.html | tee /tmp/km-timeout/evidence/drop.sha256
+      - name: Build exact native mailbox candidate
+        run: |
+          echo '58ef55232f308921c4f563f4f6e617f0161b8c19d98e3da7104c0d3d68e04f1f  /tmp/km-timeout/drop.html' | sha256sum -c -
+          python3 qa/P0-T01-Mail-Ack/patch.py /tmp/km-timeout/drop.html /tmp/km-timeout/mail.html
+          sha256sum /tmp/km-timeout/mail.html | tee /tmp/km-timeout/evidence/mail.sha256
+      - name: Build reference UI V2 on verified depot baseline
+        run: |
+          echo '86f567f090bec9244e61ceea677dbd107736bd126767568105d782b8e45875d9  /tmp/km-timeout/mail.html' | sha256sum -c -
+          python3 qa/P0-T01-Depot-Ack/patch.py /tmp/km-timeout/mail.html /tmp/km-timeout/depot.html
+          echo 'c5cbe86ae4bcc9673f4169e057c0ddd74594a2a3fa97bb21ab183273a9d792cc  /tmp/km-timeout/depot.html' | sha256sum -c -
+          python3 qa/UI-REF-01-XP-Duzen/patch_v2.py /tmp/km-timeout/depot.html /tmp/km-timeout/ui.html
+      - name: Build reference boss lobby on accepted XP candidate
+        run: |
+          python3 qa/UI-REF-02-Boss/lobby_v2.py /tmp/km-timeout/ui.html /tmp/km-timeout/boss-ui.html
+      - name: Build dungeon and tower candidate
+        run: |
+          python3 qa/UI-REF-03-Dungeon-Tower/patch.py /tmp/km-timeout/boss-ui.html /tmp/km-timeout/dungeon-ui.html
+      - name: Build inventory candidate
+        run: |
+          python3 qa/UI-REF-04-Inventory/patch.py /tmp/km-timeout/dungeon-ui.html /tmp/km-timeout/inventory-ui.html
+      - name: Inventory controls and actual saved transfers
+        run: |
+          timeout 300 python3 -u qa/UI-REF-04-Inventory/browser.py /tmp/km-timeout/inventory-ui.html /tmp/km-timeout/evidence/inventory ${{ matrix.width }}
+      - name: Preserve screenshot evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ui-ref-04-inventory-${{ matrix.width }}
+          path: /tmp/km-timeout/evidence
+          retention-days: 30
