@@ -18,6 +18,13 @@ if(scroll&&nav){
  }
 }
 return result;};''',1)
+# Exact original rank markup; override the legacy cascade at the source, leaving data-km-s on cell.
+a='<small>${d.slot?\'R\'+(d.tier||1)+(km3164Star(d)?\' · \'+kmGearPips(d):\'\'):\'Görev\'}</small>'
+# Python quoting: use an exact substring in a double-quoted string.
+a="<small>${d.slot?'R'+(d.tier||1)+(km3164Star(d)?' · '+kmGearPips(d):''):'Görev'}</small>"
+b=a.replace('<small>','<small style="background:#30251c!important;color:#fff2cc!important;text-shadow:none!important;opacity:1!important">',1)
+assert s.count(a)==1
+s=s.replace(a,b,1)
 a='</head>';assert s.count(a)==1
 css="""<style id="km-ref-ui-inventory">
 #modalBody.km231inventory{min-width:0}
