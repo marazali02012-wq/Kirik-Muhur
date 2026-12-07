@@ -49,3 +49,6 @@ Kaynaklar:
 - https://medium.com/@anonnftgroup/part-5-of-the-kung-fu-saga-beginner-series-1cc2c43b926b (bağımsız oyuncu rehberi, yükleme ekranı aktarımı)
 - https://github.com/marazali02012-wq/Kirik-Muhur/blob/referans/kung-fu-saga/referanslar/kung-fu-saga/157_154_EKRAN_METIN_DENETIMI.md
 - https://github.com/marazali02012-wq/Kirik-Muhur/blob/referans/kung-fu-saga/referanslar/kung-fu-saga/158_68_YENI_EKRAN_METIN_DENETIMI.md
+
+## Son kullanıcı görsel kararı — 07.12.2026
+Ekipmanın kendisi yıldız seviyesine göre renk alacak; yıldız simgeleri sabit tek renkte ve sayıları açıkça görünür olacak. Yalnız çerçeveyi, yazıyı veya yıldız simgesini renklendirmek yeterli değildir. Çanta, kuşanılan ekipman ve eşya ayrıntısı aynı ekipman görsel rengini ve gerçek yıldız sayısını göstermeli. Bu karar görsel sunumu düzeltir; kesinleşmemiş ileri füzyon tariflerini veya eski kayıtları değiştirmez. Eski 1–5 renk tablosu ile son kırmızı 2★/3★ kararı arasındaki çakışma ayrıca korunur; belirsiz renk eşlemesi uydurulmaz. Gerçek oyun ekranı ve 1–5 yıldız görsel testi olmadan kabul verilmez.
