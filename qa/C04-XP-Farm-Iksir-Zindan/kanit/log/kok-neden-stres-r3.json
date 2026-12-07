@@ -1,0 +1,490 @@
+{
+ "W": 360,
+ "N": 15,
+ "bad": 0,
+ "errs": [
+  "undefined"
+ ],
+ "rows": [
+  {
+   "k": 0,
+   "pre": {
+    "ok": true,
+    "i": 1,
+    "lsI": 1,
+    "lsAt": 1796611323946
+   },
+   "post": {
+    "boot0": {
+     "lsAt": 1796611324168,
+     "lsI": 1,
+     "fresh": null,
+     "keys": [
+      "__qaSeeded",
+      "kirikMuhurQuestFlowV324Test"
+     ],
+     "idbAt": 1796611323950,
+     "idbI": 1
+    },
+    "i": 1,
+    "fromIdb": false,
+    "lsAt": 1796611326461,
+    "lsI": 1,
+    "idb": {
+     "ok": true,
+     "at": 1796611326461,
+     "i": 1
+    }
+   },
+   "ok": true
+  },
+  {
+   "k": 1,
+   "pre": {
+    "ok": true,
+    "i": 2,
+    "lsI": 2,
+    "lsAt": 1796611326960
+   },
+   "post": {
+    "boot0": {
+     "lsAt": 1796611327182,
+     "lsI": 2,
+     "fresh": null,
+     "keys": [
+      "__qaSeeded",
+      "kirikMuhurQuestFlowV324Test"
+     ],
+     "idbAt": 1796611326960,
+     "idbI": 2
+    },
+    "i": 2,
+    "fromIdb": false,
+    "lsAt": 1796611329569,
+    "lsI": 2,
+    "idb": {
+     "ok": true,
+     "at": 1796611329569,
+     "i": 2
+    }
+   },
+   "ok": true
+  },
+  {
+   "k": 2,
+   "pre": {
+    "ok": true,
+    "i": 3,
+    "lsI": 3,
+    "lsAt": 1796611330119
+   },
+   "post": {
+    "boot0": {
+     "lsAt": 1796611330140,
+     "lsI": 3,
+     "fresh": null,
+     "keys": [
+      "__qaSeeded",
+      "kirikMuhurQuestFlowV324Test"
+     ],
+     "idbAt": 1796611330119,
+     "idbI": 3
+    },
+    "i": 3,
+    "fromIdb": false,
+    "lsAt": 1796611332751,
+    "lsI": 3,
+    "idb": {
+     "ok": true,
+     "at": 1796611332748,
+     "i": 3
+    }
+   },
+   "ok": true
+  },
+  {
+   "k": 3,
+   "pre": {
+    "ok": true,
+    "i": 4,
+    "lsI": 4,
+    "lsAt": 1796611332928
+   },
+   "post": {
+    "boot0": {
+     "lsAt": 1796611333160,
+     "lsI": 4,
+     "fresh": null,
+     "keys": [
+      "__qaSeeded",
+      "kirikMuhurQuestFlowV324Test"
+     ],
+     "idbAt": 1796611332928,
+     "idbI": 4
+    },
+    "i": 4,
+    "fromIdb": false,
+    "lsAt": 1796611335129,
+    "lsI": 4,
+    "idb": {
+     "ok": true,
+     "at": 1796611335129,
+     "i": 4
+    }
+   },
+   "ok": true
+  },
+  {
+   "k": 4,
+   "pre": {
+    "ok": true,
+    "i": 5,
+    "lsI": 5,
+    "lsAt": 1796611335612
+   },
+   "post": {
+    "boot0": {
+     "lsAt": 1796611335821,
+     "lsI": 5,
+     "fresh": null,
+     "keys": [
+      "__qaSeeded",
+      "kirikMuhurQuestFlowV324Test"
+     ],
+     "idbAt": 1796611335612,
+     "idbI": 5
+    },
+    "i": 5,
+    "fromIdb": false,
+    "lsAt": 1796611337566,
+    "lsI": 5,
+    "idb": {
+     "ok": true,
+     "at": 1796611337566,
+     "i": 5
+    }
+   },
+   "ok": true
+  },
+  {
+   "k": 5,
+   "pre": {
+    "ok": true,
+    "i": 6,
+    "lsI": 6,
+    "lsAt": 1796611338036
+   },
+   "post": {
+    "boot0": {
+     "lsAt": 1796611338065,
+     "lsI": 6,
+     "fresh": null,
+     "keys": [
+      "__qaSeeded",
+      "kirikMuhurQuestFlowV324Test"
+     ],
+     "idbAt": 1796611338036,
+     "idbI": 6
+    },
+    "i": 6,
+    "fromIdb": false,
+    "lsAt": 1796611339774,
+    "lsI": 6,
+    "idb": {
+     "ok": true,
+     "at": 1796611339774,
+     "i": 6
+    }
+   },
+   "ok": true
+  },
+  {
+   "k": 6,
+   "pre": {
+    "ok": true,
+    "i": 7,
+    "lsI": 7,
+    "lsAt": 1796611340275
+   },
+   "post": {
+    "boot0": {
+     "lsAt": 1796611340494,
+     "lsI": 7,
+     "fresh": null,
+     "keys": [
+      "__qaSeeded",
+      "kirikMuhurQuestFlowV324Test"
+     ],
+     "idbAt": 1796611340275,
+     "idbI": 7
+    },
+    "i": 7,
+    "fromIdb": false,
+    "lsAt": 1796611342323,
+    "lsI": 7,
+    "idb": {
+     "ok": true,
+     "at": 1796611342323,
+     "i": 7
+    }
+   },
+   "ok": true
+  },
+  {
+   "k": 7,
+   "pre": {
+    "ok": true,
+    "i": 8,
+    "lsI": 8,
+    "lsAt": 1796611342774
+   },
+   "post": {
+    "boot0": {
+     "lsAt": 1796611342983,
+     "lsI": 8,
+     "fresh": null,
+     "keys": [
+      "__qaSeeded",
+      "kirikMuhurQuestFlowV324Test"
+     ],
+     "idbAt": 1796611342774,
+     "idbI": 8
+    },
+    "i": 8,
+    "fromIdb": false,
+    "lsAt": 1796611344617,
+    "lsI": 8,
+    "idb": {
+     "ok": true,
+     "at": 1796611344617,
+     "i": 8
+    }
+   },
+   "ok": true
+  },
+  {
+   "k": 8,
+   "pre": {
+    "ok": true,
+    "i": 9,
+    "lsI": 9,
+    "lsAt": 1796611345051
+   },
+   "post": {
+    "boot0": {
+     "lsAt": 1796611345059,
+     "lsI": 9,
+     "fresh": null,
+     "keys": [
+      "__qaSeeded",
+      "kirikMuhurQuestFlowV324Test"
+     ],
+     "idbAt": 1796611345051,
+     "idbI": 9
+    },
+    "i": 9,
+    "fromIdb": false,
+    "lsAt": 1796611346884,
+    "lsI": 9,
+    "idb": {
+     "ok": true,
+     "at": 1796611346884,
+     "i": 9
+    }
+   },
+   "ok": true
+  },
+  {
+   "k": 9,
+   "pre": {
+    "ok": true,
+    "i": 10,
+    "lsI": 10,
+    "lsAt": 1796611347223
+   },
+   "post": {
+    "boot0": {
+     "lsAt": 1796455067863,
+     "fresh": null,
+     "keys": [
+      "__qaSeeded",
+      "kirikMuhurQuestFlowV324Test"
+     ],
+     "idbAt": 1796611347223,
+     "idbI": 10
+    },
+    "i": 10,
+    "fromIdb": true,
+    "lsAt": 1796611349223,
+    "lsI": 10,
+    "idb": {
+     "ok": true,
+     "at": 1796611349223,
+     "i": 10
+    }
+   },
+   "ok": true
+  },
+  {
+   "k": 10,
+   "pre": {
+    "ok": true,
+    "i": 11,
+    "lsI": 11,
+    "lsAt": 1796611349688
+   },
+   "post": {
+    "boot0": {
+     "lsAt": 1796611347440,
+     "lsI": 10,
+     "fresh": null,
+     "keys": [
+      "__qaSeeded",
+      "kirikMuhurQuestFlowV324Test"
+     ],
+     "idbAt": 1796611349688,
+     "idbI": 11
+    },
+    "i": 11,
+    "fromIdb": true,
+    "lsAt": 1796611351820,
+    "lsI": 11,
+    "idb": {
+     "ok": true,
+     "at": 1796611351820,
+     "i": 11
+    }
+   },
+   "ok": true
+  },
+  {
+   "k": 11,
+   "pre": {
+    "ok": true,
+    "i": 12,
+    "lsI": 12,
+    "lsAt": 1796611352206
+   },
+   "post": {
+    "boot0": {
+     "lsAt": 1796611352224,
+     "lsI": 12,
+     "fresh": null,
+     "keys": [
+      "__qaSeeded",
+      "kirikMuhurQuestFlowV324Test"
+     ],
+     "idbAt": 1796611352206,
+     "idbI": 12
+    },
+    "i": 12,
+    "fromIdb": false,
+    "lsAt": 1796611353858,
+    "lsI": 12,
+    "idb": {
+     "ok": true,
+     "at": 1796611353858,
+     "i": 12
+    }
+   },
+   "ok": true
+  },
+  {
+   "k": 12,
+   "pre": {
+    "ok": true,
+    "i": 13,
+    "lsI": 13,
+    "lsAt": 1796611354255
+   },
+   "post": {
+    "boot0": {
+     "lsAt": 1796611354471,
+     "lsI": 13,
+     "fresh": null,
+     "keys": [
+      "__qaSeeded",
+      "kirikMuhurQuestFlowV324Test"
+     ],
+     "idbAt": 1796611354255,
+     "idbI": 13
+    },
+    "i": 13,
+    "fromIdb": false,
+    "lsAt": 1796611356252,
+    "lsI": 13,
+    "idb": {
+     "ok": true,
+     "at": 1796611356252,
+     "i": 13
+    }
+   },
+   "ok": true
+  },
+  {
+   "k": 13,
+   "pre": {
+    "ok": true,
+    "i": 14,
+    "lsI": 14,
+    "lsAt": 1796611356640
+   },
+   "post": {
+    "boot0": {
+     "lsAt": 1796611356852,
+     "lsI": 14,
+     "fresh": null,
+     "keys": [
+      "__qaSeeded",
+      "kirikMuhurQuestFlowV324Test"
+     ],
+     "idbAt": 1796611356640,
+     "idbI": 14
+    },
+    "i": 14,
+    "fromIdb": false,
+    "lsAt": 1796611358627,
+    "lsI": 14,
+    "idb": {
+     "ok": true,
+     "at": 1796611358627,
+     "i": 14
+    }
+   },
+   "ok": true
+  },
+  {
+   "k": 14,
+   "pre": {
+    "ok": true,
+    "i": 15,
+    "lsI": 15,
+    "lsAt": 1796611359048
+   },
+   "post": {
+    "boot0": {
+     "lsAt": 1796611359057,
+     "lsI": 15,
+     "fresh": null,
+     "keys": [
+      "__qaSeeded",
+      "kirikMuhurQuestFlowV324Test"
+     ],
+     "idbAt": 1796611359048,
+     "idbI": 15
+    },
+    "i": 15,
+    "fromIdb": false,
+    "lsAt": 1796611360741,
+    "lsI": 15,
+    "idb": {
+     "ok": true,
+     "at": 1796611360741,
+     "i": 15
+    }
+   },
+   "ok": true
+  }
+ ],
+ "not": "idb.raw kısaltıldı (yalnız savedAt ve tur). errs içindeki \"undefined\" yalnız bu tanılamalı varyantta görüldü; tanılama kancasından kaynaklandığı varsayılıyor (doğrulanmadı). Özgün stres betiğinde errs=[]."
+}

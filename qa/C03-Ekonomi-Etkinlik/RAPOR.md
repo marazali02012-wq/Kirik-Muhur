@@ -139,6 +139,7 @@ Altın her turda cüzdanda birebir doğrulandı.
   - stres testinde 36 döngüde kayıp olmadı.
 - **Tanılama:** Tanılama sonradan eklendi. Açılışın bazen IndexedDB kopyasından yapıldığını gösteriyor (`km328FromIdb=true`), ama o kopyalar da doğruydu.
 - **Kök neden doğrulanmadı.** Oyunun mevcut localStorage + IndexedDB açılış seçimi (V3.28) ile ilgili olabilir. Gizlenmedi; açık kalır.
+- **Güncelleme (C04 aşaması):** Kök neden yük altında 1/60 yeniden üretildi ve bulundu. Son katı kaydın localStorage yazımı, hemen ardından gelen yeniden yüklemede yeni belgeye ulaşmadı. IndexedDB yansısı da tamamlanmamıştı. Açılış bir önceki kaydı doğru seçti. Bu, temel kayıt katmanının dayanıklılık yarışıdır; C03 mantığı değildir. Kanıt ve öneri: `qa/C04-XP-Farm-Iksir-Zindan/RAPOR.md` §4.
 
 ## 4. Ekonomi simülasyonu (`sim/sim_c03.py` → `sim/sonuc_c03.json`, `sim/sonuc_c03.md`)
 

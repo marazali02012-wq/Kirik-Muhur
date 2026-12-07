@@ -1,0 +1,252 @@
+{
+ "html": "c03.html",
+ "W": 360,
+ "base": true,
+ "gecti": 1,
+ "kaldi": 20,
+ "R": [
+  {
+   "id": "F01 C04 modülü yüklü; açılışta hata yok",
+   "pass": false,
+   "d": {
+    "errs": []
+   }
+  },
+  {
+   "id": "F02 süzgeç: negatif/aşırı/tip dışı sayı, bilinmeyen iksir, tekrar eden/geçersiz kilometre taşı ve ustalık kimliği, bilinmeyen alan atılır",
+   "pass": false,
+   "d": {
+    "err": "Error: page.evaluate: ReferenceError: kmC04 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:19)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+   }
+  },
+  {
+   "id": "F03 Sv31: hazır [25], 50 kilitli; 25 ödülü +2 iksir bir kez; tekrar \"claimed\"; 20 taş (25…500); 100→Büyük+Kart, 50→İksir+Kart",
+   "pass": false,
+   "d": {
+    "err": "Error: page.evaluate: ReferenceError: kmC04 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:28)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+   }
+  },
+  {
+   "id": "F04 İksir 30 dk; başka tür etkinken reddedilir; aynı tür uzar; 240 dk üstü \"full\"; süre bitince etkisiz",
+   "pass": false,
+   "d": {
+    "err": "Error: page.evaluate: ReferenceError: kmC04 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:2:11)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+   }
+  },
+  {
+   "id": "F05 gerçek killEnemy: iksirsiz X, Deneyim İksiri ⌊1,5X⌋, Büyük ⌊2X⌋; iksir kalkınca yine X",
+   "pass": false,
+   "d": {
+    "k0": {
+     "err": "Error: page.evaluate: ReferenceError: kmC04 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:29)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    },
+    "k15": {
+     "err": "Error: page.evaluate: ReferenceError: kmC04 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:29)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    },
+    "k20": {
+     "err": "Error: page.evaluate: ReferenceError: kmC04 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:29)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    },
+    "kN": {
+     "err": "Error: page.evaluate: ReferenceError: kmC04 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:29)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    }
+   }
+  },
+  {
+   "id": "F06 iksir etkinken ana/yan görev XP ×1 (C03 tur ödülleri de \"side\"), av ×2 ve sonuç işaretli",
+   "pass": false,
+   "d": {
+    "err": "Error: page.evaluate: ReferenceError: kmC04 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:22)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+   }
+  },
+  {
+   "id": "F07 saat geride: iksir çarpanı durur (av ×1), kullanma/alma/ödül \"clock\"",
+   "pass": false,
+   "d": {
+    "err": "Error: page.evaluate: ReferenceError: kmC04 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:22)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+   }
+  },
+  {
+   "id": "F08 dükkan (A1): Deneyim İksiri 4u (u=50+⌊Sv/5⌋) 1/gün, Çiftlik Kartı 12u 1/gün ve 2/hafta, Büyük iksir satılmaz; tutar cüzdandan birebir; VIP4 kart +1/gün (yalnız sunucu yetkisi, yerel 0)",
+   "pass": false,
+   "d": {
+    "err": "Error: page.evaluate: ReferenceError: kmC04 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:67)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+   }
+  },
+  {
+   "id": "F08b altın 0 → \"funds\", kota ve envanter değişmez",
+   "pass": false,
+   "d": {
+    "err": "Error: page.evaluate: ReferenceError: kmC04 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:36)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+   }
+  },
+  {
+   "id": "F09 kayıt yazılamazsa satın alma ve kullanma \"save\"; altın, kota, envanter ve iksir süresi geri alınır",
+   "pass": false,
+   "d": {
+    "err": "Error: page.evaluate: ReferenceError: kmC04 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:19)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+   }
+  },
+  {
+   "id": "F10 Kart: 600 dk → oran×(600+480), kart −1; 300 dk → oran×600; kart seçilmezse/yoksa ×1 ve kart korunur",
+   "pass": false,
+   "d": {
+    "fa": {
+     "err": "Error: page.evaluate: ReferenceError: kmC04 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:51)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    },
+    "fb": {
+     "err": "Error: page.evaluate: ReferenceError: kmC04 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:51)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    },
+    "fc": {
+     "err": "Error: page.evaluate: ReferenceError: kmC04 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:51)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    },
+    "fd": {
+     "err": "Error: page.evaluate: ReferenceError: kmC04 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:51)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    }
+   }
+  },
+  {
+   "id": "F10b kayıt yazılamazsa çevrim dışı toplama \"save\": XP yok, kart (2) ve 600 dk süre korunur",
+   "pass": false,
+   "d": {
+    "err": "Error: page.evaluate: ReferenceError: kmC04 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:51)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+   }
+  },
+  {
+   "id": "F11 arayüz: KULLAN işaretlenip EĞİTİMİ TOPLA → 120 dk ×2 (oran×240), kart 0",
+   "pass": false,
+   "d": {
+    "box": false,
+    "rate": 3,
+    "b": 64773,
+    "err": "TimeoutError: page.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#kmc04FarmUse')\u001b[22m\n",
+    "gain": 320,
+    "cards": {
+     "err": "Error: page.evaluate: ReferenceError: kmC04 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:1)\n    at eval (<anonymous>)\n    at UtilityScript.evaluate (<anonymous>:311:30)\n    at UtilityScript.<anonymous> (<anonymous>:"
+    },
+    "done": ""
+   }
+  },
+  {
+   "id": "F12 gerçek XP arenası zaferi: ödül XP = ⌊temel×2⌋ (Büyük iksir), ustalık zafer sayacı +1 ve kayıtlı",
+   "pass": false,
+   "d": {
+    "a1": {
+     "ok": true,
+     "st": "won",
+     "reward": {
+      "xp": 1282,
+      "levels": 0,
+      "diff": 0,
+      "first": null,
+      "kills": 0,
+      "capped": false
+     },
+     "kills": 0,
+     "startLevel": 31,
+     "prizeBase": 1282
+    },
+    "mw0": {
+     "err": "Error: page.evaluate: ReferenceError: kmC04 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:1)\n    at eval (<anonymous>)\n    at UtilityScript.evaluate (<anonymous>:311:30)\n    at UtilityScript.<anonymous> (<anonymous>:"
+    },
+    "mw1": {
+     "err": "Error: page.evaluate: ReferenceError: kmC04 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:1)\n    at eval (<anonymous>)\n    at UtilityScript.evaluate (<anonymous>:311:30)\n    at UtilityScript.<anonymous> (<anonymous>:"
+    }
+   }
+  },
+  {
+   "id": "F12b gerçek XP zindanı (süre sonu ayakta): ödül XP = ⌊öldürme×birim×2⌋, zindan ustalığı +1",
+   "pass": false,
+   "d": {
+    "d1": {
+     "ok": true,
+     "st": "won",
+     "reward": {
+      "xp": 252,
+      "levels": 0,
+      "diff": 0,
+      "first": null,
+      "kills": 7,
+      "capped": false
+     },
+     "kills": 7,
+     "startLevel": 31,
+     "prizeBase": 252
+    },
+    "mwd": {
+     "err": "Error: page.evaluate: ReferenceError: kmC04 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:1)\n    at eval (<anonymous>)\n    at UtilityScript.evaluate (<anonymous>:311:30)\n    at UtilityScript.<anonymous> (<anonymous>:"
+    }
+   }
+  },
+  {
+   "id": "F13 ustalık: 3 zafer → +1 İksir bir kez; 10 zafer hedefi kilitli; geçersiz tür reddedilir",
+   "pass": false,
+   "d": {
+    "err": "Error: page.evaluate: ReferenceError: kmC04 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:20)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+   }
+  },
+  {
+   "id": "F14 yeniden yüklemede xp404 (envanter, iksir, kilometre taşı, ustalık) birebir",
+   "pass": false,
+   "d": {
+    "before": "[object Object]",
+    "after": "[object Object]"
+   }
+  },
+  {
+   "id": "F15 arayüz: etkinlik kartı, Deneyim Gelişimi ekranı, KULLAN düğmesi iksiri başlatır, dükkanda 2 deneyim kalemi, XP zindanında 4 zorluk satırı; düğmeler ≥44 px, yatay taşma yok",
+   "pass": false,
+   "d": {
+    "v1": {
+     "card": false,
+     "name": "etkinlik",
+     "small": 0,
+     "over": false,
+     "n": 0
+    },
+    "v2": {
+     "ui": false,
+     "name": "gelisim",
+     "small": 0,
+     "over": false,
+     "n": 0
+    },
+    "v2b": {
+     "err": "Error: page.evaluate: ReferenceError: kmC04 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:71)\n    at eval (<anonymous>)\n    at UtilityScript.evaluate (<anonymous>:311:30)\n    at UtilityScript.<anonymous> (<anonymous>"
+    },
+    "v3": {
+     "shop": 0,
+     "name": "dukkan",
+     "small": 0,
+     "over": false,
+     "n": 0
+    },
+    "v4": {
+     "det": 0,
+     "name": "zindan",
+     "small": 0,
+     "over": false,
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": "F16 RED TEAM: 240 dk tavanını aşan iksir süresi geçersiz sayılır (av ×1)",
+   "pass": false,
+   "d": {
+    "err": "Error: page.evaluate: ReferenceError: kmC04 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:22)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+   }
+  },
+  {
+   "id": "F17 yeni oyun (applyClass) xp404 alanını sıfırlar",
+   "pass": false,
+   "d": {
+    "had": false
+   }
+  },
+  {
+   "id": "F99 test boyunca sayfa hatası yok",
+   "pass": true,
+   "d": []
+  }
+ ]
+}

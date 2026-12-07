@@ -1,0 +1,947 @@
+{
+ "KMC04": {
+  "pots": {
+   "p15": {
+    "n": "Deneyim İksiri",
+    "mul": 1.5,
+    "min": 30,
+    "icon": "⚗"
+   },
+   "p20": {
+    "n": "Büyük Deneyim İksiri",
+    "mul": 2,
+    "min": 30,
+    "icon": "⚗"
+   }
+  },
+  "potSrc": [
+   "hunt",
+   "xpdungeon",
+   "xparena"
+  ],
+  "potMaxMin": 240,
+  "farm": {
+   "n": "Çiftlik Kartı",
+   "min": 480,
+   "icon": "❦"
+  },
+  "invCap": 99,
+  "shop": [
+   {
+    "id": "p15",
+    "u": 4,
+    "day": 1
+   },
+   {
+    "id": "farm",
+    "u": 12,
+    "day": 1,
+    "week": 2
+   }
+  ],
+  "vipFarmDay": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "msStep": 25,
+  "msMax": 500,
+  "mw": [
+   3,
+   10,
+   25
+  ],
+  "mwReward": [
+   {
+    "p15": 1
+   },
+   {
+    "p15": 2
+   },
+   {
+    "p20": 1
+   }
+  ],
+  "kinds": [
+   "xpdungeon",
+   "xparena"
+  ]
+ },
+ "varsayim": "(TAHMIN, raporda açık): oyuncu iksiri oturum başında içer ve kesintisiz oynar; önce Büyük iksir, sonra\nDeneyim İksiri; zindan ve arena iksir süresi içinde yapılır; kart her toplamada kullanılır (elde varsa); verim eff=1 (P50).",
+ "profil": {
+  "aday_A1": {
+   "30dk": {
+    "yok": {
+     "gun": {
+      "100": 29,
+      "200": 65,
+      "300": 107,
+      "400": 161,
+      "500": 228
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "ucretsiz": {
+     "gun": {
+      "100": 22,
+      "200": 50,
+      "300": 89,
+      "400": 140,
+      "500": 205
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "dukkan_kart": {
+     "gun": {
+      "100": 21,
+      "200": 46,
+      "300": 76,
+      "400": 115,
+      "500": 165
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.436,
+      "200": 0.442,
+      "400": 0.43
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.316,
+     "dukkan_altin_av_altina_orani_90g": 0.354
+    }
+   },
+   "1s": {
+    "yok": {
+     "gun": {
+      "100": 20,
+      "200": 50,
+      "300": 86,
+      "400": 134,
+      "500": 195
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "ucretsiz": {
+     "gun": {
+      "100": 16,
+      "200": 40,
+      "300": 74,
+      "400": 120,
+      "500": 180
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "dukkan_kart": {
+     "gun": {
+      "100": 14,
+      "200": 35,
+      "300": 62,
+      "400": 97,
+      "500": 143
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.293,
+      "200": 0.376,
+      "400": 0.389
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.09,
+     "dukkan_altin_av_altina_orani_90g": 0.107
+    }
+   },
+   "2s": {
+    "yok": {
+     "gun": {
+      "100": 13,
+      "200": 35,
+      "300": 64,
+      "400": 103,
+      "500": 155
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "ucretsiz": {
+     "gun": {
+      "100": 11,
+      "200": 29,
+      "300": 56,
+      "400": 93,
+      "500": 144
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "dukkan_kart": {
+     "gun": {
+      "100": 10,
+      "200": 26,
+      "300": 49,
+      "400": 79,
+      "500": 120
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.177,
+      "200": 0.29,
+      "400": 0.326
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.038,
+     "dukkan_altin_av_altina_orani_90g": 0.047
+    }
+   },
+   "4s": {
+    "yok": {
+     "gun": {
+      "100": 7,
+      "200": 22,
+      "300": 42,
+      "400": 71,
+      "500": 112
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "ucretsiz": {
+     "gun": {
+      "100": 7,
+      "200": 20,
+      "300": 38,
+      "400": 65,
+      "500": 105
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "dukkan_kart": {
+     "gun": {
+      "100": 6,
+      "200": 18,
+      "300": 35,
+      "400": 58,
+      "500": 91
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.098,
+      "200": 0.199,
+      "400": 0.246
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.018,
+     "dukkan_altin_av_altina_orani_90g": 0.024
+    }
+   }
+  },
+  "ilk_aday_i2_b1_k4": {
+   "30dk": {
+    "yok": {
+     "gun": {
+      "100": 29,
+      "200": 65,
+      "300": 107,
+      "400": 161,
+      "500": 228
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "ucretsiz": {
+     "gun": {
+      "100": 22,
+      "200": 50,
+      "300": 89,
+      "400": 140,
+      "500": 205
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "dukkan_kart": {
+     "gun": {
+      "100": 17,
+      "200": 38,
+      "300": 62,
+      "400": 93,
+      "500": 132
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.8,
+      "200": 0.798,
+      "400": 0.753
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.591,
+     "dukkan_altin_av_altina_orani_90g": 0.705
+    }
+   },
+   "1s": {
+    "yok": {
+     "gun": {
+      "100": 20,
+      "200": 50,
+      "300": 86,
+      "400": 134,
+      "500": 195
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "ucretsiz": {
+     "gun": {
+      "100": 16,
+      "200": 40,
+      "300": 74,
+      "400": 120,
+      "500": 180
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "dukkan_kart": {
+     "gun": {
+      "100": 12,
+      "200": 30,
+      "300": 51,
+      "400": 79,
+      "500": 115
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.701,
+      "200": 0.754,
+      "400": 0.729
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.17,
+     "dukkan_altin_av_altina_orani_90g": 0.213
+    }
+   },
+   "2s": {
+    "yok": {
+     "gun": {
+      "100": 13,
+      "200": 35,
+      "300": 64,
+      "400": 103,
+      "500": 155
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "ucretsiz": {
+     "gun": {
+      "100": 11,
+      "200": 29,
+      "300": 56,
+      "400": 93,
+      "500": 144
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "dukkan_kart": {
+     "gun": {
+      "100": 8,
+      "200": 21,
+      "300": 39,
+      "400": 62,
+      "500": 95
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.522,
+      "200": 0.638,
+      "400": 0.651
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.073,
+     "dukkan_altin_av_altina_orani_90g": 0.095
+    }
+   },
+   "4s": {
+    "yok": {
+     "gun": {
+      "100": 7,
+      "200": 22,
+      "300": 42,
+      "400": 71,
+      "500": 112
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "ucretsiz": {
+     "gun": {
+      "100": 7,
+      "200": 20,
+      "300": 38,
+      "400": 65,
+      "500": 105
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "dukkan_kart": {
+     "gun": {
+      "100": 6,
+      "200": 16,
+      "300": 30,
+      "400": 49,
+      "500": 76
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.291,
+      "200": 0.438,
+      "400": 0.492
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.035,
+     "dukkan_altin_av_altina_orani_90g": 0.045
+    }
+   }
+  },
+  "A2_i2_b0_k2": {
+   "30dk": {
+    "yok": {
+     "gun": {
+      "100": 29,
+      "200": 65,
+      "300": 107,
+      "400": 161,
+      "500": 228
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "ucretsiz": {
+     "gun": {
+      "100": 22,
+      "200": 50,
+      "300": 89,
+      "400": 140,
+      "500": 205
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "dukkan_kart": {
+     "gun": {
+      "100": 21,
+      "200": 46,
+      "300": 76,
+      "400": 115,
+      "500": 165
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.436,
+      "200": 0.442,
+      "400": 0.43
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.395,
+     "dukkan_altin_av_altina_orani_90g": 0.443
+    }
+   },
+   "1s": {
+    "yok": {
+     "gun": {
+      "100": 20,
+      "200": 50,
+      "300": 86,
+      "400": 134,
+      "500": 195
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "ucretsiz": {
+     "gun": {
+      "100": 16,
+      "200": 40,
+      "300": 74,
+      "400": 120,
+      "500": 180
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "dukkan_kart": {
+     "gun": {
+      "100": 14,
+      "200": 35,
+      "300": 61,
+      "400": 95,
+      "500": 140
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.457,
+      "200": 0.451,
+      "400": 0.437
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.112,
+     "dukkan_altin_av_altina_orani_90g": 0.135
+    }
+   },
+   "2s": {
+    "yok": {
+     "gun": {
+      "100": 13,
+      "200": 35,
+      "300": 64,
+      "400": 103,
+      "500": 155
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "ucretsiz": {
+     "gun": {
+      "100": 11,
+      "200": 29,
+      "300": 56,
+      "400": 93,
+      "500": 144
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "dukkan_kart": {
+     "gun": {
+      "100": 9,
+      "200": 25,
+      "300": 46,
+      "400": 75,
+      "500": 115
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.276,
+      "200": 0.347,
+      "400": 0.366
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.047,
+     "dukkan_altin_av_altina_orani_90g": 0.06
+    }
+   },
+   "4s": {
+    "yok": {
+     "gun": {
+      "100": 7,
+      "200": 22,
+      "300": 42,
+      "400": 71,
+      "500": 112
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "ucretsiz": {
+     "gun": {
+      "100": 7,
+      "200": 20,
+      "300": 38,
+      "400": 65,
+      "500": 105
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "dukkan_kart": {
+     "gun": {
+      "100": 6,
+      "200": 18,
+      "300": 34,
+      "400": 57,
+      "500": 89
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.154,
+      "200": 0.238,
+      "400": 0.277
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.023,
+     "dukkan_altin_av_altina_orani_90g": 0.03
+    }
+   }
+  },
+  "A3_i1_b0_k1": {
+   "30dk": {
+    "yok": {
+     "gun": {
+      "100": 29,
+      "200": 65,
+      "300": 107,
+      "400": 161,
+      "500": 228
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "ucretsiz": {
+     "gun": {
+      "100": 22,
+      "200": 50,
+      "300": 89,
+      "400": 140,
+      "500": 205
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "dukkan_kart": {
+     "gun": {
+      "100": 21,
+      "200": 47,
+      "300": 77,
+      "400": 116,
+      "500": 167
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.436,
+      "200": 0.442,
+      "400": 0.43
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.316,
+     "dukkan_altin_av_altina_orani_90g": 0.354
+    }
+   },
+   "1s": {
+    "yok": {
+     "gun": {
+      "100": 20,
+      "200": 50,
+      "300": 86,
+      "400": 134,
+      "500": 195
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "ucretsiz": {
+     "gun": {
+      "100": 16,
+      "200": 40,
+      "300": 74,
+      "400": 120,
+      "500": 180
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "dukkan_kart": {
+     "gun": {
+      "100": 14,
+      "200": 35,
+      "300": 62,
+      "400": 98,
+      "500": 144
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.293,
+      "200": 0.376,
+      "400": 0.389
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.09,
+     "dukkan_altin_av_altina_orani_90g": 0.107
+    }
+   },
+   "2s": {
+    "yok": {
+     "gun": {
+      "100": 13,
+      "200": 35,
+      "300": 64,
+      "400": 103,
+      "500": 155
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "ucretsiz": {
+     "gun": {
+      "100": 11,
+      "200": 29,
+      "300": 56,
+      "400": 93,
+      "500": 144
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "dukkan_kart": {
+     "gun": {
+      "100": 10,
+      "200": 27,
+      "300": 49,
+      "400": 79,
+      "500": 121
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.177,
+      "200": 0.29,
+      "400": 0.326
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.038,
+     "dukkan_altin_av_altina_orani_90g": 0.047
+    }
+   },
+   "4s": {
+    "yok": {
+     "gun": {
+      "100": 7,
+      "200": 22,
+      "300": 42,
+      "400": 71,
+      "500": 112
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "ucretsiz": {
+     "gun": {
+      "100": 7,
+      "200": 20,
+      "300": 38,
+      "400": 65,
+      "500": 105
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.0,
+      "200": 0.0,
+      "400": 0.0
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.0,
+     "dukkan_altin_av_altina_orani_90g": 0.0
+    },
+    "dukkan_kart": {
+     "gun": {
+      "100": 7,
+      "200": 18,
+      "300": 35,
+      "400": 59,
+      "500": 92
+     },
+     "ek_xp_orani_dukkan_gunu": {
+      "50": 0.098,
+      "200": 0.199,
+      "400": 0.246
+     },
+     "dukkan_altin_av_altina_orani_30g": 0.018,
+     "dukkan_altin_av_altina_orani_90g": 0.024
+    }
+   }
+  }
+ },
+ "varyant": {
+  "aday_A1": {
+   "p15": {
+    "day": 1,
+    "week": 0
+   },
+   "farm": {
+    "day": 1,
+    "week": 2
+   },
+   "p20": {
+    "day": 0,
+    "week": 0
+   }
+  },
+  "ilk_aday_i2_b1_k4": {
+   "p15": {
+    "day": 2,
+    "week": 0
+   },
+   "farm": {
+    "day": 1,
+    "week": 4
+   },
+   "p20": {
+    "day": 1,
+    "week": 0
+   }
+  },
+  "A2_i2_b0_k2": {
+   "p15": {
+    "day": 2,
+    "week": 0
+   },
+   "farm": {
+    "day": 1,
+    "week": 2
+   },
+   "p20": {
+    "day": 0,
+    "week": 0
+   }
+  },
+  "A3_i1_b0_k1": {
+   "p15": {
+    "day": 1,
+    "week": 0
+   },
+   "farm": {
+    "day": 1,
+    "week": 1
+   },
+   "p20": {
+    "day": 0,
+    "week": 0
+   }
+  }
+ }
+}

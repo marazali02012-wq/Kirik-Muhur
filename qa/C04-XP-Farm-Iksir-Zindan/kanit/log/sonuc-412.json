@@ -1,0 +1,429 @@
+{
+ "html": "c04.html",
+ "W": 412,
+ "base": false,
+ "gecti": 21,
+ "kaldi": 0,
+ "R": [
+  {
+   "id": "F01 C04 modülü yüklü; açılışta hata yok",
+   "pass": true,
+   "d": {
+    "errs": []
+   }
+  },
+  {
+   "id": "F02 süzgeç: negatif/aşırı/tip dışı sayı, bilinmeyen iksir, tekrar eden/geçersiz kilometre taşı ve ustalık kimliği, bilinmeyen alan atılır",
+   "pass": true,
+   "d": {
+    "inv": {
+     "p15": 0,
+     "p20": 0,
+     "farm": 0
+    },
+    "pot": {
+     "k": null,
+     "until": 0
+    },
+    "ms": [
+     25,
+     500
+    ],
+    "mw": [
+     0,
+     0,
+     7,
+     0
+    ],
+    "hack": false,
+    "mc": [
+     "xpdungeon:0:0",
+     "xparena:3:2"
+    ],
+    "last": 0,
+    "buyp15": 0,
+    "keys": "buy,inv,last,mc,ms,mw,pot,v",
+    "arr": true
+   }
+  },
+  {
+   "id": "F03 Sv31: hazır [25], 50 kilitli; 25 ödülü +2 iksir bir kez; tekrar \"claimed\"; 20 taş (25…500); 100→Büyük+Kart, 50→İksir+Kart",
+   "pass": true,
+   "d": {
+    "ready": [
+     25
+    ],
+    "lock50": "locked",
+    "a": true,
+    "d": 2,
+    "again": "claimed",
+    "after": [],
+    "rw": [
+     {
+      "p20": 1,
+      "farm": 1
+     },
+     {
+      "p15": 1,
+      "farm": 1
+     },
+     {
+      "p15": 2
+     }
+    ],
+    "n": 20
+   }
+  },
+  {
+   "id": "F04 İksir 30 dk; başka tür etkinken reddedilir; aynı tür uzar; 240 dk üstü \"full\"; süre bitince etkisiz",
+   "pass": true,
+   "d": {
+    "a": {
+     "ok": true,
+     "k": "p15"
+    },
+    "left1": 30,
+    "inv1": 8,
+    "other": "active",
+    "ext": true,
+    "left2": 60,
+    "stop": "full",
+    "left3": 240,
+    "act": {
+     "k": "p15",
+     "mul": 1.5,
+     "left": 14399996,
+     "n": "Deneyim İksiri"
+    },
+    "exp": null,
+    "bad": "input"
+   }
+  },
+  {
+   "id": "F05 gerçek killEnemy: iksirsiz X, Deneyim İksiri ⌊1,5X⌋, Büyük ⌊2X⌋; iksir kalkınca yine X",
+   "pass": true,
+   "d": {
+    "k0": {
+     "type": "shade",
+     "z": "forest",
+     "gain": 15
+    },
+    "k15": {
+     "type": "shade",
+     "z": "forest",
+     "gain": 22
+    },
+    "k20": {
+     "type": "shade",
+     "z": "forest",
+     "gain": 30
+    },
+    "kN": {
+     "type": "shade",
+     "z": "forest",
+     "gain": 15
+    }
+   }
+  },
+  {
+   "id": "F06 iksir etkinken ana/yan görev XP ×1 (C03 tur ödülleri de \"side\"), av ×2 ve sonuç işaretli",
+   "pass": true,
+   "d": {
+    "main": {
+     "xp": 500,
+     "gain": 500
+    },
+    "side": {
+     "xp": 500,
+     "gain": 500
+    },
+    "hunt": {
+     "xp": 1000,
+     "pot": "p20",
+     "base": 500,
+     "gain": 1000
+    }
+   }
+  },
+  {
+   "id": "F07 saat geride: iksir çarpanı durur (av ×1), kullanma/alma/ödül \"clock\"",
+   "pass": true,
+   "d": {
+    "blocked": true,
+    "act": null,
+    "use": "clock",
+    "buy": "clock",
+    "ms": "clock",
+    "hunt": 500,
+    "gain": 500
+   }
+  },
+  {
+   "id": "F08 dükkan (A1): Deneyim İksiri 4u (u=50+⌊Sv/5⌋) 1/gün, Çiftlik Kartı 12u 1/gün ve 2/hafta, Büyük iksir satılmaz; tutar cüzdandan birebir; VIP4 kart +1/gün (yalnız sunucu yetkisi, yerel 0)",
+   "pass": true,
+   "d": {
+    "u": 56,
+    "ids": "p15,farm",
+    "a": {
+     "ok": true,
+     "id": "p15",
+     "gold": 224
+    },
+    "da": 224,
+    "q": "quota",
+    "g": "input",
+    "f": {
+     "ok": true,
+     "id": "farm",
+     "gold": 672
+    },
+    "df": 672,
+    "fq": "quota",
+    "inv": {
+     "p15": 1,
+     "p20": 0,
+     "farm": 1
+    },
+    "week": 0,
+    "vip4": 2,
+    "vip0": 1
+   }
+  },
+  {
+   "id": "F08b altın 0 → \"funds\", kota ve envanter değişmez",
+   "pass": true,
+   "d": "funds"
+  },
+  {
+   "id": "F09 kayıt yazılamazsa satın alma ve kullanma \"save\"; altın, kota, envanter ve iksir süresi geri alınır",
+   "pass": true,
+   "d": {
+    "a": "save",
+    "b": "save",
+    "dc": 0,
+    "same": true,
+    "act": null
+   }
+  },
+  {
+   "id": "F10 Kart: 600 dk → oran×(600+480), kart −1; 300 dk → oran×600; kart seçilmezse/yoksa ×1 ve kart korunur",
+   "pass": true,
+   "d": {
+    "fa": {
+     "r": {
+      "ok": true,
+      "xp": 3240,
+      "levels": 1,
+      "min": 600,
+      "card": true,
+      "bonus": 1440,
+      "extra": 480
+     },
+     "rate": 3,
+     "gain": 3240,
+     "cards": 0,
+     "left": 0
+    },
+    "fb": {
+     "r": {
+      "ok": true,
+      "xp": 1800,
+      "levels": 0,
+      "min": 300,
+      "card": true,
+      "bonus": 900,
+      "extra": 300
+     },
+     "rate": 3,
+     "gain": 1800,
+     "cards": 0,
+     "left": 0
+    },
+    "fc": {
+     "r": {
+      "ok": true,
+      "xp": 1800,
+      "levels": 0,
+      "min": 600
+     },
+     "rate": 3,
+     "gain": 1800,
+     "cards": 1,
+     "left": 0
+    },
+    "fd": {
+     "r": {
+      "ok": true,
+      "xp": 1800,
+      "levels": 1,
+      "min": 600
+     },
+     "rate": 3,
+     "gain": 1800,
+     "cards": 0,
+     "left": 0
+    }
+   }
+  },
+  {
+   "id": "F10b kayıt yazılamazsa çevrim dışı toplama \"save\": XP yok, kart (2) ve 600 dk süre korunur",
+   "pass": true,
+   "d": {
+    "r": {
+     "ok": false,
+     "why": "save"
+    },
+    "rate": 3,
+    "gain": 0,
+    "cards": 2,
+    "left": 600
+   }
+  },
+  {
+   "id": "F11 arayüz: KULLAN işaretlenip EĞİTİMİ TOPLA → 120 dk ×2 (oran×240), kart 0",
+   "pass": true,
+   "d": {
+    "box": true,
+    "rate": 3,
+    "b": 75995,
+    "gain": 720,
+    "cards": 0,
+    "done": "+720 XP · 2:00 eğitim toplandı"
+   }
+  },
+  {
+   "id": "F12 gerçek XP arenası zaferi: ödül XP = ⌊temel×2⌋ (Büyük iksir), ustalık zafer sayacı +1 ve kayıtlı",
+   "pass": true,
+   "d": {
+    "a1": {
+     "ok": true,
+     "st": "won",
+     "reward": {
+      "xp": 2564,
+      "levels": 0,
+      "diff": 0,
+      "first": null,
+      "kills": 0,
+      "capped": false
+     },
+     "kills": 0,
+     "startLevel": 33,
+     "prizeBase": 1282
+    },
+    "mw0": 0,
+    "mw1": 1
+   }
+  },
+  {
+   "id": "F12b gerçek XP zindanı (süre sonu ayakta): ödül XP = ⌊öldürme×birim×2⌋, zindan ustalığı +1",
+   "pass": true,
+   "d": {
+    "d1": {
+     "ok": true,
+     "st": "won",
+     "reward": {
+      "xp": 504,
+      "levels": 0,
+      "diff": 0,
+      "first": null,
+      "kills": 7,
+      "capped": false
+     },
+     "kills": 7,
+     "startLevel": 33,
+     "prizeBase": 252
+    },
+    "mwd": 1
+   }
+  },
+  {
+   "id": "F13 ustalık: 3 zafer → +1 İksir bir kez; 10 zafer hedefi kilitli; geçersiz tür reddedilir",
+   "pass": true,
+   "d": {
+    "ready": [
+     "xpdungeon:0:0"
+    ],
+    "a": {
+     "ok": true,
+     "id": "xpdungeon:0:0",
+     "rw": {
+      "p15": 1
+     }
+    },
+    "d": 1,
+    "again": "claimed",
+    "next": "locked",
+    "bad": "input"
+   }
+  },
+  {
+   "id": "F14 yeniden yüklemede xp404 (envanter, iksir, kilometre taşı, ustalık) birebir",
+   "pass": true,
+   "d": {
+    "before": "{\"v\":1,\"last\":1796611697185,\"pot\":{\"k\":\"p20\",\"until\":1796613489825},\"inv\":{\"p15\":4,\"p20\":0,\"farm\":0},\"ms\":[25],\"mw\":{\"xpdungeon\":[3,0,0,0],\"xparena\":[1,0,0,0]},\"mc\":[\"xpdungeon:0:0\"],\"buy\":{\"day\":2079",
+    "after": "{\"v\":1,\"last\":1796611697185,\"pot\":{\"k\":\"p20\",\"until\":1796613489825},\"inv\":{\"p15\":4,\"p20\":0,\"farm\":0},\"ms\":[25],\"mw\":{\"xpdungeon\":[3,0,0,0],\"xparena\":[1,0,0,0]},\"mc\":[\"xpdungeon:0:0\"],\"buy\":{\"day\":2079"
+   }
+  },
+  {
+   "id": "F15 arayüz: etkinlik kartı, Deneyim Gelişimi ekranı, KULLAN düğmesi iksiri başlatır, dükkanda 2 deneyim kalemi, XP zindanında 4 zorluk satırı; düğmeler ≥44 px, yatay taşma yok",
+   "pass": true,
+   "d": {
+    "v1": {
+     "card": true,
+     "name": "etkinlik",
+     "small": 0,
+     "over": false,
+     "n": 1
+    },
+    "v2": {
+     "ui": true,
+     "pot": "p20",
+     "name": "gelisim",
+     "small": 0,
+     "over": false,
+     "n": 14
+    },
+    "v2b": {
+     "pot": "p15",
+     "inv": 0
+    },
+    "v3": {
+     "shop": 2,
+     "name": "dukkan",
+     "small": 0,
+     "over": false,
+     "n": 0
+    },
+    "v4": {
+     "det": 4,
+     "name": "zindan",
+     "small": 0,
+     "over": false,
+     "n": 4
+    }
+   }
+  },
+  {
+   "id": "F16 RED TEAM: 240 dk tavanını aşan iksir süresi geçersiz sayılır (av ×1)",
+   "pass": true,
+   "d": {
+    "act": null,
+    "hunt": 500,
+    "gain": 500
+   }
+  },
+  {
+   "id": "F17 yeni oyun (applyClass) xp404 alanını sıfırlar",
+   "pass": true,
+   "d": {
+    "had": true,
+    "after": null
+   }
+  },
+  {
+   "id": "F99 test boyunca sayfa hatası yok",
+   "pass": true,
+   "d": []
+  }
+ ]
+}

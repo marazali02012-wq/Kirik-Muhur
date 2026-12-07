@@ -22,8 +22,11 @@ Devir: ChatGPT `handoff/claude-v30-20261207` @ `db98ca69`. P0 ChatGPT'de; Claude
 | C03 Etkinlik ekranına ödül ve takvim bölümleri (mevcut KM3131/km204/km205 korunur) | İZOLE TEST GEÇTİ · KABUL BEKLİYOR | E09c/E09d, E13; görsel denetim 3 bulgu düzeltildi |
 | C03 Ekonomi simülasyonu 7/30/90 gün, F2P–VIP, toz fazlası, kapı özü dengesi | İZOLE TEST GEÇTİ | [sim](../qa/C03-Ekonomi-Etkinlik/sim/sonuc_c03.md); ilk değerler %90 taşıyordu → u birimiyle %4–15 |
 | C03 Sunucu doğrulaması (20 tur makbuzu, dükkân/VIP kotası) | AÇIK | O-C03-S1 |
-| C03 E11 yeniden yükleme tek gözlem (320 px) | AÇIK | O-C03-T1; 36 stres döngüsü 0 kayıp, kök neden doğrulanmadı |
-| C04 XP, çevrim dışı çiftlik, iksir, zindan gelişimi | AÇIK | sırada |
+| C03 E11 yeniden yükleme kaybı (O-C03-T1) | KÖK NEDEN BULUNDU · düzeltme KABUL BEKLİYOR | Yük altında 1/60 yeniden üretildi: son katı kaydın localStorage yazımı yeni belgeye ulaşmadı, IndexedDB yansısı da bitmedi → açılış bir önceki kaydı aldı. Temel kayıt katmanı (V3.28) yarışı; C03/C04 mantığı değil. [C04 RAPOR §4](../qa/C04-XP-Farm-Iksir-Zindan/RAPOR.md) |
+| C04 Deneyim İksiri ×1,5 / Büyük ×2 (av, XP zindanı, XP arenası), Çiftlik Kartı (ilk 480 dk ×2) | İZOLE TEST GEÇTİ · KABUL BEKLİYOR | [RAPOR](../qa/C04-XP-Farm-Iksir-Zindan/RAPOR.md); Chromium 21/21 × 320/360/393/412; taban RED 1/21; HTML `532e129d…` CRC 9a4dee12; ZIP `47199405…` CRC e9020f40 |
+| C04 Seviye ödülleri (25'in katları), XP zindanı/arena ustalığı, dükkân bölümü (A1 kotası) | İZOLE TEST GEÇTİ · KABUL BEKLİYOR | F03/F08/F12/F13; gerçek XP arenası ve zindanı koşusu; değerler ADAY O-C04-P1…P6 |
+| C04 XP temposu simülasyonu (V29 modeli üstüne) | İZOLE TEST GEÇTİ | [sim](../qa/C04-XP-Farm-Iksir-Zindan/sim/sonuc_c04.md); ilk aday Sv500'ü %32–42 kısaltıyordu → A1 %19–28 |
+| C04 Sunucu doğrulaması (iksir/kart envanteri, VIP kart kotası) | AÇIK | yalnız istemci adayı; fiziksel Android BEKLİYOR |
 | C05 Pet, binek, kanat, evrim, beceriler | AÇIK | sırada |
 
 Fiziksel Android, bulut Supabase ve iki cihaz testleri: **yok / BEKLİYOR**.
