@@ -1,4 +1,5 @@
--- C01 ADAY (07.12.2026) — doğrudan ekipman ödülünde yıldız sınırı 2★. 3★ ve üstü yalnız füzyon.
+-- C01 ADAY (07.12.2026) — boss/garanti doğrudan ekipmanında yıldız yalnız 2★ (1★ yok); 3★ ve üstü yalnız füzyon.
+-- Parça üretimi (O39, kapalı) boss ganimeti değildir: 1★/2★ üretebilir, 3★+ reddedilir; parçalar silinmez.
 -- Kullanıcı kararı: docs/KFS_FUZYON_KURALLARI_2026-12-07.md. Bu dosya online/supabase/migrations içine
 -- KONMADI (ChatGPT P0 alanı). Sıralı entegrasyon onayıyla 20261206000008'den sonra uygulanır.
 -- Değişen: km_private.loot_roll (B1/B2/B3 zar), grant_kadim (parça/garanti), pity_on_loot (garanti yıldızı).
@@ -33,7 +34,8 @@ begin
       w := l.star_w;
       for i in 1 .. 5 loop if tier < (g->'star_min_tier'->>(i - 1))::int then w[i] := 0; end if; end loop;
       star := km_private.pick_weighted(w, p_u[4]);
-      star := least(star, km_private.direct_star_cap());   -- C01: doğrudan ganimet en çok 2★
+      -- C01: doğrudan ganimette yıldızlı ekipman yalnız 2★ (1★ ve 3–5★ yok); 2★ yasal değilse (K<4) yıldızsız Kadim.
+      star := case when star = 0 then 0 when tier >= (g->'star_min_tier'->>1)::int then km_private.direct_star_cap() else 0 end;
     end if;
     gear := jsonb_build_object('slot', slot, 'tier', tier, 'rarity', rar, 'stars', star, 'req', (g->'tier_req'->>tier)::int);
   end if;
@@ -80,8 +82,8 @@ begin
     update public.km_loot_pity set b3_runs = b3_runs + 1, updated_at = now() where character_id = new.character_id; return new;
   end if;
   select * into ch from public.km_character where id = new.character_id;
-  t := km_private.tier_for_level(ch.level); st := least(greatest(1, km_private.max_star(t) - 1), km_private.direct_star_cap());  -- C01
-  if km_private.max_star(t) < 1 then                     -- R1–R2: yıldız yasal değil, sayaç bekler
+  t := km_private.tier_for_level(ch.level); st := km_private.direct_star_cap();  -- C01: garanti yalnız 2★
+  if km_private.max_star(t) < 2 then                     -- C01: 2★ yasal değil (K<4), sayaç bekler
     update public.km_loot_pity set b3_runs = b3_runs + 1, updated_at = now() where character_id = new.character_id; return new;
   end if;
   perform km_private.grant_kadim(new.character_id, p.target_slot, st, new.receipt_id, 'pity');

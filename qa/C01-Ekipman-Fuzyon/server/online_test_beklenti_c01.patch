@@ -1,0 +1,84 @@
+diff --git a/online/test/boss.test.js b/online/test/boss.test.js
+index ce0c69d..be802fd 100644
+--- a/online/test/boss.test.js
++++ b/online/test/boss.test.js
+@@ -283,7 +283,7 @@ test('BZ-S09 gece yarısı: 23:59 giriş, 00:00 sonrası zafer → tek ödül, e
+   assert.equal((await owner('select count(*)::int n from public.km_loot_log where character_id=$1', [c])).rows[0].n, 1);
+ });
+ 
+-test('BZ-E01/E02 ganimet: 100 000 tohumlu çekiliş, oranlar tabloya uygun, yasak yıldız yok, B3 > B2 > B1, aynı çekiliş aynı sonuç', async () => {
++test('BZ-E01/E02 ganimet: 100 000 tohumlu çekiliş, oranlar tabloya uygun, yıldızlı yalnız 2★ (C01), B3 > B2 > B1, aynı çekiliş aynı sonuç', async () => {
+   // Deterministik çekiliş: u_k = md5(tohum|k) → [0,1). Sunucu fonksiyonunun kendisi kullanılır.
+   const q = (d, lv, extras) => owner(`
+     with s as (select i, array(select ('x' || substr(md5($1 || ':' || i || ':' || k), 1, 8))::bit(32)::bigint / 4294967296.0
+@@ -305,12 +305,12 @@ test('BZ-E01/E02 ganimet: 100 000 tohumlu çekiliş, oranlar tabloya uygun, yasa
+   assert.ok(b3.gear > b2.gear && b2.gear > b1.gear);
+   for (const r of [b1, b2, b3]) { assert.equal(r.bad_star, 0); assert.equal(r.slots, 10); assert.equal(r.tier, 10); }
+   assert.ok(near(b1.r5, 0.30 * 0.03));
+-  // Sv150 → kademe 10 (oyundaki KM3163_REQ[10] = 150): 1–3★ yasal; 4★ (kademe ≥12) ve 5★ (≥20) yasak
+-  assert.equal(b3.max_star, 3); assert.equal(b3.s5, 0);
++  // C01 (kullanıcı, 07.12.2026): boss doğrudan yıldızlı ekipmanı yalnız 2★; 1★ ve 3–5★ yalnız füzyon/yok.
++  for (const r of [b1, b2, b3]) { assert.equal(r.max_star, 2); assert.equal(r.s1, 0); assert.equal(r.s5, 0); }
+   assert.ok(near(b2.extras, 0.35, 200000), String(b2.extras));   // 2 ek malzeme × 100 000 çekiliş, her biri %35
+   // Sv20 → kademe 4: yalnız 1★ ve 2★ yasal, yalnız ilk 6 yuva değil (kademe ≥2) → 10 yuva
+   const low = (await q('b3', 20, null)).rows[0];
+-  assert.equal(low.tier, 4); assert.ok(low.max_star <= 2);
++  assert.equal(low.tier, 4); assert.equal(low.max_star, 2); assert.equal(low.s1, 0);
+   const t1 = (await q('b1', 3, null)).rows[0];          // kademe 1 → 6 yuva, yıldız yok
+   assert.equal(t1.slots, 6); assert.equal(t1.max_star, 0);
+   // Tekrar oynatma: aynı u aynı sonuç
+diff --git a/online/test/katalog_v2.test.js b/online/test/katalog_v2.test.js
+index 3f09501..95ee4e6 100644
+--- a/online/test/katalog_v2.test.js
++++ b/online/test/katalog_v2.test.js
+@@ -23,7 +23,7 @@ test('V30-K01 canlı katalog değişmedi; boss-v2 tüm bölgeleri kapsar, seviye
+   assert.equal(new Set(r.map((x) => x.name)).size, r.length);                 // ad tekrarı yok
+ });
+ 
+-test('V30-K02 boss-v2 seçilirse: Sv300 B3 KM-B300 girer, R16 ganimeti 4★ üretebilir; Sv299 giremez; Peri bossu B3 dışı', async () => {
++test('V30-K02 boss-v2 seçilirse: Sv300 B3 KM-B300 girer, R16 ganimeti en çok 2★ (C01); Sv299 giremez; Peri bossu B3 dışı', async () => {
+   await setCat('boss-v2');
+   const u = await newUser(); const c = await newChar(u);
+   await owner('update public.km_character set level = 299 where id = $1', [c]);
+@@ -32,8 +32,8 @@ test('V30-K02 boss-v2 seçilirse: Sv300 B3 KM-B300 girer, R16 ganimeti 4★ üre
+   await owner('update public.km_character set level = 300 where id = $1', [c]);
+   const a = await rpc(u, 'km_boss_admit', [c, 'b3', 'KM-B300', idem()]); assert.equal(a.ok, true);
+   const loot = (await owner(`select km_private.loot_roll('b3','loot-v1',300,null,array[0,0,0.999,0.999,0,0,0,0]::numeric[]) l`)).rows[0].l;
+-  assert.deepEqual([loot.tier, loot.gear.rarity, loot.gear.stars], [16, 5, 4]);
++  assert.deepEqual([loot.tier, loot.gear.rarity, loot.gear.stars], [16, 5, 2]);   // C01: 4★ doğrudan düşmez
+   const l5 = (await owner(`select km_private.loot_roll('b3','loot-v1',500,null,array[0,0,0.999,0.9999,0,0,0,0]::numeric[]) l`)).rows[0].l;
+-  assert.deepEqual([l5.tier, l5.gear.stars], [24, 5]);
++  assert.deepEqual([l5.tier, l5.gear.stars], [24, 2]);                            // C01: 5★ doğrudan düşmez
+   await setCat('boss-v1');
+ });
+diff --git a/online/test/parca.test.js b/online/test/parca.test.js
+index 94e94f9..6712445 100644
+--- a/online/test/parca.test.js
++++ b/online/test/parca.test.js
+@@ -69,15 +69,19 @@ test('V30-P03 üretim: N parça → hedef yuvaya Kadim; yasal olmayan yıldız t
+   await rejects(rpc(u, 'km_gear_fragment_craft', [c, 4, idem()]), /KM_LOCKED/);               // R6'da 4★ yok
+   assert.equal(await frags(c, 4), 9);                                                           // parça harcanmadı
+   assert.equal((await owner(`select count(*)::int n from public.km_receipt where character_id=$1 and op='gear_craft'`, [c])).rows[0].n, 0);
+-  const k = idem('cr'); const r = await rpc(u, 'km_gear_fragment_craft', [c, 3, k]);
+-  assert.deepEqual([r.gear.slot, r.gear.tier, r.gear.rarity, r.gear.stars, r.gear.source], ['helm', 6, 5, 3, 'fragment']);
+-  assert.equal((await rpc(u, 'km_gear_fragment_craft', [c, 3, k])).replayed, true);
+-  assert.equal(await frags(c, 3), 0);
+-  await rejects(rpc(u, 'km_gear_fragment_craft', [c, 3, idem()]), /KM_FUNDS/);
++  // C01: 3★ ve üstü doğrudan üretilmez (yalnız füzyon); parça korunur. 2★ üretim çalışır.
++  await rejects(rpc(u, 'km_gear_fragment_craft', [c, 3, idem()]), /KM_LOCKED/);
++  assert.equal(await frags(c, 3), 3);
++  await owner(`insert into public.km_gear_fragment values ($1, 2, 3)`, [c]);
++  const k = idem('cr'); const r = await rpc(u, 'km_gear_fragment_craft', [c, 2, k]);
++  assert.deepEqual([r.gear.slot, r.gear.tier, r.gear.rarity, r.gear.stars, r.gear.source], ['helm', 6, 5, 2, 'fragment']);
++  assert.equal((await rpc(u, 'km_gear_fragment_craft', [c, 2, k])).replayed, true);
++  assert.equal(await frags(c, 2), 0);
++  await rejects(rpc(u, 'km_gear_fragment_craft', [c, 2, idem()]), /KM_FUNDS/);
+   const it = await owner(`select attrs from public.km_item where character_id=$1 and attrs->>'source'='fragment'`, [c]);
+   assert.equal(it.rows.length, 1);
+-  await level(c, 400); await rpc(u, 'km_gear_fragment_craft', [c, 4, idem()]);               // R20 → 4★ yasal
+-  assert.equal(await frags(c, 4), 6);
++  await level(c, 400); await rejects(rpc(u, 'km_gear_fragment_craft', [c, 4, idem()]), /KM_LOCKED/);   // C01: R20'de de 4★ doğrudan yok
++  assert.equal(await frags(c, 4), 9);                                                           // parça silinmez
+ });
+ 
+ test('V30-P04 garanti: B3 zaferinde Kadim yoksa sayaç; eşikte hedef yuvaya Kadim (yasal en yüksek − 1); Kadim düşerse sıfır; kapalıysa işlemez', async () => {

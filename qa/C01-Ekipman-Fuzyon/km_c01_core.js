@@ -50,12 +50,19 @@
     return s ? c.name + ' ' + s + '★' : c.name;
   }
 
-  /** Doğrudan ödül (boss, kule, sandık, garanti, sunucu RPC) için yıldız sınırı. Kopya döner. */
+  // Mevcut motor KM3164_STARS: 2★ için kademe ≥ 4.
+  const DIRECT_STAR_MIN_TIER = 4;
+  /**
+   * Doğrudan ödül (boss, kule, sandık, garanti) için yıldız kuralı (kullanıcı, 07.12.2026 ikinci karar):
+   * yıldızlı ekipman yalnız 2★ düşer; 1★ ve 3–5★ düşmez. Yıldızlı zar 2★'a çevrilir (Kadim ve 2★ arzı korunur,
+   * sim/EKONOMI_2YILDIZ.md); kademe 2★ için yasal değilse (K<4) yıldızsız Kadim olur. Kopya döner, kaynak değişmez.
+   */
   function clampDirect(loot, source) {
     if (!loot || typeof loot !== 'object') return loot;
     const s = int(loot.stars);
-    if (!Number.isInteger(s) || s <= DIRECT_STAR_CAP) return loot;
-    return Object.assign({}, loot, { stars: DIRECT_STAR_CAP, c01Clamped: { from: s, source: String(source || '') } });
+    if (!Number.isInteger(s) || s === 0 || s === DIRECT_STAR_CAP) return loot;
+    const to = int(loot.tier) >= DIRECT_STAR_MIN_TIER ? DIRECT_STAR_CAP : 0;
+    return Object.assign({}, loot, { stars: to, c01Clamped: { from: s, to, source: String(source || '') } });
   }
 
   // Tarif kataloğu. Yalnız 'active' tarifler çalışır. Açık alanı (null) olan tarif active olamaz.
@@ -194,7 +201,7 @@
   }
 
   const api = Object.freeze({
-    DIRECT_STAR_CAP, COLORS, COLOR_BY_ID, RECIPES, STONE_FAMILY,
+    DIRECT_STAR_CAP, DIRECT_STAR_MIN_TIER, COLORS, COLOR_BY_ID, RECIPES, STONE_FAMILY,
     starsOf, colorOf, colorInfo, qualityLabel, validColor, clampDirect,
     validateCatalog, recipe, isActive, checkInputs, stoneFits, fuse
   });

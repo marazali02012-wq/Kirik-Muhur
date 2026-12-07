@@ -25,13 +25,14 @@ const W = +wArg || 360, H = { 360: 800, 393: 852, 412: 915 }[W] || 800, BASE = m
     return res;
   });
   const b01max = Math.max(...Object.values(b01).map(x => x.stars));
-  ok('B01 B1/B2/B3 doğrudan boss ganimeti en çok 2★', b01max <= 2, { max: b01max, ornek: Object.entries(b01).filter(([, v]) => v.max >= 3).slice(0, 4) });
+  const b01bad = Object.values(b01).filter(x => x.stars && x.stars !== 2).length;
+  ok('B01 B1/B2/B3 doğrudan boss ganimeti yıldızlıysa yalnız 2★ (1★ ve 3–5★ yok)', b01max <= 2 && b01bad === 0, { max: b01max, ornek: Object.entries(b01).filter(([, v]) => v.max >= 3).slice(0, 4) });
   const b01b = await t.evaluate(() => { const def = KM27_DEFS.reduce((a, b) => b.level > a.level ? b : a); const n = {}; for (let i = 0; i < 20000; i++) { const l = km27Loot(def); if (l.rarity === 5) n[l.stars] = (n[l.stars] || 0) + 1; } return { def: def.id || def.name, lv: def.level, n }; });
-  ok('B01b gerçek RNG 20000 zar (en yüksek boss): 3–5★ yok', !Object.keys(b01b.n).some(s => +s > 2), b01b);
+  ok('B01b gerçek RNG 20000 zar (en yüksek boss): yalnız 0★/2★', Object.keys(b01b.n).every(s => +s === 2), b01b);
   const b02 = await t.evaluate(() => { const st = {}; for (const def of KM3105_TOWER) { const l = km3107Loot(def); if (l.stars) st[l.stars] = (st[l.stars] || 0) + 1; } return st; });
-  ok('B02 kule 500 kat ödülü en çok 2★', !Object.keys(b02).some(s => +s > 2), b02);
+  ok('B02 kule 500 kat ödülü yıldızlıysa yalnız 2★', Object.keys(b02).every(s => +s === 2), b02);
   const b03 = await t.evaluate(() => { const L = state.level; state.level = 500; const st = {}; for (let n = 5; n <= 500; n++) { const g = km3163DailyGear({ n, day: n }); if (g && g.stars) st[g.stars] = (st[g.stars] || 0) + 1; } state.level = L; return st; });
-  ok('B03 kule günlük ödülü en çok 2★', !Object.keys(b03).some(s => +s > 2), b03);
+  ok('B03 kule günlük ödülü yıldızlıysa yalnız 2★', Object.keys(b03).every(s => +s === 2), b03);
   const b03b = await t.evaluate(() => ['individual', 'elite', 'world', 'gearvault', 'resvault'].map(k => { const l = km3107Loot({ kind: k, id: 'x' }); return k + ':' + (l.stars || 0); }));
   ok('B03b kişisel/elit/dünya/ekipman/kaynak kasası yıldız vermez', b03b.every(s => s.endsWith(':0')), b03b);
 

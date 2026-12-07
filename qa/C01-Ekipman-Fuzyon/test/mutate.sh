@@ -20,6 +20,8 @@ mut pending "if (!isActive(r)) return { ok: false, code: 'RECIPE_PENDING' };" ""
 mut rollback "io.restore(snap);" ""
 mut replay "if (token && guard.tokens.has(token))" "if (false)"
 mut cap "const DIRECT_STAR_CAP = 2;" "const DIRECT_STAR_CAP = 3;"
+mut no1star "s === 0 || s === DIRECT_STAR_CAP) return loot;" "s <= DIRECT_STAR_CAP) return loot;"
+mut lowtier "const DIRECT_STAR_MIN_TIER = 4;" "const DIRECT_STAR_MIN_TIER = 1;"
 mut legacy2 "'turuncu', 'kirmizi', 'kirmizi', 'pembe'" "'turuncu', 'turuncu', 'kirmizi', 'pembe'"
 mut openparam "errs.push(r.id + ':active-with-open-parameter');" ""
 echo "mutants killed=$pass survived=$fail"; rm -rf "$T"; [ $fail -eq 0 ]

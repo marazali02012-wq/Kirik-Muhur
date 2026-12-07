@@ -73,18 +73,20 @@ test('renk ekseni: eski kayıtlar türetilir, yazılmaz', () => {
 test('eski 4★/5★ eşya silinmez/düşürülmez (salt okuma)', () => {
   const d = { rarity: 5, stars: 5, tier: 22 };
   assert.equal(C.starsOf(d), 5);
-  assert.equal(C.clampDirect(d, 'legacy-read') !== d, true, 'clampDirect yalnız ödül üretim yolunda kullanılır');
+  
   assert.equal(d.stars, 5, 'kaynak nesne değişmez');
 });
 
-test('doğrudan ödül sınırı: 3–5★ → 2★, ≤2★ aynen', () => {
-  for (const s of [3, 4, 5]) {
-    const r = C.clampDirect({ rarity: 5, stars: s }, 'boss:b3');
-    assert.equal(r.stars, 2); assert.equal(r.c01Clamped.from, s);
+test('doğrudan ödül: yalnız 2★; 1★ ve 3–5★ → 2★ (K4+), K<4 → 0★ Kadim', () => {
+  for (const s of [1, 3, 4, 5]) {
+    const r = C.clampDirect({ rarity: 5, stars: s, tier: 10 }, 'boss:b3');
+    assert.equal(r.stars, 2); assert.equal(r.c01Clamped.from, s); assert.equal(r.rarity, 5);
   }
-  for (const s of [0, 1, 2]) { const o = { rarity: 5, stars: s }; assert.equal(C.clampDirect(o, 'x'), o); }
+  const low = C.clampDirect({ rarity: 5, stars: 1, tier: 3 }, 'boss:b1');
+  assert.equal(low.stars, 0, 'K3 kademesinde 2★ yasal değil; 1★ verilmez'); assert.equal(low.rarity, 5);
+  for (const s of [0, 2]) { const o = { rarity: 5, stars: s, tier: 8 }; assert.equal(C.clampDirect(o, 'x'), o); }
+  const src = { rarity: 5, stars: 4, tier: 12 }; C.clampDirect(src, 'x'); assert.equal(src.stars, 4, 'kaynak nesne değişmez');
 });
-
 test('GREEN: 5 kırmızı 2★ → 1 kırmızı 3★, tek makbuz, ödeme', () => {
   const w = world(); const ids = [1, 2, 3, 4, 5].map(() => w.add(red2()));
   const r = C.fuse('red2_red3', ids, w.ctx, w.io, guard(), 't1');

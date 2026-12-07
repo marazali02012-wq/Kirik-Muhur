@@ -19,42 +19,48 @@ test.after(async () => {
   await H.pool.end();
 });
 
-test('S01 loot_roll: zorlanmış en yüksek zar (B1/B2/B3, Sv150 ve Sv500) en çok 2★', async () => {
+test('S01 loot_roll: zorlanmış en yüksek zar (B1/B2/B3, Sv35–500) yıldızlıysa yalnız 2★', async () => {
   const r = await owner(`select d, lv, (km_private.loot_roll(d, 'loot-v1', lv, null, array[0,0,0.99999,0.99999,0.5,0.5,0.5,0.5]::numeric[])->'gear') g
     from unnest(array['b1','b2','b3']) d, unnest(array[35,150,300,500]) lv`);
-  const bad = r.rows.filter((x) => x.g && +x.g.stars > 2);
+  const bad = r.rows.filter((x) => x.g && +x.g.stars !== 2);
   assert.equal(r.rows.every((x) => x.g && x.g.rarity === 5), true);
   assert.deepEqual(bad.map((x) => [x.d, x.lv, x.g.stars]), []);
   const two = r.rows.filter((x) => +x.g.stars === 2).length;
   assert.ok(two > 0, 'kırmızı 2★ hâlâ düşebilmeli');
 });
 
-test('S02 loot_roll: 20000 rastgele zar, Sv500 B3 — 3★+ yok, Kadim oranı değişmez', async () => {
+test('S02 loot_roll: 20000 rastgele zar, Sv500 B3 — 1★ ve 3★+ yok', async () => {
   const r = await owner(`select (g->>'stars')::int s, (g->>'rarity')::int rar, count(*)::int n from (
      select km_private.loot_roll('b3', 'loot-v1', 500, null, array[random(),random(),random(),random(),random(),random(),random(),random()]::numeric[])->'gear' g
      from generate_series(1, 20000)) x where g is not null group by 1, 2`);
   const max = Math.max(...r.rows.map((x) => x.s));
   assert.ok(max <= 2, 'en yüksek yıldız ' + max);
+  assert.equal(r.rows.filter((x) => x.s === 1).length, 0, '1★ düşmemeli');
 });
 
-test('S02b aynı 5000 zar: özgün 0004 fonksiyonuna göre yalnız yıldız = min(özgün, 2); yuva/kademe/nadirlik/altın/malzeme aynı', async () => {
+test('S02b aynı 5000 zar: özgün 0004 fonksiyonuna göre yalnız yıldız: 0★ aynı, yıldızlı → 2★ (K<4 → 0★); yuva/kademe/nadirlik/altın/malzeme aynı', async () => {
   const fs = require('fs'), path = require('path');
   const src = fs.readFileSync(path.join(__dirname, '../../../online/supabase/migrations/20261206000004_boss.sql'), 'utf8');
   const i = src.indexOf('create or replace function km_private.loot_roll'), j = src.indexOf('end $$;', i) + 'end $$;'.length;
   await owner(src.slice(i, j).replace('km_private.loot_roll(', 'km_private.loot_roll_c01_orig('));
   try {
     const r = await owner(`with u as (select g, array[0, random(), random(), random(), random(), random(), random(), random()]::numeric[] a from generate_series(1, 5000) g),
-        lv as (select unnest(array[35, 150, 300, 500]) l)
+        lv as (select unnest(array[11, 16, 35, 150, 300, 500]) l)
       select l, km_private.loot_roll('b3', 'loot-v1', l, null, a) p, km_private.loot_roll_c01_orig('b3', 'loot-v1', l, null, a) o from u, lv`);
     let diff = 0, clamped = 0;
     for (const { p, o } of r.rows) {
       const exp = JSON.parse(JSON.stringify(o));
-      if (exp.gear && exp.gear.stars > 2) { exp.gear.stars = 2; clamped++; }
+      if (exp.gear && exp.gear.stars > 0 && exp.gear.stars !== 2) { exp.gear.stars = exp.gear.tier >= 4 ? 2 : 0; clamped++; }
       if (JSON.stringify(exp) !== JSON.stringify(p)) diff++;
     }
     assert.equal(diff, 0);
     assert.ok(clamped > 0, 'özgün fonksiyon 3★+ üretmeli (RED kanıtı): ' + clamped);
   } finally { await owner('drop function if exists km_private.loot_roll_c01_orig(text, text, integer, text[], numeric[])'); }
+});
+
+test('S01b düşük kademe: Sv16 (K4) 1★ zarı → 2★; Sv11 (K3) → yıldızsız Kadim', async () => {
+  const r = await owner(`select lv, (km_private.loot_roll('b3', 'loot-v1', lv, null, array[0,0,0.99999,0,0.5,0.5,0.5,0.5]::numeric[])->'gear') g from unnest(array[11,16]) lv order by lv`);
+  assert.deepEqual(r.rows.map((x) => [x.lv, x.g.tier, x.g.rarity, x.g.stars]), [[11, 3, 5, 0], [16, 4, 5, 2]]);
 });
 
 test('S03 parça üretimi: 3★ doğrudan üretim reddedilir, 2★ çalışır, tüketim yok', async () => {
@@ -86,6 +92,16 @@ test('S04 garanti (pity): Sv400 karakterde garanti eşyası en çok 2★', async
   assert.equal(items.length, 1, 'garanti bir eşya vermeli');
   assert.equal(items[0].attrs.stars, 2);
   assert.equal(items[0].attrs.source, 'pity');
+});
+
+test('S06 3★+ parçalar silinmez: üretim reddi parça sayısını değiştirmez, kayıt kalır', async () => {
+  await model({ enabled: true, fragment_n: 2, pity_runs: null });
+  const u = await newUser(); const c = await newChar(u); await level(c, 500);
+  await rpc(u, 'km_gear_target_set', [c, 'helm', idem()]);
+  await owner(`insert into public.km_gear_fragment(character_id, star, count) values ($1, 3, 7), ($1, 4, 4), ($1, 5, 2)`, [c]);
+  for (const s of [3, 4, 5]) await rejects(rpc(u, 'km_gear_fragment_craft', [c, s, idem()]), /KM_LOCKED/);
+  const left = (await owner('select star, count from public.km_gear_fragment where character_id=$1 order by star', [c])).rows.map((x) => [x.star, x.count]);
+  assert.deepEqual(left, [[3, 7], [4, 4], [5, 2]]);
 });
 
 test('S05 eski kazanılmış 3–5★ eşyalara dokunulmaz', async () => {
