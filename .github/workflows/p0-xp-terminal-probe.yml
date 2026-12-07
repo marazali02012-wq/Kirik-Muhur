@@ -57,8 +57,25 @@ jobs:
         run: |
           python3 -m pip install --user playwright
           python3 -m playwright install --with-deps chromium
-      - name: XP terminal failure probe
-        run: python3 qa/P0-T01-XP-Terminal/probe.py /tmp/km-timeout/after.html /tmp/km-timeout/evidence ${{ matrix.width }}
+      - name: Build guarded XP candidate
+        run: |
+          python3 qa/P0-T01-XP-Terminal/patch.py /tmp/km-timeout/after.html /tmp/km-timeout/xp.html
+          sha256sum /tmp/km-timeout/xp.html | tee /tmp/km-timeout/evidence/candidate.sha256
+          mkdir -p /tmp/km-timeout/evidence/red /tmp/km-timeout/evidence/green
+      - name: XP terminal RED and GREEN with exact retry
+        run: |
+          set +e
+          python3 qa/P0-T01-XP-Terminal/probe.py /tmp/km-timeout/after.html /tmp/km-timeout/evidence/red ${{ matrix.width }}
+          rc=$?
+          set -e
+          test "$rc" -eq 1
+          python3 -c 'import json;d=json.load(open("/tmp/km-timeout/evidence/red/result.json"));assert d["safe"] is False and d["passed"] is False and not d.get("exception") and d["after"]["aborts"]>0 and not d["errors"]'
+          python3 qa/P0-T01-XP-Terminal/probe.py /tmp/km-timeout/xp.html /tmp/km-timeout/evidence/green ${{ matrix.width }} candidate
+          python3 -c 'import json;d=json.load(open("/tmp/km-timeout/evidence/green/result.json"));assert d["passed"] is True and d["retry_passed"] is True and not d["errors"]'
+      - name: Non-XP boss regression
+        run: |
+          mkdir -p /tmp/km-timeout/evidence/boss
+          python3 qa/P0-T01-Boss-Ack/browser.py /tmp/km-timeout/xp.html /tmp/km-timeout/evidence/boss ${{ matrix.width }}
       - name: Preserve evidence
         if: always()
         uses: actions/upload-artifact@v4
