@@ -1,0 +1,12 @@
+--- online/test/foundation.test.js	2026-12-06 23:41:07.999244439 +0000
++++ test/foundation.test.js	2026-12-07 05:07:44.061934947 +0000
+@@ -15,7 +15,8 @@
+     from pg_class c join pg_namespace n on n.oid = c.relnamespace
+     where n.nspname = 'public' and c.relname like 'km\\_%' and c.relkind = 'r'`);
+   // 0001–0003: 13 tablo; 0004 (boss): +8 tablo; 0005 (V29 sıralama): +3. Yeni tablo eklenince bu liste bilinçli güncellenir.
+-  assert.equal(t.rows.length, 26);                                              // +2: km_gear_fragment, km_loot_pity (0007)
++  assert.equal(t.rows.length, 30);                                              // +2: km_gear_fragment, km_loot_pity (0007)
++  for (const n of ['km_comp_item', 'km_comp_state', 'km_consumable', 'km_comp_ledger']) assert.ok(t.rows.some((r) => r.relname === n), n);   // +4: C06 adayı
+   for (const n of ['km_gear_fragment', 'km_loot_pity']) assert.ok(t.rows.some((r) => r.relname === n), n);
+   for (const n of ['km_rank_season', 'km_rank_snapshot', 'km_rank_claim']) assert.ok(t.rows.some((r) => r.relname === n), n);
+   for (const n of ['km_boss_region', 'km_boss_catalog', 'km_boss_loot', 'km_vip_entitlement', 'km_boss_admission',

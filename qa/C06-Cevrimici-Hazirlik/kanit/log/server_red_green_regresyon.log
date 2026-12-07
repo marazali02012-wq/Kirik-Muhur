@@ -1,0 +1,34 @@
+### RED: 0001–0008, aday yok
+not ok 1 - C6-S01 sözleşme: sunucu companion yapılandırması istemci KMC05B (C05b) ve KMC04 (C04) değerleriyle birebir
+not ok 2 - C6-S02 güvenlik: RLS, istemci tablo yazamaz, özel fonksiyon kapalı, anon RPC yok, B kullanıcısı A’yı okuyamaz/değiştiremez
+not ok 3 - C6-S03 dükkân: kutu günde 1/haftada 5, kristal günde 3; fiyat u·birim(Sv) sunucu altınından; yetersiz altında kısmi sonuç yok
+not ok 4 - C6-S04 VIP haftalık Çiftlik Kartı: VIP yalnız sunucudan; haftada VIP0 2, VIP4 3, VIP7 4, VIP10 5 (VIP15 → 10 tablosu)
+not ok 5 - C6-S05 idempotency: aynı anahtar aynı makbuz (çift ücret yok), başka argümanla aynı anahtar çatışma
+not ok 6 - C6-S06 eşya kuralları: tak/çıkar/yuva kilidi, geliştirme maliyeti, yıldız ve nadirlik füzyonu, ayrıştırma (takılı korunur)
+not ok 7 - C6-S07 binek ekipmanı: Ay Kristali + altın, yuva kilidi, maliyet basamağı, en üst seviye
+not ok 8 - C6-S08 boss zaferi: gerçek km_boss_fight_finish → km_loot_log tetikleyicisi; ödül aynı makbuzla defterde; şans 0 → yok; çanta dolu → öz
+not ok 9 - C6-S09 yarış: aynı karaktere eşzamanlı 6 kutu isteği (farklı anahtar) → tam 1 başarı, tek ücret; eşzamanlı aynı anahtar → tek makbuz
+# pass 0
+# fail 9
+### GREEN: aday uygulandı
+ok 1 - C6-S01 sözleşme: sunucu companion yapılandırması istemci KMC05B (C05b) ve KMC04 (C04) değerleriyle birebir
+ok 2 - C6-S02 güvenlik: RLS, istemci tablo yazamaz, özel fonksiyon kapalı, anon RPC yok, B kullanıcısı A’yı okuyamaz/değiştiremez
+ok 3 - C6-S03 dükkân: kutu günde 1/haftada 5, kristal günde 3; fiyat u·birim(Sv) sunucu altınından; yetersiz altında kısmi sonuç yok
+ok 4 - C6-S04 VIP haftalık Çiftlik Kartı: VIP yalnız sunucudan; haftada VIP0 2, VIP4 3, VIP7 4, VIP10 5 (VIP15 → 10 tablosu)
+ok 5 - C6-S05 idempotency: aynı anahtar aynı makbuz (çift ücret yok), başka argümanla aynı anahtar çatışma
+ok 6 - C6-S06 eşya kuralları: tak/çıkar/yuva kilidi, geliştirme maliyeti, yıldız ve nadirlik füzyonu, ayrıştırma (takılı korunur)
+ok 7 - C6-S07 binek ekipmanı: Ay Kristali + altın, yuva kilidi, maliyet basamağı, en üst seviye
+ok 8 - C6-S08 boss zaferi: gerçek km_boss_fight_finish → km_loot_log tetikleyicisi; ödül aynı makbuzla defterde; şans 0 → yok; çanta dolu → öz
+ok 9 - C6-S09 yarış: aynı karaktere eşzamanlı 6 kutu isteği (farklı anahtar) → tam 1 başarı, tek ücret; eşzamanlı aynı anahtar → tek makbuz
+# pass 9
+# fail 0
+### REGRESYON: mevcut online/test/*.test.js aday ile
+not ok 63 - N05 yetki denetimi: tüm km tablolarında RLS açık, istemciye yazma yetkisi yok, definer fonksiyonlarda sabit search_path
+# tests 102
+# pass 101
+# fail 1
+### GERİ ALMA: down + testlerin tekrar başarısız olması; 0001–0008 nesneleri yerinde
+# pass 0
+# fail 9
+4
+GREEN_EXIT=0 REGRESSION_EXIT=0
