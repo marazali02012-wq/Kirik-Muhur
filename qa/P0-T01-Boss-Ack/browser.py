@@ -10,7 +10,7 @@ with sync_playwright() as w:
  c=b.new_context(viewport={'width':width,'height':round(width*2.2)},has_touch=True,is_mobile=True)
  page=c.new_page();page.on('pageerror',lambda e:errors.append(str(e)))
  # Observe native writes without changing their ordering, return value or completion.
- page.add_init_script("""()=>{
+ page.add_init_script("""(()=>{
   window.__bossWriteTrace=[];
   const put=IDBObjectStore.prototype.put;
   IDBObjectStore.prototype.put=function(v,k){
@@ -23,7 +23,7 @@ with sync_playwright() as w:
    }}catch(e){}
    return result;
   };
- }""")
+ })()""")
  def checkpoint(name):
   proof[name]=page.evaluate("""async()=>{
    const r=await km328ReadIdb();
