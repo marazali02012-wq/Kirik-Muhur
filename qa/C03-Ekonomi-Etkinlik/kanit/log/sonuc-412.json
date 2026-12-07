@@ -1,0 +1,551 @@
+{
+ "html": "c03.html",
+ "W": 412,
+ "base": false,
+ "gecti": 25,
+ "kaldi": 0,
+ "R": [
+  {
+   "id": "E01 C03 modülü yüklü; açılışta hata yok",
+   "pass": true,
+   "d": {
+    "errs": []
+   }
+  },
+  {
+   "id": "E02 Sv14 kilitli (0 tur), Sv30 her gün 20 tur; aynı tür art arda yok, tür tavanı aşılmıyor, aynı gün aynı liste, günler farklı",
+   "pass": true,
+   "d": {
+    "sv14": 0,
+    "lens": [
+     20
+    ],
+    "bad": [],
+    "det": true,
+    "diff": 59
+   }
+  },
+  {
+   "id": "E03 20 tur gerçek işlemlerle tamamlandı (av/boss/eritme/yükseltme/mücevher/füzyon)",
+   "pass": true,
+   "d": {
+    "fail": null,
+    "kinds": "fusion,forge,smelt,hunt,forge,hunt,smelt,boss,hunt,gem,hunt,boss,hunt,forge,smelt,forge,smelt,hunt,gem,boss",
+    "n": 20
+   }
+  },
+  {
+   "id": "E03b her tur ödülü: altın ⌊u/2⌋ (u=50+⌊Sv/5⌋; Sv30→28) cüzdanda birebir, XP 95·Sv·0,06 (Sv30→171); aktiflik +5 → 100",
+   "pass": true,
+   "d": [
+    {
+     "i": 0,
+     "k": "fusion",
+     "drv": true,
+     "p": 1,
+     "g": 1,
+     "ok": true,
+     "gold": 28,
+     "gExp": 28,
+     "xExp": 171,
+     "dc": 28,
+     "xp": 171,
+     "act": 5,
+     "early": "progress"
+    },
+    {
+     "i": 1,
+     "k": "forge",
+     "drv": true,
+     "p": 1,
+     "g": 1,
+     "ok": true,
+     "gold": 28,
+     "gExp": 28,
+     "xExp": 171,
+     "dc": 28,
+     "xp": 171,
+     "act": 10,
+     "early": null
+    },
+    {
+     "i": 2,
+     "k": "smelt",
+     "drv": true,
+     "p": 1,
+     "g": 1,
+     "ok": true,
+     "gold": 28,
+     "gExp": 28,
+     "xExp": 171,
+     "dc": 28,
+     "xp": 171,
+     "act": 15,
+     "early": null
+    },
+    {
+     "i": 19,
+     "k": "boss",
+     "drv": true,
+     "p": 1,
+     "g": 1,
+     "ok": true,
+     "gold": 28,
+     "gExp": 28,
+     "xExp": 171,
+     "dc": 28,
+     "xp": 171,
+     "act": 100,
+     "early": null
+    }
+   ]
+  },
+  {
+   "id": "E03c ilerleme yokken teslim reddedilir",
+   "pass": true,
+   "d": {
+    "i": 0,
+    "k": "fusion",
+    "drv": true,
+    "p": 1,
+    "g": 1,
+    "ok": true,
+    "gold": 28,
+    "gExp": 28,
+    "xExp": 171,
+    "dc": 28,
+    "xp": 171,
+    "act": 5,
+    "early": "progress"
+   }
+  },
+  {
+   "id": "E03d 20/20 sonrası teslim \"done\", olay ilerletmez",
+   "pass": true,
+   "d": {
+    "i": 20,
+    "turn": "done",
+    "hunt": false
+   }
+  },
+  {
+   "id": "E04 yanlış tür tur ilerletmez; 2 değiştirme hakkı, 3. reddedilir; ilerleme varsa değiştirme yok; liste kuralı korunur",
+   "pass": true,
+   "d": {
+    "k": "fusion",
+    "other": "hunt",
+    "wrong": false,
+    "p0": 0,
+    "r1": true,
+    "k1": "gem",
+    "okNote": true,
+    "r4": "progress",
+    "r2": true,
+    "r3": "limit",
+    "adj": false
+   }
+  },
+  {
+   "id": "E05 sandık: kapalı tüketici (Tilki Evrim Özü) reddedilir; Geliştirme Taşı +1, ❖ +10; ikinci kez alınamaz; Tilki açılınca 20. tur sandığı +2",
+   "pass": true,
+   "d": {
+    "choices": [
+     "upgrade_stone",
+     "wing_essence"
+    ],
+    "bad": "material",
+    "ok": true,
+    "stone": 1,
+    "dust": 10,
+    "again": "claimed",
+    "choices2": [
+     "upgrade_stone",
+     "wing_essence",
+     "pet_evo"
+    ],
+    "pet": 2,
+    "b": true
+   }
+  },
+  {
+   "id": "E06 aktiflik 25/50/75/100: altın u·(1+2+2+3)=8u, ❖ 38; tekrar alınamaz",
+   "pass": true,
+   "d": {
+    "u": 56,
+    "exp": 448,
+    "r": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "gold": 448,
+    "dust": 38,
+    "again": "claimed"
+   }
+  },
+  {
+   "id": "E07 dükkan: taş 8u altın, günde 5 (6. kota), toz takası 2u toz, Tilki özü tüketici kapalıyken satılmaz, açıkken günde 1, yetersiz altın reddedilir",
+   "pass": true,
+   "d": {
+    "u": 56,
+    "buys": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     "quota"
+    ],
+    "paid": 2240,
+    "stone": 5,
+    "dust": true,
+    "dustPaid": 112,
+    "pet": "consumer",
+    "pet2": true,
+    "pet3": "quota",
+    "fly": true,
+    "flyN": 1,
+    "poor": "funds"
+   }
+  },
+  {
+   "id": "E08 VIP: istemci VIP0; kural ölçümü taş kotası 5/6/7/8/8; kayıtta VIP alanı yok",
+   "pass": true,
+   "d": {
+    "real": 0,
+    "cap": [
+     5,
+     6,
+     7,
+     8,
+     8
+    ],
+    "field": []
+   }
+  },
+  {
+   "id": "E09 Etkinlik › Günlük (mevcut görev/av listesi korunur) › Günlük 20 Tur kartı gerçek dokunuşla açılır; 20 satır; taşma yok; düğmeler ≥44 px",
+   "pass": true,
+   "d": {
+    "u1": {
+     "s": true,
+     "li": 20,
+     "cur": "fusion"
+    },
+    "g1": {
+     "ow": true,
+     "small": [],
+     "n": 12
+    }
+   }
+  },
+  {
+   "id": "E09b Pazar › Dükkan gerçek dokunuşla açılır; 6 ürün; AL düğmesi Uçan Ayakkabı için 1u altın düşer; taşma yok",
+   "pass": true,
+   "d": {
+    "u2": {
+     "s": true,
+     "rows": [
+      "stone_g:true",
+      "stone_d:true",
+      "wing:true",
+      "pet:false",
+      "mount:false",
+      "fly:true"
+     ]
+    },
+    "paid": 56,
+    "u9": 56,
+    "g2": {
+     "ow": true,
+     "small": [],
+     "n": 8
+    }
+   }
+  },
+  {
+   "id": "E09c Ödüller sekmesi: mevcut km204 listesi ve \"Tümünü al\" korunur, altına C03 bölümü eklenir; iki düğme gerçek dokunuşla günlük girişi (km3131) ve 7 gün 1. adımı alır",
+   "pass": true,
+   "d": {
+    "u3": {
+     "p": true,
+     "old": true,
+     "src": [
+      "l7"
+     ]
+    },
+    "k0": {
+     "claimed": [],
+     "l7": 0
+    },
+    "k1": {
+     "claimed": [
+      "hunt",
+      "boss",
+      "login",
+      "d40"
+     ],
+     "l7": 1,
+     "left": 0
+    },
+    "g3": {
+     "ow": true,
+     "small": [],
+     "n": 2
+    }
+   }
+  },
+  {
+   "id": "E09d Takvim: mevcut km205 takvimi korunur, altına 5 gerçek sıfırlama satırı eklenir; taşma yok",
+   "pass": true,
+   "d": {
+    "u4": {
+     "p": true,
+     "rows": 5,
+     "km205": true
+    },
+    "g4": {
+     "ow": true,
+     "small": [],
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": "E10 kayıt yazılamazsa tur teslimi geri alınır (altın/XP/tur değişmez)",
+   "pass": true,
+   "d": {
+    "why": "save",
+    "dc": 0,
+    "dx": 0,
+    "i": 0
+   }
+  },
+  {
+   "id": "E11 yeniden yüklemede 20 tur, dükkan kotası ve 7 gün ilerlemesi korunur",
+   "pass": true,
+   "d": {
+    "pre": {
+     "ok": true,
+     "sv": true,
+     "i": 1,
+     "buy": "{}",
+     "l7": 0,
+     "ls": 1
+    },
+    "post": {
+     "i": 1,
+     "buy": "{}",
+     "l7": 0,
+     "ls": 1,
+     "idb": false
+    }
+   }
+  },
+  {
+   "id": "E11b kurcalanmış kayıt: ardışık aynı tür listesi, taşan tur/ilerleme, erken sandık/aktiflik, gelecek tarih ve negatif kota süzülür",
+   "pass": true,
+   "d": {
+    "list": 0,
+    "i": 0,
+    "chest": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "act": 0,
+    "got": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "l7": {
+     "n": 0,
+     "last": -1
+    },
+    "mon": 0,
+    "buy": {},
+    "hist": 0,
+    "rec": 0
+   }
+  },
+  {
+   "id": "E12 kaçırılan tur: gün1'de gün0 için 17; gün3'te yalnız gün1–2 (20+20), gün0 süresi geçti; %50 altın/XP birebir; ikinci kez yok; gün5'te yalnız gün3–4",
+   "pass": true,
+   "d": {
+    "first": 0,
+    "m1": [
+     17
+    ],
+    "m3": [
+     [
+      1,
+      20
+     ],
+     [
+      2,
+      20
+     ]
+    ],
+    "rec": true,
+    "recGold": 280,
+    "recXp": 1770,
+    "lv": 31,
+    "recXpExp": 1770,
+    "recExp": 280,
+    "again": "none",
+    "m5": [
+     3,
+     4
+    ],
+    "l7": [
+     [
+      true,
+      "claimed",
+      1
+     ],
+     [
+      true,
+      "claimed",
+      2
+     ],
+     [
+      true,
+      "claimed",
+      3
+     ],
+     [
+      true,
+      "claimed",
+      4
+     ],
+     [
+      true,
+      "claimed",
+      5
+     ],
+     [
+      true,
+      "claimed",
+      6
+     ],
+     [
+      true,
+      "claimed",
+      7
+     ],
+     [
+      true,
+      "claimed",
+      1
+     ]
+    ],
+    "monDays": 28,
+    "mon": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "mon2": "claimed",
+    "nextMon": 1,
+    "clock": "clock"
+   }
+  },
+  {
+   "id": "E12b 7 günlük giriş: günde bir, 7. adımdan sonra döngü 1'e döner",
+   "pass": true,
+   "d": [
+    [
+     true,
+     "claimed",
+     1
+    ],
+    [
+     true,
+     "claimed",
+     2
+    ],
+    [
+     true,
+     "claimed",
+     3
+    ],
+    [
+     true,
+     "claimed",
+     4
+    ],
+    [
+     true,
+     "claimed",
+     5
+    ],
+    [
+     true,
+     "claimed",
+     6
+    ],
+    [
+     true,
+     "claimed",
+     7
+    ],
+    [
+     true,
+     "claimed",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "E12c aylık giriş: 28 gün → 3/7/14/21/28 eşikleri alınır, tekrar yok; yeni ayda sayaç sıfırlanır",
+   "pass": true,
+   "d": {
+    "d": 28,
+    "m": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "n": 1
+   }
+  },
+  {
+   "id": "E12d saat geri alınınca teslim reddedilir",
+   "pass": true,
+   "d": "clock"
+  },
+  {
+   "id": "E12e kayıt ilk kez görüldüğü günden önceki günler geri kazanılamaz (geriye dönük hediye yok)",
+   "pass": true,
+   "d": {
+    "f": 0,
+    "first": true
+   }
+  },
+  {
+   "id": "E13 KM3131 görev/ödül tabloları, av emirleri ve takvim yerinde; cüzdan yalnız \"shop\" yolunu ek tanır",
+   "pass": true,
+   "d": {
+    "tasks": "[[\"hunt\",12,40,40,4],[\"quest\",2,40,50,5],[\"boss\",1,20,60,6]]",
+    "rw": 7,
+    "hunt": 3,
+    "wk": true,
+    "route": true,
+    "badRoute": null
+   }
+  },
+  {
+   "id": "E99 test boyunca sayfa hatası yok",
+   "pass": true,
+   "d": []
+  }
+ ]
+}

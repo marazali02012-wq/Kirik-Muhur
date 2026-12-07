@@ -1,0 +1,2 @@
+FAIL 1.6 boss olmayan bölge (3) para almaz {"a":{"ok":true,"fee":700},"c0":5950,"c":5250}
+SONUC 360 43/44

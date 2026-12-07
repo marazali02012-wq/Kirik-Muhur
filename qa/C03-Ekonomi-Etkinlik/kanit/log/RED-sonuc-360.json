@@ -1,0 +1,230 @@
+{
+ "html": "c02.html",
+ "W": 360,
+ "base": true,
+ "gecti": 1,
+ "kaldi": 24,
+ "R": [
+  {
+   "id": "E01 C03 modülü yüklü; açılışta hata yok",
+   "pass": false,
+   "d": {
+    "errs": []
+   }
+  },
+  {
+   "id": "E02 Sv14 kilitli (0 tur), Sv30 her gün 20 tur; aynı tür art arda yok, tür tavanı aşılmıyor, aynı gün aynı liste, günler farklı",
+   "pass": false,
+   "d": {
+    "err": "Error: page.evaluate: ReferenceError: kmC03 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:36)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+   }
+  },
+  {
+   "id": "E03 20 tur gerçek işlemlerle tamamlandı (av/boss/eritme/yükseltme/mücevher/füzyon)",
+   "pass": false,
+   "d": {
+    "fail": {
+     "i": 0,
+     "cur": {
+      "err": "Error: page.evaluate: ReferenceError: kmC03 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:19)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+     }
+    },
+    "kinds": "",
+    "n": 0
+   }
+  },
+  {
+   "id": "E03b her tur ödülü: altın ⌊u/2⌋ (u=50+⌊Sv/5⌋; Sv30→28) cüzdanda birebir, XP 95·Sv·0,06 (Sv30→171); aktiflik +5 → 100",
+   "pass": false,
+   "d": []
+  },
+  {
+   "id": "E03c ilerleme yokken teslim reddedilir",
+   "pass": false
+  },
+  {
+   "id": "E03d 20/20 sonrası teslim \"done\", olay ilerletmez",
+   "pass": false,
+   "d": {
+    "err": "Error: page.evaluate: ReferenceError: kmC03 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:19)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+   }
+  },
+  {
+   "id": "E04 yanlış tür tur ilerletmez; 2 değiştirme hakkı, 3. reddedilir; ilerleme varsa değiştirme yok; liste kuralı korunur",
+   "pass": false,
+   "d": {
+    "err": "Error: page.evaluate: ReferenceError: kmC03 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:95)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+   }
+  },
+  {
+   "id": "E05 sandık: kapalı tüketici (Tilki Evrim Özü) reddedilir; Geliştirme Taşı +1, ❖ +10; ikinci kez alınamaz; Tilki açılınca 20. tur sandığı +2",
+   "pass": false,
+   "d": {
+    "err": "Error: page.evaluate: ReferenceError: kmC03 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:83)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+   }
+  },
+  {
+   "id": "E06 aktiflik 25/50/75/100: altın u·(1+2+2+3)=8u, ❖ 38; tekrar alınamaz",
+   "pass": false,
+   "d": {
+    "err": "Error: page.evaluate: ReferenceError: kmC03 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:19)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+   }
+  },
+  {
+   "id": "E07 dükkan: taş 8u altın, günde 5 (6. kota), toz takası 2u toz, Tilki özü tüketici kapalıyken satılmaz, açıkken günde 1, yetersiz altın reddedilir",
+   "pass": false,
+   "d": {
+    "err": "Error: page.evaluate: ReferenceError: kmC03 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:24)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+   }
+  },
+  {
+   "id": "E08 VIP: istemci VIP0; kural ölçümü taş kotası 5/6/7/8/8; kayıtta VIP alanı yok",
+   "pass": false,
+   "d": {
+    "err": "Error: page.evaluate: ReferenceError: kmC03 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:35)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+   }
+  },
+  {
+   "id": "E09 Etkinlik › Günlük (mevcut görev/av listesi korunur) › Günlük 20 Tur kartı gerçek dokunuşla açılır; 20 satır; taşma yok; düğmeler ≥44 px",
+   "pass": false,
+   "d": {
+    "u1": {
+     "s": false,
+     "li": 0
+    },
+    "g1": {
+     "ow": true,
+     "small": [],
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": "E09b Pazar › Dükkan gerçek dokunuşla açılır; 6 ürün; AL düğmesi Uçan Ayakkabı için 1u altın düşer; taşma yok",
+   "pass": false,
+   "d": {
+    "u2": {
+     "s": false,
+     "rows": []
+    },
+    "paid": 0,
+    "u9": {
+     "err": "Error: page.evaluate: ReferenceError: kmC03 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:1)\n    at eval (<anonymous>)\n    at UtilityScript.evaluate (<anonymous>:311:30)\n    at UtilityScript.<anonymous> (<anonymous>:"
+    },
+    "g2": {
+     "ow": true,
+     "small": [],
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": "E09c Ödüller sekmesi: mevcut km204 listesi ve \"Tümünü al\" korunur, altına C03 bölümü eklenir; iki düğme gerçek dokunuşla günlük girişi (km3131) ve 7 gün 1. adımı alır",
+   "pass": false,
+   "d": {
+    "u3": {
+     "p": false,
+     "old": true,
+     "src": []
+    },
+    "k0": {
+     "err": "Error: page.evaluate: ReferenceError: kmC03 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:60)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    },
+    "k1": {
+     "err": "Error: page.evaluate: ReferenceError: kmC03 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:60)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    },
+    "g3": {
+     "ow": true,
+     "small": [],
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": "E09d Takvim: mevcut km205 takvimi korunur, altına 5 gerçek sıfırlama satırı eklenir; taşma yok",
+   "pass": false,
+   "d": {
+    "u4": {
+     "p": false,
+     "rows": 0,
+     "km205": true
+    },
+    "g4": {
+     "ow": true,
+     "small": [],
+     "n": 0
+    }
+   }
+  },
+  {
+   "id": "E10 kayıt yazılamazsa tur teslimi geri alınır (altın/XP/tur değişmez)",
+   "pass": false,
+   "d": {
+    "err": "Error: page.evaluate: ReferenceError: kmC03 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:40)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+   }
+  },
+  {
+   "id": "E11 yeniden yüklemede 20 tur, dükkan kotası ve 7 gün ilerlemesi korunur",
+   "pass": false,
+   "d": {
+    "pre": {
+     "err": "Error: page.evaluate: ReferenceError: kmC03 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:20)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    },
+    "post": {
+     "err": "Error: page.evaluate: ReferenceError: kmC03 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:20)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    }
+   }
+  },
+  {
+   "id": "E11b kurcalanmış kayıt: ardışık aynı tür listesi, taşan tur/ilerleme, erken sandık/aktiflik, gelecek tarih ve negatif kota süzülür",
+   "pass": false,
+   "d": {
+    "err": "Error: page.evaluate: ReferenceError: kmC03 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:21)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+   }
+  },
+  {
+   "id": "E12 kaçırılan tur: gün1'de gün0 için 17; gün3'te yalnız gün1–2 (20+20), gün0 süresi geçti; %50 altın/XP birebir; ikinci kez yok; gün5'te yalnız gün3–4",
+   "pass": false,
+   "d": {
+    "err": "Error: page.evaluate: ReferenceError: kmC03 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:2:32)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+   }
+  },
+  {
+   "id": "E12b 7 günlük giriş: günde bir, 7. adımdan sonra döngü 1'e döner",
+   "pass": false
+  },
+  {
+   "id": "E12c aylık giriş: 28 gün → 3/7/14/21/28 eşikleri alınır, tekrar yok; yeni ayda sayaç sıfırlanır",
+   "pass": false,
+   "d": {}
+  },
+  {
+   "id": "E12d saat geri alınınca teslim reddedilir",
+   "pass": false
+  },
+  {
+   "id": "E12e kayıt ilk kez görüldüğü günden önceki günler geri kazanılamaz (geriye dönük hediye yok)",
+   "pass": false,
+   "d": {
+    "err": "Error: page.evaluate: ReferenceError: kmC03 is not defined\n    at eval (eval at evaluate (:311:30), <anonymous>:1:69)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+   }
+  },
+  {
+   "id": "E13 KM3131 görev/ödül tabloları, av emirleri ve takvim yerinde; cüzdan yalnız \"shop\" yolunu ek tanır",
+   "pass": false,
+   "d": {
+    "tasks": "[[\"hunt\",12,40,40,4],[\"quest\",2,40,50,5],[\"boss\",1,20,60,6]]",
+    "rw": 7,
+    "hunt": 3,
+    "wk": true,
+    "route": false,
+    "badRoute": null
+   }
+  },
+  {
+   "id": "E99 test boyunca sayfa hatası yok",
+   "pass": true,
+   "d": []
+  }
+ ]
+}

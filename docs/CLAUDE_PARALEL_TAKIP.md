@@ -16,8 +16,14 @@ Devir: ChatGPT `handoff/claude-v30-20261207` @ `db98ca69`. P0 ChatGPT'de; Claude
 | C02 Kişisel Boss Sv20–500 (Peri hariç), bölge filtresi | İZOLE TEST GEÇTİ · KABUL BEKLİYOR | G05/G10; görsel denetim hatası bulundu ve düzeltildi |
 | C02 Sv500 ve Peri100 ganimeti (K24, K25–K28) | İZOLE TEST GEÇTİ · KABUL BEKLİYOR | O-C02-P1 eşikleri aday; sunucu adayı RED 1/5 → GREEN 5/5, paket 102/102 |
 | C02 Yeni boss modelleri / özgün haritalar | AÇIK | mevcut görseller dönüşümlü; varlık işi ayrı |
-| C03 Ekonomi ve etkinlik | AÇIK | — |
-| C04 XP ve yoldaş | AÇIK | — |
-| C05 Online/lonca hazırlık | AÇIK | — |
+| C03 Günlük 20 tur, 20 tur aktifliği, seçmeli sandık (yalnız tüketicisi açık malzeme) | İZOLE TEST GEÇTİ · KABUL BEKLİYOR | [RAPOR](../qa/C03-Ekonomi-Etkinlik/RAPOR.md); Chromium 25/25 × 320/360/393/412; taban RED 24/25 KALDI; HTML `2308856f…` |
+| C03 7 günlük ve aylık giriş, kaçırılan turu geri kazanma (2 gün, %50) | İZOLE TEST GEÇTİ · KABUL BEKLİYOR | E12 zaman testleri; değerler ADAY O-C03-P1/P5 |
+| C03 Dükkân (oyun içi altın/toz, kota; VIP kotası yalnız sunucu kuralı) | İZOLE TEST GEÇTİ · KABUL BEKLİYOR | E07/E08/E09b; ödeme ve VIP satışı yok |
+| C03 Etkinlik ekranına ödül ve takvim bölümleri (mevcut KM3131/km204/km205 korunur) | İZOLE TEST GEÇTİ · KABUL BEKLİYOR | E09c/E09d, E13; görsel denetim 3 bulgu düzeltildi |
+| C03 Ekonomi simülasyonu 7/30/90 gün, F2P–VIP, toz fazlası, kapı özü dengesi | İZOLE TEST GEÇTİ | [sim](../qa/C03-Ekonomi-Etkinlik/sim/sonuc_c03.md); ilk değerler %90 taşıyordu → u birimiyle %4–15 |
+| C03 Sunucu doğrulaması (20 tur makbuzu, dükkân/VIP kotası) | AÇIK | O-C03-S1 |
+| C03 E11 yeniden yükleme tek gözlem (320 px) | AÇIK | O-C03-T1; 36 stres döngüsü 0 kayıp, kök neden doğrulanmadı |
+| C04 XP, çevrim dışı çiftlik, iksir, zindan gelişimi | AÇIK | sırada |
+| C05 Pet, binek, kanat, evrim, beceriler | AÇIK | sırada |
 
 Fiziksel Android, bulut Supabase ve iki cihaz testleri: **yok / BEKLİYOR**.

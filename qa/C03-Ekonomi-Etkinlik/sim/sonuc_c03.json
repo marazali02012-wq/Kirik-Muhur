@@ -1,0 +1,3079 @@
+{
+ "kaynak": {
+  "COIN_KILL": 8.12,
+  "DUST_KILL": 0.885
+ },
+ "KMC03": {
+  "v": 1,
+  "d20Lv": 15,
+  "rounds": 20,
+  "chestAt": [
+   5,
+   10,
+   15,
+   20
+  ],
+  "reroll": 2,
+  "kinds": {
+   "hunt": {
+    "n": "Yaratık avla",
+    "goal": 8,
+    "cap": 7,
+    "icon": "⚔"
+   },
+   "boss": {
+    "n": "Boss veya zindan zaferi",
+    "goal": 1,
+    "cap": 3,
+    "icon": "♛"
+   },
+   "smelt": {
+    "n": "Ekipman erit",
+    "goal": 1,
+    "cap": 4,
+    "icon": "♨"
+   },
+   "forge": {
+    "n": "Ekipman yuvası yükselt",
+    "goal": 1,
+    "cap": 4,
+    "icon": "⚒"
+   },
+   "gem": {
+    "n": "Mücevher işle",
+    "goal": 1,
+    "cap": 3,
+    "icon": "◆"
+   },
+   "comp": {
+    "n": "Yoldaş geliştir",
+    "goal": 1,
+    "cap": 3,
+    "icon": "✧"
+   },
+   "fusion": {
+    "n": "Ekipman füzyonu",
+    "goal": 1,
+    "cap": 2,
+    "icon": "✦"
+   }
+  },
+  "unit": {
+   "base": 50,
+   "per": 5
+  },
+  "roundGold": 0.5,
+  "roundXp": 0.06,
+  "chestDust": [
+   10,
+   15,
+   20,
+   30
+  ],
+  "chestMat": [
+   1,
+   1,
+   1,
+   2
+  ],
+  "actPer": 5,
+  "actMs": [
+   25,
+   50,
+   75,
+   100
+  ],
+  "actGold": [
+   1,
+   2,
+   2,
+   3
+  ],
+  "actDust": [
+   5,
+   8,
+   10,
+   15
+  ],
+  "login7": [
+   [
+    1,
+    0,
+    5
+   ],
+   [
+    2,
+    0,
+    5
+   ],
+   [
+    2,
+    0,
+    8
+   ],
+   [
+    3,
+    1,
+    8
+   ],
+   [
+    3,
+    0,
+    10
+   ],
+   [
+    4,
+    0,
+    12
+   ],
+   [
+    6,
+    2,
+    15
+   ]
+  ],
+  "month": [
+   [
+    3,
+    2,
+    10,
+    0
+   ],
+   [
+    7,
+    4,
+    15,
+    1
+   ],
+   [
+    14,
+    6,
+    20,
+    1
+   ],
+   [
+    21,
+    8,
+    25,
+    1
+   ],
+   [
+    28,
+    12,
+    40,
+    2
+   ]
+  ],
+  "recDays": 2,
+  "recPct": 50,
+  "shop": [
+   {
+    "id": "stone_g",
+    "mat": "upgrade_stone",
+    "n": "Geliştirme Taşı",
+    "gold": 8,
+    "dust": 0,
+    "day": 5,
+    "week": 0
+   },
+   {
+    "id": "stone_d",
+    "mat": "upgrade_stone",
+    "n": "Geliştirme Taşı (toz takası)",
+    "gold": 0,
+    "dust": 2,
+    "day": 3,
+    "week": 0
+   },
+   {
+    "id": "wing",
+    "mat": "wing_essence",
+    "n": "Kanat Özü",
+    "gold": 30,
+    "dust": 0,
+    "day": 1,
+    "week": 5
+   },
+   {
+    "id": "pet",
+    "mat": "pet_evo",
+    "n": "Tilki Evrim Özü",
+    "gold": 30,
+    "dust": 0,
+    "day": 1,
+    "week": 5
+   },
+   {
+    "id": "mount",
+    "mat": "mount_evo",
+    "n": "Geyik Evrim Özü",
+    "gold": 30,
+    "dust": 0,
+    "day": 1,
+    "week": 5
+   },
+   {
+    "id": "fly",
+    "mat": "fly",
+    "n": "Uçan Ayakkabı",
+    "gold": 1,
+    "dust": 0,
+    "day": 3,
+    "week": 0
+   }
+  ],
+  "vip": {
+   "shopStoneDay": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    3,
+    3
+   ],
+   "recPct": [
+    50,
+    50,
+    55,
+    55,
+    60,
+    60,
+    65,
+    65,
+    70,
+    70,
+    75
+   ]
+  }
+ },
+ "profil": {
+  "HAFIF_F2P": {
+   "7": {
+    "sv": 23,
+    "gold_net": 18784,
+    "ledger": {
+     "g_base": 17638,
+     "g_d20": 312,
+     "g_act": 159,
+     "g_l7": 571,
+     "g_mon": 104,
+     "g_rec": 0,
+     "g_shop": 0,
+     "d_base": 1313,
+     "d_c03": 84,
+     "d_shop": 1344
+    },
+    "c03_gold": 1146,
+    "demand_gold": {
+     "yoldas": 3600,
+     "kanat": 8100,
+     "yuva": 325000
+    },
+    "demand_dust": {
+     "yoldas": 180,
+     "kanat": 675,
+     "yuva": 3250
+    },
+    "dust_net": 53,
+    "mats": {
+     "upgrade_stone": 16.0,
+     "wing_essence": 0.0,
+     "pet_evo": 0.0,
+     "mount_evo": 0.0
+    },
+    "need": {
+     "pet_evo": 0,
+     "mount_evo": 0,
+     "wing_essence": 0,
+     "upgrade_stone": 250
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 0.0,
+      "chest": 2.0,
+      "login": 1.0,
+      "shop": 13.0
+     },
+     "wing_essence": {
+      "b2": 0.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "pet_evo": {
+      "b2": 0.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 0.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     }
+    },
+    "toz_fazlasi_altin_kisitli": "0.2×"
+   },
+   "30": {
+    "sv": 78,
+    "gold_net": 124845,
+    "ledger": {
+     "g_base": 115184,
+     "g_d20": 6396,
+     "g_act": 3237,
+     "g_l7": 3768,
+     "g_mon": 1210,
+     "g_rec": 2370,
+     "g_shop": 7320,
+     "d_base": 6918,
+     "d_c03": 948,
+     "d_shop": 7500
+    },
+    "c03_gold": 16981,
+    "demand_gold": {
+     "yoldas": 13200,
+     "kanat": 29700,
+     "yuva": 882000
+    },
+    "demand_dust": {
+     "yoldas": 530,
+     "kanat": 1740,
+     "yuva": 6300
+    },
+    "dust_net": 366,
+    "mats": {
+     "upgrade_stone": 116.9,
+     "wing_essence": 10.2,
+     "pet_evo": 5.4,
+     "mount_evo": 4.0
+    },
+    "need": {
+     "pet_evo": 3,
+     "mount_evo": 3,
+     "wing_essence": 9,
+     "upgrade_stone": 350
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 11.9,
+      "chest": 32.0,
+      "login": 9.0,
+      "shop": 64.0
+     },
+     "wing_essence": {
+      "b2": 2.2,
+      "chest": 3.0,
+      "login": 3.0,
+      "shop": 2.0
+     },
+     "pet_evo": {
+      "b2": 5.4,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 1.1,
+      "chest": 1.0,
+      "login": 0.0,
+      "shop": 2.0
+     }
+    },
+    "toz_fazlasi_altin_kisitli": "0.3×"
+   },
+   "90": {
+    "sv": 198,
+    "gold_net": 498364,
+    "ledger": {
+     "g_base": 488878,
+     "g_d20": 26256,
+     "g_act": 13215,
+     "g_l7": 13675,
+     "g_mon": 4380,
+     "g_rec": 8480,
+     "g_shop": 56520,
+     "d_base": 25309,
+     "d_c03": 3105,
+     "d_shop": 27456
+    },
+    "c03_gold": 66006,
+    "demand_gold": {
+     "yoldas": 183520,
+     "kanat": 412920,
+     "yuva": 3388000
+    },
+    "demand_dust": {
+     "yoldas": 20074,
+     "kanat": 36780,
+     "yuva": 15400
+    },
+    "dust_net": 958,
+    "mats": {
+     "upgrade_stone": 347.1,
+     "wing_essence": 56.6,
+     "pet_evo": 22.0,
+     "mount_evo": 19.3
+    },
+    "need": {
+     "pet_evo": 18,
+     "mount_evo": 18,
+     "wing_essence": 54,
+     "upgrade_stone": 550
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 30.1,
+      "chest": 98.0,
+      "login": 26.0,
+      "shop": 193.0
+     },
+     "wing_essence": {
+      "b2": 13.6,
+      "chest": 23.0,
+      "login": 10.0,
+      "shop": 10.0
+     },
+     "pet_evo": {
+      "b2": 16.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 6.0
+     },
+     "mount_evo": {
+      "b2": 9.3,
+      "chest": 1.0,
+      "login": 0.0,
+      "shop": 9.0
+     }
+    },
+    "toz_fazlasi_altin_kisitli": "0.1×"
+   }
+  },
+  "DUZENLI_F2P": {
+   "7": {
+    "sv": 50,
+    "gold_net": 84311,
+    "ledger": {
+     "g_base": 76734,
+     "g_d20": 3340,
+     "g_act": 2696,
+     "g_l7": 1193,
+     "g_mon": 348,
+     "g_rec": 0,
+     "g_shop": 0,
+     "d_base": 7021,
+     "d_c03": 766,
+     "d_shop": 2328
+    },
+    "c03_gold": 7577,
+    "demand_gold": {
+     "yoldas": 3600,
+     "kanat": 8100,
+     "yuva": 558000
+    },
+    "demand_dust": {
+     "yoldas": 180,
+     "kanat": 675,
+     "yuva": 4650
+    },
+    "dust_net": 5459,
+    "mats": {
+     "upgrade_stone": 58.5,
+     "wing_essence": 0.2,
+     "pet_evo": 2.3,
+     "mount_evo": 0.0
+    },
+    "need": {
+     "pet_evo": 0,
+     "mount_evo": 0,
+     "wing_essence": 0,
+     "upgrade_stone": 300
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 3.5,
+      "chest": 30.0,
+      "login": 4.0,
+      "shop": 21.0
+     },
+     "wing_essence": {
+      "b2": 0.2,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "pet_evo": {
+      "b2": 2.3,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 0.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     }
+    },
+    "toz_fazlasi_altin_kisitli": "6.7×"
+   },
+   "30": {
+    "sv": 134,
+    "gold_net": 471282,
+    "ledger": {
+     "g_base": 449232,
+     "g_d20": 19020,
+     "g_act": 15312,
+     "g_l7": 5740,
+     "g_mon": 2198,
+     "g_rec": 0,
+     "g_shop": 20220,
+     "d_base": 38104,
+     "d_c03": 3649,
+     "d_shop": 11790
+    },
+    "c03_gold": 42270,
+    "demand_gold": {
+     "yoldas": 59200,
+     "kanat": 133200,
+     "yuva": 1863000
+    },
+    "demand_dust": {
+     "yoldas": 4292,
+     "kanat": 9363,
+     "yuva": 10350
+    },
+    "dust_net": 29963,
+    "mats": {
+     "upgrade_stone": 243.3,
+     "wing_essence": 28.8,
+     "pet_evo": 11.5,
+     "mount_evo": 11.0
+    },
+    "need": {
+     "pet_evo": 9,
+     "mount_evo": 9,
+     "wing_essence": 27,
+     "upgrade_stone": 450
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 16.3,
+      "chest": 120.0,
+      "login": 17.0,
+      "shop": 90.0
+     },
+     "wing_essence": {
+      "b2": 5.8,
+      "chest": 19.0,
+      "login": 0.0,
+      "shop": 4.0
+     },
+     "pet_evo": {
+      "b2": 6.5,
+      "chest": 2.0,
+      "login": 0.0,
+      "shop": 3.0
+     },
+     "mount_evo": {
+      "b2": 4.0,
+      "chest": 4.0,
+      "login": 0.0,
+      "shop": 3.0
+     }
+    },
+    "toz_fazlasi_altin_kisitli": "5.4×"
+   },
+   "90": {
+    "sv": 308,
+    "gold_net": 1746445,
+    "ledger": {
+     "g_base": 1741813,
+     "g_d20": 75880,
+     "g_act": 61048,
+     "g_l7": 22890,
+     "g_mon": 8434,
+     "g_rec": 0,
+     "g_shop": 163620,
+     "d_base": 135554,
+     "d_c03": 11191,
+     "d_shop": 46092
+    },
+    "c03_gold": 168252,
+    "demand_gold": {
+     "yoldas": 669200,
+     "kanat": 1505700,
+     "yuva": 10368000
+    },
+    "demand_dust": {
+     "yoldas": 98372,
+     "kanat": 164028,
+     "yuva": 32400
+    },
+    "dust_net": 100653,
+    "mats": {
+     "upgrade_stone": 674.3,
+     "wing_essence": 151.4,
+     "pet_evo": 51.6,
+     "mount_evo": 50.1
+    },
+    "need": {
+     "pet_evo": 63,
+     "mount_evo": 63,
+     "wing_essence": 189,
+     "upgrade_stone": 800
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 41.3,
+      "chest": 321.0,
+      "login": 42.0,
+      "shop": 270.0
+     },
+     "wing_essence": {
+      "b2": 21.4,
+      "chest": 100.0,
+      "login": 9.0,
+      "shop": 21.0
+     },
+     "pet_evo": {
+      "b2": 21.6,
+      "chest": 9.0,
+      "login": 1.0,
+      "shop": 20.0
+     },
+     "mount_evo": {
+      "b2": 16.1,
+      "chest": 15.0,
+      "login": 0.0,
+      "shop": 19.0
+     }
+    },
+    "toz_fazlasi_altin_kisitli": "2.5×"
+   }
+  },
+  "YOGUN_F2P": {
+   "7": {
+    "sv": 68,
+    "gold_net": 187130,
+    "ledger": {
+     "g_base": 188305,
+     "g_d20": 3540,
+     "g_act": 2864,
+     "g_l7": 1265,
+     "g_mon": 366,
+     "g_rec": 0,
+     "g_shop": 9210,
+     "d_base": 18716,
+     "d_c03": 766,
+     "d_shop": 2460
+    },
+    "c03_gold": 8035,
+    "demand_gold": {
+     "yoldas": 8880,
+     "kanat": 19980,
+     "yuva": 558000
+    },
+    "demand_dust": {
+     "yoldas": 340,
+     "kanat": 1212,
+     "yuva": 4650
+    },
+    "dust_net": 17022,
+    "mats": {
+     "upgrade_stone": 49.2,
+     "wing_essence": 9.9,
+     "pet_evo": 3.9,
+     "mount_evo": 4.2
+    },
+    "need": {
+     "pet_evo": 3,
+     "mount_evo": 3,
+     "wing_essence": 9,
+     "upgrade_stone": 300
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 4.2,
+      "chest": 20.0,
+      "login": 4.0,
+      "shop": 21.0
+     },
+     "wing_essence": {
+      "b2": 0.9,
+      "chest": 7.0,
+      "login": 0.0,
+      "shop": 2.0
+     },
+     "pet_evo": {
+      "b2": 1.9,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 2.0
+     },
+     "mount_evo": {
+      "b2": 0.2,
+      "chest": 3.0,
+      "login": 0.0,
+      "shop": 1.0
+     }
+    },
+    "toz_fazlasi_altin_kisitli": "8.6×"
+   },
+   "30": {
+    "sv": 178,
+    "gold_net": 1049131,
+    "ledger": {
+     "g_base": 1049643,
+     "g_d20": 20780,
+     "g_act": 16744,
+     "g_l7": 6270,
+     "g_mon": 2404,
+     "g_rec": 0,
+     "g_shop": 46710,
+     "d_base": 101205,
+     "d_c03": 3649,
+     "d_shop": 12870
+    },
+    "c03_gold": 46198,
+    "demand_gold": {
+     "yoldas": 136800,
+     "kanat": 307800,
+     "yuva": 3388000
+    },
+    "demand_dust": {
+     "yoldas": 13430,
+     "kanat": 25500,
+     "yuva": 15400
+    },
+    "dust_net": 91984,
+    "mats": {
+     "upgrade_stone": 212.8,
+     "wing_essence": 55.0,
+     "pet_evo": 19.2,
+     "mount_evo": 19.3
+    },
+    "need": {
+     "pet_evo": 18,
+     "mount_evo": 18,
+     "wing_essence": 54,
+     "upgrade_stone": 550
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 13.8,
+      "chest": 100.0,
+      "login": 9.0,
+      "shop": 90.0
+     },
+     "wing_essence": {
+      "b2": 7.0,
+      "chest": 36.0,
+      "login": 4.0,
+      "shop": 8.0
+     },
+     "pet_evo": {
+      "b2": 7.2,
+      "chest": 3.0,
+      "login": 2.0,
+      "shop": 7.0
+     },
+     "mount_evo": {
+      "b2": 5.2,
+      "chest": 6.0,
+      "login": 2.0,
+      "shop": 6.0
+     }
+    },
+    "toz_fazlasi_altin_kisitli": "6.2×"
+   },
+   "90": {
+    "sv": 369,
+    "gold_net": 3615463,
+    "ledger": {
+     "g_base": 3711390,
+     "g_d20": 84380,
+     "g_act": 67864,
+     "g_l7": 25445,
+     "g_mon": 9374,
+     "g_rec": 0,
+     "g_shop": 282990,
+     "d_base": 340337,
+     "d_c03": 11191,
+     "d_shop": 51210
+    },
+    "c03_gold": 187063,
+    "demand_gold": {
+     "yoldas": 1133120,
+     "kanat": 2549520,
+     "yuva": 14742000
+    },
+    "demand_dust": {
+     "yoldas": 181200,
+     "kanat": 295452,
+     "yuva": 40950
+    },
+    "dust_net": 300318,
+    "mats": {
+     "upgrade_stone": 587.1,
+     "wing_essence": 231.4,
+     "pet_evo": 73.4,
+     "mount_evo": 71.0
+    },
+    "need": {
+     "pet_evo": 84,
+     "mount_evo": 84,
+     "wing_essence": 252,
+     "upgrade_stone": 900
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 41.1,
+      "chest": 249.0,
+      "login": 27.0,
+      "shop": 270.0
+     },
+     "wing_essence": {
+      "b2": 22.4,
+      "chest": 160.0,
+      "login": 17.0,
+      "shop": 32.0
+     },
+     "pet_evo": {
+      "b2": 23.5,
+      "chest": 16.0,
+      "login": 2.0,
+      "shop": 32.0
+     },
+     "mount_evo": {
+      "b2": 15.1,
+      "chest": 20.0,
+      "login": 6.0,
+      "shop": 30.0
+     }
+    },
+    "toz_fazlasi_altin_kisitli": "3.0×"
+   }
+  },
+  "HAFIF_VIP6": {
+   "7": {
+    "sv": 23,
+    "gold_net": 18784,
+    "ledger": {
+     "g_base": 17638,
+     "g_d20": 312,
+     "g_act": 159,
+     "g_l7": 571,
+     "g_mon": 104,
+     "g_rec": 0,
+     "g_shop": 0,
+     "d_base": 1313,
+     "d_c03": 84,
+     "d_shop": 1344
+    },
+    "c03_gold": 1146,
+    "demand_gold": {
+     "yoldas": 3600,
+     "kanat": 8100,
+     "yuva": 325000
+    },
+    "demand_dust": {
+     "yoldas": 180,
+     "kanat": 675,
+     "yuva": 3250
+    },
+    "dust_net": 53,
+    "mats": {
+     "upgrade_stone": 16.0,
+     "wing_essence": 0.0,
+     "pet_evo": 0.0,
+     "mount_evo": 0.0
+    },
+    "need": {
+     "pet_evo": 0,
+     "mount_evo": 0,
+     "wing_essence": 0,
+     "upgrade_stone": 250
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 0.0,
+      "chest": 2.0,
+      "login": 1.0,
+      "shop": 13.0
+     },
+     "wing_essence": {
+      "b2": 0.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "pet_evo": {
+      "b2": 0.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 0.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     }
+    },
+    "toz_fazlasi_altin_kisitli": "0.2×"
+   },
+   "30": {
+    "sv": 78,
+    "gold_net": 126361,
+    "ledger": {
+     "g_base": 115989,
+     "g_d20": 6396,
+     "g_act": 3237,
+     "g_l7": 3768,
+     "g_mon": 1210,
+     "g_rec": 3081,
+     "g_shop": 7320,
+     "d_base": 6918,
+     "d_c03": 948,
+     "d_shop": 7500
+    },
+    "c03_gold": 17692,
+    "demand_gold": {
+     "yoldas": 13200,
+     "kanat": 29700,
+     "yuva": 882000
+    },
+    "demand_dust": {
+     "yoldas": 530,
+     "kanat": 1740,
+     "yuva": 6300
+    },
+    "dust_net": 366,
+    "mats": {
+     "upgrade_stone": 128.8,
+     "wing_essence": 12.4,
+     "pet_evo": 10.7,
+     "mount_evo": 5.1
+    },
+    "need": {
+     "pet_evo": 3,
+     "mount_evo": 3,
+     "wing_essence": 9,
+     "upgrade_stone": 350
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 23.8,
+      "chest": 32.0,
+      "login": 9.0,
+      "shop": 64.0
+     },
+     "wing_essence": {
+      "b2": 4.4,
+      "chest": 3.0,
+      "login": 3.0,
+      "shop": 2.0
+     },
+     "pet_evo": {
+      "b2": 10.7,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 2.1,
+      "chest": 1.0,
+      "login": 0.0,
+      "shop": 2.0
+     }
+    },
+    "toz_fazlasi_altin_kisitli": "0.3×"
+   },
+   "90": {
+    "sv": 198,
+    "gold_net": 540238,
+    "ledger": {
+     "g_base": 495268,
+     "g_d20": 26256,
+     "g_act": 13215,
+     "g_l7": 13675,
+     "g_mon": 4380,
+     "g_rec": 11024,
+     "g_shop": 23580,
+     "d_base": 25309,
+     "d_c03": 3105,
+     "d_shop": 27456
+    },
+    "c03_gold": 68550,
+    "demand_gold": {
+     "yoldas": 183520,
+     "kanat": 412920,
+     "yuva": 3388000
+    },
+    "demand_dust": {
+     "yoldas": 20074,
+     "kanat": 36780,
+     "yuva": 15400
+    },
+    "dust_net": 958,
+    "mats": {
+     "upgrade_stone": 385.2,
+     "wing_essence": 60.2,
+     "pet_evo": 32.1,
+     "mount_evo": 22.6
+    },
+    "need": {
+     "pet_evo": 18,
+     "mount_evo": 18,
+     "wing_essence": 54,
+     "upgrade_stone": 550
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 60.2,
+      "chest": 102.0,
+      "login": 30.0,
+      "shop": 193.0
+     },
+     "wing_essence": {
+      "b2": 27.2,
+      "chest": 19.0,
+      "login": 6.0,
+      "shop": 8.0
+     },
+     "pet_evo": {
+      "b2": 32.1,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 18.6,
+      "chest": 1.0,
+      "login": 0.0,
+      "shop": 3.0
+     }
+    },
+    "toz_fazlasi_altin_kisitli": "0.1×"
+   }
+  },
+  "DUZENLI_VIP6": {
+   "7": {
+    "sv": 50,
+    "gold_net": 84471,
+    "ledger": {
+     "g_base": 76894,
+     "g_d20": 3340,
+     "g_act": 2696,
+     "g_l7": 1193,
+     "g_mon": 348,
+     "g_rec": 0,
+     "g_shop": 0,
+     "d_base": 7021,
+     "d_c03": 766,
+     "d_shop": 2328
+    },
+    "c03_gold": 7577,
+    "demand_gold": {
+     "yoldas": 3600,
+     "kanat": 8100,
+     "yuva": 558000
+    },
+    "demand_dust": {
+     "yoldas": 180,
+     "kanat": 675,
+     "yuva": 4650
+    },
+    "dust_net": 5459,
+    "mats": {
+     "upgrade_stone": 62.0,
+     "wing_essence": 0.5,
+     "pet_evo": 4.7,
+     "mount_evo": 0.0
+    },
+    "need": {
+     "pet_evo": 0,
+     "mount_evo": 0,
+     "wing_essence": 0,
+     "upgrade_stone": 300
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 7.0,
+      "chest": 30.0,
+      "login": 4.0,
+      "shop": 21.0
+     },
+     "wing_essence": {
+      "b2": 0.5,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "pet_evo": {
+      "b2": 4.7,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 0.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     }
+    },
+    "toz_fazlasi_altin_kisitli": "6.7×"
+   },
+   "30": {
+    "sv": 134,
+    "gold_net": 483567,
+    "ledger": {
+     "g_base": 451377,
+     "g_d20": 19020,
+     "g_act": 15312,
+     "g_l7": 5740,
+     "g_mon": 2198,
+     "g_rec": 0,
+     "g_shop": 10080,
+     "d_base": 38104,
+     "d_c03": 3649,
+     "d_shop": 11790
+    },
+    "c03_gold": 42270,
+    "demand_gold": {
+     "yoldas": 59200,
+     "kanat": 133200,
+     "yuva": 1863000
+    },
+    "demand_dust": {
+     "yoldas": 4292,
+     "kanat": 9363,
+     "yuva": 10350
+    },
+    "dust_net": 29963,
+    "mats": {
+     "upgrade_stone": 264.6,
+     "wing_essence": 31.7,
+     "pet_evo": 13.1,
+     "mount_evo": 13.0
+    },
+    "need": {
+     "pet_evo": 9,
+     "mount_evo": 9,
+     "wing_essence": 27,
+     "upgrade_stone": 450
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 32.6,
+      "chest": 125.0,
+      "login": 17.0,
+      "shop": 90.0
+     },
+     "wing_essence": {
+      "b2": 11.7,
+      "chest": 18.0,
+      "login": 0.0,
+      "shop": 2.0
+     },
+     "pet_evo": {
+      "b2": 13.1,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 8.0,
+      "chest": 2.0,
+      "login": 0.0,
+      "shop": 3.0
+     }
+    },
+    "toz_fazlasi_altin_kisitli": "5.3×"
+   },
+   "90": {
+    "sv": 308,
+    "gold_net": 1801945,
+    "ledger": {
+     "g_base": 1757143,
+     "g_d20": 75880,
+     "g_act": 61048,
+     "g_l7": 22890,
+     "g_mon": 8434,
+     "g_rec": 0,
+     "g_shop": 123450,
+     "d_base": 135554,
+     "d_c03": 11191,
+     "d_shop": 46092
+    },
+    "c03_gold": 168252,
+    "demand_gold": {
+     "yoldas": 669200,
+     "kanat": 1505700,
+     "yuva": 10368000
+    },
+    "demand_dust": {
+     "yoldas": 98372,
+     "kanat": 164028,
+     "yuva": 32400
+    },
+    "dust_net": 100653,
+    "mats": {
+     "upgrade_stone": 742.6,
+     "wing_essence": 156.8,
+     "pet_evo": 58.2,
+     "mount_evo": 54.2
+    },
+    "need": {
+     "pet_evo": 63,
+     "mount_evo": 63,
+     "wing_essence": 189,
+     "upgrade_stone": 800
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 82.6,
+      "chest": 345.0,
+      "login": 45.0,
+      "shop": 270.0
+     },
+     "wing_essence": {
+      "b2": 42.8,
+      "chest": 92.0,
+      "login": 6.0,
+      "shop": 16.0
+     },
+     "pet_evo": {
+      "b2": 43.2,
+      "chest": 3.0,
+      "login": 1.0,
+      "shop": 11.0
+     },
+     "mount_evo": {
+      "b2": 32.2,
+      "chest": 5.0,
+      "login": 0.0,
+      "shop": 17.0
+     }
+    },
+    "toz_fazlasi_altin_kisitli": "2.4×"
+   }
+  },
+  "DUZENLI_VIP10": {
+   "7": {
+    "sv": 50,
+    "gold_net": 84471,
+    "ledger": {
+     "g_base": 76894,
+     "g_d20": 3340,
+     "g_act": 2696,
+     "g_l7": 1193,
+     "g_mon": 348,
+     "g_rec": 0,
+     "g_shop": 0,
+     "d_base": 7021,
+     "d_c03": 766,
+     "d_shop": 2328
+    },
+    "c03_gold": 7577,
+    "demand_gold": {
+     "yoldas": 3600,
+     "kanat": 8100,
+     "yuva": 558000
+    },
+    "demand_dust": {
+     "yoldas": 180,
+     "kanat": 675,
+     "yuva": 4650
+    },
+    "dust_net": 5459,
+    "mats": {
+     "upgrade_stone": 62.0,
+     "wing_essence": 0.5,
+     "pet_evo": 4.7,
+     "mount_evo": 0.0
+    },
+    "need": {
+     "pet_evo": 0,
+     "mount_evo": 0,
+     "wing_essence": 0,
+     "upgrade_stone": 300
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 7.0,
+      "chest": 30.0,
+      "login": 4.0,
+      "shop": 21.0
+     },
+     "wing_essence": {
+      "b2": 0.5,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "pet_evo": {
+      "b2": 4.7,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 0.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     }
+    },
+    "toz_fazlasi_altin_kisitli": "6.7×"
+   },
+   "30": {
+    "sv": 134,
+    "gold_net": 483567,
+    "ledger": {
+     "g_base": 451377,
+     "g_d20": 19020,
+     "g_act": 15312,
+     "g_l7": 5740,
+     "g_mon": 2198,
+     "g_rec": 0,
+     "g_shop": 10080,
+     "d_base": 38104,
+     "d_c03": 3649,
+     "d_shop": 11790
+    },
+    "c03_gold": 42270,
+    "demand_gold": {
+     "yoldas": 59200,
+     "kanat": 133200,
+     "yuva": 1863000
+    },
+    "demand_dust": {
+     "yoldas": 4292,
+     "kanat": 9363,
+     "yuva": 10350
+    },
+    "dust_net": 29963,
+    "mats": {
+     "upgrade_stone": 264.6,
+     "wing_essence": 31.7,
+     "pet_evo": 13.1,
+     "mount_evo": 13.0
+    },
+    "need": {
+     "pet_evo": 9,
+     "mount_evo": 9,
+     "wing_essence": 27,
+     "upgrade_stone": 450
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 32.6,
+      "chest": 125.0,
+      "login": 17.0,
+      "shop": 90.0
+     },
+     "wing_essence": {
+      "b2": 11.7,
+      "chest": 18.0,
+      "login": 0.0,
+      "shop": 2.0
+     },
+     "pet_evo": {
+      "b2": 13.1,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 8.0,
+      "chest": 2.0,
+      "login": 0.0,
+      "shop": 3.0
+     }
+    },
+    "toz_fazlasi_altin_kisitli": "5.3×"
+   },
+   "90": {
+    "sv": 308,
+    "gold_net": 1801945,
+    "ledger": {
+     "g_base": 1757143,
+     "g_d20": 75880,
+     "g_act": 61048,
+     "g_l7": 22890,
+     "g_mon": 8434,
+     "g_rec": 0,
+     "g_shop": 123450,
+     "d_base": 135554,
+     "d_c03": 11191,
+     "d_shop": 46092
+    },
+    "c03_gold": 168252,
+    "demand_gold": {
+     "yoldas": 669200,
+     "kanat": 1505700,
+     "yuva": 10368000
+    },
+    "demand_dust": {
+     "yoldas": 98372,
+     "kanat": 164028,
+     "yuva": 32400
+    },
+    "dust_net": 100653,
+    "mats": {
+     "upgrade_stone": 742.6,
+     "wing_essence": 156.8,
+     "pet_evo": 58.2,
+     "mount_evo": 54.2
+    },
+    "need": {
+     "pet_evo": 63,
+     "mount_evo": 63,
+     "wing_essence": 189,
+     "upgrade_stone": 800
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 82.6,
+      "chest": 345.0,
+      "login": 45.0,
+      "shop": 270.0
+     },
+     "wing_essence": {
+      "b2": 42.8,
+      "chest": 92.0,
+      "login": 6.0,
+      "shop": 16.0
+     },
+     "pet_evo": {
+      "b2": 43.2,
+      "chest": 3.0,
+      "login": 1.0,
+      "shop": 11.0
+     },
+     "mount_evo": {
+      "b2": 32.2,
+      "chest": 5.0,
+      "login": 0.0,
+      "shop": 17.0
+     }
+    },
+    "toz_fazlasi_altin_kisitli": "2.4×"
+   }
+  },
+  "DUZENLI_TAS_ALTIN": {
+   "7": {
+    "sv": 50,
+    "gold_net": 68791,
+    "ledger": {
+     "g_base": 76734,
+     "g_d20": 3340,
+     "g_act": 2696,
+     "g_l7": 1193,
+     "g_mon": 348,
+     "g_rec": 0,
+     "g_shop": 15520,
+     "d_base": 7021,
+     "d_c03": 766,
+     "d_shop": 2328
+    },
+    "c03_gold": 7577,
+    "demand_gold": {
+     "yoldas": 3600,
+     "kanat": 8100,
+     "yuva": 558000
+    },
+    "demand_dust": {
+     "yoldas": 180,
+     "kanat": 675,
+     "yuva": 4650
+    },
+    "dust_net": 5459,
+    "mats": {
+     "upgrade_stone": 93.5,
+     "wing_essence": 0.2,
+     "pet_evo": 2.3,
+     "mount_evo": 0.0
+    },
+    "need": {
+     "pet_evo": 0,
+     "mount_evo": 0,
+     "wing_essence": 0,
+     "upgrade_stone": 300
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 3.5,
+      "chest": 30.0,
+      "login": 4.0,
+      "shop": 56.0
+     },
+     "wing_essence": {
+      "b2": 0.2,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "pet_evo": {
+      "b2": 2.3,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 0.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     }
+    },
+    "toz_fazlasi_altin_kisitli": "8.2×"
+   },
+   "30": {
+    "sv": 134,
+    "gold_net": 392682,
+    "ledger": {
+     "g_base": 449232,
+     "g_d20": 19020,
+     "g_act": 15312,
+     "g_l7": 5740,
+     "g_mon": 2198,
+     "g_rec": 0,
+     "g_shop": 98820,
+     "d_base": 38104,
+     "d_c03": 3649,
+     "d_shop": 11790
+    },
+    "c03_gold": 42270,
+    "demand_gold": {
+     "yoldas": 59200,
+     "kanat": 133200,
+     "yuva": 1863000
+    },
+    "demand_dust": {
+     "yoldas": 4292,
+     "kanat": 9363,
+     "yuva": 10350
+    },
+    "dust_net": 29963,
+    "mats": {
+     "upgrade_stone": 393.3,
+     "wing_essence": 28.8,
+     "pet_evo": 11.5,
+     "mount_evo": 11.0
+    },
+    "need": {
+     "pet_evo": 9,
+     "mount_evo": 9,
+     "wing_essence": 27,
+     "upgrade_stone": 450
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 16.3,
+      "chest": 120.0,
+      "login": 17.0,
+      "shop": 240.0
+     },
+     "wing_essence": {
+      "b2": 5.8,
+      "chest": 19.0,
+      "login": 0.0,
+      "shop": 4.0
+     },
+     "pet_evo": {
+      "b2": 6.5,
+      "chest": 2.0,
+      "login": 0.0,
+      "shop": 3.0
+     },
+     "mount_evo": {
+      "b2": 4.0,
+      "chest": 4.0,
+      "login": 0.0,
+      "shop": 3.0
+     }
+    },
+    "toz_fazlasi_altin_kisitli": "6.5×"
+   },
+   "90": {
+    "sv": 308,
+    "gold_net": 1593005,
+    "ledger": {
+     "g_base": 1741813,
+     "g_d20": 75880,
+     "g_act": 61048,
+     "g_l7": 22890,
+     "g_mon": 8434,
+     "g_rec": 0,
+     "g_shop": 317060,
+     "d_base": 135554,
+     "d_c03": 11191,
+     "d_shop": 22636
+    },
+    "c03_gold": 168252,
+    "demand_gold": {
+     "yoldas": 669200,
+     "kanat": 1505700,
+     "yuva": 10368000
+    },
+    "demand_dust": {
+     "yoldas": 98372,
+     "kanat": 164028,
+     "yuva": 32400
+    },
+    "dust_net": 124109,
+    "mats": {
+     "upgrade_stone": 810.3,
+     "wing_essence": 151.4,
+     "pet_evo": 51.6,
+     "mount_evo": 50.1
+    },
+    "need": {
+     "pet_evo": 63,
+     "mount_evo": 63,
+     "wing_essence": 189,
+     "upgrade_stone": 800
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 41.3,
+      "chest": 321.0,
+      "login": 42.0,
+      "shop": 406.0
+     },
+     "wing_essence": {
+      "b2": 21.4,
+      "chest": 100.0,
+      "login": 9.0,
+      "shop": 21.0
+     },
+     "pet_evo": {
+      "b2": 21.6,
+      "chest": 9.0,
+      "login": 1.0,
+      "shop": 20.0
+     },
+     "mount_evo": {
+      "b2": 16.1,
+      "chest": 15.0,
+      "login": 0.0,
+      "shop": 19.0
+     }
+    },
+    "toz_fazlasi_altin_kisitli": "3.3×"
+   }
+  }
+ },
+ "c03siz": {
+  "HAFIF_F2P": {
+   "7": {
+    "sv": 23,
+    "gold_net": 17638,
+    "ledger": {
+     "g_base": 17638,
+     "g_d20": 0,
+     "g_act": 0,
+     "g_l7": 0,
+     "g_mon": 0,
+     "g_rec": 0,
+     "g_shop": 0,
+     "d_base": 1313,
+     "d_c03": 0,
+     "d_shop": 0
+    },
+    "c03_gold": 0,
+    "demand_gold": {
+     "yoldas": 3600,
+     "kanat": 8100,
+     "yuva": 325000
+    },
+    "demand_dust": {
+     "yoldas": 180,
+     "kanat": 675,
+     "yuva": 3250
+    },
+    "dust_net": 1313,
+    "mats": {
+     "upgrade_stone": 0.0,
+     "wing_essence": 0.0,
+     "pet_evo": 0.0,
+     "mount_evo": 0.0
+    },
+    "need": {
+     "pet_evo": 0,
+     "mount_evo": 0,
+     "wing_essence": 0,
+     "upgrade_stone": 250
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 0.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "wing_essence": {
+      "b2": 0.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "pet_evo": {
+      "b2": 0.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 0.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     }
+    }
+   },
+   "30": {
+    "sv": 78,
+    "gold_net": 115184,
+    "ledger": {
+     "g_base": 115184,
+     "g_d20": 0,
+     "g_act": 0,
+     "g_l7": 0,
+     "g_mon": 0,
+     "g_rec": 0,
+     "g_shop": 0,
+     "d_base": 6918,
+     "d_c03": 0,
+     "d_shop": 0
+    },
+    "c03_gold": 0,
+    "demand_gold": {
+     "yoldas": 13200,
+     "kanat": 29700,
+     "yuva": 882000
+    },
+    "demand_dust": {
+     "yoldas": 530,
+     "kanat": 1740,
+     "yuva": 6300
+    },
+    "dust_net": 6918,
+    "mats": {
+     "upgrade_stone": 11.9,
+     "wing_essence": 2.2,
+     "pet_evo": 5.4,
+     "mount_evo": 1.1
+    },
+    "need": {
+     "pet_evo": 3,
+     "mount_evo": 3,
+     "wing_essence": 9,
+     "upgrade_stone": 350
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 11.9,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "wing_essence": {
+      "b2": 2.2,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "pet_evo": {
+      "b2": 5.4,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 1.1,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     }
+    }
+   },
+   "90": {
+    "sv": 198,
+    "gold_net": 488878,
+    "ledger": {
+     "g_base": 488878,
+     "g_d20": 0,
+     "g_act": 0,
+     "g_l7": 0,
+     "g_mon": 0,
+     "g_rec": 0,
+     "g_shop": 0,
+     "d_base": 25309,
+     "d_c03": 0,
+     "d_shop": 0
+    },
+    "c03_gold": 0,
+    "demand_gold": {
+     "yoldas": 183520,
+     "kanat": 412920,
+     "yuva": 3388000
+    },
+    "demand_dust": {
+     "yoldas": 20074,
+     "kanat": 36780,
+     "yuva": 15400
+    },
+    "dust_net": 25309,
+    "mats": {
+     "upgrade_stone": 30.1,
+     "wing_essence": 13.6,
+     "pet_evo": 16.0,
+     "mount_evo": 9.3
+    },
+    "need": {
+     "pet_evo": 18,
+     "mount_evo": 18,
+     "wing_essence": 54,
+     "upgrade_stone": 550
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 30.1,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "wing_essence": {
+      "b2": 13.6,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "pet_evo": {
+      "b2": 16.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 9.3,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     }
+    }
+   }
+  },
+  "DUZENLI_F2P": {
+   "7": {
+    "sv": 50,
+    "gold_net": 76734,
+    "ledger": {
+     "g_base": 76734,
+     "g_d20": 0,
+     "g_act": 0,
+     "g_l7": 0,
+     "g_mon": 0,
+     "g_rec": 0,
+     "g_shop": 0,
+     "d_base": 7021,
+     "d_c03": 0,
+     "d_shop": 0
+    },
+    "c03_gold": 0,
+    "demand_gold": {
+     "yoldas": 3600,
+     "kanat": 8100,
+     "yuva": 558000
+    },
+    "demand_dust": {
+     "yoldas": 180,
+     "kanat": 675,
+     "yuva": 4650
+    },
+    "dust_net": 7021,
+    "mats": {
+     "upgrade_stone": 3.5,
+     "wing_essence": 0.2,
+     "pet_evo": 2.3,
+     "mount_evo": 0.0
+    },
+    "need": {
+     "pet_evo": 0,
+     "mount_evo": 0,
+     "wing_essence": 0,
+     "upgrade_stone": 300
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 3.5,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "wing_essence": {
+      "b2": 0.2,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "pet_evo": {
+      "b2": 2.3,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 0.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     }
+    }
+   },
+   "30": {
+    "sv": 134,
+    "gold_net": 449232,
+    "ledger": {
+     "g_base": 449232,
+     "g_d20": 0,
+     "g_act": 0,
+     "g_l7": 0,
+     "g_mon": 0,
+     "g_rec": 0,
+     "g_shop": 0,
+     "d_base": 38104,
+     "d_c03": 0,
+     "d_shop": 0
+    },
+    "c03_gold": 0,
+    "demand_gold": {
+     "yoldas": 59200,
+     "kanat": 133200,
+     "yuva": 1863000
+    },
+    "demand_dust": {
+     "yoldas": 4292,
+     "kanat": 9363,
+     "yuva": 10350
+    },
+    "dust_net": 38104,
+    "mats": {
+     "upgrade_stone": 16.3,
+     "wing_essence": 5.8,
+     "pet_evo": 6.5,
+     "mount_evo": 4.0
+    },
+    "need": {
+     "pet_evo": 9,
+     "mount_evo": 9,
+     "wing_essence": 27,
+     "upgrade_stone": 450
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 16.3,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "wing_essence": {
+      "b2": 5.8,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "pet_evo": {
+      "b2": 6.5,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 4.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     }
+    }
+   },
+   "90": {
+    "sv": 308,
+    "gold_net": 1741813,
+    "ledger": {
+     "g_base": 1741813,
+     "g_d20": 0,
+     "g_act": 0,
+     "g_l7": 0,
+     "g_mon": 0,
+     "g_rec": 0,
+     "g_shop": 0,
+     "d_base": 135554,
+     "d_c03": 0,
+     "d_shop": 0
+    },
+    "c03_gold": 0,
+    "demand_gold": {
+     "yoldas": 669200,
+     "kanat": 1505700,
+     "yuva": 10368000
+    },
+    "demand_dust": {
+     "yoldas": 98372,
+     "kanat": 164028,
+     "yuva": 32400
+    },
+    "dust_net": 135554,
+    "mats": {
+     "upgrade_stone": 41.3,
+     "wing_essence": 21.4,
+     "pet_evo": 21.6,
+     "mount_evo": 16.1
+    },
+    "need": {
+     "pet_evo": 63,
+     "mount_evo": 63,
+     "wing_essence": 189,
+     "upgrade_stone": 800
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 41.3,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "wing_essence": {
+      "b2": 21.4,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "pet_evo": {
+      "b2": 21.6,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 16.1,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     }
+    }
+   }
+  },
+  "YOGUN_F2P": {
+   "7": {
+    "sv": 68,
+    "gold_net": 188305,
+    "ledger": {
+     "g_base": 188305,
+     "g_d20": 0,
+     "g_act": 0,
+     "g_l7": 0,
+     "g_mon": 0,
+     "g_rec": 0,
+     "g_shop": 0,
+     "d_base": 18716,
+     "d_c03": 0,
+     "d_shop": 0
+    },
+    "c03_gold": 0,
+    "demand_gold": {
+     "yoldas": 8880,
+     "kanat": 19980,
+     "yuva": 558000
+    },
+    "demand_dust": {
+     "yoldas": 340,
+     "kanat": 1212,
+     "yuva": 4650
+    },
+    "dust_net": 18716,
+    "mats": {
+     "upgrade_stone": 4.2,
+     "wing_essence": 0.9,
+     "pet_evo": 1.9,
+     "mount_evo": 0.2
+    },
+    "need": {
+     "pet_evo": 3,
+     "mount_evo": 3,
+     "wing_essence": 9,
+     "upgrade_stone": 300
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 4.2,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "wing_essence": {
+      "b2": 0.9,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "pet_evo": {
+      "b2": 1.9,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 0.2,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     }
+    }
+   },
+   "30": {
+    "sv": 178,
+    "gold_net": 1049643,
+    "ledger": {
+     "g_base": 1049643,
+     "g_d20": 0,
+     "g_act": 0,
+     "g_l7": 0,
+     "g_mon": 0,
+     "g_rec": 0,
+     "g_shop": 0,
+     "d_base": 101205,
+     "d_c03": 0,
+     "d_shop": 0
+    },
+    "c03_gold": 0,
+    "demand_gold": {
+     "yoldas": 136800,
+     "kanat": 307800,
+     "yuva": 3388000
+    },
+    "demand_dust": {
+     "yoldas": 13430,
+     "kanat": 25500,
+     "yuva": 15400
+    },
+    "dust_net": 101205,
+    "mats": {
+     "upgrade_stone": 13.8,
+     "wing_essence": 7.0,
+     "pet_evo": 7.2,
+     "mount_evo": 5.2
+    },
+    "need": {
+     "pet_evo": 18,
+     "mount_evo": 18,
+     "wing_essence": 54,
+     "upgrade_stone": 550
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 13.8,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "wing_essence": {
+      "b2": 7.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "pet_evo": {
+      "b2": 7.2,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 5.2,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     }
+    }
+   },
+   "90": {
+    "sv": 369,
+    "gold_net": 3711390,
+    "ledger": {
+     "g_base": 3711390,
+     "g_d20": 0,
+     "g_act": 0,
+     "g_l7": 0,
+     "g_mon": 0,
+     "g_rec": 0,
+     "g_shop": 0,
+     "d_base": 340337,
+     "d_c03": 0,
+     "d_shop": 0
+    },
+    "c03_gold": 0,
+    "demand_gold": {
+     "yoldas": 1133120,
+     "kanat": 2549520,
+     "yuva": 14742000
+    },
+    "demand_dust": {
+     "yoldas": 181200,
+     "kanat": 295452,
+     "yuva": 40950
+    },
+    "dust_net": 340337,
+    "mats": {
+     "upgrade_stone": 41.1,
+     "wing_essence": 22.4,
+     "pet_evo": 23.5,
+     "mount_evo": 15.1
+    },
+    "need": {
+     "pet_evo": 84,
+     "mount_evo": 84,
+     "wing_essence": 252,
+     "upgrade_stone": 900
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 41.1,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "wing_essence": {
+      "b2": 22.4,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "pet_evo": {
+      "b2": 23.5,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 15.1,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     }
+    }
+   }
+  },
+  "HAFIF_VIP6": {
+   "7": {
+    "sv": 23,
+    "gold_net": 17638,
+    "ledger": {
+     "g_base": 17638,
+     "g_d20": 0,
+     "g_act": 0,
+     "g_l7": 0,
+     "g_mon": 0,
+     "g_rec": 0,
+     "g_shop": 0,
+     "d_base": 1313,
+     "d_c03": 0,
+     "d_shop": 0
+    },
+    "c03_gold": 0,
+    "demand_gold": {
+     "yoldas": 3600,
+     "kanat": 8100,
+     "yuva": 325000
+    },
+    "demand_dust": {
+     "yoldas": 180,
+     "kanat": 675,
+     "yuva": 3250
+    },
+    "dust_net": 1313,
+    "mats": {
+     "upgrade_stone": 0.0,
+     "wing_essence": 0.0,
+     "pet_evo": 0.0,
+     "mount_evo": 0.0
+    },
+    "need": {
+     "pet_evo": 0,
+     "mount_evo": 0,
+     "wing_essence": 0,
+     "upgrade_stone": 250
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 0.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "wing_essence": {
+      "b2": 0.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "pet_evo": {
+      "b2": 0.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 0.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     }
+    }
+   },
+   "30": {
+    "sv": 78,
+    "gold_net": 115989,
+    "ledger": {
+     "g_base": 115989,
+     "g_d20": 0,
+     "g_act": 0,
+     "g_l7": 0,
+     "g_mon": 0,
+     "g_rec": 0,
+     "g_shop": 0,
+     "d_base": 6918,
+     "d_c03": 0,
+     "d_shop": 0
+    },
+    "c03_gold": 0,
+    "demand_gold": {
+     "yoldas": 13200,
+     "kanat": 29700,
+     "yuva": 882000
+    },
+    "demand_dust": {
+     "yoldas": 530,
+     "kanat": 1740,
+     "yuva": 6300
+    },
+    "dust_net": 6918,
+    "mats": {
+     "upgrade_stone": 23.8,
+     "wing_essence": 4.4,
+     "pet_evo": 10.7,
+     "mount_evo": 2.1
+    },
+    "need": {
+     "pet_evo": 3,
+     "mount_evo": 3,
+     "wing_essence": 9,
+     "upgrade_stone": 350
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 23.8,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "wing_essence": {
+      "b2": 4.4,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "pet_evo": {
+      "b2": 10.7,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 2.1,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     }
+    }
+   },
+   "90": {
+    "sv": 198,
+    "gold_net": 495268,
+    "ledger": {
+     "g_base": 495268,
+     "g_d20": 0,
+     "g_act": 0,
+     "g_l7": 0,
+     "g_mon": 0,
+     "g_rec": 0,
+     "g_shop": 0,
+     "d_base": 25309,
+     "d_c03": 0,
+     "d_shop": 0
+    },
+    "c03_gold": 0,
+    "demand_gold": {
+     "yoldas": 183520,
+     "kanat": 412920,
+     "yuva": 3388000
+    },
+    "demand_dust": {
+     "yoldas": 20074,
+     "kanat": 36780,
+     "yuva": 15400
+    },
+    "dust_net": 25309,
+    "mats": {
+     "upgrade_stone": 60.2,
+     "wing_essence": 27.2,
+     "pet_evo": 32.1,
+     "mount_evo": 18.6
+    },
+    "need": {
+     "pet_evo": 18,
+     "mount_evo": 18,
+     "wing_essence": 54,
+     "upgrade_stone": 550
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 60.2,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "wing_essence": {
+      "b2": 27.2,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "pet_evo": {
+      "b2": 32.1,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 18.6,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     }
+    }
+   }
+  },
+  "DUZENLI_VIP6": {
+   "7": {
+    "sv": 50,
+    "gold_net": 76894,
+    "ledger": {
+     "g_base": 76894,
+     "g_d20": 0,
+     "g_act": 0,
+     "g_l7": 0,
+     "g_mon": 0,
+     "g_rec": 0,
+     "g_shop": 0,
+     "d_base": 7021,
+     "d_c03": 0,
+     "d_shop": 0
+    },
+    "c03_gold": 0,
+    "demand_gold": {
+     "yoldas": 3600,
+     "kanat": 8100,
+     "yuva": 558000
+    },
+    "demand_dust": {
+     "yoldas": 180,
+     "kanat": 675,
+     "yuva": 4650
+    },
+    "dust_net": 7021,
+    "mats": {
+     "upgrade_stone": 7.0,
+     "wing_essence": 0.5,
+     "pet_evo": 4.7,
+     "mount_evo": 0.0
+    },
+    "need": {
+     "pet_evo": 0,
+     "mount_evo": 0,
+     "wing_essence": 0,
+     "upgrade_stone": 300
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 7.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "wing_essence": {
+      "b2": 0.5,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "pet_evo": {
+      "b2": 4.7,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 0.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     }
+    }
+   },
+   "30": {
+    "sv": 134,
+    "gold_net": 451377,
+    "ledger": {
+     "g_base": 451377,
+     "g_d20": 0,
+     "g_act": 0,
+     "g_l7": 0,
+     "g_mon": 0,
+     "g_rec": 0,
+     "g_shop": 0,
+     "d_base": 38104,
+     "d_c03": 0,
+     "d_shop": 0
+    },
+    "c03_gold": 0,
+    "demand_gold": {
+     "yoldas": 59200,
+     "kanat": 133200,
+     "yuva": 1863000
+    },
+    "demand_dust": {
+     "yoldas": 4292,
+     "kanat": 9363,
+     "yuva": 10350
+    },
+    "dust_net": 38104,
+    "mats": {
+     "upgrade_stone": 32.6,
+     "wing_essence": 11.7,
+     "pet_evo": 13.1,
+     "mount_evo": 8.0
+    },
+    "need": {
+     "pet_evo": 9,
+     "mount_evo": 9,
+     "wing_essence": 27,
+     "upgrade_stone": 450
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 32.6,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "wing_essence": {
+      "b2": 11.7,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "pet_evo": {
+      "b2": 13.1,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 8.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     }
+    }
+   },
+   "90": {
+    "sv": 308,
+    "gold_net": 1757143,
+    "ledger": {
+     "g_base": 1757143,
+     "g_d20": 0,
+     "g_act": 0,
+     "g_l7": 0,
+     "g_mon": 0,
+     "g_rec": 0,
+     "g_shop": 0,
+     "d_base": 135554,
+     "d_c03": 0,
+     "d_shop": 0
+    },
+    "c03_gold": 0,
+    "demand_gold": {
+     "yoldas": 669200,
+     "kanat": 1505700,
+     "yuva": 10368000
+    },
+    "demand_dust": {
+     "yoldas": 98372,
+     "kanat": 164028,
+     "yuva": 32400
+    },
+    "dust_net": 135554,
+    "mats": {
+     "upgrade_stone": 82.6,
+     "wing_essence": 42.8,
+     "pet_evo": 43.2,
+     "mount_evo": 32.2
+    },
+    "need": {
+     "pet_evo": 63,
+     "mount_evo": 63,
+     "wing_essence": 189,
+     "upgrade_stone": 800
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 82.6,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "wing_essence": {
+      "b2": 42.8,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "pet_evo": {
+      "b2": 43.2,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 32.2,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     }
+    }
+   }
+  },
+  "DUZENLI_VIP10": {
+   "7": {
+    "sv": 50,
+    "gold_net": 76894,
+    "ledger": {
+     "g_base": 76894,
+     "g_d20": 0,
+     "g_act": 0,
+     "g_l7": 0,
+     "g_mon": 0,
+     "g_rec": 0,
+     "g_shop": 0,
+     "d_base": 7021,
+     "d_c03": 0,
+     "d_shop": 0
+    },
+    "c03_gold": 0,
+    "demand_gold": {
+     "yoldas": 3600,
+     "kanat": 8100,
+     "yuva": 558000
+    },
+    "demand_dust": {
+     "yoldas": 180,
+     "kanat": 675,
+     "yuva": 4650
+    },
+    "dust_net": 7021,
+    "mats": {
+     "upgrade_stone": 7.0,
+     "wing_essence": 0.5,
+     "pet_evo": 4.7,
+     "mount_evo": 0.0
+    },
+    "need": {
+     "pet_evo": 0,
+     "mount_evo": 0,
+     "wing_essence": 0,
+     "upgrade_stone": 300
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 7.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "wing_essence": {
+      "b2": 0.5,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "pet_evo": {
+      "b2": 4.7,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 0.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     }
+    }
+   },
+   "30": {
+    "sv": 134,
+    "gold_net": 451377,
+    "ledger": {
+     "g_base": 451377,
+     "g_d20": 0,
+     "g_act": 0,
+     "g_l7": 0,
+     "g_mon": 0,
+     "g_rec": 0,
+     "g_shop": 0,
+     "d_base": 38104,
+     "d_c03": 0,
+     "d_shop": 0
+    },
+    "c03_gold": 0,
+    "demand_gold": {
+     "yoldas": 59200,
+     "kanat": 133200,
+     "yuva": 1863000
+    },
+    "demand_dust": {
+     "yoldas": 4292,
+     "kanat": 9363,
+     "yuva": 10350
+    },
+    "dust_net": 38104,
+    "mats": {
+     "upgrade_stone": 32.6,
+     "wing_essence": 11.7,
+     "pet_evo": 13.1,
+     "mount_evo": 8.0
+    },
+    "need": {
+     "pet_evo": 9,
+     "mount_evo": 9,
+     "wing_essence": 27,
+     "upgrade_stone": 450
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 32.6,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "wing_essence": {
+      "b2": 11.7,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "pet_evo": {
+      "b2": 13.1,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 8.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     }
+    }
+   },
+   "90": {
+    "sv": 308,
+    "gold_net": 1757143,
+    "ledger": {
+     "g_base": 1757143,
+     "g_d20": 0,
+     "g_act": 0,
+     "g_l7": 0,
+     "g_mon": 0,
+     "g_rec": 0,
+     "g_shop": 0,
+     "d_base": 135554,
+     "d_c03": 0,
+     "d_shop": 0
+    },
+    "c03_gold": 0,
+    "demand_gold": {
+     "yoldas": 669200,
+     "kanat": 1505700,
+     "yuva": 10368000
+    },
+    "demand_dust": {
+     "yoldas": 98372,
+     "kanat": 164028,
+     "yuva": 32400
+    },
+    "dust_net": 135554,
+    "mats": {
+     "upgrade_stone": 82.6,
+     "wing_essence": 42.8,
+     "pet_evo": 43.2,
+     "mount_evo": 32.2
+    },
+    "need": {
+     "pet_evo": 63,
+     "mount_evo": 63,
+     "wing_essence": 189,
+     "upgrade_stone": 800
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 82.6,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "wing_essence": {
+      "b2": 42.8,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "pet_evo": {
+      "b2": 43.2,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 32.2,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     }
+    }
+   }
+  },
+  "DUZENLI_TAS_ALTIN": {
+   "7": {
+    "sv": 50,
+    "gold_net": 76734,
+    "ledger": {
+     "g_base": 76734,
+     "g_d20": 0,
+     "g_act": 0,
+     "g_l7": 0,
+     "g_mon": 0,
+     "g_rec": 0,
+     "g_shop": 0,
+     "d_base": 7021,
+     "d_c03": 0,
+     "d_shop": 0
+    },
+    "c03_gold": 0,
+    "demand_gold": {
+     "yoldas": 3600,
+     "kanat": 8100,
+     "yuva": 558000
+    },
+    "demand_dust": {
+     "yoldas": 180,
+     "kanat": 675,
+     "yuva": 4650
+    },
+    "dust_net": 7021,
+    "mats": {
+     "upgrade_stone": 3.5,
+     "wing_essence": 0.2,
+     "pet_evo": 2.3,
+     "mount_evo": 0.0
+    },
+    "need": {
+     "pet_evo": 0,
+     "mount_evo": 0,
+     "wing_essence": 0,
+     "upgrade_stone": 300
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 3.5,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "wing_essence": {
+      "b2": 0.2,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "pet_evo": {
+      "b2": 2.3,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 0.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     }
+    }
+   },
+   "30": {
+    "sv": 134,
+    "gold_net": 449232,
+    "ledger": {
+     "g_base": 449232,
+     "g_d20": 0,
+     "g_act": 0,
+     "g_l7": 0,
+     "g_mon": 0,
+     "g_rec": 0,
+     "g_shop": 0,
+     "d_base": 38104,
+     "d_c03": 0,
+     "d_shop": 0
+    },
+    "c03_gold": 0,
+    "demand_gold": {
+     "yoldas": 59200,
+     "kanat": 133200,
+     "yuva": 1863000
+    },
+    "demand_dust": {
+     "yoldas": 4292,
+     "kanat": 9363,
+     "yuva": 10350
+    },
+    "dust_net": 38104,
+    "mats": {
+     "upgrade_stone": 16.3,
+     "wing_essence": 5.8,
+     "pet_evo": 6.5,
+     "mount_evo": 4.0
+    },
+    "need": {
+     "pet_evo": 9,
+     "mount_evo": 9,
+     "wing_essence": 27,
+     "upgrade_stone": 450
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 16.3,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "wing_essence": {
+      "b2": 5.8,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "pet_evo": {
+      "b2": 6.5,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 4.0,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     }
+    }
+   },
+   "90": {
+    "sv": 308,
+    "gold_net": 1741813,
+    "ledger": {
+     "g_base": 1741813,
+     "g_d20": 0,
+     "g_act": 0,
+     "g_l7": 0,
+     "g_mon": 0,
+     "g_rec": 0,
+     "g_shop": 0,
+     "d_base": 135554,
+     "d_c03": 0,
+     "d_shop": 0
+    },
+    "c03_gold": 0,
+    "demand_gold": {
+     "yoldas": 669200,
+     "kanat": 1505700,
+     "yuva": 10368000
+    },
+    "demand_dust": {
+     "yoldas": 98372,
+     "kanat": 164028,
+     "yuva": 32400
+    },
+    "dust_net": 135554,
+    "mats": {
+     "upgrade_stone": 41.3,
+     "wing_essence": 21.4,
+     "pet_evo": 21.6,
+     "mount_evo": 16.1
+    },
+    "need": {
+     "pet_evo": 63,
+     "mount_evo": 63,
+     "wing_essence": 189,
+     "upgrade_stone": 800
+    },
+    "src": {
+     "upgrade_stone": {
+      "b2": 41.3,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "wing_essence": {
+      "b2": 21.4,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "pet_evo": {
+      "b2": 21.6,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     },
+     "mount_evo": {
+      "b2": 16.1,
+      "chest": 0.0,
+      "login": 0.0,
+      "shop": 0.0
+     }
+    }
+   }
+  }
+ }
+}
