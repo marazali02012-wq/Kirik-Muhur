@@ -48,8 +48,8 @@ function km27Menu(tab=km27Tab){
  $('km3106Close').onclick=closeModal;$('km3114HubBack').onclick=()=>km3106Menu('dungeon');$('kmRefBossOther').onclick=()=>km3124Category('boss',1);
  body.querySelectorAll('[data-km27tab]').forEach(b=>b.onclick=()=>km27Menu(b.dataset.km27tab));
  body.querySelectorAll('[data-kmref-region]').forEach(b=>b.onclick=()=>{kmRefBossRegion[tab]=Number(b.dataset.kmrefRegion);delete kmRefBossPick[tab];km27Menu(tab)});
- body.querySelectorAll('[data-kmref-pick]').forEach(b=>{const def=defs.find(x=>x.id===b.dataset.kmrefPick);km3106Portrait(def,b.querySelector('canvas'));b.onclick=()=>{kmRefBossPick[tab]=def.id;km27Menu(tab)}});
- if(d)km3106Portrait(d,$('kmRefBossPortrait'));
+ body.querySelectorAll('[data-kmref-pick]').forEach(b=>{const def=defs.find(x=>x.id===b.dataset.kmrefPick);km3106Portrait({...def,kind:def.visual||def.kind},b.querySelector('canvas'));b.onclick=()=>{kmRefBossPick[tab]=def.id;km27Menu(tab)}});
+ if(d)km3106Portrait({...d,kind:d.visual||d.kind},$('kmRefBossPortrait'));
 '''
 s=s[:start]+new+handlers+s[end:]
 css="""<style id="km-ref-ui-boss">
