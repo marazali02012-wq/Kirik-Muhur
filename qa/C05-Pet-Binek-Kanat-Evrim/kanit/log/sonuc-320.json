@@ -1,0 +1,352 @@
+{
+ "html": "c05.html",
+ "W": 320,
+ "base": false,
+ "gecti": 12,
+ "kaldi": 0,
+ "R": [
+  {
+   "id": "H01 C05 modülü yüklü; açılışta hata yok; kayda yeni alan eklenmez",
+   "pass": true,
+   "d": {
+    "errs": []
+   }
+  },
+  {
+   "id": "H02 Ruh Tilkisi: Evre 2/6/10 hasar ×1,05/×1,08/×1,10 (bileşik), Evre 4/8 aralık −0,1 sn (taban 2,0); Sv10 ve altı değişmez",
+   "pass": true,
+   "d": [
+    {
+     "l": 10,
+     "st": 1,
+     "dmg": 2171,
+     "exp": 2171,
+     "cd": 2.32,
+     "cdExp": 2.32
+    },
+    {
+     "l": 11,
+     "st": 2,
+     "dmg": 2309,
+     "exp": 2309,
+     "cd": 2.3,
+     "cdExp": 2.3
+    },
+    {
+     "l": 30,
+     "st": 3,
+     "dmg": 2862,
+     "exp": 2862,
+     "cd": 2.3,
+     "cdExp": 2.3
+    },
+    {
+     "l": 31,
+     "st": 4,
+     "dmg": 2892,
+     "exp": 2892,
+     "cd": 2.2,
+     "cdExp": 2.2
+    },
+    {
+     "l": 51,
+     "st": 6,
+     "dmg": 3751,
+     "exp": 3751,
+     "cd": 2.2,
+     "cdExp": 2.2
+    },
+    {
+     "l": 71,
+     "st": 8,
+     "dmg": 4380,
+     "exp": 4380,
+     "cd": 2.1,
+     "cdExp": 2.1
+    },
+    {
+     "l": 91,
+     "st": 10,
+     "dmg": 5510,
+     "exp": 5510,
+     "cd": 2.1,
+     "cdExp": 2.1
+    },
+    {
+     "l": 100,
+     "st": 10,
+     "dmg": 5820,
+     "exp": 5820,
+     "cd": 2.1,
+     "cdExp": 2.1
+    }
+   ]
+  },
+  {
+   "id": "H03 gerçek tick(): tilki vuruşu km334PetDmg kadar (Sv91 becerili) ve sonraki aralık km334PetCd",
+   "pass": true,
+   "d": {
+    "p10": {
+     "lost": 2171,
+     "exp": 2171,
+     "timer": 2.32,
+     "cd": 2.32
+    },
+    "p91": {
+     "lost": 5510,
+     "exp": 5510,
+     "timer": 2.1,
+     "cd": 2.1
+    }
+   }
+  },
+  {
+   "id": "H04 Ay Işığı Geyiği: hız Evre 2/6/10 +0,03/+0,03/+0,04 (Sv10 tavanını aşar), can Evre 4/8/10 ×1,10/×1,15/×1,10; baseStats gerçek hız = sınıf hızı × çarpan",
+   "pass": true,
+   "d": {
+    "m10": {
+     "l": 10,
+     "spd": 283.92,
+     "base": 156,
+     "mul": 1.82,
+     "mulB": 1.82,
+     "hp": 32,
+     "hpB": 32,
+     "maxHp": 8954
+    },
+    "m31": {
+     "l": 31,
+     "spd": 288.6,
+     "base": 156,
+     "mul": 1.85,
+     "mulB": 1.82,
+     "hp": 61,
+     "hpB": 55,
+     "maxHp": 8983
+    },
+    "m91": {
+     "l": 91,
+     "spd": 299.52,
+     "base": 156,
+     "mul": 1.92,
+     "mulB": 1.82,
+     "hp": 167,
+     "hpB": 120,
+     "maxHp": 9089
+    },
+    "m100": {
+     "l": 100,
+     "spd": 299.52,
+     "base": 156,
+     "mul": 1.92,
+     "mulB": 1.82,
+     "hp": 181,
+     "hpB": 130,
+     "maxHp": 9103
+    }
+   }
+  },
+  {
+   "id": "H05 kanat: Evre 2 SAV ×1,1, Evre 4 SAL ×1,1, Evre 6 CAN ×1,15, Evre 10 hepsi ×1,1; baseStats farkı km3134Bonus ile birebir; Sv10 değişmez",
+   "pass": true,
+   "d": {
+    "w0": {
+     "a": 1491,
+     "d": 568,
+     "h": 9103
+    },
+    "w10": {
+     "a": 1511,
+     "d": 578,
+     "h": 9183,
+     "b": {
+      "atk": 20,
+      "def": 10,
+      "hp": 80
+     },
+     "raw": {
+      "atk": 20,
+      "def": 10,
+      "hp": 80
+     },
+     "boss": 1.05,
+     "sk": true
+    },
+    "w31": {
+     "a": 1536,
+     "d": 590,
+     "h": 9267,
+     "b": {
+      "atk": 45,
+      "def": 22,
+      "hp": 164
+     },
+     "raw": {
+      "atk": 41,
+      "def": 20,
+      "hp": 164
+     },
+     "boss": 1.05,
+     "sk": true
+    },
+    "w91": {
+     "a": 1613,
+     "d": 629,
+     "h": 9614,
+     "b": {
+      "atk": 122,
+      "def": 61,
+      "hp": 511
+     },
+     "raw": {
+      "atk": 101,
+      "def": 50,
+      "hp": 404
+     },
+     "boss": 1.08,
+     "sk": true
+    }
+   }
+  },
+  {
+   "id": "H06 gerçek deal(): takılı kanat Sv5 boss ×1,05 (mevcut), Sv71 Mühür Darbesi II ×1,08; hasar km215Damage ile birebir",
+   "pass": true,
+   "d": {
+    "b5": {
+     "ok": true,
+     "lost": 1562,
+     "exp": 1562,
+     "mul": 1.05
+    },
+    "b71": {
+     "ok": true,
+     "lost": 1692,
+     "exp": 1692,
+     "mul": 1.05
+    }
+   }
+  },
+  {
+   "id": "H07 Sv10 → 11: özsüz evrim reddedilir ve beceri kilitli; 3 Tilki Evrim Özü ile gerçek yükseltme → Evre 2 \"Kor Pençe\" açılır, öz 0",
+   "pass": true,
+   "d": {
+    "lockSk": 0,
+    "upNo": false,
+    "lv1": 10,
+    "up": true,
+    "lv2": 11,
+    "ess": 0,
+    "sk": [
+     "Kor Pençe"
+    ]
+   }
+  },
+  {
+   "id": "H08 evrim yolu: Sv15 → kapı Sv20, 6 öz, karakter Sv105, sonraki beceri \"Çevik Ruh\"; Sv100 tamam; kaynaklar (B2, 20 tur, aylık, dükkân)",
+   "pass": true,
+   "d": {
+    "g": {
+     "lv": 15,
+     "gate": 20,
+     "ess": 6,
+     "key": "pet_evo",
+     "name": "Tilki Evrim Özü",
+     "have": 0,
+     "stageNext": 3,
+     "skillNext": {
+      "st": 4,
+      "n": "Çevik Ruh",
+      "d": "Saldırı aralığı −0,1 sn",
+      "cd": 0.1
+     },
+     "reqSv": 105
+    },
+    "g2": {
+     "done": true,
+     "lv": 100
+    },
+    "src": [
+     "Boss B2 ganimeti: aile malzemesi %35 (C02)",
+     "Günlük 20 tur sandıkları: seçmeli malzeme (C03)",
+     "Aylık giriş: seçmeli malzeme (C03)",
+     "Dükkân: Tilki Evrim Özü · 1/gün · 5/hafta (C03)"
+    ]
+   }
+  },
+  {
+   "id": "H09 RED TEAM: geçersiz petLv (metin/negatif/kesirli/boş) Evre 1 sayılır, 1e9 en çok Evre 10; pet kapalıysa beceri yok",
+   "pass": true,
+   "d": {
+    "1000000000": {
+     "st": 10,
+     "on": 5
+    },
+    "x": {
+     "st": 1,
+     "on": 0
+    },
+    "-5": {
+     "st": 1,
+     "on": 0
+    },
+    "3.5": {
+     "st": 1,
+     "on": 0
+    },
+    "null": {
+     "st": 1,
+     "on": 0
+    },
+    "closed": 0
+   }
+  },
+  {
+   "id": "H10 yeniden yüklemede Sv51 pet 3 beceri, Sv71 binek 4 beceri",
+   "pass": true,
+   "d": {
+    "pet": 3,
+    "mount": 4,
+    "cd": 2.2
+   }
+  },
+  {
+   "id": "H11 pet/binek/kanat ekranlarında 5 evrim becerisi (açık sayısı seviyeye uygun), gerçek etki satırı ve evrim kapısı; kart ≥44 px, yatay taşma yok",
+   "pass": true,
+   "d": {
+    "u1": {
+     "box": true,
+     "cards": 5,
+     "on": 3,
+     "gate": true,
+     "eff": "Hasar 3751 · aralık 2,2 sn (beceriyle, gerçek)",
+     "small": 0,
+     "over": false,
+     "dmg": 3751
+    },
+    "u2": {
+     "box": true,
+     "cards": 5,
+     "on": 4,
+     "gate": true,
+     "eff": "Binekli hız +%88 · binek canı +124 (beceriyle, gerçek)",
+     "small": 0,
+     "over": false
+    },
+    "u3": {
+     "box": true,
+     "cards": 5,
+     "on": 4,
+     "gate": true,
+     "eff": "Kanat: SAL +89 · SAV +44 · CAN +373 · boss ×1,08 (beceriyle, gerçek)",
+     "small": 0,
+     "over": false
+    }
+   }
+  },
+  {
+   "id": "H99 test boyunca sayfa hatası yok",
+   "pass": true,
+   "d": []
+  }
+ ]
+}

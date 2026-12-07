@@ -27,6 +27,7 @@ Devir: ChatGPT `handoff/claude-v30-20261207` @ `db98ca69`. P0 ChatGPT'de; Claude
 | C04 Seviye ödülleri (25'in katları), XP zindanı/arena ustalığı, dükkân bölümü (A1 kotası) | İZOLE TEST GEÇTİ · KABUL BEKLİYOR | F03/F08/F12/F13; gerçek XP arenası ve zindanı koşusu; değerler ADAY O-C04-P1…P6 |
 | C04 XP temposu simülasyonu (V29 modeli üstüne) | İZOLE TEST GEÇTİ | [sim](../qa/C04-XP-Farm-Iksir-Zindan/sim/sonuc_c04.md); ilk aday Sv500'ü %32–42 kısaltıyordu → A1 %19–28 |
 | C04 Sunucu doğrulaması (iksir/kart envanteri, VIP kart kotası) | AÇIK | yalnız istemci adayı; fiziksel Android BEKLİYOR |
-| C05 Pet, binek, kanat, evrim, beceriler | AÇIK | sırada |
+| C05 Pet/binek/kanat evrim becerileri (Evre 2/4/6/8/10, 15 beceri) ve evrim yolu paneli | İZOLE TEST GEÇTİ · KABUL BEKLİYOR | [RAPOR](../qa/C05-Pet-Binek-Kanat-Evrim/RAPOR.md); Chromium 12/12 × 320/360/393/412; taban RED 1/12; gerçek tick/baseStats/deal ölçümü; HTML `fec62af4…` CRC c72ed8ad; ZIP `6b84aad1…` CRC f749ea7e; yeni kayıt alanı yok |
+| C05 Pet ekipmanı, aktif yoldaş becerisi, özgün modeller | AÇIK | O-C05-P4/P5; 13.3 kapsamı |
 
 Fiziksel Android, bulut Supabase ve iki cihaz testleri: **yok / BEKLİYOR**.
