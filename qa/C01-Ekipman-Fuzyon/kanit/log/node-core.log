@@ -1,0 +1,178 @@
+TAP version 13
+# Subtest: katalog: geçerli, yalnız red2_red3 aktif
+ok 1 - katalog: geçerli, yalnız red2_red3 aktif
+  ---
+  duration_ms: 2.302613
+  type: 'test'
+  ...
+# Subtest: katalog: açık parametreli tarif aktif yapılırsa doğrulayıcı reddeder
+ok 2 - katalog: açık parametreli tarif aktif yapılırsa doğrulayıcı reddeder
+  ---
+  duration_ms: 0.284866
+  type: 'test'
+  ...
+# Subtest: katalog: yanlış aile taşı reddedilir
+ok 3 - katalog: yanlış aile taşı reddedilir
+  ---
+  duration_ms: 0.133293
+  type: 'test'
+  ...
+# Subtest: onaysız pembe/prizma/pet/iç zırh tarifleri üretime kapalı
+ok 4 - onaysız pembe/prizma/pet/iç zırh tarifleri üretime kapalı
+  ---
+  duration_ms: 0.555271
+  type: 'test'
+  ...
+# Subtest: renk ekseni: eski kayıtlar türetilir, yazılmaz
+ok 5 - renk ekseni: eski kayıtlar türetilir, yazılmaz
+  ---
+  duration_ms: 0.206753
+  type: 'test'
+  ...
+# Subtest: eski 4★/5★ eşya silinmez/düşürülmez (salt okuma)
+ok 6 - eski 4★/5★ eşya silinmez/düşürülmez (salt okuma)
+  ---
+  duration_ms: 0.1197
+  type: 'test'
+  ...
+# Subtest: doğrudan ödül sınırı: 3–5★ → 2★, ≤2★ aynen
+ok 7 - doğrudan ödül sınırı: 3–5★ → 2★, ≤2★ aynen
+  ---
+  duration_ms: 0.110923
+  type: 'test'
+  ...
+# Subtest: GREEN: 5 kırmızı 2★ → 1 kırmızı 3★, tek makbuz, ödeme
+ok 8 - GREEN: 5 kırmızı 2★ → 1 kırmızı 3★, tek makbuz, ödeme
+  ---
+  duration_ms: 0.44756
+  type: 'test'
+  ...
+# Subtest: RED: 4 girdi → COUNT, hiçbir şey tüketilmez
+ok 9 - RED: 4 girdi → COUNT, hiçbir şey tüketilmez
+  ---
+  duration_ms: 0.339588
+  type: 'test'
+  ...
+# Subtest: RED: 6 girdi → COUNT, hiçbir şey tüketilmez
+ok 10 - RED: 6 girdi → COUNT, hiçbir şey tüketilmez
+  ---
+  duration_ms: 0.34526
+  type: 'test'
+  ...
+# Subtest: RED: aynı eşya iki kez → DUPLICATE, hiçbir şey tüketilmez
+ok 11 - RED: aynı eşya iki kez → DUPLICATE, hiçbir şey tüketilmez
+  ---
+  duration_ms: 0.174726
+  type: 'test'
+  ...
+# Subtest: RED: yanlış yıldız (1★) → STARS, hiçbir şey tüketilmez
+ok 12 - RED: yanlış yıldız (1★) → STARS, hiçbir şey tüketilmez
+  ---
+  duration_ms: 0.115906
+  type: 'test'
+  ...
+# Subtest: RED: yanlış yıldız (3★) → STARS, hiçbir şey tüketilmez
+ok 13 - RED: yanlış yıldız (3★) → STARS, hiçbir şey tüketilmez
+  ---
+  duration_ms: 0.130632
+  type: 'test'
+  ...
+# Subtest: RED: yanlış renk (açık pembe 2★) → COLOR, hiçbir şey tüketilmez
+ok 14 - RED: yanlış renk (açık pembe 2★) → COLOR, hiçbir şey tüketilmez
+  ---
+  duration_ms: 0.09066
+  type: 'test'
+  ...
+# Subtest: RED: yanlış nadirlik → RARITY, hiçbir şey tüketilmez
+ok 15 - RED: yanlış nadirlik → RARITY, hiçbir şey tüketilmez
+  ---
+  duration_ms: 0.949813
+  type: 'test'
+  ...
+# Subtest: RED: yanlış yuva → SLOT, hiçbir şey tüketilmez
+ok 16 - RED: yanlış yuva → SLOT, hiçbir şey tüketilmez
+  ---
+  duration_ms: 0.212283
+  type: 'test'
+  ...
+# Subtest: RED: yanlış kademe → TIER, hiçbir şey tüketilmez
+ok 17 - RED: yanlış kademe → TIER, hiçbir şey tüketilmez
+  ---
+  duration_ms: 0.118803
+  type: 'test'
+  ...
+# Subtest: RED: kademe < 5 → TIER_MIN, hiçbir şey tüketilmez
+ok 18 - RED: kademe < 5 → TIER_MIN, hiçbir şey tüketilmez
+  ---
+  duration_ms: 0.078807
+  type: 'test'
+  ...
+# Subtest: RED: güçlendirilmiş eşya (motor kuralı) → ENGINE, hiçbir şey tüketilmez
+ok 19 - RED: güçlendirilmiş eşya (motor kuralı) → ENGINE, hiçbir şey tüketilmez
+  ---
+  duration_ms: 0.069758
+  type: 'test'
+  ...
+# Subtest: RED: kuşanılmış eşya → EQUIPPED, hiçbir şey tüketilmez
+ok 20 - RED: kuşanılmış eşya → EQUIPPED, hiçbir şey tüketilmez
+  ---
+  duration_ms: 0.064184
+  type: 'test'
+  ...
+# Subtest: RED: çantada olmayan → NOT_IN_BAG, hiçbir şey tüketilmez
+ok 21 - RED: çantada olmayan → NOT_IN_BAG, hiçbir şey tüketilmez
+  ---
+  duration_ms: 0.064515
+  type: 'test'
+  ...
+# Subtest: RED: var olmayan kimlik → MISSING, hiçbir şey tüketilmez
+ok 22 - RED: var olmayan kimlik → MISSING, hiçbir şey tüketilmez
+  ---
+  duration_ms: 0.054647
+  type: 'test'
+  ...
+# Subtest: RED: kayıt yazılamazsa tam geri alma
+ok 23 - RED: kayıt yazılamazsa tam geri alma
+  ---
+  duration_ms: 0.179176
+  type: 'test'
+  ...
+# Subtest: RED: yetersiz altın → tüketim yok
+ok 24 - RED: yetersiz altın → tüketim yok
+  ---
+  duration_ms: 0.114475
+  type: 'test'
+  ...
+# Subtest: çift tıklama: aynı jeton ikinci kez → REPLAY, tek çıktı
+ok 25 - çift tıklama: aynı jeton ikinci kez → REPLAY, tek çıktı
+  ---
+  duration_ms: 0.193902
+  type: 'test'
+  ...
+# Subtest: çift tıklama: işlem sürerken ikinci çağrı → BUSY
+ok 26 - çift tıklama: işlem sürerken ikinci çağrı → BUSY
+  ---
+  duration_ms: 0.131146
+  type: 'test'
+  ...
+# Subtest: aynı girdiler ikinci kez (yeniden yükleme sonrası tekrar gönderme) → MISSING
+ok 27 - aynı girdiler ikinci kez (yeniden yükleme sonrası tekrar gönderme) → MISSING
+  ---
+  duration_ms: 0.115312
+  type: 'test'
+  ...
+# Subtest: dolu çanta: füzyon net 4 yer açar, çıktı kaybolmaz
+ok 28 - dolu çanta: füzyon net 4 yer açar, çıktı kaybolmaz
+  ---
+  duration_ms: 0.182466
+  type: 'test'
+  ...
+1..28
+# tests 28
+# suites 0
+# pass 28
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 67.384598

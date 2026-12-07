@@ -1,0 +1,14 @@
+RED ok: colour
+RED ok: slot
+RED ok: tier
+RED ok: stars
+RED ok: count
+RED ok: dup
+RED ok: equipped
+RED ok: pending
+RED ok: rollback
+RED ok: replay
+RED ok: cap
+RED ok: legacy2
+RED ok: openparam
+mutants killed=13 survived=0

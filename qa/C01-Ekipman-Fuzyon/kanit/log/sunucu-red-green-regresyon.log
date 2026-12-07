@@ -1,0 +1,29 @@
+### RED: 0001–0008, aday yok
+not ok 1 - S01 loot_roll: zorlanmış en yüksek zar (B1/B2/B3, Sv150 ve Sv500) en çok 2★
+not ok 2 - S02 loot_roll: 20000 rastgele zar, Sv500 B3 — 3★+ yok, Kadim oranı değişmez
+not ok 3 - S02b aynı 5000 zar: özgün 0004 fonksiyonuna göre yalnız yıldız = min(özgün, 2); yuva/kademe/nadirlik/altın/malzeme aynı
+not ok 4 - S03 parça üretimi: 3★ doğrudan üretim reddedilir, 2★ çalışır, tüketim yok
+not ok 5 - S04 garanti (pity): Sv400 karakterde garanti eşyası en çok 2★
+not ok 6 - S05 eski kazanılmış 3–5★ eşyalara dokunulmaz
+# pass 0
+# fail 6
+### GREEN: aday uygulandı
+ok 1 - S01 loot_roll: zorlanmış en yüksek zar (B1/B2/B3, Sv150 ve Sv500) en çok 2★
+ok 2 - S02 loot_roll: 20000 rastgele zar, Sv500 B3 — 3★+ yok, Kadim oranı değişmez
+ok 3 - S02b aynı 5000 zar: özgün 0004 fonksiyonuna göre yalnız yıldız = min(özgün, 2); yuva/kademe/nadirlik/altın/malzeme aynı
+ok 4 - S03 parça üretimi: 3★ doğrudan üretim reddedilir, 2★ çalışır, tüketim yok
+ok 5 - S04 garanti (pity): Sv400 karakterde garanti eşyası en çok 2★
+ok 6 - S05 eski kazanılmış 3–5★ eşyalara dokunulmaz
+# pass 6
+# fail 0
+### REGRESYON: mevcut online/test/*.test.js aday ile
+not ok 10 - BZ-E01/E02 ganimet: 100 000 tohumlu çekiliş, oranlar tabloya uygun, yasak yıldız yok, B3 > B2 > B1, aynı çekiliş aynı sonuç
+not ok 76 - V30-K02 boss-v2 seçilirse: Sv300 B3 KM-B300 girer, R16 ganimeti 4★ üretebilir; Sv299 giremez; Peri bossu B3 dışı
+not ok 79 - V30-P03 üretim: N parça → hedef yuvaya Kadim; yasal olmayan yıldız tam geri alınır; yetersiz parça ve hedefsiz red
+# tests 102
+# pass 99
+# fail 3
+### GERİ ALMA: down + GREEN testlerin tekrar başarısız olması
+# pass 0
+# fail 6
+GREEN_EXIT=0 REGRESSION_EXIT=0

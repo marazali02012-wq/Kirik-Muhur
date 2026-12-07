@@ -1,0 +1,272 @@
+{
+ "html": "c01.html",
+ "width": 360,
+ "mode": "c01",
+ "R": [
+  {
+   "id": "B01 B1/B2/B3 doğrudan boss ganimeti en çok 2★",
+   "pass": true,
+   "d": {
+    "max": 2,
+    "ornek": [
+     [
+      "b1:Sv35",
+      {
+       "tier": 5,
+       "rarity": 5,
+       "stars": 2,
+       "max": 3
+      }
+     ],
+     [
+      "b1:Sv50",
+      {
+       "tier": 6,
+       "rarity": 5,
+       "stars": 2,
+       "max": 3
+      }
+     ],
+     [
+      "b1:Sv65",
+      {
+       "tier": 6,
+       "rarity": 5,
+       "stars": 2,
+       "max": 3
+      }
+     ],
+     [
+      "b1:Sv80",
+      {
+       "tier": 7,
+       "rarity": 5,
+       "stars": 2,
+       "max": 3
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "id": "B01b gerçek RNG 20000 zar (en yüksek boss): 3–5★ yok",
+   "pass": true,
+   "d": {
+    "def": "bz1_b150",
+    "lv": 150,
+    "n": {
+     "1": 95,
+     "2": 74
+    }
+   }
+  },
+  {
+   "id": "B02 kule 500 kat ödülü en çok 2★",
+   "pass": true,
+   "d": {
+    "2": 99
+   }
+  },
+  {
+   "id": "B03 kule günlük ödülü en çok 2★",
+   "pass": true,
+   "d": {
+    "1": 3,
+    "2": 493
+   }
+  },
+  {
+   "id": "B03b kişisel/elit/dünya/ekipman/kaynak kasası yıldız vermez",
+   "pass": true,
+   "d": [
+    "individual:0",
+    "elite:0",
+    "world:0",
+    "gearvault:0",
+    "resvault:0"
+   ]
+  },
+  {
+   "id": "B04 Rün Taşı onayı yok: 3★→4★ ve 4★→5★ üretime kapalı",
+   "pass": true,
+   "d": {
+    "locked8": true,
+    "locked9": true,
+    "uid": null,
+    "made4": 0,
+    "left": 5
+   }
+  },
+  {
+   "id": "B05 ayrı YILDIZ FÜZYONU menüsü; havuz yalnız uygun 5 kırmızı 2★ (kuşanılmış/1★/başka yuva-kademe hariç)",
+   "pass": true,
+   "d": {
+    "s0": {
+     "title": "YILDIZ FÜZYONU",
+     "pool": 6,
+     "ready": false,
+     "tabs": [
+      "Kırmızı 2★ → Kırmızı 3★",
+      "🔒 Kırmızı 3★ → Pembe",
+      "🔒 Pembe → Prizmatik"
+     ]
+    },
+    "setup": {
+     "ids": [
+      "g6",
+      "g7",
+      "g8",
+      "g9",
+      "g10",
+      "g11"
+     ],
+     "decoy": [
+      "g12",
+      "g13",
+      "g14",
+      "g15"
+     ],
+     "eq": "g16",
+     "eqOk": true,
+     "coins": 50000,
+     "mats": 5000,
+     "gold": 1680,
+     "dust": 84,
+     "open": true
+    }
+   }
+  },
+  {
+   "id": "B06 4/5 girdiyle füzyon düğmesi kapalı",
+   "pass": true,
+   "d": {
+    "four": true
+   }
+  },
+  {
+   "id": "B07 5 kırmızı 2★ → 1 kırmızı 3★, tek makbuz, maliyet düşüldü, çift tıklama tek çıktı",
+   "pass": true,
+   "d": {
+    "n3": 1,
+    "color": "kirmizi",
+    "tier": 6,
+    "slot": "weapon",
+    "rec": {
+     "r": "c01-mxchusex-g17",
+     "recipe": "red2_red3",
+     "at": 1796601011289,
+     "n": 5
+    },
+    "consumed": true,
+    "sixthKept": true,
+    "coins": 48320,
+    "mats": 4916,
+    "label": "Kırmızı 3★",
+    "receiptUI": "c01-mxchusex-g17"
+   }
+  },
+  {
+   "id": "B08 kayıt yazılamazsa füzyon tamamen geri alınır",
+   "pass": true,
+   "d": {
+    "code": "SAVE",
+    "same": true,
+    "idsAlive": true
+   }
+  },
+  {
+   "id": "B09 kuşanılmış eşya girdisi reddedilir",
+   "pass": true,
+   "d": {
+    "s3": "EQUIPPED"
+   }
+  },
+  {
+   "id": "B09b aynı eşya iki kez / farklı yuva reddedilir",
+   "pass": true,
+   "d": {
+    "dup": "DUPLICATE",
+    "mixed": "SLOT"
+   }
+  },
+  {
+   "id": "B10 dolu çantada füzyon: çıktı çantaya, posta/kayıp yok",
+   "pass": true,
+   "d": {
+    "full": true,
+    "ok": true,
+    "inBag": true,
+    "mail": 0,
+    "count": 56,
+    "cap": 60
+   }
+  },
+  {
+   "id": "B11 yeniden yükleme: 3★ çıktı, renk ve makbuz korunur",
+   "pass": true,
+   "d": [
+    {
+     "id": "g17",
+     "ok": true
+    },
+    {
+     "id": "g68",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "B12 eski kayıt göçü yok: 4★/5★ korunur, eski 2★ \"Kırmızı 2★\" görünür, renk yazılmaz",
+   "pass": true,
+   "d": [
+    {
+     "id": "g23",
+     "stars": 4,
+     "label": "Pembe 4★"
+    },
+    {
+     "id": "g24",
+     "stars": 5,
+     "label": "Prizmatik 5★"
+    },
+    {
+     "id": "g25",
+     "stars": 2,
+     "label": "Kırmızı 2★"
+    }
+   ]
+  },
+  {
+   "id": "B13 Rün Taşı sekmesi: açık parametreler gösterilir, füzyon düğmesi yok",
+   "pass": true,
+   "d": {
+    "card": true,
+    "btn": false,
+    "txt": "🔒 Kırmızı 3★ + Rün Taşı → Pembe\nGirdi\nonay bekliyor × Kırmızı 3★\nHedef\nPembe onay bekliyor\nTaş\nRün Taşı × onay bekliyor\nBaşarı\nonay bekliyor\nKoşul\nonay bekliyor\nBu tarif kullanıcı onayı olmadan üretime açılmaz."
+   }
+  },
+  {
+   "id": "B14 360 px yatay taşma yok",
+   "pass": true,
+   "d": {
+    "over": [],
+    "sw": 342,
+    "cw": 342
+   }
+  },
+  {
+   "id": "B15 eski menüde 3★→4★ seçilince doğru kilit mesajı, düğme kapalı",
+   "pass": true,
+   "d": {
+    "warn": "Rün Taşı / prizmatik tarifi onay bekliyor · üretime kapalı",
+    "dis": true
+   }
+  },
+  {
+   "id": "B99 sayfa hatası yok",
+   "pass": true,
+   "d": []
+  }
+ ],
+ "errs": []
+}
