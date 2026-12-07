@@ -1,0 +1,242 @@
+name: P0 full combined regression on exact candidate
+on:
+  push:
+    branches: [handoff/claude-v30-20261207]
+    paths:
+      - '.github/workflows/p0-full-combined.yml'
+permissions:
+  contents: read
+jobs:
+  death_migration:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        width: [320,360,393,412]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            qa/P0-Q01-Gate-Safe-Wait
+            qa/P0-T01-Durable-Queue
+            qa/P0-T01-Durable-Handoff
+            qa/P0-T01-Native-Checkpoint
+            qa/P0-T01-Native-Timeout
+            qa/P0-T01-Battle-Native
+            qa/P0-T01-Mark-Retry
+            qa/P0-T01-Reward-Ack
+            qa/P0-T01-Boss-Ack
+            qa/P0-T01-XP-Terminal
+            qa/P0-T01-XP-Loss
+            qa/P0-Q01-Dogal-Zincir
+            qa/P0-Gorev-Kayit-Regresyon
+            qa/G01-Etkinlik-Takvimi
+            releases/P0-V30a-Yoldas-Gelisim
+      - name: Reconstruct exact candidate
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/km-p0/evidence
+          cd releases/P0-V30a-Yoldas-Gelisim
+          cat Kirik_Muhur_P0_V30a_TEST.zip.part00 Kirik_Muhur_P0_V30a_TEST.zip.part01 > /tmp/km-p0/source.zip
+          echo 'eabc32594f27ea62fc496649d474568c8905393546678d0da6b2d9606d682466  /tmp/km-p0/source.zip' | sha256sum -c -
+          unzip -t /tmp/km-p0/source.zip
+          unzip -p /tmp/km-p0/source.zip index.html > /tmp/km-p0/index.html
+          cd ../..
+          python3 qa/P0-Q01-Gate-Safe-Wait/patch_gate_wait.py /tmp/km-p0/index.html /tmp/km-p0/safe.html
+          python3 qa/P0-T01-Durable-Queue/patch.py /tmp/km-p0/safe.html /tmp/km-p0/queue.html
+          python3 qa/P0-T01-Durable-Handoff/patch.py /tmp/km-p0/queue.html /tmp/km-p0/handoff.html
+          python3 qa/P0-T01-Native-Checkpoint/patch.py /tmp/km-p0/handoff.html /tmp/km-p0/before.html
+          python3 qa/P0-T01-Native-Timeout/patch.py /tmp/km-p0/before.html /tmp/km-p0/timeout.html
+          python3 qa/P0-T01-Battle-Native/patch.py /tmp/km-p0/timeout.html /tmp/km-p0/battle.html
+          python3 qa/P0-T01-Mark-Retry/patch.py /tmp/km-p0/battle.html /tmp/km-p0/before.html
+          python3 qa/P0-T01-Reward-Ack/patch.py /tmp/km-p0/before.html /tmp/km-p0/reward.html
+          python3 qa/P0-T01-Boss-Ack/patch.py /tmp/km-p0/reward.html /tmp/km-p0/after.html
+          python3 qa/P0-T01-XP-Terminal/patch.py /tmp/km-p0/after.html /tmp/km-p0/xp.html
+          python3 qa/P0-T01-XP-Loss/patch.py /tmp/km-p0/xp.html /tmp/km-p0/candidate.html
+          echo 'd49f78195286155690291593e11cf92b14c2cd48653bf539c4f16bdb7840159e  /tmp/km-p0/candidate.html' | sha256sum -c -
+      - name: Install real browser
+        run: |
+          python3 -m pip install --user playwright
+          python3 -m playwright install --with-deps chromium
+          echo "CHROME=$(python3 -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')" >> "$GITHUB_ENV"
+      - name: Death and respawn, migration and corrupt-save regression
+        shell: bash
+        env:
+          WIDTH: ${{ matrix.width }}
+        run: |
+          set -uo pipefail
+          h=/tmp/km-p0/candidate.html
+          s=qa/G01-Etkinlik-Takvimi/seed.json
+          o=/tmp/km-p0/evidence
+          rc=0
+          for item in 'qa/P0-Q01-Dogal-Zincir/olum_penceresi.py:olum' 'qa/P0-Gorev-Kayit-Regresyon/test_migration.py:goc' 'qa/P0-Gorev-Kayit-Regresyon/test_t01_kayit_dogrulama.py:t01'; do
+            script="${item%:*}"; name="${item#*:}"
+            mkdir -p "$o/$name"
+            timeout 360 python3 "$script" "$h" "$s" "$WIDTH" "$o/$name" 2>&1 | tee "$o/$name.log" || rc=1
+            python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); checks=d["checks"]; print("RESULT",sum(bool(c[1]) for c in checks),"/",len(checks)); assert checks and d["passed"] is True and all(c[1] is True for c in checks) and not d["errors"]' "$o/$name/$name-$WIDTH.json" || rc=1
+          done
+          exit "$rc"
+      - name: Preserve screenshots, logs and test JSON
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: P0-combined-death-save-${{ matrix.width }}
+          path: /tmp/km-p0/evidence
+          if-no-files-found: warn
+          retention-days: 30
+  reward_quest:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {name: bag-mail, script: FBX15-P0-Q02-Dolu-Canta-Odul-Postasi/q02_full_bag_mail.py, extra: ''}
+          - {name: atomic-side, script: FBX15-P0-Q02-Kayit-Reddi/q02_atomic_side.py, extra: ''}
+          - {name: pve-resume, script: FBX15-P0-Q03-Arena-Zindan-Goreve-Donus/q03_resume_from_pve.py, extra: ''}
+          - {name: touch-pause, script: FBX15-P0-Q03-Dokunmatik-Gorevi-Durdur/q03_touch_suspend.py, extra: '--seed-arg'}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            qa/P0-Q01-Gate-Safe-Wait
+            qa/P0-T01-Boss-Ack
+            qa/P0-T01-XP-Terminal
+            qa/P0-T01-XP-Loss
+            qa/P0-T01-Durable-Queue
+            qa/P0-T01-Durable-Handoff
+            qa/P0-T01-Native-Checkpoint
+            qa/P0-T01-Native-Timeout
+            qa/P0-T01-Battle-Native
+            qa/P0-T01-Mark-Retry
+            qa/P0-T01-Reward-Ack
+            qa/P0-Gorev-Kayit-Regresyon
+            qa/G01-Etkinlik-Takvimi
+            qa/FBX15-P0-Q02-Dolu-Canta-Odul-Postasi
+            qa/FBX15-P0-Q02-Kayit-Reddi
+            qa/FBX15-P0-Q03-Arena-Zindan-Goreve-Donus
+            qa/FBX15-P0-Q03-Dokunmatik-Gorevi-Durdur
+            releases/P0-V30a-Yoldas-Gelisim
+      - name: Reconstruct hash-locked candidate
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/km-p0/evidence /tmp/km-p0/profiles
+          cd releases/P0-V30a-Yoldas-Gelisim
+          cat Kirik_Muhur_P0_V30a_TEST.zip.part00 Kirik_Muhur_P0_V30a_TEST.zip.part01 > /tmp/km-p0/source.zip
+          echo 'eabc32594f27ea62fc496649d474568c8905393546678d0da6b2d9606d682466  /tmp/km-p0/source.zip' | sha256sum -c -
+          unzip -t /tmp/km-p0/source.zip
+          unzip -p /tmp/km-p0/source.zip index.html > /tmp/km-p0/index.html
+          cd ../..
+          python3 qa/P0-Q01-Gate-Safe-Wait/patch_gate_wait.py /tmp/km-p0/index.html /tmp/km-p0/safe.html
+          python3 qa/P0-T01-Durable-Queue/patch.py /tmp/km-p0/safe.html /tmp/km-p0/queue.html
+          python3 qa/P0-T01-Durable-Handoff/patch.py /tmp/km-p0/queue.html /tmp/km-p0/handoff.html
+          python3 qa/P0-T01-Native-Checkpoint/patch.py /tmp/km-p0/handoff.html /tmp/km-p0/before.html
+          python3 qa/P0-T01-Native-Timeout/patch.py /tmp/km-p0/before.html /tmp/km-p0/timeout.html
+          python3 qa/P0-T01-Battle-Native/patch.py /tmp/km-p0/timeout.html /tmp/km-p0/battle.html
+          python3 qa/P0-T01-Mark-Retry/patch.py /tmp/km-p0/battle.html /tmp/km-p0/before.html
+          python3 qa/P0-T01-Reward-Ack/patch.py /tmp/km-p0/before.html /tmp/km-p0/reward.html
+          python3 qa/P0-T01-Boss-Ack/patch.py /tmp/km-p0/reward.html /tmp/km-p0/after.html
+          python3 qa/P0-T01-XP-Terminal/patch.py /tmp/km-p0/after.html /tmp/km-p0/xp.html
+          python3 qa/P0-T01-XP-Loss/patch.py /tmp/km-p0/xp.html /tmp/km-p0/candidate.html
+          echo 'd49f78195286155690291593e11cf92b14c2cd48653bf539c4f16bdb7840159e  /tmp/km-p0/candidate.html' | sha256sum -c -
+      - name: Install Chromium
+        run: |
+          python3 -m pip install --user playwright
+          python3 -m playwright install --with-deps chromium
+          echo "CHROME=$(python3 -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')" >> "$GITHUB_ENV"
+      - name: Real legacy regression on candidate
+        shell: bash
+        env:
+          SCRIPT: ${{ matrix.script }}
+          EXTRA: ${{ matrix.extra }}
+          KM_TMP: /tmp/km-p0/profiles
+          KM_OUTCOME_MODE: '1'
+        run: |
+          set -euo pipefail
+          timeout 750 python3 qa/P0-Gorev-Kayit-Regresyon/run_legacy.py "qa/$SCRIPT" /tmp/km-p0/candidate.html qa/G01-Etkinlik-Takvimi/seed.json /tmp/km-p0/evidence $EXTRA 2>&1 | tee /tmp/km-p0/evidence/run.log
+          test -s /tmp/km-p0/evidence/kanit.json
+          python3 -c 'import json,pathlib; p=pathlib.Path("/tmp/km-p0/evidence"); k=json.load(open(p/"kanit.json")); e=p/"page-errors.json"; d=json.load(open(e)) if e.exists() else k["errors"]; assert d==[],d'
+      - name: Preserve regression evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: P0-combined-reward-${{ matrix.name }}
+          path: /tmp/km-p0/evidence
+          if-no-files-found: warn
+          retention-days: 30
+  natural_story:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            online
+            qa/P0-Q01-Gate-Safe-Wait
+            qa/P0-T01-Durable-Queue
+            qa/P0-T01-Durable-Handoff
+            qa/P0-T01-Native-Checkpoint
+            qa/P0-T01-Native-Timeout
+            qa/P0-T01-Battle-Native
+            qa/P0-T01-Mark-Retry
+            qa/P0-T01-Reward-Ack
+            qa/P0-T01-Boss-Ack
+            qa/P0-T01-XP-Terminal
+            qa/P0-T01-XP-Loss
+            qa/P0-Q01-Dogal-Zincir
+            releases/P0-V30a-Yoldas-Gelisim
+          sparse-checkout-cone-mode: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Actual Node client tests
+        working-directory: online
+        run: node --test test/client-http-receipts.test.js test/client-p0-integrity.test.js test/client-account-scope.test.js
+      - name: Verify V30a full source and apply candidate
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/km-p0
+          cd releases/P0-V30a-Yoldas-Gelisim
+          echo '8a38c101fe4013dd54ba5b406119e986233650011bfbe5eb8e33425610f1d5de  Kirik_Muhur_P0_V30a_TEST.zip.part00' | sha256sum -c -
+          echo '9eb6821da1392ba8e292c4bdc4d9ae2f0dc357c3e55c698539daf12b8864295d  Kirik_Muhur_P0_V30a_TEST.zip.part01' | sha256sum -c -
+          cat Kirik_Muhur_P0_V30a_TEST.zip.part00 Kirik_Muhur_P0_V30a_TEST.zip.part01 > /tmp/km-p0/source.zip
+          echo 'eabc32594f27ea62fc496649d474568c8905393546678d0da6b2d9606d682466  /tmp/km-p0/source.zip' | sha256sum -c -
+          unzip -t /tmp/km-p0/source.zip
+          unzip -p /tmp/km-p0/source.zip index.html > /tmp/km-p0/index.html
+          echo '7815ef66317328ad2419f8733a9d024656a0596effb5a584c7cda938e36f7b7d  /tmp/km-p0/index.html' | sha256sum -c -
+          cd ../..
+          python3 qa/P0-Q01-Gate-Safe-Wait/patch_gate_wait.py /tmp/km-p0/index.html /tmp/km-p0/safe.html
+          python3 qa/P0-T01-Durable-Queue/patch.py /tmp/km-p0/safe.html /tmp/km-p0/queue.html
+          python3 qa/P0-T01-Durable-Handoff/patch.py /tmp/km-p0/queue.html /tmp/km-p0/handoff.html
+          python3 qa/P0-T01-Native-Checkpoint/patch.py /tmp/km-p0/handoff.html /tmp/km-p0/before.html
+          python3 qa/P0-T01-Native-Timeout/patch.py /tmp/km-p0/before.html /tmp/km-p0/timeout.html
+          python3 qa/P0-T01-Battle-Native/patch.py /tmp/km-p0/timeout.html /tmp/km-p0/battle.html
+          python3 qa/P0-T01-Mark-Retry/patch.py /tmp/km-p0/battle.html /tmp/km-p0/before.html
+          python3 qa/P0-T01-Reward-Ack/patch.py /tmp/km-p0/before.html /tmp/km-p0/reward.html
+          python3 qa/P0-T01-Boss-Ack/patch.py /tmp/km-p0/reward.html /tmp/km-p0/after.html
+          python3 qa/P0-T01-XP-Terminal/patch.py /tmp/km-p0/after.html /tmp/km-p0/xp.html
+          python3 qa/P0-T01-XP-Loss/patch.py /tmp/km-p0/xp.html /tmp/km-p0/candidate.html
+          echo 'd49f78195286155690291593e11cf92b14c2cd48653bf539c4f16bdb7840159e  /tmp/km-p0/candidate.html' | sha256sum -c -
+      - name: Install Chromium test dependency
+        run: |
+          python3 -m pip install --user playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Real browser mission 13 regression
+        run: python3 qa/P0-Q01-Gate-Safe-Wait/browser_gate_wait.py /tmp/km-p0/index.html /tmp/km-p0/candidate.html /tmp/km-p0/qa/gate
+      - name: Natural story through mission 14 (no state injection)
+        run: |
+          export CHROME="$(python3 -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
+          python3 qa/P0-Q01-Dogal-Zincir/natural_chain.py /tmp/km-p0/candidate.html 360 /tmp/km-p0/qa/natural 14 20 4
+      - name: Preserve actual QA evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: V30a-P0-combined-story-evidence
+          path: /tmp/km-p0/qa/
+          if-no-files-found: warn
+          retention-days: 30
