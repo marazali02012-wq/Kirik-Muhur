@@ -11,6 +11,20 @@ def rep(a,b):
 a='body.innerHTML=`<section class="km3126screen" data-domain="${key}">${km3126Head(g,index)}${html}<button class="outlined" id="km3122Back">OYUNA DÖN</button></section>`;'
 assert s.count(a)==1
 s=s.replace(a,'''body.innerHTML=key==='dungeon'?`<section class="km3126screen kmRefDungeon" data-domain="${key}"><div class="km3126head"><div><h1>ZİNDANLAR</h1><small>Sv ${state.level} · Güç ${km324Power()}</small></div><button id="km3122Close" aria-label="Oyuna dön">×</button></div><div class="kmRefDungeonScroll">${html}</div><div class="kmRefDungeonFoot"><div class="km3126tabs" role="tablist">${g.tabs.map(([t],i)=>`<button role="tab" data-km3124-tab="${i}" aria-selected="${i===index}">${['TEK OYUNCU','KULE / DALGA','TAKIM'][i]}</button>`).join('')}</div><button class="outlined" id="km3122Back">OYUNA DÖN</button></div></section>`:`<section class="km3126screen" data-domain="${key}">${km3126Head(g,index)}${html}<button class="outlined" id="km3122Back">OYUNA DÖN</button></section>`;''',1)
+# The tower's soldiers use a different atlas from giant bosses. Reuse actual art without touching combat.
+rep('function km3106Menu(mode,kind=km3106Kind){',"""function kmRefTowerPortrait(def,cv){
+ if(!def||!cv)return;
+ const v=def.visual||def.kind;
+ const cast={'soldier:minion':'kemik-nobetcisi','soldier:rogue':'kule-golge-bicagi','soldier:mage':'kule-run-askeri','tower':'muhur-devi'}[v];
+ if(cast&&KM_CAST_ART[cast]){kmCastPortrait(cv,cast,1);return;}
+ if(v.startsWith('soldier:')){
+  const k=v.slice(8),m=KM355_ATLAS[k]?.idle;if(!m)return;
+  const im=new Image(),paint=()=>{if(!cv.isConnected||!im.naturalWidth)return;const w=km09W(m),h=km09H(m),scale=Math.min((cv.width-8)/w,(cv.height-8)/h),g=cv.getContext('2d');g.clearRect(0,0,cv.width,cv.height);g.imageSmoothingEnabled=true;g.drawImage(im,w*2,0,w,h,(cv.width-w*scale)/2,(cv.height-h*scale)/2,w*scale,h*scale);cv.dataset.towerModel=k;};
+  im.onload=paint;im.src=m.src;return;
+ }
+ km3106Portrait({...def,kind:v},cv);
+}
+function km3106Menu(mode,kind=km3106Kind){""")
 # Legacy dungeon hub must use the real category rather than duplicate boss shortcuts.
 a="if(mode==='dungeon'){\n  const next=km3105Next();"
 i=s.index(a);j=s.index("\n }\n if(mode==='tower')",i)
@@ -19,7 +33,7 @@ s=s[:i]+"if(mode==='dungeon'){return km3124Category('dungeon',0);"+s[j:]
 a="body.innerHTML=head+`<p class=\"km3106status\" id=\"km3106TowerStatus\"></p>"
 b=" $('km3106Challenge').onclick=()=>{const d=km3105Next();if(d)km388Start(d)};"
 i=s.index(a);j=s.index(b,i)
-s=s[:i]+'''body.innerHTML=`<section class="kmRefTower">`+head+`<div class="kmRefTowerTop"><div class="kmRefTowerHero"><canvas id="kmRefTowerPortrait" width="128" height="144" aria-label="Sıradaki kat muhafızı"></canvas><div><small>SIRADAKİ MÜCADELE</small><b>${next?next.guardian:'Kule tamamlandı'}</b><p class="km3106status" id="km3106TowerStatus"></p><div id="km3159PowerInfo" class="km3159power"></div></div></div><div class="kmRefTowerProgress"><span>İlerleme ${km3146Cleared()}/500</span><progress value="${km3146Cleared()}" max="500"></progress></div></div><div class="kmRefTowerScroll"><div class="km3159nav"><button id="km3159Prev" class="outlined" aria-label="Önceki kat grubu">‹</button><b id="km3159Title"></b><button id="km3159Next" class="outlined" aria-label="Sonraki kat grubu">›</button></div><select id="km3161Jump" aria-label="Kat grubu seç">${Array.from({length:50},(_,i)=>`<option value="${i}">Kat ${i*10+1}–${i*10+10}</option>`).join('')}</select><div class="km3106floors" id="km3159Floors"></div><details class="kmRefTowerRewards"><summary>İlk zafer ödülü</summary><div class="km3106card" id="km3159Loot">${next?km3107Tiles(km3107Loot(next))+'<p class="km3106note">Her katın ödülü yalnızca ilk zaferde alınır.</p>':'<p>Bütün kat ödülleri tamamlandı.</p>'}</div></details><div class="km3106card" id="km3159Daily"></div></div><div class="kmRefTowerFoot"><button class="primary" id="km3106Challenge">MÜCADELE ET</button></div></section>`;if(next)km3106Portrait({...next,kind:next.visual||next.kind},$('kmRefTowerPortrait'));
+s=s[:i]+'''body.innerHTML=`<section class="kmRefTower">`+head+`<div class="kmRefTowerTop"><div class="kmRefTowerHero"><canvas id="kmRefTowerPortrait" width="128" height="144" aria-label="Sıradaki kat muhafızı"></canvas><div><small>SIRADAKİ MÜCADELE</small><b>${next?next.guardian:'Kule tamamlandı'}</b><p class="km3106status" id="km3106TowerStatus"></p><div id="km3159PowerInfo" class="km3159power"></div></div></div><div class="kmRefTowerProgress"><span>İlerleme ${km3146Cleared()}/500</span><progress value="${km3146Cleared()}" max="500"></progress></div></div><div class="kmRefTowerScroll"><div class="km3159nav"><button id="km3159Prev" class="outlined" aria-label="Önceki kat grubu">‹</button><b id="km3159Title"></b><button id="km3159Next" class="outlined" aria-label="Sonraki kat grubu">›</button></div><select id="km3161Jump" aria-label="Kat grubu seç">${Array.from({length:50},(_,i)=>`<option value="${i}">Kat ${i*10+1}–${i*10+10}</option>`).join('')}</select><div class="km3106floors" id="km3159Floors"></div><details class="kmRefTowerRewards"><summary>İlk zafer ödülü</summary><div class="km3106card" id="km3159Loot">${next?km3107Tiles(km3107Loot(next))+'<p class="km3106note">Her katın ödülü yalnızca ilk zaferde alınır.</p>':'<p>Bütün kat ödülleri tamamlandı.</p>'}</div></details><div class="km3106card" id="km3159Daily"></div></div><div class="kmRefTowerFoot"><button class="primary" id="km3106Challenge">MÜCADELE ET</button></div></section>`;if(next)kmRefTowerPortrait(next,$('kmRefTowerPortrait'));
 '''+s[j:]
 # Old draw routine reorders the controls into the old layout. Skip reorder only for the new layout.
 rep("if(loot&&challenge){claim.before(loot);$('km3159PowerInfo').after(challenge);}","if(loot&&challenge&&!$('modalBody').querySelector('.kmRefTower')){claim.before(loot);$('km3159PowerInfo').after(challenge);}")
@@ -47,6 +61,10 @@ css="""<style id="km-ref-ui-dungeon">
 .kmRefTowerHero>div{min-width:0;display:grid;gap:3px}
 #modalBody .kmRefTowerHero small,#modalBody .kmRefTowerHero p,#modalBody .kmRefTowerHero .km3159power{font-size:11px!important;color:#f5e5c5!important;margin:0!important;padding:0!important;background:none!important;line-height:1.3!important}
 #modalBody .kmRefTowerHero b{font-size:14px!important;color:#ffe0a0!important}
+#modalBody .kmRefTowerHero{color:#f5e5c5!important}
+#modalBody .kmRefTower .km3106head{margin:0!important;padding:0!important;min-width:0}
+#modalBody .kmRefTower .km3106head h1{flex:1;overflow-wrap:anywhere}
+#modalBody .kmRefTowerScroll .km3146card button{min-height:44px!important}
 .kmRefTowerProgress{display:flex;align-items:center;gap:6px;font-size:12px;padding:5px 0}
 .kmRefTowerProgress progress{flex:1;min-width:0;accent-color:#986422}
 #modalBody .kmRefTowerScroll .km3159nav button,#modalBody .kmRefTowerScroll select,#modalBody .kmRefTowerScroll #km3159Claim{min-height:44px!important}
