@@ -1,0 +1,18 @@
+/* C01 Yıldız Füzyonu — mevcut .km3162 düzenini kullanır; yalnız yeni öğeler ve renk ekseni. */
+[data-km-s][data-km-c="turuncu"]{--km-s:#ff9a45;--km-ground:#502c14}
+[data-km-s][data-km-c="kirmizi"]{--km-s:#ff4d59;--km-ground:#531d25}
+[data-km-s][data-km-c="pembe"]{--km-s:#ff73ce;--km-ground:#4f1f43}
+[data-km-s][data-km-c="prizma"]{--km-s:#fff;--km-ground:#312d46;--km-band:linear-gradient(120deg,#ff6580,#ffad63,#ffea82,#75eba3,#77caff,#c6a8ff)}
+.kmC01tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+.kmC01tabs button{min-height:40px;padding:4px;font-size:11px;line-height:1.2;overflow-wrap:anywhere;border:1px solid #8b7952;background:#142d36;color:#e5e8db;border-radius:7px}
+.kmC01tabs button[aria-selected=true]{background:#5b3a20;border-color:#e8bf70;color:#ffe29a}
+.kmC01tabs button.locked{opacity:.75}
+.kmC01slots{grid-template-columns:repeat(5,minmax(0,1fr))!important}
+.kmC01slots button{min-height:40px;padding:2px;font-size:11px;display:grid;justify-items:center}
+.kmC01slots button small{font-size:10px;color:#ffb39d}
+.kmC01tier{display:grid;gap:2px;font-size:12px}
+.kmC01tier select{min-height:36px;max-width:100%}
+.kmC01receipt span{min-width:0;overflow-wrap:anywhere;font-size:11px}
+.kmC01pending{border:1px dashed #b98f5c;border-radius:8px;padding:8px;display:grid;gap:4px}
+.kmC01pending dl{display:grid;grid-template-columns:auto 1fr;gap:2px 8px;margin:0}
+.kmC01pending dt{color:#dbcba6}.kmC01pending dd{margin:0}.kmC01pending i{color:#ffb39d;font-style:normal}
