@@ -4,7 +4,7 @@
  "mode": "c01",
  "R": [
   {
-   "id": "B01 B1/B2/B3 doğrudan boss ganimeti en çok 2★",
+   "id": "B01 B1/B2/B3 doğrudan boss ganimeti yıldızlıysa yalnız 2★ (1★ ve 3–5★ yok)",
    "pass": true,
    "d": {
     "max": 2,
@@ -49,30 +49,28 @@
    }
   },
   {
-   "id": "B01b gerçek RNG 20000 zar (en yüksek boss): 3–5★ yok",
+   "id": "B01b gerçek RNG 20000 zar (en yüksek boss): yalnız 0★/2★",
    "pass": true,
    "d": {
     "def": "bz1_b150",
     "lv": 150,
     "n": {
-     "1": 96,
-     "2": 78
+     "2": 171
     }
    }
   },
   {
-   "id": "B02 kule 500 kat ödülü en çok 2★",
+   "id": "B02 kule 500 kat ödülü yıldızlıysa yalnız 2★",
    "pass": true,
    "d": {
     "2": 99
    }
   },
   {
-   "id": "B03 kule günlük ödülü en çok 2★",
+   "id": "B03 kule günlük ödülü yıldızlıysa yalnız 2★",
    "pass": true,
    "d": {
-    "1": 3,
-    "2": 493
+    "2": 496
    }
   },
   {
@@ -152,9 +150,9 @@
     "tier": 6,
     "slot": "weapon",
     "rec": {
-     "r": "c01-mxchv28g-g17",
+     "r": "c01-mxcktfjq-g17",
      "recipe": "red2_red3",
-     "at": 1796601024016,
+     "at": 1796605986806,
      "n": 5
     },
     "consumed": true,
@@ -162,7 +160,7 @@
     "coins": 48320,
     "mats": 4916,
     "label": "Kırmızı 3★",
-    "receiptUI": "c01-mxchv28g-g17"
+    "receiptUI": "c01-mxcktfjq-g17"
    }
   },
   {
@@ -260,6 +258,60 @@
    "d": {
     "warn": "Rün Taşı / prizmatik tarifi onay bekliyor · üretime kapalı",
     "dis": true
+   }
+  },
+  {
+   "id": "B16 Peri kademeleri: normal Sv kademesi K24'te kalır; Peri 25/50/75/100 → K25–K28",
+   "pass": true,
+   "d": {
+    "len": 29,
+    "norm500": 24,
+    "reqs": [
+     500,
+     500,
+     500,
+     500
+    ],
+    "lv499": 23,
+    "p": {
+     "0": 24,
+     "24": 24,
+     "25": 25,
+     "49": 25,
+     "50": 26,
+     "75": 27,
+     "99": 27,
+     "100": 28
+    }
+   }
+  },
+  {
+   "id": "B17 Peri 50 kademesi: Peri 49 kuşanamaz/füzyon kilitli, Peri 50 kuşanır; Sv400 Peri verisi geçersiz",
+   "pass": true,
+   "d": {
+    "d24": 337,
+    "d26": 364,
+    "name": "Peri 50 Miğfer",
+    "req": 500,
+    "allow49": false,
+    "eq49": false,
+    "helm49": false,
+    "rlock49": true,
+    "rperi": 50,
+    "allow50": true,
+    "eq50": true,
+    "helm50": true,
+    "rlock50": false,
+    "allow400": false
+   }
+  },
+  {
+   "id": "B18 yeniden yükleme: K26 Peri eşyası kademesiyle korunur",
+   "pass": true,
+   "d": {
+    "ok": true,
+    "tier": 26,
+    "inv": true
    }
   },
   {

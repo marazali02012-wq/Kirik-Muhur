@@ -9,6 +9,8 @@ RED ok: pending
 RED ok: rollback
 RED ok: replay
 RED ok: cap
+RED ok: no1star
+RED ok: lowtier
 RED ok: legacy2
 RED ok: openparam
-mutants killed=13 survived=0
+mutants killed=15 survived=0

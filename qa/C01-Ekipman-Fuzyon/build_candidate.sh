@@ -9,6 +9,6 @@ echo "7815ef66317328ad2419f8733a9d024656a0596effb5a584c7cda938e36f7b7d  v30a.htm
 python3 -I "$R/qa/P0-Q01-Gate-Safe-Wait/patch_gate_wait.py" v30a.html v30a_gate.html
 echo "8ba4e037da39661e3825766bc316cd5da0dfdd4630b78a201605ef85ec9f07e9  v30a_gate.html" | sha256sum -c -
 python3 -I "$R/qa/C01-Ekipman-Fuzyon/patch_c01.py" v30a_gate.html c01.html
-echo "192dd7b91a24876b5a1db77fd7a93c304af66ecfa8a2db56eba2192d2b5bb9b0  c01.html" | sha256sum -c -
+echo "e36b9f3af495296b0df1d14a8a521987f262340a20a33473f295e34be7da9d56  c01.html" | sha256sum -c -
 python3 -I "$R/qa/C01-Ekipman-Fuzyon/mkzip.py" c01.html Kirik_Muhur_C01_V30a_Fuzyon_ADAY.zip
-echo "6abe5fdc259ffc0089062797a758d5f15a4d9882254b7147b2c9e3e38c70e97e  Kirik_Muhur_C01_V30a_Fuzyon_ADAY.zip" | sha256sum -c -
+echo "25f7d9cedcf338ded7071c22ce5c6cc1e216b239174b9318fbcd9ebccf878f9f  Kirik_Muhur_C01_V30a_Fuzyon_ADAY.zip" | sha256sum -c -

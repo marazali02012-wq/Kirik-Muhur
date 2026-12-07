@@ -1,4 +1,6 @@
-# C01 — Yeni kuralla çelişen mevcut test beklentileri (öneri; dosyalar DEĞİŞTİRİLMEDİ)
+# C01 — Yeni kuralla çelişen mevcut test beklentileri (öneri; `online/` DEĞİŞTİRİLMEDİ)
+
+**Ayrı yama:** [`server/online_test_beklenti_c01.patch`](server/online_test_beklenti_c01.patch) — `git apply --check` `online/` üzerinde temiz. Yama uygulanmış geçici kopyada doğrulandı: aday göç yokken 99/102 (yeni beklentiler RED), aday göçle **102/102** (GREEN). Yama ChatGPT alanına uygulanmadı; entegrasyon onayında uygulanır.
 
 Bu üç test `online/test/` altında, ChatGPT P0 alanında. C01 aday göçü uygulanınca başarısız oluyorlar; çünkü
 **07.12.2026 kullanıcı kararıyla geçersiz kalan** davranışı (boss/parça/garantiden doğrudan 3–5★) bekliyorlar.

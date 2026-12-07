@@ -126,7 +126,29 @@ const W = +wArg || 360, H = { 360: 800, 393: 852, 412: 915 }[W] || 800, BASE = m
     const s7 = await t.evaluate(() => ({ warn: document.querySelector('#modalBody .km3162warn')?.innerText, dis: document.getElementById('km3162Do')?.disabled }));
     await t.screenshot({ path: path.join(out, `eski-menu-rar8-kilit-${W}.png`) });
     ok('B15 eski menüde 3★→4★ seçilince doğru kilit mesajı, düğme kapalı', /onay bekliyor/.test(s7.warn || '') && s7.dis, s7);
+    // ---- Peri100 ekipman devamlılığı (aday eşikler) ----
+    const p1 = await t.evaluate(() => { const L = state.level, P = state.peri165; const r = {};
+      r.len = KM332_TIER.length; r.norm500 = km3163Tier(500); r.reqs = [25, 26, 27, 28].map(km3163Req);
+      state.level = 499; r.lv499 = kmC01GearTierFor();
+      state.level = 500; r.p = {}; for (const lv of [0, 24, 25, 49, 50, 75, 99, 100]) { state.peri165 = { lv, xp: 0, legacyLevel: 0 }; r.p[lv] = kmC01GearTierFor(); }
+      state.level = L; state.peri165 = P; return r; });
+    ok('B16 Peri kademeleri: normal Sv kademesi K24\'te kalır; Peri 25/50/75/100 → K25–K28', p1.len === 29 && p1.norm500 === 24 && p1.lv499 === 23 && p1.reqs.every(x => x === 500) && p1.p[0] === 24 && p1.p[24] === 24 && p1.p[25] === 25 && p1.p[49] === 25 && p1.p[50] === 26 && p1.p[75] === 27 && p1.p[99] === 27 && p1.p[100] === 28, p1);
+    const p2 = await t.evaluate(() => { const L = state.level, P = state.peri165, eq = state.equipment.helm; state.level = 500; state.peri165 = { lv: 49, xp: 0, legacyLevel: 0 };
+      const u24 = km332Make('helm', 24, 5, 2), u26 = km332Make('helm', 26, 5, 2); for (const u of [u24, u26]) if (!state.inv.includes(u)) state.inv.push(u);
+      const r = { d24: itemdefs[u24].def, d26: itemdefs[u26].def, name: itemdefs[u26].name, req: itemdefs[u26].req };
+      r.allow49 = km381Allowed(u26); r.eq49 = km332Equip(u26); r.helm49 = state.equipment.helm === u26;
+      const rc = km3162Recipe('helm', 26, 7); r.rlock49 = !!rc?.locked; r.rperi = rc?.c01Peri;
+      state.peri165 = { lv: 50, xp: 0, legacyLevel: 0 }; r.allow50 = km381Allowed(u26); r.eq50 = km332Equip(u26); r.helm50 = state.equipment.helm === u26;
+      r.rlock50 = !!km3162Recipe('helm', 26, 7)?.locked;
+      state.level = 400; state.peri165 = { lv: 100, xp: 0, legacyLevel: 0 }; r.allow400 = km381Allowed(u26);
+      state.level = L; state.peri165 = P; if (state.equipment.helm === u26) km332Equip(u26); if (eq && state.equipment.helm !== eq) km332Equip(eq);
+      window.__periUid = u26; save(false, null, true); return r; });
+    ok('B17 Peri 50 kademesi: Peri 49 kuşanamaz/füzyon kilitli, Peri 50 kuşanır; Sv400 Peri verisi geçersiz', p2.d26 > p2.d24 && p2.req === 500 && !p2.allow49 && p2.eq49 === false && !p2.helm49 && p2.rlock49 && p2.rperi === 50 && p2.allow50 && p2.helm50 && !p2.rlock50 && !p2.allow400, p2);
   }
+  if (!BASE) { const uid = await t.evaluate(() => window.__periUid); await boot(); const p3 = await t.evaluate(u => ({ ok: !!itemdefs[u], tier: itemdefs[u]?.tier, inv: state.inv.includes(u) }), uid);
+    ok('B18 yeniden yükleme: K26 Peri eşyası kademesiyle korunur', p3.ok && p3.tier === 26 && p3.inv, p3); }
+  else { const p4 = await t.evaluate(() => { const g = { g990001: { name: 'Peri 50 Miğfer', slot: 'helm', icon: '⛑', rarity: 5, tier: 26, req: 500, ench: 0, stars: 2, batk: 0, bdef: 900, gen: true } }; const before = Object.keys(itemdefs).length; km332Register(g); const d = itemdefs.g990001; return { kept: !!d, tier: d?.tier, stars: d?.stars }; });
+    ok('B18b geri dönüş: taban sürüm K26 eşyayı silmez (K24\'e sıkıştırır)', p4.kept && p4.tier === 24, p4); }
   ok('B99 sayfa hatası yok', errs.length === 0, errs.slice(0, 5));
   fs.writeFileSync(path.join(out, `sonuc-${W}${BASE ? '-base' : ''}.json`), JSON.stringify({ html: path.basename(html), width: W, mode: BASE ? 'base' : 'c01', R, errs }, null, 1));
   await br.close(); process.exit(R.every(r => r.pass) ? 0 : 1);

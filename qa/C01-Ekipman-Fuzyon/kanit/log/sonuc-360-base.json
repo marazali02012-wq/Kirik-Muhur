@@ -4,7 +4,7 @@
  "mode": "base",
  "R": [
   {
-   "id": "B01 B1/B2/B3 doğrudan boss ganimeti en çok 2★",
+   "id": "B01 B1/B2/B3 doğrudan boss ganimeti yıldızlıysa yalnız 2★ (1★ ve 3–5★ yok)",
    "pass": false,
    "d": {
     "max": 3,
@@ -49,20 +49,20 @@
    }
   },
   {
-   "id": "B01b gerçek RNG 20000 zar (en yüksek boss): 3–5★ yok",
+   "id": "B01b gerçek RNG 20000 zar (en yüksek boss): yalnız 0★/2★",
    "pass": false,
    "d": {
     "def": "bz1_b150",
     "lv": 150,
     "n": {
-     "1": 89,
-     "2": 53,
-     "3": 15
+     "1": 95,
+     "2": 59,
+     "3": 20
     }
    }
   },
   {
-   "id": "B02 kule 500 kat ödülü en çok 2★",
+   "id": "B02 kule 500 kat ödülü yıldızlıysa yalnız 2★",
    "pass": false,
    "d": {
     "2": 37,
@@ -71,7 +71,7 @@
    }
   },
   {
-   "id": "B03 kule günlük ödülü en çok 2★",
+   "id": "B03 kule günlük ödülü yıldızlıysa yalnız 2★",
    "pass": false,
    "d": {
     "1": 3,
@@ -100,6 +100,15 @@
     "uid": "g6",
     "made4": 1,
     "left": 0
+   }
+  },
+  {
+   "id": "B18b geri dönüş: taban sürüm K26 eşyayı silmez (K24'e sıkıştırır)",
+   "pass": true,
+   "d": {
+    "kept": true,
+    "tier": 24,
+    "stars": 2
    }
   },
   {

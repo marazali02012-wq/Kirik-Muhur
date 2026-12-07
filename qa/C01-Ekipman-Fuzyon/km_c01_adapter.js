@@ -73,7 +73,7 @@
     if (!km3134Can()) return { ok: false, code: 'BUSY_GAME' };
     if (!km3162Open()) return { ok: false, code: 'LOCKED' };
     const first = Array.isArray(ids) && typeof ids[0] === 'string' && state.gear && state.gear[ids[0]];
-    const er = first && baseRecipe(first.slot, first.tier, 7);
+    const er = first && km3162Recipe(first.slot, first.tier, 7);
     if (first && (!er || er.locked)) return { ok: false, code: 'LEVEL' };
     let plan = null, next = null;
     const io = {
@@ -130,7 +130,7 @@
       if (firstKey) { ui.slot = firstKey.split(':')[0]; ui.tier = +firstKey.split(':')[1]; } else if (!ui.slot) { ui.slot = 'weapon'; ui.tier = Math.max(5, km3163Tier(state.level)); }
     }
     const r = C.recipe(ui.recipe), active = C.isActive(r);
-    const er = baseRecipe(ui.slot, ui.tier, 7), pool = eligible(ui.slot, ui.tier), open = km3162Open() && er && !er.locked;
+    const er = km3162Recipe(ui.slot, ui.tier, 7), pool = eligible(ui.slot, ui.tier), open = km3162Open() && er && !er.locked;
     ui.sel = ui.sel.filter((id, i, a) => pool.includes(id) && a.indexOf(id) === i).slice(0, 5);
     const funds = er && km209Funds(state, er.gold, er.dust);
     const ready = active && open && ui.sel.length === 5 && funds && !guard.busy;
@@ -144,7 +144,7 @@
     body.innerHTML = `<section class="km3162 kmC01" data-kmc01="screen"><div class="km3146head"><h1>YILDIZ FÜZYONU</h1><button class="outlined" id="kmC01Close" aria-label="Oyuna dön">×</button></div>
 <nav class="km3162nav"><button id="kmC01Back">‹ Donanım füzyonu</button><button id="kmC01Bag">Çanta</button></nav>
 <div class="kmC01tabs" role="tablist">${C.RECIPES.filter(x => x.family === 'normal').map(x => `<button role="tab" data-kmc01r="${x.id}" aria-selected="${x.id === ui.recipe}" class="${C.isActive(x) ? '' : 'locked'}">${C.isActive(x) ? '' : '🔒 '}${esc(x.title.replace(' + Rün Taşı', ''))}</button>`).join('')}</div>
-${!active ? pendingCard(r) : `${!km3162Open() ? '<p class="km3162warn">Sv12 ve 10. ana görev tamamlanmalı.</p>' : er && er.locked ? `<p class="km3162warn">K5+ · Seçilen eşya için Sv${er.output.req} gerekli.</p>` : ''}
+${!active ? pendingCard(r) : `${!km3162Open() ? '<p class="km3162warn">Sv12 ve 10. ana görev tamamlanmalı.</p>' : er && er.locked ? `<p class="km3162warn">${er.c01Peri ? 'Peri ' + er.c01Peri + ' gerekli.' : 'K5+ · Seçilen eşya için Sv' + er.output.req + ' gerekli.'}</p>` : ''}
 <div class="km3162slots kmC01slots">${SLOTS.map(k => { const n = [...g.entries()].filter(([key]) => key.startsWith(k + ':')).reduce((a, [, v]) => a + v, 0); return `<button data-kmc01slot="${k}" aria-pressed="${k === ui.slot}">${KM332_SLOTS[k].n}<small>${n}</small></button>`; }).join('')}</div>
 <label class="kmC01tier">Kademe<select id="kmC01Tier">${tiers.map(t => `<option value="${t}" ${t === ui.tier ? 'selected' : ''}>K${t} · Sv${km3163Req(t)} · ${KM332_TIER[t]} (${g.get(ui.slot + ':' + t) || 0})</option>`).join('')}</select></label>
 <div class="km3162altar">${out ? card(out) : ''}<b>${out ? esc(out.name) + ' · ' + C.qualityLabel(out) : ''}</b><small>${out ? `ATK +${out.atk} · DEF +${out.def} · Sv${out.req}` : ''}</small></div><div class="km3162stem"></div>
@@ -184,5 +184,28 @@ ${last ? `<div class="km3162result kmC01receipt" data-kmc01receipt="${esc(ui.las
     }
     return r;
   };
+
+  // ---- 6) Peri100 ekipman devamlılığı (ADAY) ----
+  // Sv500/K24 sonrası Peri kademeleri. Adlar yer tutucu (kesin ad onay bekler: O-C01-P1). Eşikler belgedeki aday Peri içerik eşikleri (PR02: Peri 25/50/75/100);
+  // stat mevcut km3163Base formülünün devamı. Normal seviye kademesi (km3163Tier) K24'te kalır.
+  const PERI_TIERS = Object.freeze([
+    Object.freeze({ t: 25, peri: 25, name: 'Peri 25' }), Object.freeze({ t: 26, peri: 50, name: 'Peri 50' }),
+    Object.freeze({ t: 27, peri: 75, name: 'Peri 75' }), Object.freeze({ t: 28, peri: 100, name: 'Peri 100' })]);
+  const NORMAL_MAX = KM332_TIER.length - 1;
+  if (NORMAL_MAX !== 24) throw Error('C01 Peri: beklenmeyen kademe sayısı ' + NORMAL_MAX);
+  for (const x of PERI_TIERS) { KM332_TIER.push(x.name); KM3163_REQ.push(500); }
+  function periNeed(t) { const x = PERI_TIERS.find(p => p.t === t); return x ? x.peri : 0; }
+  function periLv(w) { return km3165San(w || state).lv; }
+  const base3163Tier = km3163Tier;
+  km3163Tier = function (l) { return Math.min(NORMAL_MAX, base3163Tier(l)); };
+  /** Karaktere uygun en yüksek ekipman kademesi: Sv kademesi, Sv500 sonrası Peri kademesi. */
+  function kmC01GearTierFor(w) { w = w || state; const t = km3163Tier(Number(w.level) || 1); if (t < NORMAL_MAX || (Number(w.level) || 0) < 500) return t; const p = periLv(w); return PERI_TIERS.reduce((a, x) => p >= x.peri ? x.t : a, NORMAL_MAX); }
+  const base381 = km381Allowed;
+  km381Allowed = function (id, cls, level, inv) { if (!base381.apply(this, arguments)) return false; const d = itemdefs[id]; return !(d && d.tier > NORMAL_MAX && periLv(state) < periNeed(d.tier)); };
+  const baseEquip = km332Equip;
+  km332Equip = function (id) { const d = itemdefs[id]; if (d && d.tier > NORMAL_MAX && state.equipment[d.slot] !== id && periLv(state) < periNeed(d.tier)) { notify('Peri ' + periNeed(d.tier) + ' gerekir'); return false; } return baseEquip.apply(this, arguments); };
+  const baseRecipe2 = km3162Recipe;
+  km3162Recipe = function (slot, tier) { const r = baseRecipe2.apply(this, arguments); if (r && tier > NORMAL_MAX && periLv(state) < periNeed(tier)) { r.locked = true; r.c01Peri = periNeed(tier); } return r; };
+  globalThis.KMC01_PERI_TIERS = PERI_TIERS; globalThis.kmC01GearTierFor = kmC01GearTierFor; globalThis.kmC01PeriNeed = periNeed;
   globalThis.kmC01UI = kmC01UI; globalThis.kmC01Fuse = kmC01Fuse; globalThis.kmC01Guard = guard;
 })();
