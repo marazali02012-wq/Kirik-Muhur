@@ -6,7 +6,7 @@
 - Kaynak zinciri bu ortamda yeniden hesaplandı:
   - `part00+part01` → ZIP `eabc3259…2466` (CRC `eddcbb4a`) → V30a HTML `7815ef66…7b7d`
   - `patch_gate_wait.py` → **`8ba4e037…07e9`** (devir paketindeki V30a P0 HTML SHA ile aynı) = C01 tabanı.
-- Main (`c1465410`), `handoff/claude-v30-20261207`, kök `index.html`, P0 dosyaları, `online/` (istemci adaptörü, göçler, testler) **değiştirilmedi**.
+- Main (uzak `42102c87`, bu oturumda push yapılmadı), `handoff/claude-v30-20261207`, kök `index.html`, P0 dosyaları, `online/` (istemci adaptörü, göçler, testler) **değiştirilmedi**.
 
 ## 2. Gerçek motor bulguları (kod okuma + ölçüm)
 - 10 yuva (`KM332_SLOT_ORDER`), 24 kademe Sv1→500 (`KM3163_REQ`), nadirlik 1–5, yıldız yalnız Kadim'de (`KM3164_STARS` 1★ K3+, 2★ K4+, 3★ K5+, 4★ K12+, 5★ K20+).
