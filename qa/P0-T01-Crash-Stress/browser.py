@@ -49,10 +49,13 @@ with sync_playwright() as p:
    assert pre['ok'] and pre['seen']>=2 and pre['coins']==expected and pre['disk']==expected,row
    if row['mode']=='crash':
     crashed=[];t.on('crash',lambda _:crashed.append(True))
-    session=c.new_cdp_session(t)
-    try:session.send('Page.crash')
-    except Error:pass
-    # Page.crash returns an error on a successful renderer crash; event is required.
+    # Use bounded navigation; the raw Page.crash CDP request can never reply.
+    try:
+     with t.expect_event('crash',timeout=8000):
+      try:t.goto('chrome://crash',wait_until='commit',timeout=5000)
+      except Error:pass
+    except Error:
+     if not crashed:raise
     assert crashed,'Renderer crash event absent'
     t.close();t=new_page();t.goto(html.resolve().as_uri(),wait_until='domcontentloaded')
    else:t.reload(wait_until='domcontentloaded')
