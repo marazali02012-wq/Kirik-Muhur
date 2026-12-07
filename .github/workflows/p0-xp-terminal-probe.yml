@@ -62,6 +62,8 @@ jobs:
           python3 qa/P0-T01-XP-Terminal/patch.py /tmp/km-timeout/after.html /tmp/km-timeout/xp.html
           sha256sum /tmp/km-timeout/xp.html | tee /tmp/km-timeout/evidence/candidate.sha256
           mkdir -p /tmp/km-timeout/evidence/red /tmp/km-timeout/evidence/green
+      - name: XP first-clear and level boundary unit checks
+        run: KM_HTML=/tmp/km-timeout/xp.html node --test qa/P0-T01-XP-Terminal/test.js
       - name: XP terminal RED and GREEN with exact retry
         run: |
           set +e
