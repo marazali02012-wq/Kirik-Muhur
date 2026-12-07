@@ -57,6 +57,11 @@ css="""<style id="km-ref-ui-inventory">
 #modal #modalBody.km231inventory .km364grid .km364cell.full small{background:#30251c!important;color:#fff2cc!important;font-size:10px!important;text-shadow:none!important}
 #modal #modalBody.km231inventory .km364foot{padding-inline:7px!important;color:#30251c!important}
 #modal #modalBody.km231inventory .km364grid .km364cell.km200locked{color:#e7d5b6!important;background:#4b453e!important}
+/* The existing #app inventory theme has two :not() selectors and wins against lower-specificity rules. */
+#app #modal:not(.km3114home):not(.km329create) #modalBody.km231inventory .km364grid .km364cell.full small{background:#30251c!important;background-image:none!important;color:#fff2cc!important;text-shadow:none!important;opacity:1!important}
+#app #modal:not(.km3114home):not(.km329create) #modalBody.km231inventory .km364detail .info .km-g01-gem{display:inline-block;background:#dcebd9!important;background-image:none!important;color:#233e2a!important;text-shadow:none!important;opacity:1!important;padding:2px 4px;border-radius:3px}
+#app #modal:not(.km3114home):not(.km329create) #modalBody.km231inventory .km364detail .acts button{background:#51402f!important;background-image:none!important;color:#fff4d6!important;text-shadow:none!important;min-height:44px!important}
+#app #modal:not(.km3114home):not(.km329create) #modalBody.km231inventory .km364detail .acts button:disabled{background:#d1c4ad!important;color:#514438!important;opacity:1!important}
 </style>"""
 s=s.replace(a,css+a,1)
 out=s.encode('utf-8');Path(sys.argv[2]).write_bytes(out);print('Inventory UI SHA256',hashlib.sha256(out).hexdigest())
