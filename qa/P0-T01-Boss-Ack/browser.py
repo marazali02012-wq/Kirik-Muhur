@@ -66,7 +66,8 @@ with sync_playwright() as w:
   checkpoint('before_exit')
   page.locator('#km388Exit').tap()
   checkpoint('after_exit')
-  page.wait_for_function("!km328Writing",timeout=15000)
+  # The controlled level jump from 1 to 30 intentionally leaves three eligible receipts.
+  page.wait_for_function("['lv335-5','lv335-10','lv335-15'].every(id=>state.questRewards.includes(id))&&!km328Writing",timeout=15000)
   checkpoint('before_reload')
   page.reload(wait_until='domcontentloaded')
   page.wait_for_function("typeof km328Booted!=='undefined'&&km328Booted",timeout=60000)
@@ -74,8 +75,28 @@ with sync_playwright() as w:
   boot()
   checkpoint('reload_after_start')
   proof['reopened']=page.evaluate("""()=>({coins:state.coins,materials:state.materials,inv:state.inv,mail:km200Mail(),wins:state.bossLife.seal_trial?.wins||0})""")
-  # Do not relax the original equality; emit stage evidence even if it fails.
-  assert proof['reopened']=={k:v for k,v in y.items() if k!='interrupted'},'Unexpected wallet/inventory change during exit or reload'
+  # Separate exact observed level rewards from the boss reward; reject any extra changes.
+  baseline=proof['before_exit']['disk'];settled=proof['before_reload']['disk']
+  ids=['lv335-5','lv335-10','lv335-15']
+  assert baseline['questRewards']==[],baseline
+  assert settled['questRewards']==ids,settled
+  assert settled['coins']==y['coins']+950 and settled['materials']==y['materials']+24
+  assert settled['inv']==y['inv']+['g2','g3'] and settled['wins']==y['wins']
+  assert settled['interrupted']==False
+  assert proof['reopened']=={'coins':settled['coins'],'materials':settled['materials'],'inv':settled['inv'],'mail':y['mail'],'wins':settled['wins']}
+  for stage in ['reload_before_start','reload_after_start']:
+   assert proof[stage]['disk']==settled,stage
+  # A second reload must not award the same levels or boss twice.
+  page.reload(wait_until='domcontentloaded')
+  page.wait_for_function("typeof km328Booted!=='undefined'&&km328Booted",timeout=60000)
+  boot()
+  page.wait_for_function("!km328Writing",timeout=15000)
+  checkpoint('second_reload')
+  assert proof['second_reload']['disk']==settled
+  assert proof['second_reload']['memory']['questRewards']==ids
+  assert proof['second_reload']['memory']['coins']==settled['coins']
+  assert proof['second_reload']['memory']['materials']==settled['materials']
+  assert proof['second_reload']['memory']['inv']==settled['inv']
   assert not errors,errors
   proof['passed']=True
  except Exception as e:proof['exception']=str(e);proof['passed']=False
