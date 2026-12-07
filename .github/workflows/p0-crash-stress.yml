@@ -72,6 +72,10 @@ jobs:
         run: |
           python3 qa/P0-T01-Crash-Stress/browser.py /tmp/km-timeout/loss.html /tmp/km-timeout/evidence/stress ${{ matrix.width }} 15
           python3 -c 'import json;d=json.load(open("/tmp/km-timeout/evidence/stress/result.json"));assert d["passed"] and len(d["rows"])==15 and all(r["passed"] for r in d["rows"]) and sum(r["mode"]=="crash" for r in d["rows"])==5 and not d["errors"]'
+      - name: Interrupted XP reward recovery before native acknowledgement
+        run: |
+          python3 qa/P0-T01-Crash-Stress/abort_recovery.py /tmp/km-timeout/loss.html /tmp/km-timeout/evidence/recovery ${{ matrix.width }}
+          python3 -c 'import json;d=json.load(open("/tmp/km-timeout/evidence/recovery/result.json"));assert d["passed"] is True and d["renderer_crashed"] and not d["errors"] and "reload1" in d'
       - name: Preserve evidence
         if: always()
         uses: actions/upload-artifact@v4
