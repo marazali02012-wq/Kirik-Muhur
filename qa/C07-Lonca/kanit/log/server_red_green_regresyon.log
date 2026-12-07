@@ -1,0 +1,36 @@
+### RED: 0001–0008 + C06, C07 yok
+not ok 1 - C7-01 güvenlik: 10 tabloda RLS, istemci yazamaz, üye olmayan depo/kayıt/üye göremez, kasa sütunu üye dışına kapalı
+not ok 2 - C7-02 kurma (L01): Sv50 + 5.000 altın atomik; benzersiz ad (büyük/küçük harf), geçersiz ad, tek lonca
+not ok 3 - C7-03 üyelik (L02): başvuru, yetkisiz karar, kabul, son kapasite kontrolü, açık lonca, Sv şartı, tek lonca
+not ok 4 - C7-04 roller (L03): atama sınırları, çıkarma rütbesi, rol düşürülen eski oturum yetkisiz, devirde kasa korunur, lider ayrılamaz, fesih şartları
+not ok 5 - C7-05 ortak depo (L06–L10): yatırma kimlik/öznitelik korur; bağlı/kuşanılı reddi; 24 saat; yetkili onayı (kendi değil); kota; ayrılan üye; dolu çanta; denetim kaydı
+not ok 6 - C7-06 yarış: iki yetkili aynı isteği eşzamanlı onaylar → tek taşıma; iki üye aynı eşyayı eşzamanlı ister → tek istek; eşya sayısı korunur
+not ok 7 - C7-07 bağış ve kasa (L09/L11): günde 1; altın = u·birim(Sv) kasaya; kişisel katkı + lonca XP; seviye atlama; kasa kişiye dönmez; katkı ayrılınca korunur; tekrar paket tek bağış
+not ok 8 - C7-08 görevler (L12): yalnız sunucu olayından — gerçek boss zaferi (km_loot_log) ve bağış; üye katkısı; hedef tamamlanınca bir kez XP + boss puanı
+not ok 9 - C7-09 lonca bossu (L14): savaş yetkisi + 3 puan + kasa; tek aktif; hasar sunucu tavanıyla kırpılır; zafer → depoya ortak ganimet; eşik üstüne eşit ödül bir kez; haftalık 2
+not ok 10 - C7-10 mağaza (L15): kişisel katkı puanıyla; yetersiz puanda kısmi sonuç yok (kota harcanmaz); kota; yalnız üye; ürünler gerçek envantere
+# pass 0
+# fail 10
+### GREEN: C07 uygulandı
+ok 1 - C7-01 güvenlik: 10 tabloda RLS, istemci yazamaz, üye olmayan depo/kayıt/üye göremez, kasa sütunu üye dışına kapalı
+ok 2 - C7-02 kurma (L01): Sv50 + 5.000 altın atomik; benzersiz ad (büyük/küçük harf), geçersiz ad, tek lonca
+ok 3 - C7-03 üyelik (L02): başvuru, yetkisiz karar, kabul, son kapasite kontrolü, açık lonca, Sv şartı, tek lonca
+ok 4 - C7-04 roller (L03): atama sınırları, çıkarma rütbesi, rol düşürülen eski oturum yetkisiz, devirde kasa korunur, lider ayrılamaz, fesih şartları
+ok 5 - C7-05 ortak depo (L06–L10): yatırma kimlik/öznitelik korur; bağlı/kuşanılı reddi; 24 saat; yetkili onayı (kendi değil); kota; ayrılan üye; dolu çanta; denetim kaydı
+ok 6 - C7-06 yarış: iki yetkili aynı isteği eşzamanlı onaylar → tek taşıma; iki üye aynı eşyayı eşzamanlı ister → tek istek; eşya sayısı korunur
+ok 7 - C7-07 bağış ve kasa (L09/L11): günde 1; altın = u·birim(Sv) kasaya; kişisel katkı + lonca XP; seviye atlama; kasa kişiye dönmez; katkı ayrılınca korunur; tekrar paket tek bağış
+ok 8 - C7-08 görevler (L12): yalnız sunucu olayından — gerçek boss zaferi (km_loot_log) ve bağış; üye katkısı; hedef tamamlanınca bir kez XP + boss puanı
+ok 9 - C7-09 lonca bossu (L14): savaş yetkisi + 3 puan + kasa; tek aktif; hasar sunucu tavanıyla kırpılır; zafer → depoya ortak ganimet; eşik üstüne eşit ödül bir kez; haftalık 2
+ok 10 - C7-10 mağaza (L15): kişisel katkı puanıyla; yetersiz puanda kısmi sonuç yok (kota harcanmaz); kota; yalnız üye; ürünler gerçek envantere
+# pass 10
+# fail 0
+### REGRESYON: mevcut online/test/*.test.js + C06 + C07
+not ok 63 - N05 yetki denetimi: tüm km tablolarında RLS açık, istemciye yazma yetkisi yok, definer fonksiyonlarda sabit search_path
+# tests 102
+# pass 101
+# fail 1
+### GERİ ALMA: C07 down; C06 nesneleri yerinde; testler tekrar başarısız
+# pass 0
+# fail 10
+4
+GREEN_FAILS=0 REGRESSION_EXIT=0

@@ -1,0 +1,569 @@
+{
+ "varsayim": {
+  "MIX": [
+   0.6,
+   0.3,
+   0.1
+  ],
+  "P_DON": 0.7,
+  "BOSS_DAY": 3,
+  "JOIN": 0.6,
+  "real_dps_150": 918
+ },
+ "tablo": {
+  "5uye_Sv100_L1": {
+   "kasa_girisi": 12348,
+   "cagri_bedeli": 10500,
+   "ilk_surum_cagrilabilir": 0,
+   "lonca_xp": 2086,
+   "boss_puani": 7,
+   "cagrilabilir_boss": 1,
+   "boss_olme_dk": 8.9,
+   "oldurulen_boss": 1,
+   "uye_kp_hafta": 237,
+   "magaza_kp_tam": 620,
+   "magaza_doluluk": 0.38,
+   "uye_net_altin_hafta": -1630,
+   "net_altin_birim": -23.3
+  },
+  "5uye_Sv100_L3": {
+   "kasa_girisi": 12348,
+   "cagri_bedeli": 10500,
+   "ilk_surum_cagrilabilir": 0,
+   "lonca_xp": 2086,
+   "boss_puani": 7,
+   "cagrilabilir_boss": 1,
+   "boss_olme_dk": 26.8,
+   "oldurulen_boss": 1,
+   "uye_kp_hafta": 249,
+   "magaza_kp_tam": 620,
+   "magaza_doluluk": 0.4,
+   "uye_net_altin_hafta": -1630,
+   "net_altin_birim": -23.3
+  },
+  "5uye_Sv100_L5": {
+   "kasa_girisi": 12348,
+   "cagri_bedeli": 10500,
+   "ilk_surum_cagrilabilir": 0,
+   "lonca_xp": 2086,
+   "boss_puani": 7,
+   "cagrilabilir_boss": 1,
+   "boss_olme_dk": 44.7,
+   "oldurulen_boss": 0,
+   "uye_kp_hafta": 207,
+   "magaza_kp_tam": 620,
+   "magaza_doluluk": 0.33,
+   "uye_net_altin_hafta": -2470,
+   "net_altin_birim": -35.3
+  },
+  "5uye_Sv150_L1": {
+   "kasa_girisi": 14112,
+   "cagri_bedeli": 12000,
+   "ilk_surum_cagrilabilir": 0,
+   "lonca_xp": 2086,
+   "boss_puani": 7,
+   "cagrilabilir_boss": 1,
+   "boss_olme_dk": 6.1,
+   "oldurulen_boss": 1,
+   "uye_kp_hafta": 237,
+   "magaza_kp_tam": 620,
+   "magaza_doluluk": 0.38,
+   "uye_net_altin_hafta": -1862,
+   "net_altin_birim": -23.3
+  },
+  "5uye_Sv150_L3": {
+   "kasa_girisi": 14112,
+   "cagri_bedeli": 12000,
+   "ilk_surum_cagrilabilir": 0,
+   "lonca_xp": 2086,
+   "boss_puani": 7,
+   "cagrilabilir_boss": 1,
+   "boss_olme_dk": 18.2,
+   "oldurulen_boss": 1,
+   "uye_kp_hafta": 249,
+   "magaza_kp_tam": 620,
+   "magaza_doluluk": 0.4,
+   "uye_net_altin_hafta": -1862,
+   "net_altin_birim": -23.3
+  },
+  "5uye_Sv150_L5": {
+   "kasa_girisi": 14112,
+   "cagri_bedeli": 12000,
+   "ilk_surum_cagrilabilir": 0,
+   "lonca_xp": 2086,
+   "boss_puani": 7,
+   "cagrilabilir_boss": 1,
+   "boss_olme_dk": 30.3,
+   "oldurulen_boss": 0,
+   "uye_kp_hafta": 207,
+   "magaza_kp_tam": 620,
+   "magaza_doluluk": 0.33,
+   "uye_net_altin_hafta": -2822,
+   "net_altin_birim": -35.3
+  },
+  "5uye_Sv300_L1": {
+   "kasa_girisi": 19404,
+   "cagri_bedeli": 16500,
+   "ilk_surum_cagrilabilir": 0,
+   "lonca_xp": 2086,
+   "boss_puani": 7,
+   "cagrilabilir_boss": 1,
+   "boss_olme_dk": 3.1,
+   "oldurulen_boss": 1,
+   "uye_kp_hafta": 237,
+   "magaza_kp_tam": 620,
+   "magaza_doluluk": 0.38,
+   "uye_net_altin_hafta": -2561,
+   "net_altin_birim": -23.3
+  },
+  "5uye_Sv300_L3": {
+   "kasa_girisi": 19404,
+   "cagri_bedeli": 16500,
+   "ilk_surum_cagrilabilir": 0,
+   "lonca_xp": 2086,
+   "boss_puani": 7,
+   "cagrilabilir_boss": 1,
+   "boss_olme_dk": 9.2,
+   "oldurulen_boss": 1,
+   "uye_kp_hafta": 249,
+   "magaza_kp_tam": 620,
+   "magaza_doluluk": 0.4,
+   "uye_net_altin_hafta": -2561,
+   "net_altin_birim": -23.3
+  },
+  "5uye_Sv300_L5": {
+   "kasa_girisi": 19404,
+   "cagri_bedeli": 16500,
+   "ilk_surum_cagrilabilir": 0,
+   "lonca_xp": 2086,
+   "boss_puani": 7,
+   "cagrilabilir_boss": 1,
+   "boss_olme_dk": 15.4,
+   "oldurulen_boss": 1,
+   "uye_kp_hafta": 261,
+   "magaza_kp_tam": 620,
+   "magaza_doluluk": 0.42,
+   "uye_net_altin_hafta": -2561,
+   "net_altin_birim": -23.3
+  },
+  "10uye_Sv100_L1": {
+   "kasa_girisi": 24696,
+   "cagri_bedeli": 21000,
+   "ilk_surum_cagrilabilir": 0,
+   "lonca_xp": 4872,
+   "boss_puani": 21,
+   "cagrilabilir_boss": 1,
+   "boss_olme_dk": 8.9,
+   "oldurulen_boss": 1,
+   "uye_kp_hafta": 237,
+   "magaza_kp_tam": 620,
+   "magaza_doluluk": 0.38,
+   "uye_net_altin_hafta": -1630,
+   "net_altin_birim": -23.3
+  },
+  "10uye_Sv100_L3": {
+   "kasa_girisi": 24696,
+   "cagri_bedeli": 21000,
+   "ilk_surum_cagrilabilir": 0,
+   "lonca_xp": 4872,
+   "boss_puani": 21,
+   "cagrilabilir_boss": 1,
+   "boss_olme_dk": 26.8,
+   "oldurulen_boss": 1,
+   "uye_kp_hafta": 249,
+   "magaza_kp_tam": 620,
+   "magaza_doluluk": 0.4,
+   "uye_net_altin_hafta": -1630,
+   "net_altin_birim": -23.3
+  },
+  "10uye_Sv100_L5": {
+   "kasa_girisi": 24696,
+   "cagri_bedeli": 21000,
+   "ilk_surum_cagrilabilir": 0,
+   "lonca_xp": 4872,
+   "boss_puani": 21,
+   "cagrilabilir_boss": 1,
+   "boss_olme_dk": 44.7,
+   "oldurulen_boss": 0,
+   "uye_kp_hafta": 207,
+   "magaza_kp_tam": 620,
+   "magaza_doluluk": 0.33,
+   "uye_net_altin_hafta": -2470,
+   "net_altin_birim": -35.3
+  },
+  "10uye_Sv150_L1": {
+   "kasa_girisi": 28224,
+   "cagri_bedeli": 24000,
+   "ilk_surum_cagrilabilir": 0,
+   "lonca_xp": 4872,
+   "boss_puani": 21,
+   "cagrilabilir_boss": 1,
+   "boss_olme_dk": 6.1,
+   "oldurulen_boss": 1,
+   "uye_kp_hafta": 237,
+   "magaza_kp_tam": 620,
+   "magaza_doluluk": 0.38,
+   "uye_net_altin_hafta": -1862,
+   "net_altin_birim": -23.3
+  },
+  "10uye_Sv150_L3": {
+   "kasa_girisi": 28224,
+   "cagri_bedeli": 24000,
+   "ilk_surum_cagrilabilir": 0,
+   "lonca_xp": 4872,
+   "boss_puani": 21,
+   "cagrilabilir_boss": 1,
+   "boss_olme_dk": 18.2,
+   "oldurulen_boss": 1,
+   "uye_kp_hafta": 249,
+   "magaza_kp_tam": 620,
+   "magaza_doluluk": 0.4,
+   "uye_net_altin_hafta": -1862,
+   "net_altin_birim": -23.3
+  },
+  "10uye_Sv150_L5": {
+   "kasa_girisi": 28224,
+   "cagri_bedeli": 24000,
+   "ilk_surum_cagrilabilir": 0,
+   "lonca_xp": 4872,
+   "boss_puani": 21,
+   "cagrilabilir_boss": 1,
+   "boss_olme_dk": 30.3,
+   "oldurulen_boss": 0,
+   "uye_kp_hafta": 207,
+   "magaza_kp_tam": 620,
+   "magaza_doluluk": 0.33,
+   "uye_net_altin_hafta": -2822,
+   "net_altin_birim": -35.3
+  },
+  "10uye_Sv300_L1": {
+   "kasa_girisi": 38808,
+   "cagri_bedeli": 33000,
+   "ilk_surum_cagrilabilir": 0,
+   "lonca_xp": 4872,
+   "boss_puani": 21,
+   "cagrilabilir_boss": 1,
+   "boss_olme_dk": 3.1,
+   "oldurulen_boss": 1,
+   "uye_kp_hafta": 237,
+   "magaza_kp_tam": 620,
+   "magaza_doluluk": 0.38,
+   "uye_net_altin_hafta": -2561,
+   "net_altin_birim": -23.3
+  },
+  "10uye_Sv300_L3": {
+   "kasa_girisi": 38808,
+   "cagri_bedeli": 33000,
+   "ilk_surum_cagrilabilir": 0,
+   "lonca_xp": 4872,
+   "boss_puani": 21,
+   "cagrilabilir_boss": 1,
+   "boss_olme_dk": 9.2,
+   "oldurulen_boss": 1,
+   "uye_kp_hafta": 249,
+   "magaza_kp_tam": 620,
+   "magaza_doluluk": 0.4,
+   "uye_net_altin_hafta": -2561,
+   "net_altin_birim": -23.3
+  },
+  "10uye_Sv300_L5": {
+   "kasa_girisi": 38808,
+   "cagri_bedeli": 33000,
+   "ilk_surum_cagrilabilir": 0,
+   "lonca_xp": 4872,
+   "boss_puani": 21,
+   "cagrilabilir_boss": 1,
+   "boss_olme_dk": 15.4,
+   "oldurulen_boss": 1,
+   "uye_kp_hafta": 261,
+   "magaza_kp_tam": 620,
+   "magaza_doluluk": 0.42,
+   "uye_net_altin_hafta": -2561,
+   "net_altin_birim": -23.3
+  },
+  "20uye_Sv100_L1": {
+   "kasa_girisi": 49392,
+   "cagri_bedeli": 42000,
+   "ilk_surum_cagrilabilir": 0,
+   "lonca_xp": 6244,
+   "boss_puani": 21,
+   "cagrilabilir_boss": 1,
+   "boss_olme_dk": 8.9,
+   "oldurulen_boss": 1,
+   "uye_kp_hafta": 237,
+   "magaza_kp_tam": 620,
+   "magaza_doluluk": 0.38,
+   "uye_net_altin_hafta": -1630,
+   "net_altin_birim": -23.3
+  },
+  "20uye_Sv100_L3": {
+   "kasa_girisi": 49392,
+   "cagri_bedeli": 42000,
+   "ilk_surum_cagrilabilir": 0,
+   "lonca_xp": 6244,
+   "boss_puani": 21,
+   "cagrilabilir_boss": 1,
+   "boss_olme_dk": 26.8,
+   "oldurulen_boss": 1,
+   "uye_kp_hafta": 249,
+   "magaza_kp_tam": 620,
+   "magaza_doluluk": 0.4,
+   "uye_net_altin_hafta": -1630,
+   "net_altin_birim": -23.3
+  },
+  "20uye_Sv100_L5": {
+   "kasa_girisi": 49392,
+   "cagri_bedeli": 42000,
+   "ilk_surum_cagrilabilir": 0,
+   "lonca_xp": 6244,
+   "boss_puani": 21,
+   "cagrilabilir_boss": 1,
+   "boss_olme_dk": 44.7,
+   "oldurulen_boss": 0,
+   "uye_kp_hafta": 207,
+   "magaza_kp_tam": 620,
+   "magaza_doluluk": 0.33,
+   "uye_net_altin_hafta": -2470,
+   "net_altin_birim": -35.3
+  },
+  "20uye_Sv150_L1": {
+   "kasa_girisi": 56448,
+   "cagri_bedeli": 48000,
+   "ilk_surum_cagrilabilir": 1,
+   "lonca_xp": 6244,
+   "boss_puani": 21,
+   "cagrilabilir_boss": 1,
+   "boss_olme_dk": 6.1,
+   "oldurulen_boss": 1,
+   "uye_kp_hafta": 237,
+   "magaza_kp_tam": 620,
+   "magaza_doluluk": 0.38,
+   "uye_net_altin_hafta": -1862,
+   "net_altin_birim": -23.3
+  },
+  "20uye_Sv150_L3": {
+   "kasa_girisi": 56448,
+   "cagri_bedeli": 48000,
+   "ilk_surum_cagrilabilir": 1,
+   "lonca_xp": 6244,
+   "boss_puani": 21,
+   "cagrilabilir_boss": 1,
+   "boss_olme_dk": 18.2,
+   "oldurulen_boss": 1,
+   "uye_kp_hafta": 249,
+   "magaza_kp_tam": 620,
+   "magaza_doluluk": 0.4,
+   "uye_net_altin_hafta": -1862,
+   "net_altin_birim": -23.3
+  },
+  "20uye_Sv150_L5": {
+   "kasa_girisi": 56448,
+   "cagri_bedeli": 48000,
+   "ilk_surum_cagrilabilir": 1,
+   "lonca_xp": 6244,
+   "boss_puani": 21,
+   "cagrilabilir_boss": 1,
+   "boss_olme_dk": 30.3,
+   "oldurulen_boss": 0,
+   "uye_kp_hafta": 207,
+   "magaza_kp_tam": 620,
+   "magaza_doluluk": 0.33,
+   "uye_net_altin_hafta": -2822,
+   "net_altin_birim": -35.3
+  },
+  "20uye_Sv300_L1": {
+   "kasa_girisi": 77616,
+   "cagri_bedeli": 66000,
+   "ilk_surum_cagrilabilir": 1,
+   "lonca_xp": 6244,
+   "boss_puani": 21,
+   "cagrilabilir_boss": 1,
+   "boss_olme_dk": 3.1,
+   "oldurulen_boss": 1,
+   "uye_kp_hafta": 237,
+   "magaza_kp_tam": 620,
+   "magaza_doluluk": 0.38,
+   "uye_net_altin_hafta": -2561,
+   "net_altin_birim": -23.3
+  },
+  "20uye_Sv300_L3": {
+   "kasa_girisi": 77616,
+   "cagri_bedeli": 66000,
+   "ilk_surum_cagrilabilir": 1,
+   "lonca_xp": 6244,
+   "boss_puani": 21,
+   "cagrilabilir_boss": 1,
+   "boss_olme_dk": 9.2,
+   "oldurulen_boss": 1,
+   "uye_kp_hafta": 249,
+   "magaza_kp_tam": 620,
+   "magaza_doluluk": 0.4,
+   "uye_net_altin_hafta": -2561,
+   "net_altin_birim": -23.3
+  },
+  "20uye_Sv300_L5": {
+   "kasa_girisi": 77616,
+   "cagri_bedeli": 66000,
+   "ilk_surum_cagrilabilir": 1,
+   "lonca_xp": 6244,
+   "boss_puani": 21,
+   "cagrilabilir_boss": 1,
+   "boss_olme_dk": 15.4,
+   "oldurulen_boss": 1,
+   "uye_kp_hafta": 261,
+   "magaza_kp_tam": 620,
+   "magaza_doluluk": 0.42,
+   "uye_net_altin_hafta": -2561,
+   "net_altin_birim": -23.3
+  }
+ },
+ "seviye_gun": {
+  "5uye": {
+   "2": 4,
+   "3": 11,
+   "4": 21,
+   "5": 34,
+   "6": 51,
+   "7": 71,
+   "8": 94,
+   "9": 121,
+   "10": 152
+  },
+  "10uye": {
+   "2": 2,
+   "3": 5,
+   "4": 9,
+   "5": 15,
+   "6": 22,
+   "7": 31,
+   "8": 41,
+   "9": 52,
+   "10": 65
+  },
+  "20uye": {
+   "2": 2,
+   "3": 4,
+   "4": 7,
+   "5": 12,
+   "6": 17,
+   "7": 24,
+   "8": 32,
+   "9": 41,
+   "10": 51
+  },
+  "30uye": {
+   "2": 1,
+   "3": 3,
+   "4": 6,
+   "5": 10,
+   "6": 14,
+   "7": 20,
+   "8": 26,
+   "9": 34,
+   "10": 42
+  }
+ },
+ "kristal": {
+  "c05b_hafta": 8.5,
+  "c05b_c07_hafta": 6.0
+ },
+ "olcut": {
+  "20uye_boss": true,
+  "kucuk_lonca_boss": true,
+  "net_altin_kaynak_degil": true,
+  "magaza_enflasyon_yok": true,
+  "kristal_hizlanma_sinirli": true
+ },
+ "kucuk_lonca": {
+  "5uye_Sv100_L1": [
+   0,
+   1,
+   1
+  ],
+  "5uye_Sv100_L3": [
+   0,
+   1,
+   1
+  ],
+  "5uye_Sv100_L5": [
+   0,
+   1,
+   0
+  ],
+  "5uye_Sv150_L1": [
+   0,
+   1,
+   1
+  ],
+  "5uye_Sv150_L3": [
+   0,
+   1,
+   1
+  ],
+  "5uye_Sv150_L5": [
+   0,
+   1,
+   0
+  ],
+  "5uye_Sv300_L1": [
+   0,
+   1,
+   1
+  ],
+  "5uye_Sv300_L3": [
+   0,
+   1,
+   1
+  ],
+  "5uye_Sv300_L5": [
+   0,
+   1,
+   1
+  ],
+  "10uye_Sv100_L1": [
+   0,
+   1,
+   1
+  ],
+  "10uye_Sv100_L3": [
+   0,
+   1,
+   1
+  ],
+  "10uye_Sv100_L5": [
+   0,
+   1,
+   0
+  ],
+  "10uye_Sv150_L1": [
+   0,
+   1,
+   1
+  ],
+  "10uye_Sv150_L3": [
+   0,
+   1,
+   1
+  ],
+  "10uye_Sv150_L5": [
+   0,
+   1,
+   0
+  ],
+  "10uye_Sv300_L1": [
+   0,
+   1,
+   1
+  ],
+  "10uye_Sv300_L3": [
+   0,
+   1,
+   1
+  ],
+  "10uye_Sv300_L5": [
+   0,
+   1,
+   1
+  ]
+ }
+}
