@@ -4,7 +4,7 @@ import sys,json
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 html,out=map(Path,sys.argv[1:3]);width=int(sys.argv[3]);out.mkdir(parents=True,exist_ok=True)
-proof={'width':width,'errors':[],'passed':False}
+proof={'width':width,'errors':[],'passed':False};candidate=len(sys.argv)>4 and sys.argv[4]=='candidate'
 with sync_playwright() as p:
  b=p.chromium.launch(args=['--no-sandbox'])
  c=b.new_context(viewport={'width':width,'height':round(width*2.2)},has_touch=True,is_mobile=True)
@@ -38,7 +38,30 @@ with sync_playwright() as p:
   a=read();proof['after']=a
   assert a['aborts']>0 and a['native']==prior,a
   proof['safe']=proof['returned'] is False and a['memory']==prior and a['local']==prior
-  proof['passed']=proof['safe'] and not proof['errors']
+  if candidate:
+   assert proof['safe'],proof
+   t.evaluate("()=>{IDBObjectStore.prototype.put=window.__mailPut;return true;}")
+   pending=t.evaluate("""async id=>{const db=km328Db,orig=db.transaction;let release=null;
+    db.transaction=function(...args){const tx=orig.apply(this,args);if(args[1]==='readwrite'){let cb;Object.defineProperty(tx,'oncomplete',{configurable:true,set(f){cb=f},get(){return cb}});tx.addEventListener('complete',()=>{release=()=>cb?.()},{once:true});}return tx;};
+    try{window.__mailPromise=km200Claim(id);db.transaction=orig;
+     for(let i=0;i<100&&!release;i++)await new Promise(r=>setTimeout(r,20));
+     if(!release)throw Error('missing completion');
+     const pending={duplicate:await km200Claim(id),save:!!save(),inMail:km200Mail().includes(id),inBag:state.inv.includes(id),guard:km390Entering};
+     release();return pending;
+    }finally{db.transaction=orig;}
+   }""",item)
+   assert pending=={'duplicate':False,'save':False,'inMail':True,'inBag':False,'guard':True},pending
+   assert t.evaluate("async()=>await window.__mailPromise")
+   proof['confirmed']=read()
+   target={**prior,'inv':prior['inv']+[item],'mail':[x for x in prior['mail'] if x!=item]}
+   for i in range(2):
+    t.reload(wait_until='domcontentloaded');boot()
+    t.wait_for_function("!km328Writing",timeout=15000)
+    q=read();proof['reload'+str(i)]=q
+    assert q['native']==q['local']==q['memory']==target,q
+    assert not t.evaluate("async id=>await km200Claim(id)",item)
+   proof['retry_passed']=True
+  proof['passed']=proof['safe'] and (not candidate or proof.get('retry_passed')) and not proof['errors']
   t.screenshot(path=str(out/'mail-abort.png'))
  except Exception as e:proof['exception']=str(e)
  finally:
