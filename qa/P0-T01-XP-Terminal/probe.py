@@ -4,7 +4,7 @@ import sys,json
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 html,out=map(Path,sys.argv[1:3]);width=int(sys.argv[3]);out.mkdir(parents=True,exist_ok=True)
-proof={};errors=[]
+proof={};errors=[];candidate=len(sys.argv)>4 and sys.argv[4]=='candidate'
 with sync_playwright() as p:
  b=p.chromium.launch(args=['--no-sandbox'])
  c=b.new_context(viewport={'width':width,'height':round(width*2.2)},has_touch=True,is_mobile=True)
@@ -41,7 +41,7 @@ with sync_playwright() as p:
   t.wait_for_function("!km328Writing",timeout=15000)
   proof['before']=read()
   assert proof['before']['disk']['interrupted']
-  t.evaluate("""()=>{window.__xpAborts=0;const put=IDBObjectStore.prototype.put;IDBObjectStore.prototype.put=function(v,k){const z=put.apply(this,arguments);if(k===SAVE_V32&&typeof v==='string'&&!JSON.parse(v).dungeonInterrupted){window.__xpAborts++;this.transaction.abort()}return z;};state.autoBattle=false;state.paused=false;km388Run.left=Math.min(km388Run.left,1.2);}""")
+  t.evaluate("""()=>{window.__xpAborts=0;const put=IDBObjectStore.prototype.put;window.__xpOriginalPut=put;IDBObjectStore.prototype.put=function(v,k){const z=put.apply(this,arguments);if(k===SAVE_V32&&typeof v==='string'&&!JSON.parse(v).dungeonInterrupted){window.__xpAborts++;this.transaction.abort()}return z;};state.autoBattle=false;state.paused=false;km388Run.left=Math.min(km388Run.left,1.2);}""")
   t.wait_for_function("km388Run&&km388Run.status!=='active'",timeout=30000)
   t.wait_for_timeout(1200)
   proof['after']=read()
@@ -53,7 +53,41 @@ with sync_playwright() as p:
   # An aborted final write must not expose an unconfirmed victory or clear the resume marker.
   assert a['disk']['interrupted'],a
   proof['safe']=bool(a['blocked'] and not t.locator('#km388Exit,#km3132Exit').first.is_visible())
-  proof['passed']=proof['safe'] and not errors
+  if candidate:
+   assert proof['safe'],a
+   assert a['run']['commit']=='failed',a
+   assert a['local']['interrupted'] and a['local']['xp']==a['disk']['xp']
+   assert a['local']['bossLife']['xp_dungeon']['wins']==a['disk']['bossLife']['xp_dungeon']['wins']
+   assert not t.evaluate("km388Exit(true)")
+   staged=t.evaluate("km388Run.kmP0BossRaw")
+   assert isinstance(staged,str) and staged
+   target=json.loads(staged)
+   xp=a['run']['reward']['xp']
+   assert a['run']['reward']['levels']==0
+   assert target['xp']==a['disk']['xp']+xp
+   assert target['bossLife']['xp_dungeon']['wins']==a['disk']['bossLife']['xp_dungeon']['wins']+1
+   assert target['bossLife']['xp_dungeon']['used']==a['disk']['bossLife']['xp_dungeon']['used']
+   t.evaluate("IDBObjectStore.prototype.put=window.__xpOriginalPut")
+   t.locator('#kmP0BossSaveRetry').tap()
+   t.wait_for_function("km388Run?.kmP0BossCommit==='confirmed'",timeout=15000)
+   assert t.evaluate("async()=>{const d=await km328ReadIdb();return d.ok&&d.raw===km388Run.kmP0BossRaw}")
+   assert t.evaluate("km388Run.kmP0BossRaw")==staged
+   assert not t.evaluate("km388Finish('won')")
+   proof['confirmed']=read()
+   t.screenshot(path=str(out/'xp-confirmed.png'))
+   assert t.evaluate("km388Exit(true)")
+   t.wait_for_function("!km328Writing",timeout=15000)
+   for i in range(2):
+    t.reload(wait_until='domcontentloaded');boot()
+    t.wait_for_function("!km328Writing",timeout=15000)
+    q=read();proof['reload'+str(i)]=q
+    for k in ['disk','local','memory']:
+     assert q[k]['xp']==target['xp'] and q[k]['level']==target['level'],q
+     assert q[k]['bossLife']['xp_dungeon']['wins']==target['bossLife']['xp_dungeon']['wins'],q
+     assert q[k]['bossLife']['xp_dungeon']['used']==target['bossLife']['xp_dungeon']['used'],q
+    assert not q['disk']['interrupted'] and not q['disk']['entry'],q
+   proof['retry_passed']=True
+  proof['passed']=proof['safe'] and (not candidate or proof.get('retry_passed')) and not errors
  except Exception as e:proof['exception']=str(e);proof['passed']=False
  finally:
   proof['errors']=errors
