@@ -1,0 +1,54 @@
+"""Inventory real touch navigation and transfer regression; original IDs and callbacks."""
+import sys,json
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+html,out=map(Path,sys.argv[1:3]);width=int(sys.argv[3]);out.mkdir(parents=True,exist_ok=True)
+proof={'width':width,'passed':False,'errors':[],'checks':[]}
+with sync_playwright() as p:
+ b=p.chromium.launch(args=['--no-sandbox'])
+ try:
+  c=b.new_context(viewport={'width':width,'height':round(width*2.2)},has_touch=True,is_mobile=True)
+  t=c.new_page();t.on('pageerror',lambda e:proof['errors'].append(str(e)))
+  t.goto(html.resolve().as_uri());t.wait_for_function("typeof km328Booted!=='undefined'&&km328Booted",timeout=60000)
+  t.locator('#km3114Start').tap()
+  for _ in range(4):
+   t.wait_for_timeout(300)
+   if t.locator('#km329Next').is_visible():t.locator('#km329Next').tap()
+  t.wait_for_function("state.mode==='game'",timeout=30000)
+  ids=t.evaluate("""async()=>{closeModal();stopMissionMovement();state.autoPath=false;state.autoBattle=false;state.manual156=true;state.paused=true;const bag=km332Make('gloves',1,1),mail=km332Make('boots',1,2);state.inv.push(bag);km200Mail().push(mail);if(!await km390Checkpoint())throw Error('fixture save');return {bag,mail}}""")
+  t.evaluate("km3124Category('gear',0)")
+  t.locator('.km231inventory').wait_for()
+  def metric(label):
+   t.wait_for_timeout(350)
+   t.screenshot(path=str(out/f'{label}.png'))
+   m=t.evaluate("""()=>{const r=document.querySelector('#modalBody'),n=r.querySelector('.km364nav'),b=n.getBoundingClientRect();return {overflow:r.scrollWidth>r.clientWidth+2,nav:b.toJSON(),viewport:innerHeight,buttons:[...n.querySelectorAll('button')].map(e=>({text:e.textContent,h:e.getBoundingClientRect().height,w:e.getBoundingClientRect().width,overflow:e.scrollWidth>e.clientWidth+2})),grids:[...r.querySelectorAll('.km364grid')].map(e=>({source:e.dataset.grid,count:e.children.length,columns:getComputedStyle(e).gridTemplateColumns.split(' ').length,overflow:e.scrollWidth>e.clientWidth+2}))}}""")
+   assert not m['overflow'] and m['nav']['bottom']<=m['viewport']+2,m
+   assert len(m['buttons'])==5 and all(x['h']>=43.5 and x['w']>=43.5 and not x['overflow'] for x in m['buttons']),m
+   assert all(x['columns']==6 and not x['overflow'] for x in m['grids']),m
+   proof['checks'].append({'label':label,'metrics':m})
+  def item(id,source):
+   ix=t.evaluate("([id,source])=>(source==='bag'?state.inv:km364Depot()).indexOf(id)",[id,source])
+   assert ix>=0
+   return t.locator(f'[data-source="{source}"][data-km364item="{ix}"]')
+  metric('bag')
+  assert t.locator('.km364slot').count()==10
+  assert t.locator('[data-grid="bag"] .km364cell').count()==t.evaluate("KM332_CAP")
+  assert t.locator('[data-grid="bag"] .km200locked').count()==t.evaluate("KM332_CAP-km200Cap('bag')")
+  item(ids['bag'],'bag').tap();t.locator('#km364Store').wait_for();t.screenshot(path=str(out/'item-detail.png'))
+  t.locator('#km364Store').tap();t.wait_for_function("id=>km364Depot().includes(id)&&!state.inv.includes(id)",arg=ids['bag'])
+  t.locator('[data-km364page="depot"]').tap();metric('depot')
+  assert t.locator('[data-grid="depot"]').count()==1 and t.locator('[data-grid="bag"]').count()==1
+  item(ids['bag'],'depot').tap();t.locator('#km364Take').tap()
+  t.wait_for_function("id=>state.inv.includes(id)&&!km364Depot().includes(id)",arg=ids['bag'])
+  t.locator('[data-km364page="mail"]').tap();metric('mail')
+  t.locator('[data-km200claim]').first.tap();t.wait_for_function("id=>state.inv.includes(id)&&!km200Mail().includes(id)",arg=ids['mail'])
+  t.locator('[data-km364page="bag"]').tap()
+  t.locator('[data-km364filter="quest"]').tap();metric('quest')
+  t.locator('[data-km364filter="materials"]').tap();metric('materials')
+  t.locator('[data-km364filter="gear"]').tap();metric('bag-return')
+  assert t.evaluate("""async ids=>{const r=await km328ReadIdb();const s=JSON.parse(r.raw);return ids.every(id=>s.inv.filter(x=>x===id).length===1&&!s.depot.includes(id)&&!s.mail200.includes(id))}""",list(ids.values()))
+  c.close();proof['passed']=len(proof['checks'])==6 and not proof['errors']
+ except Exception as e:proof['exception']=str(e)
+ finally:
+  (out/'result.json').write_text(json.dumps(proof,ensure_ascii=False,indent=2));print(json.dumps(proof,ensure_ascii=False),flush=True);b.close()
+sys.exit(0 if proof['passed'] else 1)
