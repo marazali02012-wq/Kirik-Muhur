@@ -31,6 +31,7 @@ jobs:
             qa/P0-T01-Boss-Ack
             qa/P0-T01-XP-Terminal
             qa/P0-T01-XP-Loss
+            qa/P0-T01-XP-Drop
             qa/P0-T01-Crash-Stress
             releases/P0-V30a-Yoldas-Gelisim
       - uses: actions/setup-node@v4
@@ -68,13 +69,17 @@ jobs:
         run: |
           python3 qa/P0-T01-XP-Loss/patch.py /tmp/km-timeout/xp.html /tmp/km-timeout/loss.html
           sha256sum /tmp/km-timeout/loss.html | tee /tmp/km-timeout/evidence/loss.sha256
+      - name: Verify latest abandon candidate
+        run: |
+          python3 qa/P0-T01-XP-Drop/patch.py /tmp/km-timeout/loss.html /tmp/km-timeout/drop.html
+          echo '58ef55232f308921c4f563f4f6e617f0161b8c19d98e3da7104c0d3d68e04f1f  /tmp/km-timeout/drop.html' | sha256sum -c -
       - name: Native confirmed save stress under renderer crash and immediate reload
         run: |
-          python3 qa/P0-T01-Crash-Stress/browser.py /tmp/km-timeout/loss.html /tmp/km-timeout/evidence/stress ${{ matrix.width }} 15
+          timeout 480 python3 -u qa/P0-T01-Crash-Stress/browser.py /tmp/km-timeout/drop.html /tmp/km-timeout/evidence/stress ${{ matrix.width }} 15
           python3 -c 'import json;d=json.load(open("/tmp/km-timeout/evidence/stress/result.json"));assert d["passed"] and len(d["rows"])==15 and all(r["passed"] for r in d["rows"]) and sum(r["mode"]=="crash" for r in d["rows"])==5 and not d["errors"]'
       - name: Interrupted XP reward recovery before native acknowledgement
         run: |
-          python3 qa/P0-T01-Crash-Stress/abort_recovery.py /tmp/km-timeout/loss.html /tmp/km-timeout/evidence/recovery ${{ matrix.width }}
+          timeout 180 python3 -u qa/P0-T01-Crash-Stress/abort_recovery.py /tmp/km-timeout/drop.html /tmp/km-timeout/evidence/recovery ${{ matrix.width }}
           python3 -c 'import json;d=json.load(open("/tmp/km-timeout/evidence/recovery/result.json"));assert d["passed"] is True and d["renderer_crashed"] and not d["errors"] and "reload1" in d'
       - name: Preserve evidence
         if: always()
