@@ -45,6 +45,18 @@ css="""<style id="km-ref-ui-inventory">
 #modalBody.km231inventory .km200mailrow{min-height:58px;flex-shrink:0}
 #modalBody.km231inventory .km200mailrow button{min-height:44px!important;min-width:44px!important}
 #modalBody.km231inventory .km364detail .acts button{min-height:44px!important}
+/* Visual acceptance fixes: explicit contrast, matching parchment panel and legible item rank. */
+#modal #modalBody.km231inventory .km364detail{background:#f0e5d1!important;background-image:none!important;border:2px solid #967547!important;border-image:none!important;color:#30251c!important;box-sizing:border-box;max-width:calc(100% - 16px);max-height:calc(100dvh - 100px);overflow:auto}
+#modal #modalBody.km231inventory .km364detail :is(h2,.info,.muted,.sep,.km3128compare,.km3128compare b,.km3128compare span,.km3128compare small){color:#30251c!important;text-shadow:none!important}
+#modal #modalBody.km231inventory .km364detail h2{font-size:18px!important;line-height:1.3!important}
+#modal #modalBody.km231inventory .km364detail :is(.info,.muted,.km3128compare small){font-size:12px!important;line-height:1.45!important}
+#modal #modalBody.km231inventory .km364detail .km3128compare{background:#e3d2b6!important;border-color:#967547!important}
+#modal #modalBody.km231inventory .km364detail .km-g01-gem{background:#dcebd9!important;color:#233e2a!important;white-space:normal!important;line-height:1.4!important}
+#modal #modalBody.km231inventory .km364detail .acts{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+#modal #modalBody.km231inventory .km364detail .acts button{min-height:44px!important;color:#30251c!important}
+#modal #modalBody.km231inventory .km364grid .km364cell.full small{background:#30251c!important;color:#fff2cc!important;font-size:10px!important;text-shadow:none!important}
+#modal #modalBody.km231inventory .km364foot{padding-inline:7px!important;color:#30251c!important}
+#modal #modalBody.km231inventory .km364grid .km364cell.km200locked{color:#e7d5b6!important;background:#4b453e!important}
 </style>"""
 s=s.replace(a,css+a,1)
 out=s.encode('utf-8');Path(sys.argv[2]).write_bytes(out);print('Inventory UI SHA256',hashlib.sha256(out).hexdigest())
