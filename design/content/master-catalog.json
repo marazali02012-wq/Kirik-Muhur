@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "status": "design_candidate_not_runtime",
   "requiredFields": [
     "id",
@@ -354,5 +354,154 @@
       "drop yields and rights",
       "normal-to-unique transfer compatibility"
     ]
+  },
+  "regionLoot": [
+    {
+      "id": "B1",
+      "name": "Merkez ekipman bossu",
+      "primary": [
+        "normal_equipment"
+      ],
+      "secondary": [],
+      "rights": "unlimited",
+      "freeThrough": 50
+    },
+    {
+      "id": "B2",
+      "name": "Günlük gelişim bossu",
+      "primary": [
+        "enhancement_stone",
+        "wing_essence",
+        "pet_evolution",
+        "mount_evolution"
+      ],
+      "secondary": [
+        "normal_equipment"
+      ],
+      "rights": {
+        "vip0to3": 2,
+        "vip4to5": 3,
+        "vip6to7": 4
+      }
+    },
+    {
+      "id": "B3",
+      "name": "Solo boss",
+      "primary": [
+        "normal_equipment"
+      ],
+      "secondary": [],
+      "rights": 2,
+      "tickets": 2,
+      "dropPriority": "highest_normal_equipment_probability"
+    },
+    {
+      "id": "SET",
+      "name": "Mühür Vadisi / Araf",
+      "primary": [
+        "normal_set_fragment",
+        "xp_set_fragment",
+        "unique_set_fragment"
+      ],
+      "secondary": [],
+      "rankMin": 5
+    },
+    {
+      "id": "WAR_VALLEY",
+      "name": "Savaş Vadisi",
+      "primary": [
+        "inner_equipment",
+        "inner_equipment_fragment"
+      ],
+      "secondary": [
+        "valley_token"
+      ]
+    },
+    {
+      "id": "MULTI_WAR",
+      "name": "Çoklu Savaş",
+      "primary": [
+        "cold_forging_essence",
+        "war_token"
+      ],
+      "secondary": [
+        "inner_equipment_chest"
+      ]
+    },
+    {
+      "id": "TOWER",
+      "name": "Kule",
+      "primary": [
+        "fate_stone",
+        "fate_dust"
+      ],
+      "secondary": [],
+      "floorCap": 500,
+      "bossEvery": 5
+    },
+    {
+      "id": "XP_DUNGEON",
+      "name": "XP zindanı",
+      "primary": [
+        "character_xp"
+      ],
+      "secondary": []
+    },
+    {
+      "id": "GOLD_DUNGEON",
+      "name": "Altın zindanı",
+      "primary": [
+        "gold"
+      ],
+      "secondary": []
+    },
+    {
+      "id": "PET_DUNGEON",
+      "name": "Pet zindanı",
+      "primary": [
+        "pet_training_material",
+        "pet_equipment"
+      ],
+      "secondary": []
+    },
+    {
+      "id": "GUILD_BOSS",
+      "name": "Lonca bossu",
+      "primary": [
+        "guild_contribution",
+        "guild_shared_material"
+      ],
+      "secondary": []
+    },
+    {
+      "id": "FAIRY",
+      "name": "Peri boss ve zindanı",
+      "primary": [
+        "fairy_essence",
+        "fairy_equipment"
+      ],
+      "secondary": []
+    }
+  ],
+  "levelProgression": {
+    "path": "design/content/level-progression.json",
+    "rows": 600,
+    "status": "structural_baseline_not_balanced",
+    "balanceFieldsOpen": [
+      "xpRequired",
+      "recommendedPower",
+      "bossHP",
+      "bossDamage",
+      "lootCounts",
+      "lootRates",
+      "unconfirmed unlock levels",
+      "fairy gear progression"
+    ],
+    "referenceSources": [
+      "https://forum.mir4global.com/post/43",
+      "https://news.blizzard.com/en-us/article/24074999/2024-begins-on-the-precipice-of-horror",
+      "KFS 222 reference records"
+    ],
+    "rule": "Region-specific primary loot; secondary overlap documented; no direct 3–5 star drops; preserve existing rights. Unconfirmed source allocations are design candidates."
   }
 }
