@@ -5,6 +5,9 @@ on:
     paths:
       - '.github/workflows/p0-mail-ack.yml'
       - 'qa/P0-T01-Mail-Ack/**'
+concurrency:
+  group: p0-mail-ack-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
@@ -33,6 +36,8 @@ jobs:
             qa/P0-T01-XP-Loss
             qa/P0-T01-XP-Drop
             qa/P0-T01-Mail-Ack
+            qa/P0-Gorev-Kayit-Regresyon
+            qa/G01-Etkinlik-Takvimi
             releases/P0-V30a-Yoldas-Gelisim
       - uses: actions/setup-node@v4
         with:
@@ -92,6 +97,12 @@ jobs:
         run: |
           timeout 180 python3 -u qa/P0-T01-XP-Drop/probe.py /tmp/km-timeout/mail.html /tmp/km-timeout/evidence/abandon ${{ matrix.width }} drop candidate
           timeout 180 python3 -u qa/P0-T01-XP-Terminal/probe.py /tmp/km-timeout/mail.html /tmp/km-timeout/evidence/victory ${{ matrix.width }} candidate
+      - name: Full bag reward and actual mailbox button regression
+        run: |
+          export CHROME="$(python3 -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
+          mkdir -p /tmp/km-timeout/evidence/fullbag
+          timeout 360 python3 -u qa/P0-Gorev-Kayit-Regresyon/run_legacy.py qa/P0-T01-Mail-Ack/full_bag_native.py /tmp/km-timeout/mail.html qa/G01-Etkinlik-Takvimi/seed.json /tmp/km-timeout/evidence/fullbag
+          python3 -c 'import json;d=json.load(open("/tmp/km-timeout/evidence/fullbag/kanit.json"));assert d["blockedClaimAtFull"] and d["duplicateClaimBlocked"] and not d["errors"]'
       - name: Preserve evidence
         if: always()
         uses: actions/upload-artifact@v4
