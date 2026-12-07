@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: P01 sunucu kataloğu okundu: v1 8 aile, v2 ek 22 aile (19 + 3 Peri)
+ok 1 - P01 sunucu kataloğu okundu: v1 8 aile, v2 ek 22 aile (19 + 3 Peri)
+  ---
+  duration_ms: 1.775232
+  type: 'test'
+  ...
+# Subtest: P02 istemci KM27_FAM = sunucu v1 ∪ v2 (kimlik, ad, Sv, yeniden doğma, bölge birebir, sıra dahil)
+ok 2 - P02 istemci KM27_FAM = sunucu v1 ∪ v2 (kimlik, ad, Sv, yeniden doğma, bölge birebir, sıra dahil)
+  ---
+  duration_ms: 0.710122
+  type: 'test'
+  ...
+# Subtest: P03 B2 gelişim havuzu (KM29_B2X) = sunucu b2_extras, her aile için
+ok 3 - P03 B2 gelişim havuzu (KM29_B2X) = sunucu b2_extras, her aile için
+  ---
+  duration_ms: 0.352518
+  type: 'test'
+  ...
+# Subtest: P04 Kişisel Boss (B3): Peri aileleri hariç (sunucu in_b3=false) — KM27_DEFS süzgeci
+ok 4 - P04 Kişisel Boss (B3): Peri aileleri hariç (sunucu in_b3=false) — KM27_DEFS süzgeci
+  ---
+  duration_ms: 0.186651
+  type: 'test'
+  ...
+# Subtest: P05 bölge tablosu ve ücret/VIP eşikleri sunucuyla aynı
+ok 5 - P05 bölge tablosu ve ücret/VIP eşikleri sunucuyla aynı
+  ---
+  duration_ms: 1.085072
+  type: 'test'
+  ...
+# Subtest: P06 her aile kendi bölge aralığında; 1–7 her bölgede en az bir boss
+ok 6 - P06 her aile kendi bölge aralığında; 1–7 her bölgede en az bir boss
+  ---
+  duration_ms: 0.241778
+  type: 'test'
+  ...
+# Subtest: P07 kesin süreler: Sv50 600 sn, Sv100 1800 sn; süreler seviyeyle azalmaz
+ok 7 - P07 kesin süreler: Sv50 600 sn, Sv100 1800 sn; süreler seviyeyle azalmaz
+  ---
+  duration_ms: 0.194324
+  type: 'test'
+  ...
+# Subtest: P08 adlar özgün: başka boss adıyla çakışma yok, tekrar yok
+ok 8 - P08 adlar özgün: başka boss adıyla çakışma yok, tekrar yok
+  ---
+  duration_ms: 0.144401
+  type: 'test'
+  ...
+# Subtest: P09 RED: taban (C01) istemci bölge 3–7 boss içermez — parite kırılır
+ok 9 - P09 RED: taban (C01) istemci bölge 3–7 boss içermez — parite kırılır
+  ---
+  duration_ms: 366.723685
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 807.181195

@@ -1,0 +1,20 @@
+GEÇTİ G01 bölge eşikleri: Sv50→1, Sv51→1-2, Sv151→3, Sv201→4, Sv301→5, Sv401→6, Peri1→7 {"50/0":"1","51/0":"12","150/0":"12","151/0":"123","200/0":"123","201/0":"1234","300/0":"1234","301/0":"12345","400/0":"12345","401/0":"123456","500/0":"123456","500/1":"1234567"}
+KALDI G02 bölge 1–7 hepsinde boss; 30 aile; B1=B2 yeniden doğma; Sv50 600 sn, Sv100 1800 sn {"by":{"1":3,"2":5,"3":0,"4":0,"5":0,"6":0,"7":0},"same":true,"s50":600,"s100":1800,"n":8}
+KALDI G03 Sv200 bölge 3 gerçek düğme: −700 altın bir kez, 4 boss (Sv160/175/190/200), tekrar giriş ücretsiz {"regBtn":[[1,false,44],[2,false,44],[3,true,44],[4,true,44],[5,true,44],[6,true,44],[7,true,44]]}
+KALDI G03b bölge düğmeleri ≥44 px; Sv200'de 1–3 açık, 4–7 kapalı [[1,false,44],[2,false,44],[3,true,44],[4,true,44],[5,true,44],[6,true,44],[7,true,44]]
+GEÇTİ G04 B1 ücret muafiyeti VIP4→2, VIP5→3 … VIP9→7; B2 hakkı VIP0–3:2, 4–5:3, 6+:4 (VIP8+ tanımsız→4); istemci VIP0 {"fee":["0/550/700/800/900/950/950","0/550/700/800/900/950/950","0/550/700/800/900/950/950","0/550/700/800/900/950/950","0/0/700/800/900/950/950","0/0/0/800/900/950/950","0/0/0/0/900/950/950","0/0/0/0/0/950/950","0/0/0/0/0/0/950","0/0/0/0/0/0/0","0/0/0/0/0/0/0"],"b2":[2,2,2,2,3,3,4,4,4,4,4],"real":0}
+KALDI G05 Kişisel Boss: 27 boss Sv20–500, Peri yok, ortak havuz, günlük 2 hak {"n":8,"peri":0,"max":150,"daily":2,"pool":["seal_trial"],"resp":[0]}
+KALDI G05b Kişisel Sv500 bossu Sv499 kilitli, Sv500 açık {"yok":true}
+KALDI G06 Sv500 B1/B2/B3 ganimeti K24 ve yalnız 2★ {"bz1_b500":null,"bz2_b500":null,"bz3_b500":null,"bz1_b501@1":null,"bz1_b501@100":null,"bz2_b502@30":null,"bz2_b502@60":null,"bz1_b503@80":null,"bz1_b503@100":null}
+KALDI G06b Peri ganimeti: B501→K25 (Peri 100 olsa da), B502→K26 (Peri<50)/K27 (Peri≥50), B503→K28; yıldız 2 {"bz1_b500":null,"bz2_b500":null,"bz3_b500":null,"bz1_b501@1":null,"bz1_b501@100":null,"bz2_b502@30":null,"bz2_b502@60":null,"bz1_b503@80":null,"bz1_b503@100":null}
+KALDI G06c gerçek RNG 20000 zar Ay Pervanesi: hep K28, Kadim yalnız 2★ {"tiers":{},"st":{}}
+KALDI G07 Peri kapısı: B501 Peri1, B502 Peri25, B503 Peri75 (altı kilitli) {"admit":{"ok":false,"why":"empty"},"bz1_b501@1":"yok","bz1_b502@24":"yok","bz1_b502@25":"yok","bz1_b503@74":"yok","bz1_b503@75":"yok"}
+KALDI G07b Peri bölgesi kartları Peri eşiği ve kademe gösterir; yatay taşma yok {"rows":[],"ow":true,"mb":true}
+KALDI G08 gerçek savaş Çiy Işığı (Peri 60): zafer, düşen ekipman K27, yeniden doğma ~7200 sn, süre sonunda hazır {"f8":{"ok":false,"why":"boss yok: bz1_b502"},"g8":{"nw":[],"boss":[],"peri":0,"cd":null,"cd2":null,"log":[]}}
+GEÇTİ G08b ölü boss yeniden doğmadan tekrar başlamaz {"ok":false,"why":"boss yok: bz1_b502"}
+KALDI G09 gerçek savaş Mühür Çekirdeği (Sv500, bölge 6, −950 altın): zafer, ekipman K24 {"a9":{"ok":false,"why":"empty"},"f9":{"ok":false,"why":"boss yok: bz1_b500"},"g9":{"boss":[]}}
+KALDI G10 Kişisel Boss Sv500: varsayılan 6. bölge (Sv420–500) + Mühür Denemesi, Peri yok, taşma yok {"rows":["seal_trial","bz3_b020","bz3_b035","bz3_b050","bz3_b065","bz3_b080","bz3_b100","bz3_b125","bz3_b150"],"has500":false,"peri":false,"chips":[],"ow":true}
+KALDI G10b bölge düğmesi (gerçek dokunma) 2. bölgeyi gösterir; 6 düğme ≥44 px, tek seçili {"yok":true}
+KALDI G10c filtre giriş kuralını değiştirmez: gizli Sv500 kişisel bossu hâlâ erişilebilir, ortak hak {"yok":true}
+GEÇTİ G11 Mühür Kulesi: 500 kat, her 5. kat büyük boss (100 büyük boss) {"n":500,"big":100,"max":500,"every5":true,"lastBig":500,"lv":[18,500]}
+GEÇTİ G99 sayfa hatası yok []

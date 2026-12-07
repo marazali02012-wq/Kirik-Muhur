@@ -1,0 +1,24 @@
+### RED: 0001–0008, aday yok
+not ok 1 - PS01 Peri kapısı: Peri 24 Çiy Işığı savaşı KM_LOCKED, Peri 25 başlar; Peri 74 Ay Pervanesi kilitli
+not ok 2 - PS02 gerçek zafer: Çiy Işığı Peri 60 → ekipman K27 (yanıt, km_item kodu/attrs, ganimet geçmişi aynı); yıldız ≤2
+not ok 3 - PS03 kademe eşlemesi boss'a bağlı: Peri Kökü Peri 100 → K25; Ay Pervanesi Peri 75 → K28
+not ok 4 - PS04 Peri dışı boss birebir: Mühür Çekirdeği (Sv500, bölge 6) K24; peri_loot Peri dışı ve ekipmansız ganimette kimlik
+ok 5 - PS05 güvenlik: istemci Peri yardımcılarını çağıramaz
+# pass 1
+# fail 4
+### GREEN: aday uygulandı
+ok 1 - PS01 Peri kapısı: Peri 24 Çiy Işığı savaşı KM_LOCKED, Peri 25 başlar; Peri 74 Ay Pervanesi kilitli
+ok 2 - PS02 gerçek zafer: Çiy Işığı Peri 60 → ekipman K27 (yanıt, km_item kodu/attrs, ganimet geçmişi aynı); yıldız ≤2
+ok 3 - PS03 kademe eşlemesi boss'a bağlı: Peri Kökü Peri 100 → K25; Ay Pervanesi Peri 75 → K28
+ok 4 - PS04 Peri dışı boss birebir: Mühür Çekirdeği (Sv500, bölge 6) K24; peri_loot Peri dışı ve ekipmansız ganimette kimlik
+ok 5 - PS05 güvenlik: istemci Peri yardımcılarını çağıramaz
+# pass 5
+# fail 0
+### REGRESYON: mevcut online/test/*.test.js aday ile
+# tests 102
+# pass 102
+# fail 0
+### GERİ ALMA: down + GREEN testlerin tekrar başarısız olması
+# pass 1
+# fail 4
+GREEN_EXIT=0 REGRESSION_EXIT=0

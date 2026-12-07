@@ -1,0 +1,557 @@
+{
+ "html": "c02.html",
+ "width": 412,
+ "mode": "c02",
+ "R": [
+  {
+   "id": "G01 bölge eşikleri: Sv50→1, Sv51→1-2, Sv151→3, Sv201→4, Sv301→5, Sv401→6, Peri1→7",
+   "pass": true,
+   "d": {
+    "50/0": "1",
+    "51/0": "12",
+    "150/0": "12",
+    "151/0": "123",
+    "200/0": "123",
+    "201/0": "1234",
+    "300/0": "1234",
+    "301/0": "12345",
+    "400/0": "12345",
+    "401/0": "123456",
+    "500/0": "123456",
+    "500/1": "1234567"
+   }
+  },
+  {
+   "id": "G02 bölge 1–7 hepsinde boss; 30 aile; B1=B2 yeniden doğma; Sv50 600 sn, Sv100 1800 sn",
+   "pass": true,
+   "d": {
+    "by": {
+     "1": 3,
+     "2": 5,
+     "3": 4,
+     "4": 5,
+     "5": 5,
+     "6": 5,
+     "7": 3
+    },
+    "same": true,
+    "s50": 600,
+    "s100": 1800,
+    "n": 30,
+    "b500": 7200,
+    "peri": 7200
+   }
+  },
+  {
+   "id": "G03 Sv200 bölge 3 gerçek düğme: −700 altın bir kez, 4 boss (Sv160/175/190/200), tekrar giriş ücretsiz",
+   "pass": true,
+   "d": {
+    "regBtn": [
+     [
+      1,
+      false,
+      44
+     ],
+     [
+      2,
+      false,
+      44
+     ],
+     [
+      3,
+      false,
+      44
+     ],
+     [
+      4,
+      true,
+      44
+     ],
+     [
+      5,
+      true,
+      44
+     ],
+     [
+      6,
+      true,
+      44
+     ],
+     [
+      7,
+      true,
+      44
+     ]
+    ],
+    "paid": 700,
+    "ses": {
+     "reg": 3,
+     "at": 1796607901905,
+     "last": 1796607901905,
+     "fee": 700
+    },
+    "rows": [
+     "bz1_b160",
+     "bz1_b175",
+     "bz1_b190",
+     "bz1_b200"
+    ],
+    "again": {
+     "ok": true,
+     "again": true,
+     "fee": 0
+    },
+    "c2": 49300
+   }
+  },
+  {
+   "id": "G03b bölge düğmeleri ≥44 px; Sv200'de 1–3 açık, 4–7 kapalı",
+   "pass": true,
+   "d": [
+    [
+     1,
+     false,
+     44
+    ],
+    [
+     2,
+     false,
+     44
+    ],
+    [
+     3,
+     false,
+     44
+    ],
+    [
+     4,
+     true,
+     44
+    ],
+    [
+     5,
+     true,
+     44
+    ],
+    [
+     6,
+     true,
+     44
+    ],
+    [
+     7,
+     true,
+     44
+    ]
+   ]
+  },
+  {
+   "id": "G04 B1 ücret muafiyeti VIP4→2, VIP5→3 … VIP9→7; B2 hakkı VIP0–3:2, 4–5:3, 6+:4 (VIP8+ tanımsız→4); istemci VIP0",
+   "pass": true,
+   "d": {
+    "fee": [
+     "0/550/700/800/900/950/950",
+     "0/550/700/800/900/950/950",
+     "0/550/700/800/900/950/950",
+     "0/550/700/800/900/950/950",
+     "0/0/700/800/900/950/950",
+     "0/0/0/800/900/950/950",
+     "0/0/0/0/900/950/950",
+     "0/0/0/0/0/950/950",
+     "0/0/0/0/0/0/950",
+     "0/0/0/0/0/0/0",
+     "0/0/0/0/0/0/0"
+    ],
+    "b2": [
+     2,
+     2,
+     2,
+     2,
+     3,
+     3,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "real": 0
+   }
+  },
+  {
+   "id": "G05 Kişisel Boss: 27 boss Sv20–500, Peri yok, ortak havuz, günlük 2 hak",
+   "pass": true,
+   "d": {
+    "n": 27,
+    "peri": 0,
+    "max": 500,
+    "daily": 2,
+    "pool": [
+     "seal_trial"
+    ],
+    "resp": [
+     0
+    ]
+   }
+  },
+  {
+   "id": "G05b Kişisel Sv500 bossu Sv499 kilitli, Sv500 açık",
+   "pass": true,
+   "d": {
+    "lv499": true,
+    "lv500": false
+   }
+  },
+  {
+   "id": "G06 Sv500 B1/B2/B3 ganimeti K24 ve yalnız 2★",
+   "pass": true,
+   "d": {
+    "bz1_b500": [
+     24,
+     2
+    ],
+    "bz2_b500": [
+     24,
+     2
+    ],
+    "bz3_b500": [
+     24,
+     2
+    ],
+    "bz1_b501@1": [
+     25,
+     2
+    ],
+    "bz1_b501@100": [
+     25,
+     2
+    ],
+    "bz2_b502@30": [
+     26,
+     2
+    ],
+    "bz2_b502@60": [
+     27,
+     2
+    ],
+    "bz1_b503@80": [
+     28,
+     2
+    ],
+    "bz1_b503@100": [
+     28,
+     2
+    ]
+   }
+  },
+  {
+   "id": "G06b Peri ganimeti: B501→K25 (Peri 100 olsa da), B502→K26 (Peri<50)/K27 (Peri≥50), B503→K28; yıldız 2",
+   "pass": true,
+   "d": {
+    "bz1_b500": [
+     24,
+     2
+    ],
+    "bz2_b500": [
+     24,
+     2
+    ],
+    "bz3_b500": [
+     24,
+     2
+    ],
+    "bz1_b501@1": [
+     25,
+     2
+    ],
+    "bz1_b501@100": [
+     25,
+     2
+    ],
+    "bz2_b502@30": [
+     26,
+     2
+    ],
+    "bz2_b502@60": [
+     27,
+     2
+    ],
+    "bz1_b503@80": [
+     28,
+     2
+    ],
+    "bz1_b503@100": [
+     28,
+     2
+    ]
+   }
+  },
+  {
+   "id": "G06c gerçek RNG 20000 zar Ay Pervanesi: hep K28, Kadim yalnız 2★",
+   "pass": true,
+   "d": {
+    "tiers": {
+     "28": 5916
+    },
+    "st": {
+     "2": 164
+    }
+   }
+  },
+  {
+   "id": "G07 Peri kapısı: B501 Peri1, B502 Peri25, B503 Peri75 (altı kilitli)",
+   "pass": true,
+   "d": {
+    "admit": {
+     "ok": true,
+     "fee": 950
+    },
+    "bz1_b501@1": false,
+    "bz1_b502@24": true,
+    "bz1_b502@25": false,
+    "bz1_b503@74": true,
+    "bz1_b503@75": false
+   }
+  },
+  {
+   "id": "G07b Peri bölgesi kartları Peri eşiği ve kademe gösterir; yatay taşma yok",
+   "pass": true,
+   "d": {
+    "rows": [
+     "bz1_b501: · Peri 1+ · K25",
+     "bz1_b502: · Peri 25+ · K27",
+     "bz1_b503: · Peri 75+ · kilitli"
+    ],
+    "ow": true,
+    "mb": true
+   }
+  },
+  {
+   "id": "G08 gerçek savaş Çiy Işığı (Peri 60): zafer, düşen ekipman K27, yeniden doğma ~7200 sn, süre sonunda hazır",
+   "pass": true,
+   "d": {
+    "f8": {
+     "ok": true,
+     "st": "won",
+     "id": "bz1_b502"
+    },
+    "g8": {
+     "nw": [
+      {
+       "id": "g1",
+       "name": "Kül Dövme Zırh",
+       "tier": 3,
+       "stars": 0,
+       "rar": 3
+      },
+      {
+       "id": "g2",
+       "name": "Kadim Eldiven",
+       "tier": 4,
+       "stars": 0,
+       "rar": 4
+      },
+      {
+       "id": "g3",
+       "name": "Peri 75 Kılıç",
+       "tier": 27,
+       "stars": 0,
+       "rar": 1
+      }
+     ],
+     "boss": [
+      {
+       "id": "g3",
+       "name": "Peri 75 Kılıç",
+       "tier": 27,
+       "stars": 0,
+       "rar": 1
+      }
+     ],
+     "peri": 1,
+     "cd": 7200,
+     "cd2": 0,
+     "log": [
+      {
+       "t": 1796607904172,
+       "z": "1",
+       "b": "Çiy Işığı",
+       "g": 500,
+       "d": 11,
+       "i": "Peri 75 Kılıç",
+       "s": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "G08b ölü boss yeniden doğmadan tekrar başlamaz",
+   "pass": true,
+   "d": {
+    "ok": false,
+    "why": {
+     "acc": false,
+     "lbl": "Yeniden doğma: 2:00:00",
+     "run": false,
+     "mode": "game",
+     "hp": 11161,
+     "rew": false,
+     "ent": false,
+     "susp": false
+    }
+   }
+  },
+  {
+   "id": "G09 gerçek savaş Mühür Çekirdeği (Sv500, bölge 6, −950 altın): zafer, ekipman K24",
+   "pass": true,
+   "d": {
+    "a9": {
+     "ok": true,
+     "fee": 950
+    },
+    "f9": {
+     "ok": true,
+     "st": "won",
+     "id": "bz1_b500"
+    },
+    "g9": {
+     "b": "Mühür Çekirdeği",
+     "boss": [
+      {
+       "tier": 24,
+       "stars": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "G10 Kişisel Boss Sv500: varsayılan 6. bölge (Sv420–500) + Mühür Denemesi, Peri yok, taşma yok",
+   "pass": true,
+   "d": {
+    "rows": [
+     "seal_trial",
+     "bz3_b420",
+     "bz3_b440",
+     "bz3_b460",
+     "bz3_b480",
+     "bz3_b500"
+    ],
+    "has500": true,
+    "peri": false,
+    "chips": [
+     [
+      "1",
+      "false",
+      44
+     ],
+     [
+      "2",
+      "false",
+      44
+     ],
+     [
+      "3",
+      "false",
+      44
+     ],
+     [
+      "4",
+      "false",
+      44
+     ],
+     [
+      "5",
+      "false",
+      44
+     ],
+     [
+      "6",
+      "true",
+      44
+     ]
+    ],
+    "ow": true
+   }
+  },
+  {
+   "id": "G10b bölge düğmesi (gerçek dokunma) 2. bölgeyi gösterir; 6 düğme ≥44 px, tek seçili",
+   "pass": true,
+   "d": {
+    "rows": [
+     "seal_trial",
+     "bz3_b065",
+     "bz3_b080",
+     "bz3_b100",
+     "bz3_b125",
+     "bz3_b150"
+    ],
+    "has500": false,
+    "peri": false,
+    "chips": [
+     [
+      "1",
+      "false",
+      44
+     ],
+     [
+      "2",
+      "true",
+      44
+     ],
+     [
+      "3",
+      "false",
+      44
+     ],
+     [
+      "4",
+      "false",
+      44
+     ],
+     [
+      "5",
+      "false",
+      44
+     ],
+     [
+      "6",
+      "false",
+      44
+     ]
+    ],
+    "ow": true
+   }
+  },
+  {
+   "id": "G10c filtre giriş kuralını değiştirmez: gizli Sv500 kişisel bossu hâlâ erişilebilir, ortak hak",
+   "pass": true,
+   "d": {
+    "allowed": true,
+    "rem": 2
+   }
+  },
+  {
+   "id": "G11 Mühür Kulesi: 500 kat, her 5. kat büyük boss (100 büyük boss)",
+   "pass": true,
+   "d": {
+    "n": 500,
+    "big": 100,
+    "max": 500,
+    "every5": true,
+    "lastBig": 500,
+    "lv": [
+     18,
+     500
+    ]
+   }
+  },
+  {
+   "id": "G99 sayfa hatası yok",
+   "pass": true,
+   "d": []
+  }
+ ],
+ "errs": []
+}

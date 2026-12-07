@@ -11,7 +11,11 @@ Devir: ChatGPT `handoff/claude-v30-20261207` @ `db98ca69`. P0 ChatGPT'de; Claude
 | C01 EQ — Rün Taşı / pembe / prizmatik / pet / iç zırh tarif kataloğu | TEST ADAYI (üretime kapalı) | O-C01-5 açık; [araştırma](../qa/C01-Ekipman-Fuzyon/RUN_PRIZMA_ARASTIRMA.md) |
 | C01 EQ — Peri100 ekipman devamlılığı (K25–K28) | İZOLE TEST GEÇTİ · KABUL BEKLİYOR | B16–B18/B18b; eşikler aday O-C01-P1 |
 | C01 EQ — Mücevher/set bonusunun gerçek savaş etkisi | İZOLE TEST GEÇTİ | `c01_savas.js` 18/18 aday, 17/17 taban |
-| C02 Sekiz boss ve zindan | AÇIK (çalışılıyor) | C01 izole testleri bitti |
+| C02 Boss kataloğu Sv1–500 + Peri (istemci = sunucu boss-v1∪v2) | İZOLE TEST GEÇTİ · KABUL BEKLİYOR | [RAPOR](../qa/C02-Boss-Zindan/RAPOR.md); parite 9/9 (taban RED 4); HTML `f8842e6e…` |
+| C02 Bölge 1–7, ücret/VIP muafiyeti, B2 hakları, yeniden doğma | İZOLE TEST GEÇTİ · KABUL BEKLİYOR | Chromium 20/20 × 320/360/393/412; taban RED 16 |
+| C02 Kişisel Boss Sv20–500 (Peri hariç), bölge filtresi | İZOLE TEST GEÇTİ · KABUL BEKLİYOR | G05/G10; görsel denetim hatası bulundu ve düzeltildi |
+| C02 Sv500 ve Peri100 ganimeti (K24, K25–K28) | İZOLE TEST GEÇTİ · KABUL BEKLİYOR | O-C02-P1 eşikleri aday; sunucu adayı RED 1/5 → GREEN 5/5, paket 102/102 |
+| C02 Yeni boss modelleri / özgün haritalar | AÇIK | mevcut görseller dönüşümlü; varlık işi ayrı |
 | C03 Ekonomi ve etkinlik | AÇIK | — |
 | C04 XP ve yoldaş | AÇIK | — |
 | C05 Online/lonca hazırlık | AÇIK | — |

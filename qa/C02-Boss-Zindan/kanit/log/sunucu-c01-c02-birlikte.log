@@ -1,0 +1,9 @@
+### C01+C02 birlikte
+# pass 13
+# fail 0
+not ok 10 - BZ-E01/E02 ganimet: 100 000 tohumlu çekiliş, oranlar tabloya uygun, yasak yıldız yok, B3 > B2 > B1, aynı çekiliş aynı sonuç
+not ok 76 - V30-K02 boss-v2 seçilirse: Sv300 B3 KM-B300 girer, R16 ganimeti 4★ üretebilir; Sv299 giremez; Peri bossu B3 dışı
+not ok 79 - V30-P03 üretim: N parça → hedef yuvaya Kadim; yasal olmayan yıldız tam geri alınır; yetersiz parça ve hedefsiz red
+# tests 102
+# pass 99
+# fail 3
