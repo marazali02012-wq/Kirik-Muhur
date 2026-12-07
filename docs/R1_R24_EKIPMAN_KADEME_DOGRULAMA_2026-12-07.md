@@ -42,3 +42,30 @@ KM3163_REQ = [0,1,6,11,16,21,...Array.from({length:19},(_,i)=>50+i*25)]. km3163T
 
 ## Karar ve açıklar
 Boss seviyesi, ganimet kademesi, ödül açılma seviyesi ve kuşanma alt sınırı aynı kavram değildir. KFS R1–R24 tam kuşanma tablosu bulunamadı. Mevcut aday Sv60 için R6, Sv100 için R8 seçiyor; KFS örnekleri farklı ilerleme ritmi gösteriyor. Bu nedenle yukarıdaki tablo **mevcut Kırık Mühür kodu**, birebir KFS tablosu veya yeni kabul edilmiş denge değildir. Kullanıcının 24 artan kademe şartı korunur. R1–R24, 10 yuva, yıldız, kalite, geliştirme ayrı alan; Peri100 ayrı ilerleme. Erken kademe temposu, boss havuzu, R24→Peri, tüm kuşanma sınırları ve eski kayıt uyumluluğu test edilmeden tablo değiştirilmez. Kod değişmedi, fiziksel Android ve tam oyun sınır testi açık.
+
+
+## Çok oyunlu referans sağlaması — kullanıcı talimatı
+Kung Fu Saga ana referans; eksik mekanikler diğer oyunlarla karşılaştırılır, sayı ve görseller doğrudan kopyalanmaz.
+
+| Kaynak | Doğrulanan mekanik | Kırık Mühür için denetim |
+|---|---|---|
+| Black Desert Mobile (resmi) | Kalite ve geliştirme seviyesine ayrı rezonans bonusları; uygun ekipmanlar arasında geliştirme aktarımı, ileri kalite istisnaları | R kademesi, kalite, yıldız ve + geliştirme bağımsız; set/rezonans ve yatırımın korunması mevcut sistemlerle karşılaştırılacak |
+| Diablo Immortal (resmi ve rehber) | Eşya kalitesi ile geliştirme rankı ayrı; aynı ekipman yuvasına rank aktarımı | Yeni R kademesine geçerken geliştirme yatırımı, uygun yuva, kopya ödül ve kayıt kesintisi denetimi |
+| MU Online (resmi) | Eşya geliştirme ve + seviyesine bağlı görsel parlama; üst kalite ekipman üretimi ayrı | Ekipmanın kendi görseli ve + geliştirme efekti ayrıştırılacak; görünüm, yıldız ve gerçek güç tutarlı olacak |
+
+Kaynaklar:
+- https://www.world.blackdesertm.com/Ocean/Wiki?wikiNo=52
+- https://www.world.blackdesertm.com/Ocean/Wiki?wikiNo=14
+- https://news.blizzard.com/en-us/article/23574266/itemization-in-diablo-immortal
+- https://www.wowhead.com/diablo-immortal/guide/rank-transfer-items-gear
+- https://muonline.webzen.com/en/gameinfo/guide/detail/32
+- https://muonline.webzen.com/es/gameinfo/guide/detail/384
+
+### Entegrasyon kabul kapıları
+1. 24 R kademesinin eşiklerinde bir önceki seviye / eşik / sonraki seviye; 10 ekipman yuvası ve sınıf koşulu; Peri geçişinde kayıt korunması.
+2. Her boss/zindan havuzundaki eşya R kademesi, kuşanma gereksinimi ve ilerleme bantları uyumlu; yıldızlı boss drop yalnız 2★.
+3. 1–5 yıldız görünürlüğü, ekipmanın kendi kalite rengi, sabit renk yıldız simgesi, + geliştirme ve set bonusları ayrı. Kesin olmayan renk/füzyon değerleri referans kanıtı veya denge testi olmadan üretime alınmaz.
+4. Eşya değişiminde mevcut geliştirme yatırımı, mücevher, set etkisi ve kaydın korunması; yeni aktarım özelliği ancak mevcut mekanik eksikse ayrı aday olarak değerlendirilir.
+5. Gerçek tarayıcı, native kayıt abort ve yeniden açılış, ekran görüntüsü, ekonomi simülasyonu ve fiziksel Android kabulü ayrı.
+
+Bu çalışma referans denetimidir; yeni R tablosu veya oyun kodu değişikliği değildir. Diğer oyunlardan KFS'nin eksik tam R1–R24 seviye eşlemesi çıkarılamaz; Kırık Mühür'e özgü denge gerekir.
