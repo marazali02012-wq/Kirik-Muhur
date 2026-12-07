@@ -12,6 +12,19 @@ if(scroll&&nav){
  const foot=scroll.querySelector('.km364foot');
  if(foot)nav.before(foot);
  for(const b of nav.querySelectorAll('button')){b.setAttribute('aria-current',b.classList.contains('on')?'page':'false');}
+ // Keep the ten original equipment slots and their handlers, but give inventory priority.
+ if(km364Page==='bag'){
+  const slots=[...body.querySelectorAll('.km364slot')];
+  if(slots.length===10){
+   let hero=slots[0].parentElement;
+   while(hero&&hero!==body&&!slots.every(e=>hero.contains(e)))hero=hero.parentElement;
+   if(hero&&hero!==body&&hero!==scroll&&!hero.querySelector('.km364grid,.km364tabs,.km364nav,.km364foot')){
+    const group=document.createElement('details');group.className='kmRefInventoryCharacter';
+    const summary=document.createElement('summary');summary.textContent='Karakter ve kuşanılan ekipman';
+    hero.before(group);group.append(summary,hero);
+   }
+  }
+ }
  if(km364Page==='depot'){
   const grids=scroll.querySelectorAll('.km364grid');
   for(const g of grids){g.setAttribute('aria-label',g.dataset.grid==='depot'?'Depo yuvaları':'Çanta yuvaları');g.tabIndex=0;}
@@ -73,6 +86,12 @@ css="""<style id="km-ref-ui-inventory">
 #app #modal #modalBody.km231inventory .km364detail .acts button:not(#km-ref-unused):not(:disabled){background:#51402f!important;background-image:none!important;color:#fff4d6!important;-webkit-text-fill-color:#fff4d6!important;opacity:1!important;text-shadow:none!important;min-height:44px!important;min-width:44px!important}
 #app #modal #modalBody.km231inventory .km364detail .acts button:not(#km-ref-unused):disabled{background:#d1c4ad!important;background-image:none!important;color:#514438!important;-webkit-text-fill-color:#514438!important;opacity:1!important;text-shadow:none!important;min-height:44px!important;min-width:44px!important}
 #app #modal #modalBody.km231inventory .km364detail .acts button:not(#km-ref-unused) *{color:inherit!important;-webkit-text-fill-color:inherit!important;text-shadow:none!important}
+/* Bag-first hierarchy: character is still accessible, but no longer occupies the default bag viewport. */
+#app #modal #modalBody.km231inventory .kmRefInventoryCharacter{flex:0 0 auto!important;min-width:0!important;width:100%;margin:0!important;padding:0!important;border:1px solid #967547;background:#eee1c9;box-sizing:border-box}
+#app #modal #modalBody.km231inventory .kmRefInventoryCharacter summary{cursor:pointer;min-height:44px;box-sizing:border-box;padding:12px 9px;color:#30251c!important;font-size:13px!important;font-weight:700;line-height:20px;text-shadow:none!important}
+#app #modal #modalBody.km231inventory .kmRefInventoryCharacter:not([open])>:not(summary){display:none!important}
+#app #modal #modalBody.km231inventory[data-ref-inventory=bag] .km364body{flex:1 1 auto!important;min-height:0!important}
+#app #modal #modalBody.km231inventory[data-ref-inventory=bag] .km364grid{flex:1 1 auto!important;min-height:100px!important;max-height:none!important;overflow-y:auto!important;align-content:start}
 </style>"""
 s=s.replace(a,css+a,1)
 out=s.encode('utf-8');Path(sys.argv[2]).write_bytes(out);print('Inventory UI SHA256',hashlib.sha256(out).hexdigest())
