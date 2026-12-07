@@ -28,6 +28,7 @@ Devir: ChatGPT `handoff/claude-v30-20261207` @ `db98ca69`. P0 ChatGPT'de; Claude
 | C04 XP temposu simülasyonu (V29 modeli üstüne) | İZOLE TEST GEÇTİ | [sim](../qa/C04-XP-Farm-Iksir-Zindan/sim/sonuc_c04.md); ilk aday Sv500'ü %32–42 kısaltıyordu → A1 %19–28 |
 | C04 Sunucu doğrulaması (iksir/kart envanteri, VIP kart kotası) | AÇIK | yalnız istemci adayı; fiziksel Android BEKLİYOR |
 | C05 Pet/binek/kanat evrim becerileri (Evre 2/4/6/8/10, 15 beceri) ve evrim yolu paneli | İZOLE TEST GEÇTİ · KABUL BEKLİYOR | [RAPOR](../qa/C05-Pet-Binek-Kanat-Evrim/RAPOR.md); Chromium 12/12 × 320/360/393/412; taban RED 1/12; gerçek tick/baseStats/deal ölçümü; HTML `fec62af4…` CRC c72ed8ad; ZIP `6b84aad1…` CRC f749ea7e; yeni kayıt alanı yok |
-| C05 Pet ekipmanı, aktif yoldaş becerisi, özgün modeller | AÇIK | O-C05-P4/P5; 13.3 kapsamı |
+| C05b Pet ekipmanı (5 yuva, ayrı çanta, geliştirme/yıldız/füzyon/ayrıştırma), binek ekipmanı + Ay Kristali, 3 aktif beceri, VIP haftalık Çiftlik Kartı | İZOLE TEST GEÇTİ · KABUL BEKLİYOR | [RAPOR](../qa/C05b-Yoldas-Ekipman-Aktif/RAPOR.md); Chromium 16/16 × 320/360/393/412 (tek tek); taban RED 1/16; sim: tam ekipman güç +%5,6, VIP B `[0,0,0,0,1,1,2,2,3,3,3]` (VIP10 ≤ %4,84 XP); regresyon C01 22, savaş 19, C02 20, C03 25, C04 21, V27 44, V29b 19, yoldaş 10; C05 10/12 (H01/H06 beklenen değişiklik); HTML `b92c66bc…`, ZIP `ed324c8c…` |
+| C05b kalanlar: pembe nadirlik/özel füzyon taşı, özgün yoldaş modelleri | AÇIK | Kaynak/etkinlik kararı kullanıcıda |
 
 Fiziksel Android, bulut Supabase ve iki cihaz testleri: **yok / BEKLİYOR**.

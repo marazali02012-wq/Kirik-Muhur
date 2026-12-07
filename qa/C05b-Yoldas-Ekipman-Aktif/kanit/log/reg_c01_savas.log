@@ -1,0 +1,19 @@
+GEÇTİ S01 set 1 parça: bonus yok {"n":1,"setAtk":0,"setDef":0,"setHp":0,"engine":{"t":10,"n":1,"atk":0,"def":0,"hp":0}}
+GEÇTİ S02 set 2 parça: yalnız ATK +3·K (K10 → +30) [{"n":2,"setAtk":30,"setDef":0,"setHp":0,"engine":{"t":10,"n":2,"atk":30,"def":0,"hp":0}},{"n":3,"setAtk":30,"setDef":0,"setHp":0,"engine":{"t":10,"n":3,"atk":30,"def":0,"hp":0}}]
+GEÇTİ S03 set 4 parça: ATK +30, DEF +30 [{"n":4,"setAtk":30,"setDef":30,"setHp":0,"engine":{"t":10,"n":4,"atk":30,"def":30,"hp":0}},{"n":5,"setAtk":30,"setDef":30,"setHp":0,"engine":{"t":10,"n":5,"atk":30,"def":30,"hp":0}}]
+GEÇTİ S04 set 6 parça: ATK +30, DEF +30, Can +20·K (+200) {"n":6,"setAtk":30,"setDef":30,"setHp":200,"engine":{"t":10,"n":6,"atk":30,"def":30,"hp":200}}
+GEÇTİ S05 negatif: nadirlik 1, 7–10. yuva ve karışık kademe set saymaz {"rar":0,"slot":0,"mix":0}
+GEÇTİ S06 mücevher: Yakut 6 → ATK +12, Safir 5 → DEF +10, Zümrüt 4 → Can +48 {"gem":{"atk":12,"def":10,"hp":48,"pierce":3,"pierce0":0},"types":{"weapon":["atk","hp"],"armor":["def","hp"],"helm":["def","hp"]}}
+GEÇTİ S07 delme: Yakut 6 → %3, Yakut 12 → %6 {"p6":3,"p12":6}
+GEÇTİ S08 uyumsuz yuva mücevheri etkisiz {"atk":0,"ok":false}
+GEÇTİ S09 mücevher kilidi: Sv3 etkisiz, Sv4 (KM3133_UNLOCK) etkili {"lowLvAtkDelta":0,"lv4Delta":12,"unlock":4}
+GEÇTİ S10 sahada düşman var (savaş ölçümü için) {"hasEnemy":true,"spawn":"enemiesFor(forest)"}
+GEÇTİ S11 deal(): setsiz hasar formülle birebir {"d0":{"okd":true,"dmg":545},"x0":545}
+GEÇTİ S12 deal(): 6 parça set hasarı artırır ve formülle birebir {"d6":{"okd":true,"dmg":760},"x6":760,"d0":545}
+GEÇTİ S13 deal(): Yakut 12 delme + ATK hasara birebir yansır {"dg":{"okd":true,"dmg":788},"xg":788}
+GEÇTİ S14 deal(): 2★ silah kritik (%2) → zar 0 iken ×1,5; zar .99 iken kritik yok {"d0":{"okd":true,"dmg":545},"x0":545,"d6":{"okd":true,"dmg":760},"x6":760,"dg":{"okd":true,"dmg":788},"xg":788,"crit":2,"dc":{"okd":true,"dmg":1413},"xc":1413,"dn":{"okd":true,"dmg":942},"xn":942,"atk6":830}
+GEÇTİ S15 düşman vuruşu: setsiz kayıp = max(1, round(ATK − DEF·0,35)) {"loss":428,"def":207,"exp":428}
+GEÇTİ S16 düşman vuruşu: 4 parça set DEF bonusu kaybı azaltır, formülle birebir {"loss":364,"def":388,"exp":364}
+GEÇTİ S17 düşman vuruşu: Safir 12 DEF +24 kaybı daha da azaltır {"loss":356,"def":412,"exp":356}
+GEÇTİ S18 Peri K26 seti: Peri 50'de 6 parça → ATK/DEF +78, Can +520; Peri 49'da sayılmaz {"p50":{"t":26,"n":6,"atk":78,"def":78,"hp":520},"p49":null}
+GEÇTİ S99 sayfa hatası yok []

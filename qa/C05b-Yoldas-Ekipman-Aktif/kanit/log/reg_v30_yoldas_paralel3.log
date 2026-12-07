@@ -1,0 +1,10 @@
+GEÇTİ Y01 Sv1-9 maliyet/etki V29d ile aynı; Sv10 bonus aynı [{"l":9,"c":{"gold":360,"toz":18,"ess":0},"dmg":13,"mul":1.79,"hp":160},{"l":10,"c":{"gold":800,"toz":21,"ess":3},"dmg":14,"mul":1.82,"hp":180}]
+GEÇTİ Y02 tavan=clamp(Sv/5,10,100) {"1":10,"30":10,"50":10,"60":12,"120":24,"250":50,"499":99,"500":100}
+GEÇTİ Y03 Sv10→11 kapısı 3 öz ister, 2 ile reddeder {"a":{"can":false,"up":false,"lv":10},"up":true,"lv":11,"ess":0,"dg":800,"dm":21}
+GEÇTİ Y04 Sv60 tavan 12; Sv65 ile 13 açılır {"can":false,"up":false,"lv":12,"can65":true,"up65":true,"lv65":13}
+GEÇTİ Y05 Sv<10: öz tozun yerine geçer (V29d kuralı) {"up":true,"lv":5,"ess":0,"dm":0}
+GEÇTİ Y06 kanat Sv10 kapısı + azalan bonus {"id":"feather","r0":false,"n0":10,"r1":true,"n1":11,"ess":0,"b10":{"atk":20,"def":10,"hp":80},"b100":{"atk":110,"def":55,"hp":440},"price50":{"gold":18000,"dust":1931,"ess":15}}
+KALDI Y07 kayıt/yeniden yükleme Sv57/33/42 korunur {"pet":11,"mount":10,"wings":{},"lv":500}
+KALDI Y08 pet ekranı: SEVİYE 57/100 · EVRE 6, 10 yıldız, 7 yanık {"lvTxt":"SEVİYE 11 / 100 · EVRE 2","stars":10,"lit":1,"btn":"880 altın · 26 ruh tozu"}
+KALDI Y09 binek Sv60 kapısı: 18 öz gerekir, düğme kapalı {"why":"8. Ana Görevi Bitir","btn":"16800 altın · 2721 ruh tozu · 18 öz","dis":true}
+GEÇTİ Y10 sayfa hatası yok []

@@ -1,0 +1,450 @@
+{
+ "KMC05B": {
+  "rar": [
+   "Sade",
+   "Yeşil",
+   "Mavi",
+   "Mor"
+  ],
+  "pet": [
+   {
+    "id": "horn",
+    "n": "Ay Boynuzu",
+    "t": "Boynuz",
+    "k": "pdmg",
+    "b": [
+     0.01,
+     0.015,
+     0.02,
+     0.025
+    ],
+    "open": 1
+   },
+   {
+    "id": "fang",
+    "n": "Kor Dişi",
+    "t": "Diş",
+    "k": "pdmg",
+    "b": [
+     0.01,
+     0.015,
+     0.02,
+     0.025
+    ],
+    "open": 1
+   },
+   {
+    "id": "eye",
+    "n": "Sezgi Gözü",
+    "t": "Göz",
+    "k": "atk",
+    "b": [
+     0.003,
+     0.005,
+     0.007,
+     0.01
+    ],
+    "open": 10
+   },
+   {
+    "id": "claw",
+    "n": "Gölge Pençesi",
+    "t": "Pençe",
+    "k": "pdmg",
+    "b": [
+     0.01,
+     0.015,
+     0.02,
+     0.025
+    ],
+    "open": 20
+   },
+   {
+    "id": "armor",
+    "n": "Pul Zırhı",
+    "t": "Zırh",
+    "k": "hp",
+    "b": [
+     0.006,
+     0.01,
+     0.014,
+     0.02
+    ],
+    "open": 30
+   }
+  ],
+  "lvMax": 10,
+  "stMax": 3,
+  "lvStep": 0.05,
+  "stStep": 0.15,
+  "invCap": 40,
+  "dis": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "mount": [
+   {
+    "id": "saddle",
+    "n": "Gece Eyeri",
+    "k": "hp",
+    "p": 0.002,
+    "open": 1
+   },
+   {
+    "id": "bridle",
+    "n": "Gümüş Dizgin",
+    "k": "def",
+    "p": 0.003,
+    "open": 10
+   },
+   {
+    "id": "shoe",
+    "n": "Ay Nalı",
+    "k": "atk",
+    "p": 0.0012,
+    "open": 20
+   },
+   {
+    "id": "harness",
+    "n": "Rüzgâr Koşumu",
+    "k": "hp",
+    "p": 0.002,
+    "open": 30
+   }
+  ],
+  "mLvMax": 20,
+  "drop": {
+   "gear": 0.25,
+   "cry": 0.4
+  },
+  "rw": [
+   {
+    "sv": 1,
+    "w": [
+     60,
+     30,
+     10,
+     0
+    ]
+   },
+   {
+    "sv": 100,
+    "w": [
+     30,
+     40,
+     25,
+     5
+    ]
+   },
+   {
+    "sv": 300,
+    "w": [
+     10,
+     35,
+     40,
+     15
+    ]
+   }
+  ],
+  "shop": [
+   {
+    "id": "box",
+    "n": "Yaban Hediye Kutusu",
+    "u": 6,
+    "day": 1,
+    "week": 5
+   },
+   {
+    "id": "cry",
+    "n": "Ay Kristali",
+    "u": 2,
+    "day": 3,
+    "week": 15
+   }
+  ],
+  "act": {
+   "pet": {
+    "n": "Tilki Fırtınası",
+    "lv": 20,
+    "cd": 12,
+    "r": 120,
+    "max": 3,
+    "m": 0.6,
+    "d": "12 sn’de bir: tilki vuruşu çevredeki en çok 3 düşmana %60 sıçrar"
+   },
+   "mount": {
+    "n": "Geyik Hücumu",
+    "lv": 20,
+    "cd": 15,
+    "m": 1.5,
+    "d": "15 sn’de bir: binekten inerken ilk vuruş ×1,5"
+   },
+   "wing": {
+    "n": "Gök Pençesi",
+    "lv": 20,
+    "cd": 20,
+    "m": 1.4,
+    "d": "20 sn’de bir: boss vuruşu ×1,4"
+   }
+  },
+  "vipFarmWeek": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   2,
+   2,
+   3,
+   3,
+   3
+  ]
+ },
+ "varsayim": "(TAHMIN, raporda açık): günde 3 boss zaferi (B1/B2/kişisel haklar), dükkân kotası her gün/hafta tam kullanılır,\nMuhafız sınıfı (hp 180, attack 18, def 8, mp 68), gün 1 saat oyun (VIP tablosunda 30 dk–4 sa profilleri).",
+ "guc": [
+  {
+   "Sv": 50,
+   "baslangic_yesil0": {
+    "guc_artisi": 0.0147,
+    "sal": 0.011,
+    "can": 0.03,
+    "sav": 0.015,
+    "tilki_hasari": 0.045
+   },
+   "orta_mavi2_+5": {
+    "guc_artisi": 0.0306,
+    "sal": 0.0234,
+    "can": 0.0628,
+    "sav": 0.03,
+    "tilki_hasari": 0.0975
+   },
+   "tam_mor3_+10": {
+    "guc_artisi": 0.0588,
+    "sal": 0.0457,
+    "can": 0.1235,
+    "sav": 0.06,
+    "tilki_hasari": 0.1631
+   }
+  },
+  {
+   "Sv": 100,
+   "baslangic_yesil0": {
+    "guc_artisi": 0.0135,
+    "sal": 0.011,
+    "can": 0.03,
+    "sav": 0.015,
+    "tilki_hasari": 0.045
+   },
+   "orta_mavi2_+5": {
+    "guc_artisi": 0.0283,
+    "sal": 0.0234,
+    "can": 0.0628,
+    "sav": 0.03,
+    "tilki_hasari": 0.0975
+   },
+   "tam_mor3_+10": {
+    "guc_artisi": 0.0566,
+    "sal": 0.0457,
+    "can": 0.1235,
+    "sav": 0.06,
+    "tilki_hasari": 0.1631
+   }
+  },
+  {
+   "Sv": 200,
+   "baslangic_yesil0": {
+    "guc_artisi": 0.0138,
+    "sal": 0.011,
+    "can": 0.03,
+    "sav": 0.015,
+    "tilki_hasari": 0.045
+   },
+   "orta_mavi2_+5": {
+    "guc_artisi": 0.0283,
+    "sal": 0.0234,
+    "can": 0.0628,
+    "sav": 0.03,
+    "tilki_hasari": 0.0975
+   },
+   "tam_mor3_+10": {
+    "guc_artisi": 0.0564,
+    "sal": 0.0457,
+    "can": 0.1235,
+    "sav": 0.06,
+    "tilki_hasari": 0.1631
+   }
+  },
+  {
+   "Sv": 300,
+   "baslangic_yesil0": {
+    "guc_artisi": 0.0137,
+    "sal": 0.011,
+    "can": 0.03,
+    "sav": 0.015,
+    "tilki_hasari": 0.045
+   },
+   "orta_mavi2_+5": {
+    "guc_artisi": 0.0286,
+    "sal": 0.0234,
+    "can": 0.0628,
+    "sav": 0.03,
+    "tilki_hasari": 0.0975
+   },
+   "tam_mor3_+10": {
+    "guc_artisi": 0.0565,
+    "sal": 0.0457,
+    "can": 0.1235,
+    "sav": 0.06,
+    "tilki_hasari": 0.1631
+   }
+  },
+  {
+   "Sv": 500,
+   "baslangic_yesil0": {
+    "guc_artisi": 0.0139,
+    "sal": 0.011,
+    "can": 0.03,
+    "sav": 0.015,
+    "tilki_hasari": 0.045
+   },
+   "orta_mavi2_+5": {
+    "guc_artisi": 0.0285,
+    "sal": 0.0234,
+    "can": 0.0628,
+    "sav": 0.03,
+    "tilki_hasari": 0.0975
+   },
+   "tam_mor3_+10": {
+    "guc_artisi": 0.0564,
+    "sal": 0.0457,
+    "can": 0.1235,
+    "sav": 0.06,
+    "tilki_hasari": 0.1631
+   }
+  }
+ ],
+ "aktif": {
+  "gok_pencesi_boss_dps": 0.0152,
+  "geyik_hucumu_15sn_ilk_vurus": 0.0253,
+  "tilki_firtinasi_cok_hedef_tilki_ciktisi": 0.315,
+  "tilki_firtinasi_tek_hedef": 0.0
+ },
+ "ilerleme": {
+  "100": {
+   "esya_hafta": 10.25,
+   "mor0_esdeger_hafta": 0.545,
+   "tam_mor3_hafta": 247.8,
+   "kristal_gerek": 200,
+   "kristal_hafta": 23.4,
+   "binek_tam_hafta": 8.5,
+   "dukkan_altini_haftalik_av_altina": 0.048,
+   "gelistirme_altini_toplam_av_haftasi": 0.57
+  },
+  "300": {
+   "esya_hafta": 10.25,
+   "mor0_esdeger_hafta": 1.589,
+   "tam_mor3_hafta": 85.0,
+   "kristal_gerek": 200,
+   "kristal_hafta": 23.4,
+   "binek_tam_hafta": 8.5,
+   "dukkan_altini_haftalik_av_altina": 0.061,
+   "gelistirme_altini_toplam_av_haftasi": 0.73
+  },
+  "500": {
+   "esya_hafta": 10.25,
+   "mor0_esdeger_hafta": 1.589,
+   "tam_mor3_hafta": 85.0,
+   "kristal_gerek": 200,
+   "kristal_hafta": 23.4,
+   "binek_tam_hafta": 8.5,
+   "dukkan_altini_haftalik_av_altina": 0.09,
+   "gelistirme_altini_toplam_av_haftasi": 1.08
+  }
+ },
+ "vip": {
+  "kart_payi_en_kotu": 0.0161,
+  "adaylar": {
+   "A_[0..0,1,1,1,1,1,1,1]": {
+    "vektor": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "vip4_ust": 0.0161,
+    "vip10_ust": 0.0161,
+    "uygun": true,
+    "toplam": 7
+   },
+   "B_[..1,1,2,2,3,3,3]": {
+    "vektor": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     2,
+     2,
+     3,
+     3,
+     3
+    ],
+    "vip4_ust": 0.0161,
+    "vip10_ust": 0.0484,
+    "uygun": true,
+    "toplam": 15
+   },
+   "C_[..1,2,2,3,3,4,5]": {
+    "vektor": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     2,
+     2,
+     3,
+     3,
+     4,
+     5
+    ],
+    "vip4_ust": 0.0161,
+    "vip10_ust": 0.0807,
+    "uygun": false,
+    "toplam": 20
+   },
+   "D_[..2,2,3,3,4,4,5]": {
+    "vektor": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     3,
+     3,
+     4,
+     4,
+     5
+    ],
+    "vip4_ust": 0.0323,
+    "vip10_ust": 0.0807,
+    "uygun": false,
+    "toplam": 23
+   }
+  },
+  "secilen": "B_[..1,1,2,2,3,3,3]",
+  "adaptor_degeri_secilenle_ayni": true
+ }
+}

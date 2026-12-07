@@ -1,0 +1,22 @@
+GEÇTİ B01 B1/B2/B3 doğrudan boss ganimeti yıldızlıysa yalnız 2★ (1★ ve 3–5★ yok) {"max":2,"ornek":[["b1:Sv35",{"tier":5,"rarity":5,"stars":2,"max":3}],["b1:Sv50",{"tier":6,"rarity":5,"stars":2,"max":3}],["b1:Sv65",{"tier":6,"rarity":5,"stars":2,"max":3}],["b1:Sv80",{"tier":7,"rarity":5,"stars":2,"max":3}]]}
+GEÇTİ B01b gerçek RNG 20000 zar (en yüksek boss): yalnız 0★/2★ {"def":"bz1_b500","lv":500,"n":{"2":157}}
+GEÇTİ B02 kule 500 kat ödülü yıldızlıysa yalnız 2★ {"2":99}
+GEÇTİ B03 kule günlük ödülü yıldızlıysa yalnız 2★ {"2":496}
+GEÇTİ B03b kişisel/elit/dünya/ekipman/kaynak kasası yıldız vermez ["individual:0","elite:0","world:0","gearvault:0","resvault:0"]
+GEÇTİ B04 Rün Taşı onayı yok: 3★→4★ ve 4★→5★ üretime kapalı {"locked8":true,"locked9":true,"uid":null,"made4":0,"left":5}
+GEÇTİ B05 ayrı YILDIZ FÜZYONU menüsü; havuz yalnız uygun 5 kırmızı 2★ (kuşanılmış/1★/başka yuva-kademe hariç) {"s0":{"title":"YILDIZ FÜZYONU","pool":6,"ready":false,"tabs":["Kırmızı 2★ → Kırmızı 3★","🔒 Kırmızı 3★ → Pembe","🔒 Pembe → Prizmatik"]},"setup":{"ids":["g6","g7","g8","g9","g10","g11"],"decoy":["g12","g13","g14","g15"],"eq":"g16","eqOk":true,"coins":50000,"mats":5000,"gold":1680,"dust":84,"open":true}}
+GEÇTİ B06 4/5 girdiyle füzyon düğmesi kapalı {"four":true}
+GEÇTİ B07 5 kırmızı 2★ → 1 kırmızı 3★, tek makbuz, maliyet düşüldü, çift tıklama tek çıktı {"n3":1,"color":"kirmizi","tier":6,"slot":"weapon","rec":{"r":"c01-mxcsq0f5-g17","recipe":"red2_red3","at":1796619264161,"n":5},"consumed":true,"sixthKept":true,"coins":48320,"mats":4916,"label":"Kırmızı 3★","receiptUI":"c01-mxcsq0f5-g17"}
+GEÇTİ B08 kayıt yazılamazsa füzyon tamamen geri alınır {"code":"SAVE","same":true,"idsAlive":true}
+GEÇTİ B09 kuşanılmış eşya girdisi reddedilir {"s3":"EQUIPPED"}
+GEÇTİ B09b aynı eşya iki kez / farklı yuva reddedilir {"dup":"DUPLICATE","mixed":"SLOT"}
+GEÇTİ B10 dolu çantada füzyon: çıktı çantaya, posta/kayıp yok {"full":true,"ok":true,"inBag":true,"mail":0,"count":56,"cap":60}
+GEÇTİ B11 yeniden yükleme: 3★ çıktı, renk ve makbuz korunur [{"id":"g17","ok":true},{"id":"g68","ok":true}]
+GEÇTİ B12 eski kayıt göçü yok: 4★/5★ korunur, eski 2★ "Kırmızı 2★" görünür, renk yazılmaz [{"id":"g23","stars":4,"label":"Pembe 4★"},{"id":"g24","stars":5,"label":"Prizmatik 5★"},{"id":"g25","stars":2,"label":"Kırmızı 2★"}]
+GEÇTİ B13 Rün Taşı sekmesi: açık parametreler gösterilir, füzyon düğmesi yok {"card":true,"btn":false,"txt":"🔒 Kırmızı 3★ + Rün Taşı → Pembe\nGirdi\nonay bekliyor × Kırmızı 3★\nHedef\nPembe onay bekliyor\nTaş\nRün Taşı × onay bekliyor\nBaşarı\nonay bekliyor\nKoşul\nonay bekliyor\nBu tarif kullanıcı onayı olmadan üretime açılmaz."}
+GEÇTİ B14 360 px yatay taşma yok {"over":[],"sw":342,"cw":342}
+GEÇTİ B15 eski menüde 3★→4★ seçilince doğru kilit mesajı, düğme kapalı {"warn":"Rün Taşı / prizmatik tarifi onay bekliyor · üretime kapalı","dis":true}
+GEÇTİ B16 Peri kademeleri: normal Sv kademesi K24'te kalır; Peri 25/50/75/100 → K25–K28 {"len":29,"norm500":24,"reqs":[500,500,500,500],"lv499":23,"p":{"0":24,"24":24,"25":25,"49":25,"50":26,"75":27,"99":27,"100":28}}
+GEÇTİ B17 Peri 50 kademesi: Peri 49 kuşanamaz/füzyon kilitli, Peri 50 kuşanır; Sv400 Peri verisi geçersiz {"d24":337,"d26":364,"name":"Peri 50 Miğfer","req":500,"allow49":false,"eq49":false,"helm49":false,"rlock49":true,"rperi":50,"allow50":true,"eq50":true,"helm50":true,"rlock50":false,"allow400":false}
+GEÇTİ B18 yeniden yükleme: K26 Peri eşyası kademesiyle korunur {"ok":true,"tier":26,"inv":true}
+GEÇTİ B99 sayfa hatası yok []
