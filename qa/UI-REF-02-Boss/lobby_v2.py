@@ -69,6 +69,23 @@ css="""<style id="km-ref-ui-boss">
 #modalBody.km3106body:has(.kmRefBoss) .kmRefBossActions button{min-height:44px!important;height:auto!important;box-sizing:border-box}
 #modalBody.km3106body:has(.kmRefBoss) .kmRefBossScroll{min-width:0;overflow-x:hidden}
 #modalBody.km3106body:has(.kmRefBoss) .kmRefBossFoot{min-width:0}
+/* Visual audit: keep readable foregrounds independent of inherited parchment theme. */
+#modalBody .kmRefBossHero{color:#f5e5c5!important;min-width:0}
+#modalBody .kmRefBossHero span,#modalBody .kmRefBossHero small{color:#f5e5c5!important;font-size:12px!important;line-height:1.35!important}
+#modalBody .kmRefBossHero b{color:#ffe0a0!important}
+#modalBody .kmRefBossLoot{background:#f0e4cf;color:#30251b!important}
+#modalBody .kmRefBossLoot small{color:#65431d!important;font-size:11px!important;font-weight:700}
+#modalBody .kmRefBossItem small{color:#f5e5c5!important;font-size:11px!important}
+#modalBody .kmRefBossRegions button{color:#fff!important;background:#554a3e!important}
+#modalBody .kmRefBossRegions button[aria-pressed=true]{background:#72501e!important}
+#modalBody .kmRefBossRegions button:disabled{background:#d6cdbd!important;color:#655e54!important;opacity:1!important}
+#modalBody .kmRefBossScroll{scrollbar-width:thin;scrollbar-color:#987542 #e9d9bf}
+#modalBody .kmRefBoss .kmRefBossHero canvas{width:88px;height:110px;object-fit:contain}
+#modalBody .kmRefBossRegions{display:flex!important;overflow-x:auto;gap:4px;padding:2px 0;scrollbar-width:thin}
+#modalBody .kmRefBossRegions button{flex:0 0 58px;min-width:58px;min-height:44px!important}
+#modalBody .kmRefBossRegions small{font-size:10px!important}
+#modalBody .kmRefBossFoot{gap:4px}
+#modalBody .kmRefBoss .km3106head button#km3114HubBack{font-size:24px!important;color:#fff!important}
 </style>"""
 rep('</head>',css+'</head>')
 out=s.encode();Path(sys.argv[2]).write_bytes(out);print('Boss lobby SHA256',hashlib.sha256(out).hexdigest())
