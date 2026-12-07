@@ -1,0 +1,1677 @@
+{
+  "status": "DESIGN_CANDIDATE_NOT_RUNTIME",
+  "sourceBlobs": {
+    "baseline": "3cd6ee605a437eba862951a27ac1f01bc7145e72",
+    "engineTables": "3856ae371e6a6cd6f98b7410ea060e2415c6d7af",
+    "serverCatalog": "3f7aebe7f6df2e7d3d580677f2a83b6544bbe38d"
+  },
+  "catalogCorrection": "0008 has 19 new normal + 3 Peri = 22 additions; report counted 22 new normal incorrectly. Total 30 including 8 existing.",
+  "families": [
+    {
+      "id": "KM-B020",
+      "name": "Diken Kurdu",
+      "level": 20,
+      "respawnSeconds": 180,
+      "region": 1,
+      "kind": "tower",
+      "visual": "boss",
+      "b2Materials": [
+        "upgrade_stone",
+        "pet_evo"
+      ],
+      "rank": 4,
+      "periRequired": false,
+      "variants": [
+        {
+          "id": "bz1_b020",
+          "type": "B1",
+          "hpMul": 4.306,
+          "atkMul": 1.937,
+          "defMul": 1.036,
+          "combatSeconds": 300,
+          "respawnSeconds": 180
+        },
+        {
+          "id": "bz2_b020",
+          "type": "B2",
+          "hpMul": 4.306,
+          "atkMul": 1.937,
+          "defMul": 1.036,
+          "combatSeconds": 300,
+          "respawnSeconds": 180
+        },
+        {
+          "id": "bz3_b020",
+          "type": "B3",
+          "hpMul": 5.383,
+          "atkMul": 1.937,
+          "defMul": 1.036,
+          "combatSeconds": 300,
+          "respawnSeconds": 0
+        }
+      ],
+      "statSource": "V29d extracted engine table"
+    },
+    {
+      "id": "KM-B035",
+      "name": "Orman Gölgesi",
+      "level": 35,
+      "respawnSeconds": 300,
+      "region": 1,
+      "kind": "individual",
+      "visual": "boss",
+      "b2Materials": [
+        "upgrade_stone",
+        "gem"
+      ],
+      "rank": 5,
+      "periRequired": false,
+      "variants": [
+        {
+          "id": "bz1_b035",
+          "type": "B1",
+          "hpMul": 7.787,
+          "atkMul": 2.546,
+          "defMul": 1.306,
+          "combatSeconds": 300,
+          "respawnSeconds": 300
+        },
+        {
+          "id": "bz2_b035",
+          "type": "B2",
+          "hpMul": 7.787,
+          "atkMul": 2.546,
+          "defMul": 1.306,
+          "combatSeconds": 300,
+          "respawnSeconds": 300
+        },
+        {
+          "id": "bz3_b035",
+          "type": "B3",
+          "hpMul": 9.733,
+          "atkMul": 2.546,
+          "defMul": 1.306,
+          "combatSeconds": 300,
+          "respawnSeconds": 0
+        }
+      ],
+      "statSource": "V29d extracted engine table"
+    },
+    {
+      "id": "KM-B050",
+      "name": "Taş Yargıcı",
+      "level": 50,
+      "respawnSeconds": 600,
+      "region": 1,
+      "kind": "individual",
+      "visual": "boss",
+      "b2Materials": [
+        "upgrade_stone",
+        "wing_essence"
+      ],
+      "rank": 6,
+      "periRequired": false,
+      "variants": [
+        {
+          "id": "bz1_b050",
+          "type": "B1",
+          "hpMul": 11.266,
+          "atkMul": 3.155,
+          "defMul": 1.576,
+          "combatSeconds": 300,
+          "respawnSeconds": 600
+        },
+        {
+          "id": "bz2_b050",
+          "type": "B2",
+          "hpMul": 11.266,
+          "atkMul": 3.155,
+          "defMul": 1.576,
+          "combatSeconds": 300,
+          "respawnSeconds": 600
+        },
+        {
+          "id": "bz3_b050",
+          "type": "B3",
+          "hpMul": 14.083,
+          "atkMul": 3.155,
+          "defMul": 1.576,
+          "combatSeconds": 300,
+          "respawnSeconds": 0
+        }
+      ],
+      "statSource": "V29d extracted engine table"
+    },
+    {
+      "id": "KM-B065",
+      "name": "Demir Nöbetçisi",
+      "level": 65,
+      "respawnSeconds": 900,
+      "region": 2,
+      "kind": "tower",
+      "visual": "boss",
+      "b2Materials": [
+        "upgrade_stone",
+        "mount_evo"
+      ],
+      "rank": 6,
+      "periRequired": false,
+      "variants": [
+        {
+          "id": "bz1_b065",
+          "type": "B1",
+          "hpMul": 14.746,
+          "atkMul": 3.764,
+          "defMul": 1.846,
+          "combatSeconds": 300,
+          "respawnSeconds": 900
+        },
+        {
+          "id": "bz2_b065",
+          "type": "B2",
+          "hpMul": 14.746,
+          "atkMul": 3.764,
+          "defMul": 1.846,
+          "combatSeconds": 300,
+          "respawnSeconds": 900
+        },
+        {
+          "id": "bz3_b065",
+          "type": "B3",
+          "hpMul": 18.433,
+          "atkMul": 3.764,
+          "defMul": 1.846,
+          "combatSeconds": 300,
+          "respawnSeconds": 0
+        }
+      ],
+      "statSource": "V29d extracted engine table"
+    },
+    {
+      "id": "KM-B080",
+      "name": "Kristal Bekçisi",
+      "level": 80,
+      "respawnSeconds": 1200,
+      "region": 2,
+      "kind": "world",
+      "visual": "boss",
+      "b2Materials": [
+        "gem",
+        "pet_evo"
+      ],
+      "rank": 7,
+      "periRequired": false,
+      "variants": [
+        {
+          "id": "bz1_b080",
+          "type": "B1",
+          "hpMul": 18.227,
+          "atkMul": 4.373,
+          "defMul": 2.116,
+          "combatSeconds": 300,
+          "respawnSeconds": 1200
+        },
+        {
+          "id": "bz2_b080",
+          "type": "B2",
+          "hpMul": 18.227,
+          "atkMul": 4.373,
+          "defMul": 2.116,
+          "combatSeconds": 300,
+          "respawnSeconds": 1200
+        },
+        {
+          "id": "bz3_b080",
+          "type": "B3",
+          "hpMul": 22.783,
+          "atkMul": 4.373,
+          "defMul": 2.116,
+          "combatSeconds": 300,
+          "respawnSeconds": 0
+        }
+      ],
+      "statSource": "V29d extracted engine table"
+    },
+    {
+      "id": "KM-B100",
+      "name": "Kül Lordu",
+      "level": 100,
+      "respawnSeconds": 1800,
+      "region": 2,
+      "kind": "elite",
+      "visual": "ashlord",
+      "b2Materials": [
+        "upgrade_stone",
+        "wing_essence"
+      ],
+      "rank": 8,
+      "periRequired": false,
+      "variants": [
+        {
+          "id": "bz1_b100",
+          "type": "B1",
+          "hpMul": 5.405,
+          "atkMul": 1.556,
+          "defMul": 2.476,
+          "combatSeconds": 300,
+          "respawnSeconds": 1800
+        },
+        {
+          "id": "bz2_b100",
+          "type": "B2",
+          "hpMul": 5.405,
+          "atkMul": 1.556,
+          "defMul": 2.476,
+          "combatSeconds": 300,
+          "respawnSeconds": 1800
+        },
+        {
+          "id": "bz3_b100",
+          "type": "B3",
+          "hpMul": 6.756,
+          "atkMul": 1.556,
+          "defMul": 2.476,
+          "combatSeconds": 300,
+          "respawnSeconds": 0
+        }
+      ],
+      "statSource": "V29d extracted engine table"
+    },
+    {
+      "id": "KM-B125",
+      "name": "Mühür Devi",
+      "level": 125,
+      "respawnSeconds": 2700,
+      "region": 2,
+      "kind": "tower",
+      "visual": "boss",
+      "b2Materials": [
+        "gem",
+        "mount_evo"
+      ],
+      "rank": 9,
+      "periRequired": false,
+      "variants": [
+        {
+          "id": "bz1_b125",
+          "type": "B1",
+          "hpMul": 28.666,
+          "atkMul": 6.2,
+          "defMul": 2.926,
+          "combatSeconds": 300,
+          "respawnSeconds": 2700
+        },
+        {
+          "id": "bz2_b125",
+          "type": "B2",
+          "hpMul": 28.666,
+          "atkMul": 6.2,
+          "defMul": 2.926,
+          "combatSeconds": 300,
+          "respawnSeconds": 2700
+        },
+        {
+          "id": "bz3_b125",
+          "type": "B3",
+          "hpMul": 35.833,
+          "atkMul": 6.2,
+          "defMul": 2.926,
+          "combatSeconds": 300,
+          "respawnSeconds": 0
+        }
+      ],
+      "statSource": "V29d extracted engine table"
+    },
+    {
+      "id": "KM-B150",
+      "name": "Kadim Kolos",
+      "level": 150,
+      "respawnSeconds": 3600,
+      "region": 2,
+      "kind": "world",
+      "visual": "boss",
+      "b2Materials": [
+        "wing_essence",
+        "pet_evo"
+      ],
+      "rank": 10,
+      "periRequired": false,
+      "variants": [
+        {
+          "id": "bz1_b150",
+          "type": "B1",
+          "hpMul": 34.466,
+          "atkMul": 7.215,
+          "defMul": 3.376,
+          "combatSeconds": 300,
+          "respawnSeconds": 3600
+        },
+        {
+          "id": "bz2_b150",
+          "type": "B2",
+          "hpMul": 34.466,
+          "atkMul": 7.215,
+          "defMul": 3.376,
+          "combatSeconds": 300,
+          "respawnSeconds": 3600
+        },
+        {
+          "id": "bz3_b150",
+          "type": "B3",
+          "hpMul": 43.083,
+          "atkMul": 7.215,
+          "defMul": 3.376,
+          "combatSeconds": 300,
+          "respawnSeconds": 0
+        }
+      ],
+      "statSource": "V29d extracted engine table"
+    },
+    {
+      "id": "KM-B160",
+      "family": "embermaw",
+      "name": "Kor Ağızlı",
+      "level": 160,
+      "region": 3,
+      "rank": 10,
+      "respawnSeconds": 3600,
+      "periRequired": false,
+      "periMinCandidate": null,
+      "b2Materials": [
+        "upgrade_stone",
+        "pet_evo"
+      ],
+      "variants": [
+        {
+          "type": "B1",
+          "hpMul": 36.786,
+          "atkMul": 7.621,
+          "defMul": 3.556,
+          "combatSeconds": 300,
+          "respawnSeconds": 3600
+        },
+        {
+          "type": "B2",
+          "hpMul": 36.786,
+          "atkMul": 7.621,
+          "defMul": 3.556,
+          "combatSeconds": 300,
+          "respawnSeconds": 3600
+        },
+        {
+          "type": "B3",
+          "hpMul": 45.983,
+          "atkMul": 7.621,
+          "defMul": 3.556,
+          "combatSeconds": 300,
+          "respawnSeconds": 0
+        }
+      ],
+      "statSource": "linear extrapolation from observed level125–150 multipliers; not absolute HP or measured combat"
+    },
+    {
+      "id": "KM-B175",
+      "family": "ashwyrm",
+      "name": "Kül Yılanı",
+      "level": 175,
+      "region": 3,
+      "rank": 11,
+      "respawnSeconds": 3900,
+      "periRequired": false,
+      "periMinCandidate": null,
+      "b2Materials": [
+        "gem",
+        "wing_essence"
+      ],
+      "variants": [
+        {
+          "type": "B1",
+          "hpMul": 40.266,
+          "atkMul": 8.23,
+          "defMul": 3.826,
+          "combatSeconds": 300,
+          "respawnSeconds": 3900
+        },
+        {
+          "type": "B2",
+          "hpMul": 40.266,
+          "atkMul": 8.23,
+          "defMul": 3.826,
+          "combatSeconds": 300,
+          "respawnSeconds": 3900
+        },
+        {
+          "type": "B3",
+          "hpMul": 50.332,
+          "atkMul": 8.23,
+          "defMul": 3.826,
+          "combatSeconds": 300,
+          "respawnSeconds": 0
+        }
+      ],
+      "statSource": "linear extrapolation from observed level125–150 multipliers; not absolute HP or measured combat"
+    },
+    {
+      "id": "KM-B190",
+      "family": "cinderhulk",
+      "name": "Kıvılcım Gövdesi",
+      "level": 190,
+      "region": 3,
+      "rank": 11,
+      "respawnSeconds": 4200,
+      "periRequired": false,
+      "periMinCandidate": null,
+      "b2Materials": [
+        "upgrade_stone",
+        "mount_evo"
+      ],
+      "variants": [
+        {
+          "type": "B1",
+          "hpMul": 43.746,
+          "atkMul": 8.839,
+          "defMul": 4.096,
+          "combatSeconds": 300,
+          "respawnSeconds": 4200
+        },
+        {
+          "type": "B2",
+          "hpMul": 43.746,
+          "atkMul": 8.839,
+          "defMul": 4.096,
+          "combatSeconds": 300,
+          "respawnSeconds": 4200
+        },
+        {
+          "type": "B3",
+          "hpMul": 54.683,
+          "atkMul": 8.839,
+          "defMul": 4.096,
+          "combatSeconds": 300,
+          "respawnSeconds": 0
+        }
+      ],
+      "statSource": "linear extrapolation from observed level125–150 multipliers; not absolute HP or measured combat"
+    },
+    {
+      "id": "KM-B200",
+      "family": "plateau",
+      "name": "Yayla Bekçisi",
+      "level": 200,
+      "region": 3,
+      "rank": 12,
+      "respawnSeconds": 4500,
+      "periRequired": false,
+      "periMinCandidate": null,
+      "b2Materials": [
+        "gem",
+        "pet_evo"
+      ],
+      "variants": [
+        {
+          "type": "B1",
+          "hpMul": 46.066,
+          "atkMul": 9.245,
+          "defMul": 4.276,
+          "combatSeconds": 300,
+          "respawnSeconds": 4500
+        },
+        {
+          "type": "B2",
+          "hpMul": 46.066,
+          "atkMul": 9.245,
+          "defMul": 4.276,
+          "combatSeconds": 300,
+          "respawnSeconds": 4500
+        },
+        {
+          "type": "B3",
+          "hpMul": 57.583,
+          "atkMul": 9.245,
+          "defMul": 4.276,
+          "combatSeconds": 300,
+          "respawnSeconds": 0
+        }
+      ],
+      "statSource": "linear extrapolation from observed level125–150 multipliers; not absolute HP or measured combat"
+    },
+    {
+      "id": "KM-B220",
+      "family": "shardling",
+      "name": "Kırık Kristal",
+      "level": 220,
+      "region": 4,
+      "rank": 12,
+      "respawnSeconds": 4800,
+      "periRequired": false,
+      "periMinCandidate": null,
+      "b2Materials": [
+        "upgrade_stone",
+        "wing_essence"
+      ],
+      "variants": [
+        {
+          "type": "B1",
+          "hpMul": 50.706,
+          "atkMul": 10.057,
+          "defMul": 4.636,
+          "combatSeconds": 300,
+          "respawnSeconds": 4800
+        },
+        {
+          "type": "B2",
+          "hpMul": 50.706,
+          "atkMul": 10.057,
+          "defMul": 4.636,
+          "combatSeconds": 300,
+          "respawnSeconds": 4800
+        },
+        {
+          "type": "B3",
+          "hpMul": 63.383,
+          "atkMul": 10.057,
+          "defMul": 4.636,
+          "combatSeconds": 300,
+          "respawnSeconds": 0
+        }
+      ],
+      "statSource": "linear extrapolation from observed level125–150 multipliers; not absolute HP or measured combat"
+    },
+    {
+      "id": "KM-B240",
+      "family": "prism",
+      "name": "Prizma Avcısı",
+      "level": 240,
+      "region": 4,
+      "rank": 13,
+      "respawnSeconds": 5100,
+      "periRequired": false,
+      "periMinCandidate": null,
+      "b2Materials": [
+        "gem",
+        "mount_evo"
+      ],
+      "variants": [
+        {
+          "type": "B1",
+          "hpMul": 55.346,
+          "atkMul": 10.869,
+          "defMul": 4.996,
+          "combatSeconds": 300,
+          "respawnSeconds": 5100
+        },
+        {
+          "type": "B2",
+          "hpMul": 55.346,
+          "atkMul": 10.869,
+          "defMul": 4.996,
+          "combatSeconds": 300,
+          "respawnSeconds": 5100
+        },
+        {
+          "type": "B3",
+          "hpMul": 69.182,
+          "atkMul": 10.869,
+          "defMul": 4.996,
+          "combatSeconds": 300,
+          "respawnSeconds": 0
+        }
+      ],
+      "statSource": "linear extrapolation from observed level125–150 multipliers; not absolute HP or measured combat"
+    },
+    {
+      "id": "KM-B260",
+      "family": "geode",
+      "name": "Jeot Kalkanı",
+      "level": 260,
+      "region": 4,
+      "rank": 14,
+      "respawnSeconds": 5400,
+      "periRequired": false,
+      "periMinCandidate": null,
+      "b2Materials": [
+        "upgrade_stone",
+        "pet_evo"
+      ],
+      "variants": [
+        {
+          "type": "B1",
+          "hpMul": 59.986,
+          "atkMul": 11.681,
+          "defMul": 5.356,
+          "combatSeconds": 300,
+          "respawnSeconds": 5400
+        },
+        {
+          "type": "B2",
+          "hpMul": 59.986,
+          "atkMul": 11.681,
+          "defMul": 5.356,
+          "combatSeconds": 300,
+          "respawnSeconds": 5400
+        },
+        {
+          "type": "B3",
+          "hpMul": 74.983,
+          "atkMul": 11.681,
+          "defMul": 5.356,
+          "combatSeconds": 300,
+          "respawnSeconds": 0
+        }
+      ],
+      "statSource": "linear extrapolation from observed level125–150 multipliers; not absolute HP or measured combat"
+    },
+    {
+      "id": "KM-B280",
+      "family": "resonant",
+      "name": "Yankı Taşı",
+      "level": 280,
+      "region": 4,
+      "rank": 15,
+      "respawnSeconds": 5700,
+      "periRequired": false,
+      "periMinCandidate": null,
+      "b2Materials": [
+        "gem",
+        "wing_essence"
+      ],
+      "variants": [
+        {
+          "type": "B1",
+          "hpMul": 64.626,
+          "atkMul": 12.493,
+          "defMul": 5.716,
+          "combatSeconds": 300,
+          "respawnSeconds": 5700
+        },
+        {
+          "type": "B2",
+          "hpMul": 64.626,
+          "atkMul": 12.493,
+          "defMul": 5.716,
+          "combatSeconds": 300,
+          "respawnSeconds": 5700
+        },
+        {
+          "type": "B3",
+          "hpMul": 80.783,
+          "atkMul": 12.493,
+          "defMul": 5.716,
+          "combatSeconds": 300,
+          "respawnSeconds": 0
+        }
+      ],
+      "statSource": "linear extrapolation from observed level125–150 multipliers; not absolute HP or measured combat"
+    },
+    {
+      "id": "KM-B300",
+      "family": "deepheart",
+      "name": "Derin Kalp",
+      "level": 300,
+      "region": 4,
+      "rank": 16,
+      "respawnSeconds": 6000,
+      "periRequired": false,
+      "periMinCandidate": null,
+      "b2Materials": [
+        "upgrade_stone",
+        "mount_evo"
+      ],
+      "variants": [
+        {
+          "type": "B1",
+          "hpMul": 69.266,
+          "atkMul": 13.305,
+          "defMul": 6.076,
+          "combatSeconds": 300,
+          "respawnSeconds": 6000
+        },
+        {
+          "type": "B2",
+          "hpMul": 69.266,
+          "atkMul": 13.305,
+          "defMul": 6.076,
+          "combatSeconds": 300,
+          "respawnSeconds": 6000
+        },
+        {
+          "type": "B3",
+          "hpMul": 86.583,
+          "atkMul": 13.305,
+          "defMul": 6.076,
+          "combatSeconds": 300,
+          "respawnSeconds": 0
+        }
+      ],
+      "statSource": "linear extrapolation from observed level125–150 multipliers; not absolute HP or measured combat"
+    },
+    {
+      "id": "KM-B320",
+      "family": "fogwarden",
+      "name": "Sis Muhafızı",
+      "level": 320,
+      "region": 5,
+      "rank": 16,
+      "respawnSeconds": 6300,
+      "periRequired": false,
+      "periMinCandidate": null,
+      "b2Materials": [
+        "gem",
+        "pet_evo"
+      ],
+      "variants": [
+        {
+          "type": "B1",
+          "hpMul": 73.906,
+          "atkMul": 14.117,
+          "defMul": 6.436,
+          "combatSeconds": 300,
+          "respawnSeconds": 6300
+        },
+        {
+          "type": "B2",
+          "hpMul": 73.906,
+          "atkMul": 14.117,
+          "defMul": 6.436,
+          "combatSeconds": 300,
+          "respawnSeconds": 6300
+        },
+        {
+          "type": "B3",
+          "hpMul": 92.383,
+          "atkMul": 14.117,
+          "defMul": 6.436,
+          "combatSeconds": 300,
+          "respawnSeconds": 0
+        }
+      ],
+      "statSource": "linear extrapolation from observed level125–150 multipliers; not absolute HP or measured combat"
+    },
+    {
+      "id": "KM-B340",
+      "family": "mistlance",
+      "name": "Pus Mızrağı",
+      "level": 340,
+      "region": 5,
+      "rank": 17,
+      "respawnSeconds": 6600,
+      "periRequired": false,
+      "periMinCandidate": null,
+      "b2Materials": [
+        "upgrade_stone",
+        "wing_essence"
+      ],
+      "variants": [
+        {
+          "type": "B1",
+          "hpMul": 78.546,
+          "atkMul": 14.929,
+          "defMul": 6.796,
+          "combatSeconds": 300,
+          "respawnSeconds": 6600
+        },
+        {
+          "type": "B2",
+          "hpMul": 78.546,
+          "atkMul": 14.929,
+          "defMul": 6.796,
+          "combatSeconds": 300,
+          "respawnSeconds": 6600
+        },
+        {
+          "type": "B3",
+          "hpMul": 98.183,
+          "atkMul": 14.929,
+          "defMul": 6.796,
+          "combatSeconds": 300,
+          "respawnSeconds": 0
+        }
+      ],
+      "statSource": "linear extrapolation from observed level125–150 multipliers; not absolute HP or measured combat"
+    },
+    {
+      "id": "KM-B360",
+      "family": "rampart",
+      "name": "Sur Hayaleti",
+      "level": 360,
+      "region": 5,
+      "rank": 18,
+      "respawnSeconds": 6900,
+      "periRequired": false,
+      "periMinCandidate": null,
+      "b2Materials": [
+        "gem",
+        "mount_evo"
+      ],
+      "variants": [
+        {
+          "type": "B1",
+          "hpMul": 83.186,
+          "atkMul": 15.741,
+          "defMul": 7.156,
+          "combatSeconds": 300,
+          "respawnSeconds": 6900
+        },
+        {
+          "type": "B2",
+          "hpMul": 83.186,
+          "atkMul": 15.741,
+          "defMul": 7.156,
+          "combatSeconds": 300,
+          "respawnSeconds": 6900
+        },
+        {
+          "type": "B3",
+          "hpMul": 103.983,
+          "atkMul": 15.741,
+          "defMul": 7.156,
+          "combatSeconds": 300,
+          "respawnSeconds": 0
+        }
+      ],
+      "statSource": "linear extrapolation from observed level125–150 multipliers; not absolute HP or measured combat"
+    },
+    {
+      "id": "KM-B380",
+      "family": "bellward",
+      "name": "Çan Nöbetçisi",
+      "level": 380,
+      "region": 5,
+      "rank": 19,
+      "respawnSeconds": 7200,
+      "periRequired": false,
+      "periMinCandidate": null,
+      "b2Materials": [
+        "upgrade_stone",
+        "pet_evo"
+      ],
+      "variants": [
+        {
+          "type": "B1",
+          "hpMul": 87.826,
+          "atkMul": 16.553,
+          "defMul": 7.516,
+          "combatSeconds": 300,
+          "respawnSeconds": 7200
+        },
+        {
+          "type": "B2",
+          "hpMul": 87.826,
+          "atkMul": 16.553,
+          "defMul": 7.516,
+          "combatSeconds": 300,
+          "respawnSeconds": 7200
+        },
+        {
+          "type": "B3",
+          "hpMul": 109.783,
+          "atkMul": 16.553,
+          "defMul": 7.516,
+          "combatSeconds": 300,
+          "respawnSeconds": 0
+        }
+      ],
+      "statSource": "linear extrapolation from observed level125–150 multipliers; not absolute HP or measured combat"
+    },
+    {
+      "id": "KM-B400",
+      "family": "keepking",
+      "name": "Kale Efendisi",
+      "level": 400,
+      "region": 5,
+      "rank": 20,
+      "respawnSeconds": 7200,
+      "periRequired": false,
+      "periMinCandidate": null,
+      "b2Materials": [
+        "gem",
+        "wing_essence"
+      ],
+      "variants": [
+        {
+          "type": "B1",
+          "hpMul": 92.466,
+          "atkMul": 17.365,
+          "defMul": 7.876,
+          "combatSeconds": 300,
+          "respawnSeconds": 7200
+        },
+        {
+          "type": "B2",
+          "hpMul": 92.466,
+          "atkMul": 17.365,
+          "defMul": 7.876,
+          "combatSeconds": 300,
+          "respawnSeconds": 7200
+        },
+        {
+          "type": "B3",
+          "hpMul": 115.583,
+          "atkMul": 17.365,
+          "defMul": 7.876,
+          "combatSeconds": 300,
+          "respawnSeconds": 0
+        }
+      ],
+      "statSource": "linear extrapolation from observed level125–150 multipliers; not absolute HP or measured combat"
+    },
+    {
+      "id": "KM-B420",
+      "family": "sealbreak",
+      "name": "Mühür Kıran",
+      "level": 420,
+      "region": 6,
+      "rank": 20,
+      "respawnSeconds": 7200,
+      "periRequired": false,
+      "periMinCandidate": null,
+      "b2Materials": [
+        "upgrade_stone",
+        "mount_evo"
+      ],
+      "variants": [
+        {
+          "type": "B1",
+          "hpMul": 97.106,
+          "atkMul": 18.177,
+          "defMul": 8.236,
+          "combatSeconds": 300,
+          "respawnSeconds": 7200
+        },
+        {
+          "type": "B2",
+          "hpMul": 97.106,
+          "atkMul": 18.177,
+          "defMul": 8.236,
+          "combatSeconds": 300,
+          "respawnSeconds": 7200
+        },
+        {
+          "type": "B3",
+          "hpMul": 121.383,
+          "atkMul": 18.177,
+          "defMul": 8.236,
+          "combatSeconds": 300,
+          "respawnSeconds": 0
+        }
+      ],
+      "statSource": "linear extrapolation from observed level125–150 multipliers; not absolute HP or measured combat"
+    },
+    {
+      "id": "KM-B440",
+      "family": "lastrune",
+      "name": "Son Rün",
+      "level": 440,
+      "region": 6,
+      "rank": 21,
+      "respawnSeconds": 7200,
+      "periRequired": false,
+      "periMinCandidate": null,
+      "b2Materials": [
+        "gem",
+        "pet_evo"
+      ],
+      "variants": [
+        {
+          "type": "B1",
+          "hpMul": 101.746,
+          "atkMul": 18.989,
+          "defMul": 8.596,
+          "combatSeconds": 300,
+          "respawnSeconds": 7200
+        },
+        {
+          "type": "B2",
+          "hpMul": 101.746,
+          "atkMul": 18.989,
+          "defMul": 8.596,
+          "combatSeconds": 300,
+          "respawnSeconds": 7200
+        },
+        {
+          "type": "B3",
+          "hpMul": 127.182,
+          "atkMul": 18.989,
+          "defMul": 8.596,
+          "combatSeconds": 300,
+          "respawnSeconds": 0
+        }
+      ],
+      "statSource": "linear extrapolation from observed level125–150 multipliers; not absolute HP or measured combat"
+    },
+    {
+      "id": "KM-B460",
+      "family": "voidbind",
+      "name": "Boşluk Bağı",
+      "level": 460,
+      "region": 6,
+      "rank": 22,
+      "respawnSeconds": 7200,
+      "periRequired": false,
+      "periMinCandidate": null,
+      "b2Materials": [
+        "upgrade_stone",
+        "wing_essence"
+      ],
+      "variants": [
+        {
+          "type": "B1",
+          "hpMul": 106.386,
+          "atkMul": 19.801,
+          "defMul": 8.956,
+          "combatSeconds": 300,
+          "respawnSeconds": 7200
+        },
+        {
+          "type": "B2",
+          "hpMul": 106.386,
+          "atkMul": 19.801,
+          "defMul": 8.956,
+          "combatSeconds": 300,
+          "respawnSeconds": 7200
+        },
+        {
+          "type": "B3",
+          "hpMul": 132.983,
+          "atkMul": 19.801,
+          "defMul": 8.956,
+          "combatSeconds": 300,
+          "respawnSeconds": 0
+        }
+      ],
+      "statSource": "linear extrapolation from observed level125–150 multipliers; not absolute HP or measured combat"
+    },
+    {
+      "id": "KM-B480",
+      "family": "oathless",
+      "name": "Yeminsiz",
+      "level": 480,
+      "region": 6,
+      "rank": 23,
+      "respawnSeconds": 7200,
+      "periRequired": false,
+      "periMinCandidate": null,
+      "b2Materials": [
+        "gem",
+        "mount_evo"
+      ],
+      "variants": [
+        {
+          "type": "B1",
+          "hpMul": 111.026,
+          "atkMul": 20.613,
+          "defMul": 9.316,
+          "combatSeconds": 300,
+          "respawnSeconds": 7200
+        },
+        {
+          "type": "B2",
+          "hpMul": 111.026,
+          "atkMul": 20.613,
+          "defMul": 9.316,
+          "combatSeconds": 300,
+          "respawnSeconds": 7200
+        },
+        {
+          "type": "B3",
+          "hpMul": 138.783,
+          "atkMul": 20.613,
+          "defMul": 9.316,
+          "combatSeconds": 300,
+          "respawnSeconds": 0
+        }
+      ],
+      "statSource": "linear extrapolation from observed level125–150 multipliers; not absolute HP or measured combat"
+    },
+    {
+      "id": "KM-B500",
+      "family": "sealcore",
+      "name": "Mühür Çekirdeği",
+      "level": 500,
+      "region": 6,
+      "rank": 24,
+      "respawnSeconds": 7200,
+      "periRequired": false,
+      "periMinCandidate": null,
+      "b2Materials": [
+        "upgrade_stone",
+        "pet_evo"
+      ],
+      "variants": [
+        {
+          "type": "B1",
+          "hpMul": 115.666,
+          "atkMul": 21.425,
+          "defMul": 9.676,
+          "combatSeconds": 300,
+          "respawnSeconds": 7200
+        },
+        {
+          "type": "B2",
+          "hpMul": 115.666,
+          "atkMul": 21.425,
+          "defMul": 9.676,
+          "combatSeconds": 300,
+          "respawnSeconds": 7200
+        },
+        {
+          "type": "B3",
+          "hpMul": 144.582,
+          "atkMul": 21.425,
+          "defMul": 9.676,
+          "combatSeconds": 300,
+          "respawnSeconds": 0
+        }
+      ],
+      "statSource": "linear extrapolation from observed level125–150 multipliers; not absolute HP or measured combat"
+    },
+    {
+      "id": "KM-B501",
+      "family": "fairyroot",
+      "name": "Peri Kökü",
+      "level": 500,
+      "region": 7,
+      "rank": 24,
+      "respawnSeconds": 7200,
+      "periRequired": true,
+      "periMinCandidate": 1,
+      "b2Materials": [
+        "wing_essence",
+        "pet_evo"
+      ],
+      "variants": [
+        {
+          "type": "B1",
+          "hpMul": 138.866,
+          "atkMul": 25.485,
+          "defMul": 11.476,
+          "combatSeconds": 300,
+          "respawnSeconds": 7200
+        },
+        {
+          "type": "B2",
+          "hpMul": 138.866,
+          "atkMul": 25.485,
+          "defMul": 11.476,
+          "combatSeconds": 300,
+          "respawnSeconds": 7200
+        }
+      ],
+      "statSource": "linear extrapolation from observed level125–150 multipliers; not absolute HP or measured combat"
+    },
+    {
+      "id": "KM-B502",
+      "family": "dewlight",
+      "name": "Çiy Işığı",
+      "level": 500,
+      "region": 7,
+      "rank": 24,
+      "respawnSeconds": 7200,
+      "periRequired": true,
+      "periMinCandidate": 1,
+      "b2Materials": [
+        "mount_evo",
+        "gem"
+      ],
+      "variants": [
+        {
+          "type": "B1",
+          "hpMul": 138.866,
+          "atkMul": 25.485,
+          "defMul": 11.476,
+          "combatSeconds": 300,
+          "respawnSeconds": 7200
+        },
+        {
+          "type": "B2",
+          "hpMul": 138.866,
+          "atkMul": 25.485,
+          "defMul": 11.476,
+          "combatSeconds": 300,
+          "respawnSeconds": 7200
+        }
+      ],
+      "statSource": "linear extrapolation from observed level125–150 multipliers; not absolute HP or measured combat"
+    },
+    {
+      "id": "KM-B503",
+      "family": "moonmoth",
+      "name": "Ay Pervanesi",
+      "level": 500,
+      "region": 7,
+      "rank": 24,
+      "respawnSeconds": 7200,
+      "periRequired": true,
+      "periMinCandidate": 1,
+      "b2Materials": [
+        "wing_essence",
+        "upgrade_stone"
+      ],
+      "variants": [
+        {
+          "type": "B1",
+          "hpMul": 138.866,
+          "atkMul": 25.485,
+          "defMul": 11.476,
+          "combatSeconds": 300,
+          "respawnSeconds": 7200
+        },
+        {
+          "type": "B2",
+          "hpMul": 138.866,
+          "atkMul": 25.485,
+          "defMul": 11.476,
+          "combatSeconds": 300,
+          "respawnSeconds": 7200
+        }
+      ],
+      "statSource": "linear extrapolation from observed level125–150 multipliers; not absolute HP or measured combat"
+    }
+  ],
+  "coverage": [
+    {
+      "rank": 1,
+      "bossIds": []
+    },
+    {
+      "rank": 2,
+      "bossIds": []
+    },
+    {
+      "rank": 3,
+      "bossIds": []
+    },
+    {
+      "rank": 4,
+      "bossIds": [
+        "KM-B020"
+      ]
+    },
+    {
+      "rank": 5,
+      "bossIds": [
+        "KM-B035"
+      ]
+    },
+    {
+      "rank": 6,
+      "bossIds": [
+        "KM-B050",
+        "KM-B065"
+      ]
+    },
+    {
+      "rank": 7,
+      "bossIds": [
+        "KM-B080"
+      ]
+    },
+    {
+      "rank": 8,
+      "bossIds": [
+        "KM-B100"
+      ]
+    },
+    {
+      "rank": 9,
+      "bossIds": [
+        "KM-B125"
+      ]
+    },
+    {
+      "rank": 10,
+      "bossIds": [
+        "KM-B150",
+        "KM-B160"
+      ]
+    },
+    {
+      "rank": 11,
+      "bossIds": [
+        "KM-B175",
+        "KM-B190"
+      ]
+    },
+    {
+      "rank": 12,
+      "bossIds": [
+        "KM-B200",
+        "KM-B220"
+      ]
+    },
+    {
+      "rank": 13,
+      "bossIds": [
+        "KM-B240"
+      ]
+    },
+    {
+      "rank": 14,
+      "bossIds": [
+        "KM-B260"
+      ]
+    },
+    {
+      "rank": 15,
+      "bossIds": [
+        "KM-B280"
+      ]
+    },
+    {
+      "rank": 16,
+      "bossIds": [
+        "KM-B300",
+        "KM-B320"
+      ]
+    },
+    {
+      "rank": 17,
+      "bossIds": [
+        "KM-B340"
+      ]
+    },
+    {
+      "rank": 18,
+      "bossIds": [
+        "KM-B360"
+      ]
+    },
+    {
+      "rank": 19,
+      "bossIds": [
+        "KM-B380"
+      ]
+    },
+    {
+      "rank": 20,
+      "bossIds": [
+        "KM-B400",
+        "KM-B420"
+      ]
+    },
+    {
+      "rank": 21,
+      "bossIds": [
+        "KM-B440"
+      ]
+    },
+    {
+      "rank": 22,
+      "bossIds": [
+        "KM-B460"
+      ]
+    },
+    {
+      "rank": 23,
+      "bossIds": [
+        "KM-B480"
+      ]
+    },
+    {
+      "rank": 24,
+      "bossIds": [
+        "KM-B500"
+      ]
+    }
+  ],
+  "lootRules": {
+    "gearProbabilityHistorical": {
+      "B1": 0.3,
+      "B2": 0.4,
+      "B3": 0.7
+    },
+    "directStarredEquipmentAllowed": [
+      2
+    ],
+    "allowedDirectStarByRank": [
+      {
+        "rank": 1,
+        "allowed": []
+      },
+      {
+        "rank": 2,
+        "allowed": []
+      },
+      {
+        "rank": 3,
+        "allowed": []
+      },
+      {
+        "rank": 4,
+        "allowed": [
+          2
+        ]
+      },
+      {
+        "rank": 5,
+        "allowed": [
+          2
+        ]
+      },
+      {
+        "rank": 6,
+        "allowed": [
+          2
+        ]
+      },
+      {
+        "rank": 7,
+        "allowed": [
+          2
+        ]
+      },
+      {
+        "rank": 8,
+        "allowed": [
+          2
+        ]
+      },
+      {
+        "rank": 9,
+        "allowed": [
+          2
+        ]
+      },
+      {
+        "rank": 10,
+        "allowed": [
+          2
+        ]
+      },
+      {
+        "rank": 11,
+        "allowed": [
+          2
+        ]
+      },
+      {
+        "rank": 12,
+        "allowed": [
+          2
+        ]
+      },
+      {
+        "rank": 13,
+        "allowed": [
+          2
+        ]
+      },
+      {
+        "rank": 14,
+        "allowed": [
+          2
+        ]
+      },
+      {
+        "rank": 15,
+        "allowed": [
+          2
+        ]
+      },
+      {
+        "rank": 16,
+        "allowed": [
+          2
+        ]
+      },
+      {
+        "rank": 17,
+        "allowed": [
+          2
+        ]
+      },
+      {
+        "rank": 18,
+        "allowed": [
+          2
+        ]
+      },
+      {
+        "rank": 19,
+        "allowed": [
+          2
+        ]
+      },
+      {
+        "rank": 20,
+        "allowed": [
+          2
+        ]
+      },
+      {
+        "rank": 21,
+        "allowed": [
+          2
+        ]
+      },
+      {
+        "rank": 22,
+        "allowed": [
+          2
+        ]
+      },
+      {
+        "rank": 23,
+        "allowed": [
+          2
+        ]
+      },
+      {
+        "rank": 24,
+        "allowed": [
+          2
+        ]
+      }
+    ],
+    "towerDirectStarCapCandidate": 2,
+    "guaranteeDirectStarCapCandidate": 2,
+    "upperStarsOnlyFusion": true,
+    "legacyOwnedItemsPreserved": true,
+    "qualityColorIndependent": true,
+    "fusion2to3": {
+      "inputCount": 5,
+      "inputStars": 2,
+      "inputColor": "red",
+      "outputStars": 3,
+      "outputColor": "red",
+      "sameSlotAndRank": "existing engine rule; must be verified at integration"
+    },
+    "higherRecipe": null,
+    "rareMaterialsRates": null
+  },
+  "entryRules": {
+    "B1": {
+      "dailyLimit": null,
+      "region1Gold": 0,
+      "vipWaiverFromRegion": 2,
+      "vipThresholdFormula": "region+2"
+    },
+    "B2": {
+      "sharedDailyRights": [
+        {
+          "vipMin": 0,
+          "vipMax": 3,
+          "rights": 2
+        },
+        {
+          "vipMin": 4,
+          "vipMax": 5,
+          "rights": 3
+        },
+        {
+          "vipMin": 6,
+          "vipMax": 7,
+          "rights": 4
+        }
+      ],
+      "vip8plus": null
+    },
+    "B3": {
+      "sharedDailyRights": 2,
+      "vipExtra": 0,
+      "ticketCost": 2,
+      "periExcludedInExistingSql": true
+    }
+  },
+  "peri": {
+    "historicalMedianDays": {
+      "30dk": 39,
+      "1s": 39,
+      "2s": 39,
+      "4s": 39,
+      "8s": 41,
+      "24s": 55
+    },
+    "levels": 100,
+    "actualXpFormula": null,
+    "note": "Prior model interpolated days, not actual per-level XP. No XP rewards or level timings invented."
+  },
+  "test": {
+    "checks": 214,
+    "gearFrequency": [
+      {
+        "type": "B1",
+        "draws": 100000,
+        "hits": 30185,
+        "observed": 0.30185,
+        "expected": 0.3
+      },
+      {
+        "type": "B2",
+        "draws": 100000,
+        "hits": 40091,
+        "observed": 0.40091,
+        "expected": 0.4
+      },
+      {
+        "type": "B3",
+        "draws": 100000,
+        "hits": 70188,
+        "observed": 0.70188,
+        "expected": 0.7
+      }
+    ],
+    "fusionScenarios": [
+      {
+        "label": "all B3 gear rolls grant eligible 2-star",
+        "conditionalEligible": 1,
+        "expectedDaysForFiveMatchingSlotSameRankB3Only": 35.714285714285715,
+        "assumptions": "two wins/day; uniform ten slots; no rank change; no other loot source; no equipped copy reserved"
+      },
+      {
+        "label": "legacy rarity-5 share only (optimistic upper bound; star eligibility further reduces)",
+        "conditionalEligible": 0.05,
+        "expectedDaysForFiveMatchingSlotSameRankB3Only": 714.2857142857143,
+        "assumptions": "two wins/day; uniform ten slots; no rank change; no other loot source; no equipped copy reserved"
+      }
+    ],
+    "limitations": "No browser, engine, database or full economy run. RNG is deterministic design validation only. No actual HP/ATK/DEF absolute stats."
+  },
+  "open": [
+    "boss absolute stats and fight duration calibrated in engine",
+    "Peri XP and rewards formula",
+    "P25/P50 net gold and entry fee",
+    "rare material rates and set economy",
+    "P0 acceptance then safe integration"
+  ]
+}
