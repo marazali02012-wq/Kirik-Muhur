@@ -1,0 +1,80 @@
+name: P0 combined full HTML and ZIP test archive
+on:
+  push:
+    branches: [handoff/claude-v30-20261207]
+    paths:
+      - '.github/workflows/p0-combined-package.yml'
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            qa/P0-Q01-Gate-Safe-Wait
+            qa/P0-T01-Durable-Queue
+            qa/P0-T01-Durable-Handoff
+            qa/P0-T01-Native-Checkpoint
+            qa/P0-T01-Native-Timeout
+            qa/P0-T01-Battle-Native
+            qa/P0-T01-Mark-Retry
+            qa/P0-T01-Reward-Ack
+            qa/P0-T01-Boss-Ack
+            qa/P0-T01-XP-Terminal
+            qa/P0-T01-XP-Loss
+            releases/P0-V30a-Yoldas-Gelisim
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reconstruct exact source and patches
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/km-timeout/evidence
+          cd releases/P0-V30a-Yoldas-Gelisim
+          cat Kirik_Muhur_P0_V30a_TEST.zip.part00 Kirik_Muhur_P0_V30a_TEST.zip.part01 > /tmp/km-timeout/source.zip
+          echo 'eabc32594f27ea62fc496649d474568c8905393546678d0da6b2d9606d682466  /tmp/km-timeout/source.zip' | sha256sum -c -
+          unzip -t /tmp/km-timeout/source.zip
+          unzip -p /tmp/km-timeout/source.zip index.html > /tmp/km-timeout/source.html
+          cd ../..
+          python3 qa/P0-Q01-Gate-Safe-Wait/patch_gate_wait.py /tmp/km-timeout/source.html /tmp/km-timeout/safe.html
+          python3 qa/P0-T01-Durable-Queue/patch.py /tmp/km-timeout/safe.html /tmp/km-timeout/queue.html
+          python3 qa/P0-T01-Durable-Handoff/patch.py /tmp/km-timeout/queue.html /tmp/km-timeout/handoff.html
+          python3 qa/P0-T01-Native-Checkpoint/patch.py /tmp/km-timeout/handoff.html /tmp/km-timeout/before.html
+          python3 qa/P0-T01-Native-Timeout/patch.py /tmp/km-timeout/before.html /tmp/km-timeout/timeout.html
+          python3 qa/P0-T01-Battle-Native/patch.py /tmp/km-timeout/timeout.html /tmp/km-timeout/battle.html
+          python3 qa/P0-T01-Mark-Retry/patch.py /tmp/km-timeout/battle.html /tmp/km-timeout/before.html
+          python3 qa/P0-T01-Reward-Ack/patch.py /tmp/km-timeout/before.html /tmp/km-timeout/reward.html
+          python3 qa/P0-T01-Boss-Ack/patch.py /tmp/km-timeout/reward.html /tmp/km-timeout/after.html
+      - name: Rebuild and verify exact combined HTML
+        run: |
+          set -euo pipefail
+          python3 qa/P0-T01-XP-Terminal/patch.py /tmp/km-timeout/after.html /tmp/km-timeout/xp.html
+          python3 qa/P0-T01-XP-Loss/patch.py /tmp/km-timeout/xp.html /tmp/km-timeout/loss.html
+          echo 'd49f78195286155690291593e11cf92b14c2cd48653bf539c4f16bdb7840159e  /tmp/km-timeout/loss.html' | sha256sum -c -
+      - name: Archive single HTML and verify content
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/km-timeout/package /tmp/km-timeout/output
+          cp /tmp/km-timeout/loss.html /tmp/km-timeout/package/index.html
+          cd /tmp/km-timeout/package
+          zip -q -9 -X /tmp/km-timeout/output/Kirik_Muhur_V30a_P0_Kayit_Guvenligi_TEST.zip index.html
+          cd /tmp/km-timeout/output
+          unzip -t Kirik_Muhur_V30a_P0_Kayit_Guvenligi_TEST.zip
+          test "$(unzip -Z1 Kirik_Muhur_V30a_P0_Kayit_Guvenligi_TEST.zip)" = index.html
+          unzip -p Kirik_Muhur_V30a_P0_Kayit_Guvenligi_TEST.zip index.html > index.html
+          cmp index.html /tmp/km-timeout/loss.html
+          sha256sum index.html Kirik_Muhur_V30a_P0_Kayit_Guvenligi_TEST.zip | tee SHA256SUMS.txt
+          unzip -v Kirik_Muhur_V30a_P0_Kayit_Guvenligi_TEST.zip | tee ZIP-CRC.txt
+          wc -c index.html Kirik_Muhur_V30a_P0_Kayit_Guvenligi_TEST.zip | tee SIZES.txt
+          printf 'TEST ADAYI - P0 kabul edilmedi. Main degismedi. Fiziksel Android, C03 birlesimi, tam regresyon ve kalici yedek acik.\n' > DURUM.txt
+      - name: Preserve test-only package (not a release)
+        uses: actions/upload-artifact@v4
+        with:
+          name: Kirik-Muhur-V30a-P0-Kayit-TEST-full
+          path: /tmp/km-timeout/output/
+          if-no-files-found: error
+          retention-days: 30
