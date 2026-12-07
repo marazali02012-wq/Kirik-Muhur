@@ -63,16 +63,26 @@ jobs:
           python3 qa/P0-T01-XP-Terminal/patch.py /tmp/km-timeout/after.html /tmp/km-timeout/xp.html
           sha256sum /tmp/km-timeout/xp.html | tee /tmp/km-timeout/evidence/candidate.sha256
           mkdir -p /tmp/km-timeout/evidence/red /tmp/km-timeout/evidence/green
-      - name: XP loss and timeout terminal audit
+      - name: Build guarded loss candidate
         run: |
-          set +e
-          python3 qa/P0-T01-XP-Loss/RED.py /tmp/km-timeout/xp.html /tmp/km-timeout/evidence/lost ${{ matrix.width }} lost
-          r1=$?
-          python3 qa/P0-T01-XP-Loss/RED.py /tmp/km-timeout/xp.html /tmp/km-timeout/evidence/timeout ${{ matrix.width }} timeout
-          r2=$?
-          set -e
-          echo "loss=$r1 timeout=$r2"
-          test "$r1" -eq 0 && test "$r2" -eq 0
+          python3 qa/P0-T01-XP-Loss/patch.py /tmp/km-timeout/xp.html /tmp/km-timeout/loss.html
+          sha256sum /tmp/km-timeout/loss.html | tee /tmp/km-timeout/evidence/loss.sha256
+      - name: XP loss and timeout RED GREEN
+        run: |
+          for outcome in lost timeout; do
+            set +e
+            python3 qa/P0-T01-XP-Loss/RED.py /tmp/km-timeout/xp.html /tmp/km-timeout/evidence/red-$outcome ${{ matrix.width }} "$outcome"
+            rc=$?
+            set -e
+            test "$rc" -eq 1
+            python3 -c 'import json,sys;d=json.load(open(sys.argv[1]));assert d["safe"] is False and d["passed"] is False and not d.get("exception") and d["after"]["aborts"]>0 and not d["errors"]' /tmp/km-timeout/evidence/red-$outcome/result.json
+            python3 qa/P0-T01-XP-Loss/RED.py /tmp/km-timeout/loss.html /tmp/km-timeout/evidence/green-$outcome ${{ matrix.width }} "$outcome" candidate
+            python3 -c 'import json,sys;d=json.load(open(sys.argv[1]));assert d["passed"] is True and d["retry_passed"] is True and not d["errors"]' /tmp/km-timeout/evidence/green-$outcome/result.json
+          done
+      - name: XP victory and boss regression
+        run: |
+          python3 qa/P0-T01-XP-Terminal/probe.py /tmp/km-timeout/loss.html /tmp/km-timeout/evidence/xp-victory ${{ matrix.width }} candidate
+          python3 qa/P0-T01-Boss-Ack/browser.py /tmp/km-timeout/loss.html /tmp/km-timeout/evidence/boss ${{ matrix.width }}
       - name: Preserve evidence
         if: always()
         uses: actions/upload-artifact@v4
