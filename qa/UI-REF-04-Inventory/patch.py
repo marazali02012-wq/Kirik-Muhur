@@ -41,6 +41,8 @@ s=s.replace(a,b,1)
 a='</head>';assert s.count(a)==1
 css="""<style id="km-ref-ui-inventory">
 #modalBody.km231inventory{min-width:0}
+/* Keep the same mobile panel width for all inventory tabs, including empty quest and mail. */
+@media (max-width:480px){#app #modal #modalBody.km231inventory{box-sizing:border-box!important;width:calc(100vw - 4px)!important;min-width:calc(100vw - 4px)!important;max-width:calc(100vw - 4px)!important}}
 #modalBody.km231inventory .km364head{min-height:44px!important;height:auto!important;justify-content:space-between!important;padding:4px 8px!important}
 #modalBody.km231inventory .km364head button{min-width:44px!important;min-height:44px!important}
 #modalBody.km231inventory .km364nav{width:100%!important;display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px!important;padding:4px!important;box-sizing:border-box}
