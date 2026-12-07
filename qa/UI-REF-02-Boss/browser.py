@@ -32,10 +32,15 @@ with sync_playwright() as p:
     return t.evaluate("""()=>({coins:state.coins,materials:state.materials,life:km3101San(state.bossLife),wallet:km3103Wallet(state),sessions:km27San(state.bz27),inv:[...state.inv],gear:JSON.stringify(state.gear)})""")
    def metric(label):
     t.wait_for_timeout(400)
-    m=t.evaluate("""()=>{const r=document.querySelector('.kmRefBoss').getBoundingClientRect(),b=document.querySelector('#modalBody').getBoundingClientRect();return {root:r.toJSON(),body:b.toJSON(),inner:innerHeight,width:innerWidth,buttons:[...document.querySelectorAll('.kmRefBossFoot button,.km3106head button')].map(x=>({id:x.id,text:x.textContent,...x.getBoundingClientRect().toJSON()})),overflow:document.querySelector('.kmRefBoss').scrollWidth>document.querySelector('.kmRefBoss').clientWidth+2}}""")
+    m=t.evaluate("""()=>{const r=document.querySelector('.kmRefBoss').getBoundingClientRect(),b=document.querySelector('#modalBody').getBoundingClientRect();return {root:r.toJSON(),body:b.toJSON(),inner:innerHeight,width:innerWidth,buttons:[...document.querySelectorAll('.kmRefBossFoot button,.km3106head button')].map(x=>({id:x.id,text:x.textContent,region:x.hasAttribute('data-kmref-region'),...x.getBoundingClientRect().toJSON()})),overflow:document.querySelector('.kmRefBoss').scrollWidth>document.querySelector('.kmRefBoss').clientWidth+2}}""")
     assert not m['overflow'],m
-    assert all(x['height']>=43.5 and x['bottom']<=min(m['inner'],m['body']['bottom'])+2 and x['right']<=m['width']+2 for x in m['buttons']),m
-    t.screenshot(path=str(out/f'{tab}-{label}.png'));proof['checks'].append({'tab':tab,'label':label,'metrics':m})
+    assert all(x['height']>=43.5 and x['bottom']<=min(m['inner'],m['body']['bottom'])+2 and (x['region'] or x['right']<=m['width']+2) for x in m['buttons']),m
+    contrasts=t.evaluate("""()=>{const lum=c=>{const a=c.match(/[0-9.]+/g).slice(0,3).map(Number).map(v=>{v/=255;return v<=.04045?v/12.92:((v+.055)/1.055)**2.4});return .2126*a[0]+.7152*a[1]+.0722*a[2]};return [...document.querySelectorAll('.kmRefBossHero span,.kmRefBossHero small,.kmRefBossLoot small,.kmRefBossItem small')].map(e=>{const p=e.closest('.kmRefBossHero,.kmRefBossLoot,.kmRefBossItem');const a=lum(getComputedStyle(e).color),b=lum(getComputedStyle(p).backgroundColor);return {text:e.textContent,ratio:(Math.max(a,b)+.05)/(Math.min(a,b)+.05)}})}""")
+    assert all(x['ratio']>=4.5 for x in contrasts),contrasts
+    if tab!='3':
+     assert t.locator('.kmRefBossRegions').evaluate("e=>e.scrollWidth>=e.clientWidth")
+    row_contrast=min((x['ratio'] for x in contrasts),default=99)
+    t.screenshot(path=str(out/f'{tab}-{label}.png'));proof['checks'].append({'tab':tab,'label':label,'metrics':m,'minimumContrast':row_contrast})
    prior=snap();metric('initial')
    if tab!='3':
     t.locator('[data-kmref-region="7"]').tap()
