@@ -64,6 +64,11 @@ css="""<style id="km-ref-ui-boss">
 .kmRefBossLog{margin:4px 0;padding:0 7px;border:1px solid #94794e;border-radius:5px}.kmRefBossLog summary{min-height:44px;align-content:center;cursor:pointer;font-size:12px}.kmRefBossLog p{font-size:11px;line-height:1.4}
 .kmRefBossFoot{flex-shrink:0;display:grid;gap:4px}.kmRefBossRegions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px}.kmRefBossRegions button{min-height:44px;min-width:44px;padding:2px!important;font-size:12px!important}.kmRefBossRegions small{display:block;font-size:8px;white-space:nowrap}.kmRefBossRegions button[aria-pressed=true]{border-color:#e8bd68!important;background:#514024!important}
 .kmRefBossHint{margin:0!important;text-align:center;font-size:12px;font-weight:bold}.kmRefBossActions{display:flex;gap:4px;flex-wrap:wrap}.kmRefBossActions button{flex:1 1 120px;min-height:44px;margin:0!important}.kmRefBossFoot .km27tabs{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin:0!important}.kmRefBossFoot .km27tabs button,#kmRefBossOther{min-height:44px;width:100%;margin:0!important;font-size:12px!important}
+#modalBody.km3106body:has(.kmRefBoss) .kmRefBoss .km3106head{margin:0!important;padding:0!important;min-width:0;width:100%;box-sizing:border-box}
+#modalBody.km3106body:has(.kmRefBoss) .kmRefBoss .km3106head h1{min-width:0;flex:1;overflow-wrap:anywhere}
+#modalBody.km3106body:has(.kmRefBoss) .kmRefBossActions button{min-height:44px!important;height:auto!important;box-sizing:border-box}
+#modalBody.km3106body:has(.kmRefBoss) .kmRefBossScroll{min-width:0;overflow-x:hidden}
+#modalBody.km3106body:has(.kmRefBoss) .kmRefBossFoot{min-width:0}
 </style>"""
 rep('</head>',css+'</head>')
 out=s.encode();Path(sys.argv[2]).write_bytes(out);print('Boss lobby SHA256',hashlib.sha256(out).hexdigest())
