@@ -24,7 +24,7 @@ Durum: kullanıcı karmaşık düzeni sadeleştirmeyi istedi. P0 açık; arayüz
 | 1 | XP zindanı ve arena | Tarayıcı + görsel kabul | [47828095878](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/47828095878) |
 | 2 | Boss lobisi | Tarayıcı + görsel kabul | [47844538047](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/47844538047) |
 | 3 | Zindan ve kule | Tarayıcı + görsel kabul | [47848724751](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/47848724751) |
-| 4 | Çanta, depo ve posta | Test açık | [47849957032](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/47849957032) |
+| 4 | Çanta, depo ve posta | İşlev/önceki kontrast 4/4, kayıt 2/2; işlem düğmeleri görsel kabul açık | [47852335800](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/47852335800), [47852335809](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/47852335809) |
 | 5 | Karakter ve ekipman | Sırada | — |
 | 6 | Demirci ve geliştirme | Sırada | — |
 | 7 | Pet, binek, kanat | Sırada | — |
@@ -33,3 +33,8 @@ Durum: kullanıcı karmaşık düzeni sadeleştirmeyi istedi. P0 açık; arayüz
 | 10 | Genel görsel ve regresyon denetimi | Sırada | — |
 
 Not: Arayüz kabulü içerik ve sunucu kabulü değildir. Boss 3–7 bölgeleri, kayıt güvenliği ve fiziksel Android testi açık; on kule portresi görüntülendi ancak sanat kalitesi ayrı madde. Yeni yamalar kabul edilen zincire eklenir. Üretim ZIP'i henüz birleştirilip teslim edilmedi.
+
+## 07.12.2026 — Son denetim
+- 393px artefakt 16073623721 ZIP SHA256 34cc2789ea1f219f07789916f49a7232b43fcd630cba83559e67cddfadffa8b0; CRC temiz, 7 gerçek ekran incelendi. R1 kontrastı 13.38:1, mücevher 10.24:1; ölçülen en düşük metin 8.57:1. Ancak eşya ayrıntısı işlem düğmelerinin yazısı düşük kontrastlı ve eski test bu düğmeleri ölçmüyordu.
+- RED testi 8acbb3d22e0e8ccbc38af48c010e55d52f471870, düğme CSS düzeltmesi b238b427026cb56b65bb06d6bb9a8533b59b6ea5; yeni test ve ekran kanıtı açık. Onaylanmış sistem 3/10; otomatik testten geçen 4/10 (önceki aday). Tam HTML/ZIP yedeği ve fiziksel Android kabulü açık.
+- C01/C02 ayrı P0 uyumluluk adayında 360/412px testleri başarılı [47852782619](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/47852782619); güncel arayüz zinciriyle entegrasyon ve füzyon native ACK kesinti testi ayrı açık. Ekonomi bütçe RED 2/2, 10.000 altın ve 10.000 toz senaryosu ile 20.200 eşik kontrolü başarılı [47852699559](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/47852699559); genel ekonomi denge kabulü değildir.
