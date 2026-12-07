@@ -36,6 +36,7 @@ jobs:
             qa/P0-T01-XP-Loss
             qa/P0-T01-XP-Drop
             qa/P0-T01-Mail-Ack
+            qa/P0-T01-Depot-Ack
             qa/UI-REF-01-XP-Duzen
             qa/P0-Gorev-Kayit-Regresyon
             qa/G01-Etkinlik-Takvimi
@@ -84,13 +85,15 @@ jobs:
           echo '58ef55232f308921c4f563f4f6e617f0161b8c19d98e3da7104c0d3d68e04f1f  /tmp/km-timeout/drop.html' | sha256sum -c -
           python3 qa/P0-T01-Mail-Ack/patch.py /tmp/km-timeout/drop.html /tmp/km-timeout/mail.html
           sha256sum /tmp/km-timeout/mail.html | tee /tmp/km-timeout/evidence/mail.sha256
-      - name: Build reference UI pilot on verified mailbox baseline
+      - name: Build reference UI V2 on verified depot baseline
         run: |
           echo '86f567f090bec9244e61ceea677dbd107736bd126767568105d782b8e45875d9  /tmp/km-timeout/mail.html' | sha256sum -c -
-          python3 qa/UI-REF-01-XP-Duzen/patch.py /tmp/km-timeout/mail.html /tmp/km-timeout/ui.html
+          python3 qa/P0-T01-Depot-Ack/patch.py /tmp/km-timeout/mail.html /tmp/km-timeout/depot.html
+          echo 'c5cbe86ae4bcc9673f4169e057c0ddd74594a2a3fa97bb21ab183273a9d792cc  /tmp/km-timeout/depot.html' | sha256sum -c -
+          python3 qa/UI-REF-01-XP-Duzen/patch_v2.py /tmp/km-timeout/depot.html /tmp/km-timeout/ui.html
       - name: Compare before and after UI and actual controls
         run: |
-          timeout 240 python3 -u qa/UI-REF-01-XP-Duzen/browser.py /tmp/km-timeout/mail.html /tmp/km-timeout/ui.html /tmp/km-timeout/evidence/ui ${{ matrix.width }}
+          timeout 360 python3 -u qa/UI-REF-01-XP-Duzen/browser_v2.py /tmp/km-timeout/depot.html /tmp/km-timeout/ui.html /tmp/km-timeout/evidence/ui ${{ matrix.width }}
       - name: Preserve screenshot evidence
         if: always()
         uses: actions/upload-artifact@v4
