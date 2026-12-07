@@ -1,0 +1,87 @@
+name: P0 combined XP combat resume and natural defeat regression
+on:
+  push:
+    branches: [handoff/claude-v30-20261207]
+    paths:
+      - '.github/workflows/p0-xp-combined-regression.yml'
+      - 'qa/P0-XP-Mucadele-Devam/**'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        width: [360, 393]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            qa/P0-Q01-Gate-Safe-Wait
+            qa/P0-T01-Durable-Queue
+            qa/P0-T01-Durable-Handoff
+            qa/P0-T01-Native-Checkpoint
+            qa/P0-T01-Native-Timeout
+            qa/P0-T01-Battle-Native
+            qa/P0-T01-Mark-Retry
+            qa/P0-T01-Reward-Ack
+            qa/P0-T01-Boss-Ack
+            qa/P0-T01-XP-Terminal
+            qa/P0-T01-XP-Loss
+            qa/P0-XP-Mucadele-Devam
+            qa/G01-Etkinlik-Takvimi
+            releases/P0-V30a-Yoldas-Gelisim
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reconstruct exact source and patches
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/km-timeout/evidence
+          cd releases/P0-V30a-Yoldas-Gelisim
+          cat Kirik_Muhur_P0_V30a_TEST.zip.part00 Kirik_Muhur_P0_V30a_TEST.zip.part01 > /tmp/km-timeout/source.zip
+          echo 'eabc32594f27ea62fc496649d474568c8905393546678d0da6b2d9606d682466  /tmp/km-timeout/source.zip' | sha256sum -c -
+          unzip -t /tmp/km-timeout/source.zip
+          unzip -p /tmp/km-timeout/source.zip index.html > /tmp/km-timeout/source.html
+          cd ../..
+          python3 qa/P0-Q01-Gate-Safe-Wait/patch_gate_wait.py /tmp/km-timeout/source.html /tmp/km-timeout/safe.html
+          python3 qa/P0-T01-Durable-Queue/patch.py /tmp/km-timeout/safe.html /tmp/km-timeout/queue.html
+          python3 qa/P0-T01-Durable-Handoff/patch.py /tmp/km-timeout/queue.html /tmp/km-timeout/handoff.html
+          python3 qa/P0-T01-Native-Checkpoint/patch.py /tmp/km-timeout/handoff.html /tmp/km-timeout/before.html
+          python3 qa/P0-T01-Native-Timeout/patch.py /tmp/km-timeout/before.html /tmp/km-timeout/timeout.html
+          python3 qa/P0-T01-Battle-Native/patch.py /tmp/km-timeout/timeout.html /tmp/km-timeout/battle.html
+          python3 qa/P0-T01-Mark-Retry/patch.py /tmp/km-timeout/battle.html /tmp/km-timeout/before.html
+          python3 qa/P0-T01-Reward-Ack/patch.py /tmp/km-timeout/before.html /tmp/km-timeout/reward.html
+          python3 qa/P0-T01-Boss-Ack/patch.py /tmp/km-timeout/reward.html /tmp/km-timeout/after.html
+      - name: Install Chromium
+        run: |
+          python3 -m pip install --user playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Build guarded XP candidate
+        run: |
+          python3 qa/P0-T01-XP-Terminal/patch.py /tmp/km-timeout/after.html /tmp/km-timeout/xp.html
+          sha256sum /tmp/km-timeout/xp.html | tee /tmp/km-timeout/evidence/candidate.sha256
+          mkdir -p /tmp/km-timeout/evidence/red /tmp/km-timeout/evidence/green
+      - name: Build guarded loss candidate
+        run: |
+          python3 qa/P0-T01-XP-Loss/patch.py /tmp/km-timeout/xp.html /tmp/km-timeout/loss.html
+          sha256sum /tmp/km-timeout/loss.html | tee /tmp/km-timeout/evidence/loss.sha256
+      - name: Combined legacy combat resume acceptance
+        env:
+          WIDTH: ${{ matrix.width }}
+        run: |
+          set -euo pipefail
+          export CHROME="$(python3 -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
+          mkdir -p /tmp/km-timeout/evidence/legacy
+          timeout 1200 python3 qa/P0-XP-Mucadele-Devam/test_resume.py /tmp/km-timeout/loss.html qa/G01-Etkinlik-Takvimi/seed.json "$WIDTH" /tmp/km-timeout/evidence/legacy 2>&1 | tee /tmp/km-timeout/evidence/legacy/run.log
+          python3 -c 'import json; d=json.load(open("/tmp/km-timeout/evidence/legacy/sonuc.json")); assert d["passed"] is True and len(d["checks"])==17 and all(c[1] is True for c in d["checks"]) and not d["errors"]'
+      - name: Preserve evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: xp-combined-regression-${{ matrix.width }}
+          path: /tmp/km-timeout/evidence
+          retention-days: 30
