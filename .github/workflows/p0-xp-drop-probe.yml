@@ -68,9 +68,24 @@ jobs:
         run: |
           python3 qa/P0-T01-XP-Loss/patch.py /tmp/km-timeout/xp.html /tmp/km-timeout/loss.html
           sha256sum /tmp/km-timeout/loss.html | tee /tmp/km-timeout/evidence/loss.sha256
-      - name: Audit interrupted XP abandon on exact candidate
+      - name: Build native abandon candidate
         run: |
-          python3 qa/P0-T01-XP-Drop/probe.py /tmp/km-timeout/loss.html /tmp/km-timeout/evidence/drop ${{ matrix.width }}
+          python3 qa/P0-T01-XP-Drop/patch.py /tmp/km-timeout/loss.html /tmp/km-timeout/drop.html
+          sha256sum /tmp/km-timeout/drop.html | tee /tmp/km-timeout/evidence/drop.sha256
+      - name: XP abandon RED GREEN
+        run: |
+          set +e
+          python3 qa/P0-T01-XP-Drop/probe.py /tmp/km-timeout/loss.html /tmp/km-timeout/evidence/red ${{ matrix.width }}
+          rc=$?
+          set -e
+          test "$rc" -eq 1
+          python3 -c 'import json;d=json.load(open("/tmp/km-timeout/evidence/red/result.json"));assert d["safe"] is False and d["returned"] is True and d["resume"] is False and d["after"]["aborts"]>0 and not d.get("exception") and not d["errors"]'
+          python3 qa/P0-T01-XP-Drop/probe.py /tmp/km-timeout/drop.html /tmp/km-timeout/evidence/green ${{ matrix.width }} drop candidate
+          python3 -c 'import json;d=json.load(open("/tmp/km-timeout/evidence/green/result.json"));assert d["passed"] is True and d["retry_passed"] is True and not d["errors"]'
+      - name: XP victory and loss regression
+        run: |
+          python3 qa/P0-T01-XP-Terminal/probe.py /tmp/km-timeout/drop.html /tmp/km-timeout/evidence/victory ${{ matrix.width }} candidate
+          python3 qa/P0-T01-XP-Loss/RED.py /tmp/km-timeout/drop.html /tmp/km-timeout/evidence/loss ${{ matrix.width }} lost candidate
       - name: Preserve evidence
         if: always()
         uses: actions/upload-artifact@v4
