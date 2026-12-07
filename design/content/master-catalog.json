@@ -1,0 +1,358 @@
+{
+  "version": 1,
+  "status": "design_candidate_not_runtime",
+  "requiredFields": [
+    "id",
+    "unlock",
+    "requirements",
+    "items",
+    "source",
+    "dropCount",
+    "dropProbability",
+    "dailyRights",
+    "cost",
+    "output",
+    "statDelta",
+    "powerDelta",
+    "duration",
+    "ui",
+    "security",
+    "acceptance"
+  ],
+  "systems": [
+    {
+      "id": "M01",
+      "name": "Hesap ve kayıt",
+      "content": "Kimlik, karakter, oturum, sunucu saati",
+      "inputs": "Yetkilendirme ve kayıt makbuzu",
+      "outputs": "Oturum ve veri erişimi",
+      "status": "needs_itemized_catalog"
+    },
+    {
+      "id": "M02",
+      "name": "Envanter ve posta",
+      "content": "Eşya kimliği, yuva, adet, kapasite, bağlılık",
+      "inputs": "Çanta/depo/posta transferi",
+      "outputs": "Tek teslim",
+      "status": "needs_itemized_catalog"
+    },
+    {
+      "id": "M03",
+      "name": "Ekipman",
+      "content": "R1–24, 10 yuva, yıldız, kalite, nitelik, set, mücevher",
+      "inputs": "Güçlendirme, füzyon, taş takma",
+      "outputs": "ATK, DEF, HP, diğer gerçek statlar",
+      "status": "needs_itemized_catalog"
+    },
+    {
+      "id": "M04",
+      "name": "Dünya ve XP",
+      "content": "Bölge, görev, NPC, yaratık, seviye, beceri",
+      "inputs": "XP, görev şartı, av ve iksir",
+      "outputs": "XP, altın, görev ödülü",
+      "status": "needs_itemized_catalog"
+    },
+    {
+      "id": "M05",
+      "name": "Boss ve zindan",
+      "content": "Boss ailesi, HP, saldırı, süre, hak, giriş, havuz",
+      "inputs": "Giriş altını/bilet, mücadele",
+      "outputs": "Ekipman, set parçaları, kaynaklar",
+      "status": "needs_itemized_catalog"
+    },
+    {
+      "id": "M06",
+      "name": "İleri gelişim",
+      "content": "Pet, binek, kanat, kader, meridyen, ruh, iç zırh, Peri",
+      "inputs": "Öz, rün, aşama, beceri",
+      "outputs": "Gerçek pasif/aktif nitelikler",
+      "status": "needs_itemized_catalog"
+    },
+    {
+      "id": "M07",
+      "name": "Ekonomi",
+      "content": "Mağaza, sandık, üretim, günlük, haftalık, pazar",
+      "inputs": "Para ve malzeme tüketimi",
+      "outputs": "Ürün ve ödül, tek makbuz",
+      "status": "needs_itemized_catalog"
+    },
+    {
+      "id": "M08",
+      "name": "Lonca ve sosyal",
+      "content": "Üye, rol, depo, kasa, katkı, sefer, mağaza",
+      "inputs": "Ortak fon ve kişisel katkı",
+      "outputs": "Lonca XP, kişisel ve ortak ödül",
+      "status": "needs_itemized_catalog"
+    },
+    {
+      "id": "M09",
+      "name": "Çoklu savaş",
+      "content": "Takım, kamp, arena, vadi, kale, çapraz sunucu",
+      "inputs": "Kayıt, eşleşme, hak, katkı",
+      "outputs": "Onur, savaş nişanı, iç zırh",
+      "status": "needs_itemized_catalog"
+    },
+    {
+      "id": "M10",
+      "name": "Denge",
+      "content": "XP eğrisi, güç eğrisi, kaynak ve süre",
+      "inputs": "30/90/180/365/730 günlük simülasyon",
+      "outputs": "Tamamlanma süresi ve kaynak dengesi",
+      "status": "needs_itemized_catalog"
+    },
+    {
+      "id": "M11",
+      "name": "Görsel",
+      "content": "Ekran yerleşimi, model, animasyon, efekt",
+      "inputs": "Referans ve cihaz performansı",
+      "outputs": "Görsel kabul",
+      "status": "needs_itemized_catalog"
+    }
+  ],
+  "firstContent": {
+    "id": "M03.EQ04.SET",
+    "sourceSystem": "M05.SET_BOSS",
+    "sourceName": "Mühür Vadisi",
+    "sourceNameStatus": "candidate",
+    "slots": [
+      "weapon",
+      "helm",
+      "chest",
+      "legs",
+      "gloves",
+      "boots",
+      "necklace",
+      "talisman",
+      "ring",
+      "earring"
+    ],
+    "types": [
+      "normal",
+      "xp",
+      "unique"
+    ],
+    "recipes": {
+      "normal": {
+        "input": "slot_rank_normal_fragment",
+        "output": "slot_rank_normal_set_stone",
+        "outputCount": 1
+      },
+      "xp": {
+        "input": "slot_rank_xp_fragment",
+        "output": "slot_rank_xp_set_stone",
+        "outputCount": 1
+      },
+      "unique": {
+        "inputs": [
+          "slot_rank_normal_set_stone",
+          "slot_rank_unique_fragment"
+        ],
+        "output": "slot_rank_unique_set_stone",
+        "outputCount": 1
+      }
+    },
+    "ranks": [
+      {
+        "rank": 5,
+        "normalFragments": 16,
+        "xpFragments": 16,
+        "uniqueFragments": 5,
+        "normalCostStatus": "user_fixed",
+        "uniqueCostStatus": "balance_candidate"
+      },
+      {
+        "rank": 6,
+        "normalFragments": 24,
+        "xpFragments": 24,
+        "uniqueFragments": 5,
+        "normalCostStatus": "user_fixed",
+        "uniqueCostStatus": "balance_candidate"
+      },
+      {
+        "rank": 7,
+        "normalFragments": 90,
+        "xpFragments": 90,
+        "uniqueFragments": 15,
+        "normalCostStatus": "user_fixed",
+        "uniqueCostStatus": "balance_candidate"
+      },
+      {
+        "rank": 8,
+        "normalFragments": 180,
+        "xpFragments": 180,
+        "uniqueFragments": 30,
+        "normalCostStatus": "user_fixed",
+        "uniqueCostStatus": "balance_candidate"
+      },
+      {
+        "rank": 9,
+        "normalFragments": 360,
+        "xpFragments": 360,
+        "uniqueFragments": 60,
+        "normalCostStatus": "user_fixed",
+        "uniqueCostStatus": "balance_candidate"
+      },
+      {
+        "rank": 10,
+        "normalFragments": 720,
+        "xpFragments": 720,
+        "uniqueFragments": 120,
+        "normalCostStatus": "balance_candidate",
+        "uniqueCostStatus": "balance_candidate"
+      },
+      {
+        "rank": 11,
+        "normalFragments": 1080,
+        "xpFragments": 1080,
+        "uniqueFragments": 180,
+        "normalCostStatus": "balance_candidate",
+        "uniqueCostStatus": "balance_candidate"
+      },
+      {
+        "rank": 12,
+        "normalFragments": 1440,
+        "xpFragments": 1440,
+        "uniqueFragments": 240,
+        "normalCostStatus": "balance_candidate",
+        "uniqueCostStatus": "balance_candidate"
+      },
+      {
+        "rank": 13,
+        "normalFragments": 1800,
+        "xpFragments": 1800,
+        "uniqueFragments": 300,
+        "normalCostStatus": "balance_candidate",
+        "uniqueCostStatus": "balance_candidate"
+      },
+      {
+        "rank": 14,
+        "normalFragments": 2160,
+        "xpFragments": 2160,
+        "uniqueFragments": 360,
+        "normalCostStatus": "balance_candidate",
+        "uniqueCostStatus": "balance_candidate"
+      },
+      {
+        "rank": 15,
+        "normalFragments": 2520,
+        "xpFragments": 2520,
+        "uniqueFragments": 420,
+        "normalCostStatus": "balance_candidate",
+        "uniqueCostStatus": "balance_candidate"
+      },
+      {
+        "rank": 16,
+        "normalFragments": 2880,
+        "xpFragments": 2880,
+        "uniqueFragments": 480,
+        "normalCostStatus": "balance_candidate",
+        "uniqueCostStatus": "balance_candidate"
+      },
+      {
+        "rank": 17,
+        "normalFragments": 3240,
+        "xpFragments": 3240,
+        "uniqueFragments": 540,
+        "normalCostStatus": "balance_candidate",
+        "uniqueCostStatus": "balance_candidate"
+      },
+      {
+        "rank": 18,
+        "normalFragments": 3600,
+        "xpFragments": 3600,
+        "uniqueFragments": 600,
+        "normalCostStatus": "balance_candidate",
+        "uniqueCostStatus": "balance_candidate"
+      },
+      {
+        "rank": 19,
+        "normalFragments": 3960,
+        "xpFragments": 3960,
+        "uniqueFragments": 660,
+        "normalCostStatus": "balance_candidate",
+        "uniqueCostStatus": "balance_candidate"
+      },
+      {
+        "rank": 20,
+        "normalFragments": 4320,
+        "xpFragments": 4320,
+        "uniqueFragments": 720,
+        "normalCostStatus": "balance_candidate",
+        "uniqueCostStatus": "balance_candidate"
+      },
+      {
+        "rank": 21,
+        "normalFragments": 4680,
+        "xpFragments": 4680,
+        "uniqueFragments": 780,
+        "normalCostStatus": "balance_candidate",
+        "uniqueCostStatus": "balance_candidate"
+      },
+      {
+        "rank": 22,
+        "normalFragments": 5040,
+        "xpFragments": 5040,
+        "uniqueFragments": 840,
+        "normalCostStatus": "balance_candidate",
+        "uniqueCostStatus": "balance_candidate"
+      },
+      {
+        "rank": 23,
+        "normalFragments": 5400,
+        "xpFragments": 5400,
+        "uniqueFragments": 900,
+        "normalCostStatus": "balance_candidate",
+        "uniqueCostStatus": "balance_candidate"
+      },
+      {
+        "rank": 24,
+        "normalFragments": 5760,
+        "xpFragments": 5760,
+        "uniqueFragments": 960,
+        "normalCostStatus": "balance_candidate",
+        "uniqueCostStatus": "balance_candidate"
+      }
+    ],
+    "activation": {
+      "count": 5,
+      "eligibleSlotRule": null,
+      "normalEffects": [
+        "ATK",
+        "DEF"
+      ],
+      "xpEffect": null,
+      "uniqueEffects": [
+        "ATK",
+        "combatPower"
+      ],
+      "statValues": null
+    },
+    "sourceBalance": {
+      "bossLevelByRank": null,
+      "bossHP": null,
+      "bossAttack": null,
+      "dropCount": null,
+      "dropProbability": null,
+      "dailyRights": null
+    },
+    "powerCalculation": {
+      "rule": "derive from actual combat stats; do not separately add duplicate power",
+      "formula": null
+    },
+    "security": [
+      "atomic consumption",
+      "same slot and rank",
+      "unique requires existing normal stone",
+      "idempotent receipt",
+      "no duplicate set bonus"
+    ],
+    "open": [
+      "exact five-piece membership",
+      "XP effect",
+      "ATK/DEF magnitudes",
+      "boss HP and damage",
+      "drop yields and rights",
+      "normal-to-unique transfer compatibility"
+    ]
+  }
+}
