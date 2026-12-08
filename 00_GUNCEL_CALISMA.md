@@ -154,3 +154,5 @@ Her yeni gerçek geliştirmede bu dosyada yalnız aktif durum, kanıt, yeni comm
 - V30a P0-T01 Otomatik Beceri: aç/kapat ve öncelik yalnız kalıcı yazım onayından sonra değişir. RED 360px; GREEN 360/412px; [kanıt ve tam ZIP](qa/P0-T01-Auto-Native/RAPOR.md). Sırada `km3159Claim` kalıcı ödül denetimi. Fiziksel Android ve P0 genel kabul açık.
 
 - V30a P0-T01 günlük kule ödülü: kayıt iptalinde ödül hakkı ve eşya korunur; boş çanta/dolu çanta → posta 360/412px, [rapor ve tam ZIP](qa/P0-T01-Tower-Daily/RAPOR.md). Sırada `km3142Claim` gelişim ödülü. Fiziksel Android ve P0 genel kabul açık.
+
+- V30a P0-T01 gelişim ödülü: +90 altın, +8 ruh tozu ve makbuz tek yazım. 360/412 RED/GREEN ve yeniden açma; [rapor ve tam ZIP](qa/P0-T01-Growth-Reward/RAPOR.md). Sırada `km3135Change` terfi/yetenek kaydı. Fiziksel Android ve P0 genel kabul açık.

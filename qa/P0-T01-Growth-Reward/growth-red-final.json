@@ -1,0 +1,45 @@
+{
+  "width": 360,
+  "passed": false,
+  "before": {
+    "native": {
+      "gold": 1950,
+      "dust": 124,
+      "receipt": 0
+    },
+    "cache": {
+      "gold": 1950,
+      "dust": 124,
+      "receipt": 0
+    },
+    "ram": {
+      "gold": 1950,
+      "dust": 124,
+      "receipt": 0
+    },
+    "text": "Ödülü al",
+    "disabled": false,
+    "abort": 0
+  },
+  "abort": {
+    "native": {
+      "gold": 1950,
+      "dust": 124,
+      "receipt": 0
+    },
+    "cache": {
+      "gold": 2040,
+      "dust": 132,
+      "receipt": 1
+    },
+    "ram": {
+      "gold": 2040,
+      "dust": 132,
+      "receipt": 1
+    },
+    "text": "Ödül alındı",
+    "disabled": true,
+    "abort": 1
+  },
+  "errors": []
+}
