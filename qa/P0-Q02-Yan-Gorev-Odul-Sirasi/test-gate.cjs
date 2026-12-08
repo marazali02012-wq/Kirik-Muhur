@@ -1,0 +1,15 @@
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const input=fs.readFileSync(process.argv[2],'utf8');
+const fn=input.match(/function kmP0HoldStoryForTrackedReward\([\s\S]*?\n\}/)[0];
+const vm=require('node:vm');
+const run=(r,ids,at)=>vm.runInNewContext(fn+'; kmP0HoldStoryForTrackedReward(at)',{km325RewardQueue:r,state:{questRewards:ids},at});
+const id='side327-lamp',r={id,kind:'sidequest',trackAckUntil:4500};
+assert.equal(run([r],[id],0),true);
+assert.equal(run([r],[],0),false);
+assert.equal(run([r],[id],4499),true);
+assert.equal(run([r],[id],4500),false);
+assert.equal(run([{...r,trackAckUntil:0}],[id],1),false);
+assert.equal(run([{...r,kind:'mission'}],[id],1),false);
+assert.equal(run([],[id],1),false);
+console.log('7/7: tracked, receipt, timeout and main/untracked isolation');

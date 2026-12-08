@@ -17,6 +17,8 @@ Aktif dal: `handoff/claude-v30-20261207`. Son QA geliştirme commit: [9b43b10](h
 | 10 | Savaş Vadisi, kuşatma, lonca ve sunucular arası savaş | BEKLİYOR |
 
 ## Şu an yapılacak tek iş
+**Güncel V30a P0 yan görev adayı (08.12):** Fener Yağı tesliminde ödül penceresi ana hikâye tekrar başlamadan açılıyor; kalıcı onay şartı korundu. 320/412 doğal, 320 durdur/aç/devam, 360 ana görev ve Node 7/7. [Önce/sonra, testler ve tam ZIP](qa/P0-Q02-Yan-Gorev-Odul-Sirasi/RAPOR.md). Sırada Şifalı Yosun ve uzun kayıt gecikmesi. Fiziksel Android açık.
+
 320×568 temiz profilde kadın İzci ile doğal Kül Lordu dahil **16/16**; 14,0 dk, gün atlama ve oyuncu gücü enjeksiyonu yok. Tek boss, tek ödül, son yeniden açma 4.381 altın. [Rapor](qa/P0-Kopru-Kul-Lordu/DOGAL-IZCI.md). Fiziksel Android ve P0 genel kabulü açık.
 
 Kül Lordu: güncel V30a köprü adayında 360/412 px kontrollü denetim 2/2; tek boss, 60 ganimet + 260 görev altını, iki yeniden açılışta çift ödeme yok. [Rapor ve gerçek oyun kareleri](qa/P0-Kopru-Kul-Lordu/RAPOR.md). Doğal zorluk ve fiziksel Android açık.

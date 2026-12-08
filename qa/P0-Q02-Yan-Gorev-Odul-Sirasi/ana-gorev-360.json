@@ -1,0 +1,47 @@
+{
+ "width": 360,
+ "missions": [
+  {
+   "mission": 0,
+   "sec": 17.0,
+   "lv": 2,
+   "coins": 133,
+   "receipt": 1
+  }
+ ],
+ "reloads": [],
+ "actions": [],
+ "errors": [],
+ "fails": [],
+ "xp_runs": [],
+ "days": [],
+ "end": {
+  "cls": "guardian",
+  "gen": "m",
+  "m": 1,
+  "ph": "ready",
+  "zone": "village",
+  "lv": 2,
+  "xp": 45,
+  "c": 133,
+  "rc": [
+   "mission-0"
+  ],
+  "auto": false,
+  "intro": false,
+  "train": false,
+  "paused": true,
+  "mode": "game",
+  "hp": 199,
+  "modal": true,
+  "title": "✦ GÖREV TAMAMLANDI",
+  "rw": true,
+  "trainBtn": null,
+  "track": "▶ GÖREVE BAŞLA",
+  "manual": false
+ },
+ "wall_min": 0.3,
+ "classId": "guardian",
+ "gender": "m",
+ "passed": true
+}

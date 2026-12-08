@@ -1,0 +1,194 @@
+{
+  "source": "ed7c93505ee5e4d79262cb1ceafc99262084c24c2c5838731ef2abf03502a16f",
+  "width": 412,
+  "trace": [
+    {
+      "m": 0,
+      "p": "ready",
+      "zone": "village",
+      "mode": "game",
+      "x": 562,
+      "y": 545,
+      "lv": 1,
+      "gold": 45,
+      "xp": 0,
+      "mat": 3,
+      "sq": null,
+      "side": "lamp",
+      "route": "sq-lamp",
+      "receipt": 0,
+      "reward": null,
+      "modal": false
+    },
+    {
+      "m": 0,
+      "p": "ready",
+      "zone": "village",
+      "mode": "game",
+      "x": 744,
+      "y": 480,
+      "lv": 1,
+      "gold": 45,
+      "xp": 0,
+      "mat": 3,
+      "sq": {
+        "st": "active",
+        "n": 0
+      },
+      "side": "lamp",
+      "route": "sq-lamp",
+      "receipt": 0,
+      "reward": null,
+      "modal": false
+    },
+    {
+      "m": 0,
+      "p": "ready",
+      "zone": "village",
+      "mode": "game",
+      "x": 349,
+      "y": 694,
+      "lv": 1,
+      "gold": 45,
+      "xp": 0,
+      "mat": 3,
+      "sq": {
+        "st": "active",
+        "n": 1
+      },
+      "side": "lamp",
+      "route": "sq-lamp",
+      "receipt": 0,
+      "reward": null,
+      "modal": false
+    },
+    {
+      "m": 0,
+      "p": "ready",
+      "zone": "village",
+      "mode": "game",
+      "x": 1102,
+      "y": 808,
+      "lv": 1,
+      "gold": 45,
+      "xp": 0,
+      "mat": 3,
+      "sq": {
+        "st": "active",
+        "n": 2
+      },
+      "side": "lamp",
+      "route": "sq-lamp",
+      "receipt": 0,
+      "reward": null,
+      "modal": false
+    },
+    {
+      "m": 0,
+      "p": "ready",
+      "zone": "village",
+      "mode": "game",
+      "x": 839,
+      "y": 507,
+      "lv": 1,
+      "gold": 95,
+      "xp": 60,
+      "mat": 4,
+      "sq": {
+        "st": "done",
+        "n": 2
+      },
+      "side": null,
+      "route": null,
+      "receipt": 1,
+      "reward": "side327-lamp",
+      "modal": true
+    }
+  ],
+  "errors": [],
+  "start": {
+    "m": 0,
+    "p": "ready",
+    "zone": "village",
+    "mode": "game",
+    "x": 523,
+    "y": 561,
+    "lv": 1,
+    "gold": 45,
+    "xp": 0,
+    "mat": 3,
+    "sq": null,
+    "side": null,
+    "route": null,
+    "receipt": 0,
+    "reward": null,
+    "modal": false
+  },
+  "paid": {
+    "m": 0,
+    "p": "ready",
+    "zone": "village",
+    "mode": "game",
+    "x": 839,
+    "y": 507,
+    "lv": 1,
+    "gold": 95,
+    "xp": 60,
+    "mat": 4,
+    "sq": {
+      "st": "done",
+      "n": 2
+    },
+    "side": null,
+    "route": null,
+    "receipt": 1,
+    "reward": "side327-lamp",
+    "modal": true
+  },
+  "native_confirmed": true,
+  "reopen": [
+    {
+      "m": 0,
+      "p": "ready",
+      "zone": "village",
+      "mode": "game",
+      "x": 839,
+      "y": 507,
+      "lv": 1,
+      "gold": 95,
+      "xp": 60,
+      "mat": 4,
+      "sq": {
+        "st": "done",
+        "n": 2
+      },
+      "side": null,
+      "route": null,
+      "receipt": 1,
+      "reward": null,
+      "modal": false
+    },
+    {
+      "m": 0,
+      "p": "travel",
+      "zone": "village",
+      "mode": "game",
+      "x": 846,
+      "y": 510,
+      "lv": 1,
+      "gold": 95,
+      "xp": 60,
+      "mat": 4,
+      "sq": {
+        "st": "done",
+        "n": 2
+      },
+      "side": null,
+      "route": null,
+      "receipt": 1,
+      "reward": null,
+      "modal": false
+    }
+  ],
+  "pass": true
+}
