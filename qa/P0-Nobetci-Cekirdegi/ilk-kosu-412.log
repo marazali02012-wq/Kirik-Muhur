@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/shared/km-p0-natural/core-test/test-core.py", line 40, in <module>
+    else: raise RuntimeError(('Third main quest did not complete',read()))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: ('Third main quest did not complete', {'m': 2, 'p': 'hunt', 'zone': 'village', 'mode': 'game', 'x': 869, 'y': 521, 'lv': 3, 'gold': 348, 'xp': 86, 'mat': 13, 'sq': None, 'side': None, 'route': None, 'receipt': 0, 'reward': None, 'modal': False})
