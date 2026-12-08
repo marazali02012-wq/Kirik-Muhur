@@ -1,0 +1,943 @@
+{
+  "red2": {
+    "samples": [
+      {
+        "pos": [
+          553,
+          605
+        ],
+        "v": [
+          700,
+          660
+        ],
+        "hp": 210,
+        "d": 156.95222202950808,
+        "kills": 0,
+        "phase": "hunt",
+        "nav": 0.75,
+        "move": null,
+        "path": [],
+        "auto": true,
+        "battle": true
+      },
+      {
+        "pos": [
+          553,
+          605
+        ],
+        "v": [
+          700,
+          660
+        ],
+        "hp": 210,
+        "d": 156.95222202950808,
+        "kills": 0,
+        "phase": "hunt",
+        "nav": 0.75,
+        "move": null,
+        "path": [],
+        "auto": true,
+        "battle": true
+      },
+      {
+        "pos": [
+          553,
+          605
+        ],
+        "v": [
+          700,
+          660
+        ],
+        "hp": 210,
+        "d": 156.95222202950808,
+        "kills": 0,
+        "phase": "hunt",
+        "nav": 0.75,
+        "move": null,
+        "path": [],
+        "auto": true,
+        "battle": true
+      }
+    ],
+    "errors": [],
+    "width": 412,
+    "start": {
+      "name": "DİKENLİ TEHDİT",
+      "enemy": "thorn1",
+      "range": 76,
+      "gate": null,
+      "d": 156.95222202950808,
+      "aim": {
+        "x": 660.8505064755008,
+        "y": 645.3522303139629
+      },
+      "aimBlocked": true,
+      "walkable": {
+        "x": 563.4450680413399,
+        "y": 608.9080186549231
+      },
+      "toEnemy": [
+        {
+          "x": 693,
+          "y": 567
+        },
+        {
+          "x": 693,
+          "y": 651
+        }
+      ],
+      "toAim": [
+        {
+          "x": 563.4450680413399,
+          "y": 608.9080186549231
+        }
+      ]
+    },
+    "passed": false
+  },
+  "green360": {
+    "samples": [
+      {
+        "pos": [
+          575.631585899059,
+          597.0118629257697
+        ],
+        "v": [
+          700,
+          660
+        ],
+        "hp": 210,
+        "d": 139.40949694359117,
+        "kills": 0,
+        "phase": "hunt",
+        "nav": 0.5667000000000005,
+        "move": {
+          "x": 700,
+          "y": 660
+        },
+        "path": [
+          {
+            "x": 693,
+            "y": 567
+          },
+          {
+            "x": 693,
+            "y": 651
+          }
+        ],
+        "auto": true,
+        "battle": true
+      },
+      {
+        "pos": [
+          682.5369370409993,
+          607.0788810797313
+        ],
+        "v": [
+          700,
+          660
+        ],
+        "hp": 114,
+        "d": 55.727940888599505,
+        "kills": 0,
+        "phase": "hunt",
+        "nav": 0.10009999999999994,
+        "move": null,
+        "path": [],
+        "auto": true,
+        "battle": true
+      },
+      {
+        "pos": [
+          682.5369370409993,
+          607.0788810797313
+        ],
+        "v": [
+          700,
+          660
+        ],
+        "hp": 0,
+        "d": 55.727940888599505,
+        "kills": 1,
+        "phase": "hunt",
+        "nav": 0,
+        "move": null,
+        "path": [],
+        "auto": true,
+        "battle": true
+      }
+    ],
+    "errors": [],
+    "width": 360,
+    "start": {
+      "name": "DİKENLİ TEHDİT",
+      "enemy": "thorn1",
+      "range": 76,
+      "gate": null,
+      "d": 156.95222202950808,
+      "aim": {
+        "x": 660.8505064755008,
+        "y": 645.3522303139629
+      },
+      "aimBlocked": true,
+      "walkable": {
+        "x": 563.4450680413399,
+        "y": 608.9080186549231
+      },
+      "toEnemy": [
+        {
+          "x": 693,
+          "y": 567
+        },
+        {
+          "x": 693,
+          "y": 651
+        }
+      ],
+      "toAim": [
+        {
+          "x": 563.4450680413399,
+          "y": 608.9080186549231
+        }
+      ]
+    },
+    "passed": true
+  },
+  "green412": {
+    "samples": [
+      {
+        "pos": [
+          573.103705724868,
+          597.6069648343231
+        ],
+        "v": [
+          700,
+          660
+        ],
+        "hp": 210,
+        "d": 141.40565879039744,
+        "kills": 0,
+        "phase": "hunt",
+        "nav": 0.5832999999999992,
+        "move": {
+          "x": 700,
+          "y": 660
+        },
+        "path": [
+          {
+            "x": 693,
+            "y": 567
+          },
+          {
+            "x": 693,
+            "y": 651
+          }
+        ],
+        "auto": true,
+        "battle": true
+      },
+      {
+        "pos": [
+          681.3423508690666,
+          607.8675775658292
+        ],
+        "v": [
+          700,
+          660
+        ],
+        "hp": 114,
+        "d": 55.370545779754224,
+        "kills": 0,
+        "phase": "hunt",
+        "nav": 0.09999999999999955,
+        "move": null,
+        "path": [],
+        "auto": true,
+        "battle": true
+      },
+      {
+        "pos": [
+          681.3423508690666,
+          607.8675775658292
+        ],
+        "v": [
+          700,
+          660
+        ],
+        "hp": 0,
+        "d": 55.370545779754224,
+        "kills": 1,
+        "phase": "hunt",
+        "nav": 0,
+        "move": null,
+        "path": [],
+        "auto": true,
+        "battle": true
+      }
+    ],
+    "errors": [],
+    "width": 412,
+    "start": {
+      "name": "DİKENLİ TEHDİT",
+      "enemy": "thorn1",
+      "range": 76,
+      "gate": null,
+      "d": 156.95222202950808,
+      "aim": {
+        "x": 660.8505064755008,
+        "y": 645.3522303139629
+      },
+      "aimBlocked": true,
+      "walkable": {
+        "x": 563.4450680413399,
+        "y": 608.9080186549231
+      },
+      "toEnemy": [
+        {
+          "x": 693,
+          "y": 567
+        },
+        {
+          "x": 693,
+          "y": 651
+        }
+      ],
+      "toAim": [
+        {
+          "x": 563.4450680413399,
+          "y": 608.9080186549231
+        }
+      ]
+    },
+    "passed": true
+  },
+  "reverse": {
+    "samples": [
+      {
+        "pos": [
+          690.5736580907129,
+          645.9690572495625
+        ],
+        "v": [
+          553,
+          605
+        ],
+        "hp": 210,
+        "d": 143.54433131398227,
+        "kills": 0,
+        "phase": "hunt",
+        "nav": 0.7,
+        "move": {
+          "x": 553,
+          "y": 605
+        },
+        "path": [
+          {
+            "x": 693,
+            "y": 567
+          },
+          {
+            "x": 567,
+            "y": 567
+          },
+          {
+            "x": 567,
+            "y": 609
+          },
+          {
+            "x": 553,
+            "y": 605
+          }
+        ],
+        "auto": true,
+        "battle": true
+      },
+      {
+        "pos": [
+          572.7377635422635,
+          593.3442344595227
+        ],
+        "v": [
+          553,
+          605
+        ],
+        "hp": 114,
+        "d": 22.92239472622533,
+        "kills": 0,
+        "phase": "hunt",
+        "nav": 0,
+        "move": null,
+        "path": [],
+        "auto": true,
+        "battle": true
+      },
+      {
+        "pos": [
+          595.9455412655198,
+          590.351066714821
+        ],
+        "v": [
+          1040,
+          680
+        ],
+        "hp": 288,
+        "d": 453.01356884881795,
+        "kills": 1,
+        "phase": "hunt",
+        "nav": 0.6166999999999988,
+        "move": {
+          "x": 998.9007934929166,
+          "y": 672.3779776641555
+        },
+        "path": [
+          {
+            "x": 777,
+            "y": 567
+          },
+          {
+            "x": 987,
+            "y": 693
+          },
+          {
+            "x": 998.9007934929166,
+            "y": 672.3779776641555
+          }
+        ],
+        "auto": true,
+        "battle": true
+      }
+    ],
+    "errors": [],
+    "width": 412,
+    "start": {
+      "name": "DİKENLİ TEHDİT",
+      "enemy": "thorn1",
+      "range": 76,
+      "gate": null,
+      "d": 156.95222202950808,
+      "aim": {
+        "x": 592.1494935244992,
+        "y": 619.6477696860371
+      },
+      "aimBlocked": true,
+      "walkable": {
+        "x": 674.5694798918662,
+        "y": 650.4851795513785
+      },
+      "toEnemy": [
+        {
+          "x": 693,
+          "y": 567
+        },
+        {
+          "x": 567,
+          "y": 567
+        },
+        {
+          "x": 567,
+          "y": 609
+        },
+        {
+          "x": 553,
+          "y": 605
+        }
+      ],
+      "toAim": [
+        {
+          "x": 674.5694798918662,
+          "y": 650.4851795513785
+        }
+      ]
+    },
+    "passed": true
+  },
+  "same-bank": {
+    "samples": [
+      {
+        "pos": [
+          733.5611272766569,
+          656.0772708377932
+        ],
+        "v": [
+          810,
+          650
+        ],
+        "hp": 210,
+        "d": 76.68007879528648,
+        "kills": 0,
+        "phase": "hunt",
+        "nav": 0.5499999999999998,
+        "move": {
+          "x": 768.37166396965,
+          "y": 653.7843941845773
+        },
+        "path": [
+          {
+            "x": 777,
+            "y": 651
+          }
+        ],
+        "auto": true,
+        "battle": true
+      },
+      {
+        "pos": [
+          761.9625798611961,
+          652.7576205357042
+        ],
+        "v": [
+          810,
+          650
+        ],
+        "hp": 18,
+        "d": 48.116506571143546,
+        "kills": 0,
+        "phase": "hunt",
+        "nav": 0,
+        "move": null,
+        "path": [],
+        "auto": true,
+        "battle": true
+      },
+      {
+        "pos": [
+          800.3689240374526,
+          659.6256457522392
+        ],
+        "v": [
+          1022.471380457594,
+          678.393845251709
+        ],
+        "hp": 288,
+        "d": 222.89402517858727,
+        "kills": 1,
+        "phase": "hunt",
+        "nav": 0.516699999999999,
+        "move": {
+          "x": 997.3088339375821,
+          "y": 675.8170776255043
+        },
+        "path": [
+          {
+            "x": 987,
+            "y": 693
+          },
+          {
+            "x": 997.3088339375821,
+            "y": 675.8170776255043
+          }
+        ],
+        "auto": true,
+        "battle": true
+      }
+    ],
+    "errors": [],
+    "width": 412,
+    "start": {
+      "name": "DİKENLİ TEHDİT",
+      "enemy": "thorn1",
+      "range": 76,
+      "gate": null,
+      "d": 110.45361017187261,
+      "aim": {
+        "x": 768.37166396965,
+        "y": 653.7843941845773
+      },
+      "aimBlocked": false,
+      "walkable": {
+        "x": 768.37166396965,
+        "y": 653.7843941845773
+      },
+      "toEnemy": [
+        {
+          "x": 819,
+          "y": 651
+        }
+      ],
+      "toAim": [
+        {
+          "x": 777,
+          "y": 651
+        }
+      ]
+    },
+    "passed": true
+  },
+  "natural-360": {
+    "passed": true,
+    "end": {
+      "cls": "guardian",
+      "gen": "m",
+      "m": 15,
+      "ph": "ready",
+      "zone": "arena",
+      "lv": 11,
+      "xp": 636,
+      "c": 4046,
+      "rc": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "mission-10",
+        "mission-11",
+        "mission-12",
+        "lv335-10",
+        "mission-13",
+        "mission-14"
+      ],
+      "auto": false,
+      "intro": false,
+      "train": false,
+      "paused": true,
+      "mode": "game",
+      "hp": 331,
+      "modal": true,
+      "title": "✦ GÖREV TAMAMLANDI",
+      "rw": true,
+      "trainBtn": null,
+      "track": "▶ GÖREVE BAŞLA",
+      "manual": false
+    },
+    "missions": [
+      {
+        "mission": 0,
+        "sec": 16.8,
+        "lv": 2,
+        "coins": 133,
+        "receipt": 1
+      },
+      {
+        "mission": 1,
+        "sec": 36.7,
+        "lv": 3,
+        "coins": 348,
+        "receipt": 1
+      },
+      {
+        "mission": 2,
+        "sec": 18,
+        "lv": 3,
+        "coins": 426,
+        "receipt": 1
+      },
+      {
+        "mission": 3,
+        "sec": 33.6,
+        "lv": 4,
+        "coins": 601,
+        "receipt": 1
+      },
+      {
+        "mission": 4,
+        "sec": 14.2,
+        "lv": 4,
+        "coins": 697,
+        "receipt": 1
+      },
+      {
+        "mission": 5,
+        "sec": 17.9,
+        "lv": 5,
+        "coins": 965,
+        "receipt": 1
+      },
+      {
+        "mission": 6,
+        "sec": 10.8,
+        "lv": 5,
+        "coins": 1095,
+        "receipt": 1
+      },
+      {
+        "mission": 7,
+        "sec": 230.9,
+        "lv": 7,
+        "coins": 1585,
+        "receipt": 1
+      },
+      {
+        "mission": 8,
+        "sec": 8.3,
+        "lv": 7,
+        "coins": 1696,
+        "receipt": 1
+      },
+      {
+        "mission": 9,
+        "sec": 13.1,
+        "lv": 7,
+        "coins": 1861,
+        "receipt": 1
+      },
+      {
+        "mission": 10,
+        "sec": 212.6,
+        "lv": 9,
+        "coins": 2441,
+        "receipt": 1
+      },
+      {
+        "mission": 11,
+        "sec": 12.6,
+        "lv": 9,
+        "coins": 2643,
+        "receipt": 1
+      },
+      {
+        "mission": 12,
+        "sec": 9.9,
+        "lv": 9,
+        "coins": 2813,
+        "receipt": 1
+      },
+      {
+        "mission": 13,
+        "sec": 273.9,
+        "lv": 11,
+        "coins": 3841,
+        "receipt": 1
+      },
+      {
+        "mission": 14,
+        "sec": 19.3,
+        "lv": 11,
+        "coins": 4046,
+        "receipt": 1
+      }
+    ],
+    "reloads": [
+      {
+        "at": 3,
+        "diff": {}
+      },
+      {
+        "at": 6,
+        "diff": {}
+      },
+      {
+        "at": 9,
+        "diff": {}
+      },
+      {
+        "at": 12,
+        "diff": {}
+      }
+    ],
+    "fails": [],
+    "errors": [],
+    "wall_min": 15.5
+  },
+  "natural-412": {
+    "passed": false,
+    "end": {
+      "cls": "guardian",
+      "gen": "m",
+      "m": 13,
+      "ph": "hunt",
+      "zone": "forest",
+      "lv": 11,
+      "xp": 33,
+      "c": 3663,
+      "rc": [
+        "mission-0",
+        "side324-regions",
+        "mission-1",
+        "mission-2",
+        "side324-shadows",
+        "mission-3",
+        "mission-4",
+        "mission-5",
+        "lv335-5",
+        "mission-6",
+        "mission-7",
+        "mission-8",
+        "mission-9",
+        "mission-10",
+        "mission-11",
+        "mission-12",
+        "lv335-10"
+      ],
+      "auto": true,
+      "intro": false,
+      "train": false,
+      "paused": false,
+      "mode": "game",
+      "hp": 391,
+      "modal": false,
+      "title": "✦ SEVİYE ÖDÜLÜ",
+      "rw": false,
+      "trainBtn": null,
+      "track": "Ⅱ DURDUR",
+      "manual": false
+    },
+    "missions": [
+      {
+        "mission": 0,
+        "sec": 16.6,
+        "lv": 2,
+        "coins": 133,
+        "receipt": 1
+      },
+      {
+        "mission": 1,
+        "sec": 37,
+        "lv": 3,
+        "coins": 348,
+        "receipt": 1
+      },
+      {
+        "mission": 2,
+        "sec": 17.7,
+        "lv": 3,
+        "coins": 426,
+        "receipt": 1
+      },
+      {
+        "mission": 3,
+        "sec": 33.8,
+        "lv": 4,
+        "coins": 601,
+        "receipt": 1
+      },
+      {
+        "mission": 4,
+        "sec": 14.2,
+        "lv": 4,
+        "coins": 697,
+        "receipt": 1
+      },
+      {
+        "mission": 5,
+        "sec": 18,
+        "lv": 5,
+        "coins": 965,
+        "receipt": 1
+      },
+      {
+        "mission": 6,
+        "sec": 10.9,
+        "lv": 5,
+        "coins": 1095,
+        "receipt": 1
+      },
+      {
+        "mission": 7,
+        "sec": 237.1,
+        "lv": 7,
+        "coins": 1585,
+        "receipt": 1
+      },
+      {
+        "mission": 8,
+        "sec": 8.1,
+        "lv": 7,
+        "coins": 1696,
+        "receipt": 1
+      },
+      {
+        "mission": 9,
+        "sec": 13.2,
+        "lv": 7,
+        "coins": 1861,
+        "receipt": 1
+      },
+      {
+        "mission": 10,
+        "sec": 194.8,
+        "lv": 9,
+        "coins": 2441,
+        "receipt": 1
+      },
+      {
+        "mission": 11,
+        "sec": 11.9,
+        "lv": 9,
+        "coins": 2643,
+        "receipt": 1
+      },
+      {
+        "mission": 12,
+        "sec": 10.1,
+        "lv": 9,
+        "coins": 2813,
+        "receipt": 1
+      }
+    ],
+    "reloads": [
+      {
+        "at": 3,
+        "diff": {}
+      },
+      {
+        "at": 6,
+        "diff": {}
+      },
+      {
+        "at": 9,
+        "diff": {}
+      },
+      {
+        "at": 12,
+        "diff": {}
+      }
+    ],
+    "fails": [
+      {
+        "msg": "görev 5 dk içinde ilerlemedi",
+        "info": {
+          "cls": "guardian",
+          "gen": "m",
+          "m": 13,
+          "ph": "hunt",
+          "zone": "forest",
+          "lv": 11,
+          "xp": 33,
+          "c": 3663,
+          "rc": [
+            "mission-0",
+            "side324-regions",
+            "mission-1",
+            "mission-2",
+            "side324-shadows",
+            "mission-3",
+            "mission-4",
+            "mission-5",
+            "lv335-5",
+            "mission-6",
+            "mission-7",
+            "mission-8",
+            "mission-9",
+            "mission-10",
+            "mission-11",
+            "mission-12",
+            "lv335-10"
+          ],
+          "auto": true,
+          "intro": false,
+          "train": false,
+          "paused": false,
+          "mode": "game",
+          "hp": 391,
+          "modal": false,
+          "title": "✦ SEVİYE ÖDÜLÜ",
+          "rw": false,
+          "trainBtn": null,
+          "track": "Ⅱ DURDUR",
+          "manual": false
+        }
+      }
+    ],
+    "errors": [],
+    "wall_min": 15.4
+  }
+}

@@ -174,3 +174,5 @@ Her yeni gerçek geliştirmede bu dosyada yalnız aktif durum, kanıt, yeni comm
 - V30a P0 birleşik adayda görev 13 ölüm/dirilme: 360/412 gerçek tarayıcı kontrollü 2/2, yeniden açılışta görev/altın/makbuz korundu. [GitHub kanıtı](qa/P0-Q03-Fusion-Gorev13-Dirilme/RAPOR.md). Tam doğal zincir ve fiziksel Android açık.
 
 - V30a P0 HUD: uzun NPC bildirimi sağ dört simgeyi artık örtmüyor; 360 RED ve 320/360/393/412 GREEN. [Önce/sonra ve doğrulanmış tam test ZIP](qa/P0-HUD-Diyalog-Ikon/RAPOR.md). Yalnız CSS, fiziksel Android açık.
+
+- V30a P0 Dikenli Tehdit: [ilk tam koşu](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/47984596850) 360 PASS, 412 köprüde FAIL. Takılma kontrollü yeniden üretildi ve 4/4 kontrollü GREEN alındı. [Rapor, görsel, tam ZIP](qa/P0-Q03-Kopru-Takilma/RAPOR.md). Yeni adayda tam zincir ve fiziksel Android henüz açık.

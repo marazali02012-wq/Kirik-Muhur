@@ -1,0 +1,9 @@
+# V30a P0 — Dikenli Tehdit köprü takılması
+
+- Dal `handoff/claude-v30-20261207`, taban [HUD adayı](https://github.com/marazali02012-wq/Kirik-Muhur/commit/4c58297ba14b04f1d69207b017b9fd68446c7204), yalnız ana görev hedef yaklaşma yolu değişti. Menzil, düşman, denge ve harita aynı.
+- [İlk tam zincir](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/47984596850): 360 px temelden 15'e kadar geçti, 412 px görev indeksi 13'te 5 dakika bekleyip 0/2 ile kaldı. İki sonuç saklandı, bu önceki HTML'ye ait.
+- Kök: kurt karşı kıyıda 157 birim uzaktayken yaklaşma noktası su engeline denk geldi. `km325Walkable` hedefi aynı yakaya, 11 birim öteye çekti; `goTo` 27 birim içinde bunu varış saydı. Döngüde rota yok, karakter sabit. RED ekranı canlı hatadaki koordinatlarla aynı yakada bunu tekrar gösterdi.
+- ALT3: köprü çarpışmasını kaldırmak haritayı bozar; hedefi atlamak görevi değiştirebilir. Yalnız yaklaşma noktası su/engel yüzünden mevcut kıyıya çöküp hedef menzil dışında kaldığında, mevcut yol bulucu hedefin tarafına rota çizer.
+- TEST: 1 kontrollü RED, 4/4 GREEN (360/412 sol→sağ, 412 sağ→sol ve aynı kıyı). Köprüden geçip gerçek vuruşla görev 0/2→1/2. Başlangıç koordinatları ve durağan hedef kontrollü; refakatçi/otomatik beceri izole edildi. Tam görev veya Android sonucu sayılmaz. [Ekranlar](Kopru-Once-Sonra.webp) · [sonuçlar](sonuclar.json).
+- [Tam TEST ZIP](https://drive.google.com/file/d/1ysSRncW9pe82wDRzEB4mXl-QWaOXFqTx/view), 53211550 B, tek index.html, CRC32 `50545fa5`, ZIP SHA256 `dae761af8efac9061f56cbfb720f30a28cd03ed564dc5431a640a214a3a24152`, HTML SHA256 `b1235418ac5e30f4c4d3f908aead05298e3685c5ae1b503f848c4b99974f3b47`. Drive yedeği SHA ve boyutla doğrulandı. Ana dal, sunucu, yayın değişmedi.
+- Sırada: yeni SHA ile 360/412 temiz profilden tam zincir. Geri dönüş: köprü yamasını çıkarıp önceki HUD test adayına dön.

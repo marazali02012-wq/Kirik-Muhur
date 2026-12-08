@@ -1,4 +1,4 @@
-name: P0 Fusion candidate natural quest chain
+name: P0 bridge candidate natural quest chain
 on:
   workflow_dispatch:
   push:
@@ -74,8 +74,9 @@ jobs:
             cur="$next"
             n=$((n+1))
           done
-          mv "$cur" "$d/index.html"
-          echo "5c3e74f83f4eb9a062254fc4c30bd6399d2790b2bc09fb24972d3d9b018f2c80  $d/index.html" | sha256sum -c - | tee "$d/evidence/html-check.txt"
+          python3 qa/P0-HUD-Diyalog-Ikon/patch_dialogue_rail.py "$cur" "$d/dialogue.html"
+          python3 qa/P0-Q03-Kopru-Takilma/patch_bridge.py "$d/dialogue.html" "$d/index.html"
+          echo "b1235418ac5e30f4c4d3f908aead05298e3685c5ae1b503f848c4b99974f3b47  $d/index.html" | sha256sum -c - | tee "$d/evidence/html-check.txt"
       - name: Install Chromium test dependency
         run: |
           python3 -m pip install --user playwright
@@ -101,7 +102,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: fusion-natural-${{ matrix.width }}
+          name: bridge-natural-${{ matrix.width }}
           path: /tmp/km-natural/evidence/
           if-no-files-found: warn
           retention-days: 30
