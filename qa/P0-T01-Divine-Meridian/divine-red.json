@@ -1,0 +1,64 @@
+{
+  "case": "divine",
+  "width": 360,
+  "passed": false,
+  "before": {
+    "native": {
+      "lv": 4,
+      "node": 5,
+      "essence": 3,
+      "gold": 3000,
+      "dust": 200
+    },
+    "cache": {
+      "lv": 4,
+      "node": 5,
+      "essence": 3,
+      "gold": 3000,
+      "dust": 200
+    },
+    "ram": {
+      "lv": 4,
+      "node": 5,
+      "essence": 3,
+      "gold": 3000,
+      "dust": 200
+    },
+    "atk": 225,
+    "def": 88,
+    "maxHp": 1476,
+    "hp": 333,
+    "mp": 75,
+    "abort": 0
+  },
+  "abort": {
+    "native": {
+      "lv": 4,
+      "node": 5,
+      "essence": 3,
+      "gold": 3000,
+      "dust": 200
+    },
+    "cache": {
+      "lv": 5,
+      "node": 5,
+      "essence": 3,
+      "gold": 2280,
+      "dust": 152
+    },
+    "ram": {
+      "lv": 5,
+      "node": 5,
+      "essence": 3,
+      "gold": 2280,
+      "dust": 152
+    },
+    "atk": 228,
+    "def": 90,
+    "maxHp": 1491,
+    "hp": 333,
+    "mp": 75,
+    "abort": 1
+  },
+  "errors": []
+}

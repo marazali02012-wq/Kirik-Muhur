@@ -1,0 +1,64 @@
+{
+  "case": "meridian",
+  "width": 412,
+  "passed": false,
+  "before": {
+    "native": {
+      "lv": 4,
+      "node": 5,
+      "essence": 3,
+      "gold": 3000,
+      "dust": 200
+    },
+    "cache": {
+      "lv": 4,
+      "node": 5,
+      "essence": 3,
+      "gold": 3000,
+      "dust": 200
+    },
+    "ram": {
+      "lv": 4,
+      "node": 5,
+      "essence": 3,
+      "gold": 3000,
+      "dust": 200
+    },
+    "atk": 225,
+    "def": 88,
+    "maxHp": 1476,
+    "hp": 333,
+    "mp": 75,
+    "abort": 0
+  },
+  "abort": {
+    "native": {
+      "lv": 4,
+      "node": 5,
+      "essence": 3,
+      "gold": 3000,
+      "dust": 200
+    },
+    "cache": {
+      "lv": 4,
+      "node": 6,
+      "essence": 0,
+      "gold": 3000,
+      "dust": 200
+    },
+    "ram": {
+      "lv": 4,
+      "node": 6,
+      "essence": 0,
+      "gold": 3000,
+      "dust": 200
+    },
+    "atk": 235,
+    "def": 88,
+    "maxHp": 1476,
+    "hp": 333,
+    "mp": 75,
+    "abort": 1
+  },
+  "errors": []
+}
