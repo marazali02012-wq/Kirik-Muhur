@@ -17,6 +17,8 @@ Aktif dal: `handoff/claude-v30-20261207`. Son QA geliştirme commit: [9b43b10](h
 | 10 | Savaş Vadisi, kuşatma, lonca ve sunucular arası savaş | BEKLİYOR |
 
 ## Şu an yapılacak tek iş
+Kül Lordu doğal 16. görev: [47995423561 sayılı koşu](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/47995423561) sürüyor. 320 px temiz kadın İzci profili, oyun verisine ve güce elle dokunmadan. İlk beş yeniden açılma (3/6/9/12/15), son teslimden sonra bir kez daha açılış; boss kimliği, canlı örnekler, son nefes ve tek ödül doğrulanacak. Kontrollü Kül Lordu denetimi bu koşunun yerine geçmez.
+
 Kül Lordu: güncel V30a köprü adayında 360/412 px kontrollü denetim 2/2; tek boss, 60 ganimet + 260 görev altını, iki yeniden açılışta çift ödeme yok. [Rapor ve gerçek oyun kareleri](qa/P0-Kopru-Kul-Lordu/RAPOR.md). Doğal zorluk ve fiziksel Android açık.
 
 320×568 kadın İzci, temiz tarayıcı profili: ilk 3 görev **3/3**, her ödül bir kez; Sv3, 426 altın, hata yok. [JSON](qa/P0-Kopru-Tam-Zincir/izci-320-ilk-uc.json) · [Gerçek oyun karesi](qa/P0-Kopru-Tam-Zincir/izci-320-ilk-uc.jpg). Bu kısa koşuda yeniden açılış yok; tam CI sürüyor. Oyun dosyası değişmedi, aynı V30a köprü adayı.
