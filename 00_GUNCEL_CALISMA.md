@@ -178,3 +178,5 @@ Her yeni gerçek geliştirmede bu dosyada yalnız aktif durum, kanıt, yeni comm
 - V30a P0 Dikenli Tehdit: [ilk tam koşu](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/47984596850) 360 PASS, 412 köprüde FAIL. Takılma kontrollü yeniden üretildi ve 4/4 kontrollü GREEN alındı. [Rapor, görsel, tam ZIP](qa/P0-Q03-Kopru-Takilma/RAPOR.md). Yeni adayda tam zincir ve fiziksel Android henüz açık.
 
 - Dikenli Tehdit köprü adayı: 360/412 kontrollü görev 0→2, Otacı Lin'e teslim, tek ödül ve yeniden açılış geçti. [Kanıt](qa/P0-Q03-Kopru-Takilma/RAPOR.md). [Temiz profilden tam zincir](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/47987466439) ayrı ve açık; oyun SHA değişmedi.
+
+- Köprü test adayında 393 px kontrollü dolu çanta/ödül postası ve atomik yan görev 2/2 geçti. [Rapor ve ekranlar](qa/P0-Q02-Kopru-Posta-Odul/RAPOR.md). IndexedDB iptali gözlendi; oyun SHA değişmedi.

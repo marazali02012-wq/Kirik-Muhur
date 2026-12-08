@@ -1,0 +1,7 @@
+# P0 • Köprü adayında ödül postası ve yan görev kaydı
+
+- Aktif dal `handoff/claude-v30-20261207`, aday HTML SHA `b1235418ac5e30f4c4d3f908aead05298e3685c5ae1b503f848c4b99974f3b47`. Gerçek Chromium 142, 393×852. **Kontrollü 2/2**, oyun değişmedi.
+- 54/54 çanta: seviye ödülü postaya yönlendi, doluyken alınamadı. Yer açınca tarayıcının gerçek IndexedDB yazımı iptal edildi: eşya postada kaldı, kalıcı kayıt, tarayıcı önbelleği ve oyun durumu değişmedi. Normal alımda eşya bir kez çantaya geçti; yeniden açılış ve ikinci alımı önleme doğrulandı. [JSON](posta.json).
+- Eski posta testi, önbelleğe yazma iptalini kalıcı kayıt iptali saydığı için önce başarısızdı. Güncel kodda IndexedDB yazımı önce onaylanır; bundan dolayı test doğru kayıt katmanında tekrarlandı, test beklentileri gevşetilmedi. Eski test ilk olarak `reject==... and p.evaluate(R)==freed` satırında başarısız oldu.
+- Yan görev: reddedilen teslimde 2500 altın/Sv9 ve görev durumu korundu. Geçerli teslimde 2850 altın/Sv10, yan görev ödülü önce, seviye ödülü sonra ve birer kez. İki tekrar reddedildi. [JSON](yan-gorev.json) · [gerçek oyun ekranları](Odul-Posta.webp). Sayfa hatası yok.
+- [Aynı test ZIP](https://drive.google.com/file/d/1ysSRncW9pe82wDRzEB4mXl-QWaOXFqTx/view): 53211550 B, CRC32 `50545fa5`, SHA256 `dae761af8efac9061f56cbfb720f30a28cd03ed564dc5431a640a214a3a24152`. [Temiz profilden tam görev zinciri](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/47987466439) ve fiziksel Android ayrı. Canlı/ana dal değişmedi.

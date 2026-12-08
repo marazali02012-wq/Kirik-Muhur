@@ -1,0 +1,235 @@
+{
+  "before": {
+    "lv": 9,
+    "xp": 974,
+    "gold": 2500,
+    "mat": 3,
+    "hero": "guardian",
+    "gearSeq": 0,
+    "inventory": [
+      "sword",
+      "armor",
+      "boots"
+    ],
+    "depot": [],
+    "mail": [],
+    "sq": {
+      "st": "active",
+      "n": 2
+    },
+    "receipts": [
+      "mission-0",
+      "mission-1",
+      "mission-2",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "mission-10",
+      "mission-11",
+      "mission-12",
+      "mission-13",
+      "mission-14",
+      "mission-15",
+      "lv335-5"
+    ],
+    "open": false,
+    "queued": [],
+    "shown": [],
+    "active": null
+  },
+  "rejected": {
+    "ok": false,
+    "attempts": 1,
+    "saveUnchanged": true
+  },
+  "afterRejected": {
+    "lv": 9,
+    "xp": 974,
+    "gold": 2500,
+    "mat": 3,
+    "hero": "guardian",
+    "gearSeq": 0,
+    "inventory": [
+      "sword",
+      "armor",
+      "boots"
+    ],
+    "depot": [],
+    "mail": [],
+    "sq": {
+      "st": "active",
+      "n": 2
+    },
+    "receipts": [
+      "mission-0",
+      "mission-1",
+      "mission-2",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "mission-10",
+      "mission-11",
+      "mission-12",
+      "mission-13",
+      "mission-14",
+      "mission-15",
+      "lv335-5"
+    ],
+    "open": false,
+    "queued": [],
+    "shown": [],
+    "active": null
+  },
+  "sidePopup": {
+    "lv": 10,
+    "xp": 55,
+    "gold": 2850,
+    "mat": 12,
+    "hero": "guardian",
+    "gearSeq": 1,
+    "inventory": [
+      "sword",
+      "armor",
+      "boots",
+      "g1"
+    ],
+    "depot": [],
+    "mail": [],
+    "sq": {
+      "st": "done",
+      "n": 2
+    },
+    "receipts": [
+      "mission-0",
+      "mission-1",
+      "mission-2",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "mission-10",
+      "mission-11",
+      "mission-12",
+      "mission-13",
+      "mission-14",
+      "mission-15",
+      "lv335-5",
+      "side327-lamp",
+      "lv335-10"
+    ],
+    "open": true,
+    "queued": [
+      "lv335-10"
+    ],
+    "shown": [
+      "side327-lamp"
+    ],
+    "active": "side327-lamp"
+  },
+  "levelPopup": {
+    "lv": 10,
+    "xp": 55,
+    "gold": 2850,
+    "mat": 12,
+    "hero": "guardian",
+    "gearSeq": 1,
+    "inventory": [
+      "sword",
+      "armor",
+      "boots",
+      "g1"
+    ],
+    "depot": [],
+    "mail": [],
+    "sq": {
+      "st": "done",
+      "n": 2
+    },
+    "receipts": [
+      "mission-0",
+      "mission-1",
+      "mission-2",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "mission-10",
+      "mission-11",
+      "mission-12",
+      "mission-13",
+      "mission-14",
+      "mission-15",
+      "lv335-5",
+      "side327-lamp",
+      "lv335-10"
+    ],
+    "open": true,
+    "queued": [],
+    "shown": [
+      "side327-lamp",
+      "lv335-10"
+    ],
+    "active": "lv335-10"
+  },
+  "reload": {
+    "lv": 10,
+    "xp": 55,
+    "gold": 2850,
+    "mat": 12,
+    "hero": "guardian",
+    "gearSeq": 1,
+    "inventory": [
+      "sword",
+      "armor",
+      "boots",
+      "g1"
+    ],
+    "depot": [],
+    "mail": [],
+    "sq": {
+      "st": "done",
+      "n": 2
+    },
+    "receipts": [
+      "mission-0",
+      "mission-1",
+      "mission-2",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "mission-10",
+      "mission-11",
+      "mission-12",
+      "mission-13",
+      "mission-14",
+      "mission-15",
+      "lv335-5",
+      "side327-lamp",
+      "lv335-10"
+    ],
+    "open": false,
+    "queued": [],
+    "shown": [],
+    "active": null
+  },
+  "blockedDuplicate": 2,
+  "pageErrors": []
+}
