@@ -1,2 +1,5 @@
 # P0 Gece Otu
 Aynı V30a adayının gerçek 320×568/412×915 dokunmatik tarayıcı testi. Beş doğal ana görev, Şifalı Yosun açıkken Gece Otu seçimi, üç gerçek toplama noktası, Otacı teslimi, +100 altın/+180 XP/+3 toz ve iki yeniden açılış. Tek makbuz, Şifalı Yosun sayacı ve ödülü etkilenmemeli. Durum enjekte edilmez. Oyun değişmedi; fiziksel Android açık. CI sonucu tamamlanmadan kabul verilmez.
+
+## İlk RED ve yeni denetim
+48123042656 iki işte de ilk üç ana görev ve makbuz ilerledi; iki genişlikte durum görev indeksi 3, hazır, Sv3 ve 426 altındayken test süresi doldu. Gece Otu açılmadı; bu çıktı Gece Otu'nun hatalı olduğunu göstermiyor. Aynı HTML'nin üçüncü indeksinde Sv4 gelişim kapısı var. Test yalnız BAŞLA/DEVAM seçiyordu, GELİŞİM düğmesini ve normal GELİŞİM AVI BAŞLAT seçeneğini kullanmıyordu. Düzeltme yalnız testte gerçek HUD hareketini ve doğal avı ekler, seviyeyi/sayacı enjekte etmez; bağlam ve son ekran arıza kanıtı olarak kaydedilir. Önceki RED korunur. Yeni koşu iki genişlikten sonuçlanmadan Gece Otu geçti sayılmaz.

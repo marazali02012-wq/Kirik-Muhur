@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright,TimeoutError
 src=Path(sys.argv[1]).resolve(); w=int(sys.argv[2]); out=Path(sys.argv[3]); out.mkdir(parents=True,exist_ok=True)
 R={'source':hashlib.sha256(src.read_bytes()).hexdigest(),'width':w,'trace':[],'errors':[]}
 assert R['source']=='ed7c93505ee5e4d79262cb1ceafc99262084c24c2c5838731ef2abf03502a16f'
-READ="""()=>({m:state.missionIndex,p:state.questPhase,zone:state.zone,mode:state.mode,x:Math.round(state.player.x),y:Math.round(state.player.y),lv:state.level,totalXp:KM29_CUM[state.level]+state.xp,gold:state.coins,xp:state.xp,mat:state.materials,sq:state.sq?.forestHerbs||null,side:state.km3125Side,route:state.mapRoute?.id||null,lampSq:state.sq?.moss||null,lampStatus:km327Status(KM327_SIDE.find(q=>q.id==='moss')),lampReceipt:state.questRewards.filter(x=>x==='side327-moss').length,receipt:state.questRewards.filter(x=>x==='side327-forestHerbs').length,reward:km325RewardOpen ? window.__km325LastReward?.id : null,modal:!$('modal').classList.contains('hidden')})"""
+READ="""()=>({m:state.missionIndex,p:state.questPhase,zone:state.zone,mode:state.mode,x:Math.round(state.player.x),y:Math.round(state.player.y),lv:state.level,totalXp:KM29_CUM[state.level]+state.xp,gold:state.coins,xp:state.xp,mat:state.materials,sq:state.sq?.forestHerbs||null,side:state.km3125Side,route:state.mapRoute?.id||null,lampSq:state.sq?.moss||null,lampStatus:km327Status(KM327_SIDE.find(q=>q.id==='moss')),lampReceipt:state.questRewards.filter(x=>x==='side327-moss').length,receipt:state.questRewards.filter(x=>x==='side327-forestHerbs').length,reward:km325RewardOpen ? window.__km325LastReward?.id : null,track:($('trackBtn')?.textContent||'').trim(),training:!!state.km3130Train,trainButton:($('km3139Train')?.textContent||'').trim(),modalTitle:($('modalBody')?.querySelector('h1,h2')?.textContent||'').trim(),modal:!$('modal').classList.contains('hidden')})"""
 with sync_playwright() as play:
  b=play.chromium.launch(executable_path=os.environ['CHROME'],args=['--no-sandbox'])
  c=b.new_context(viewport={'width':w,'height':568 if w==320 else 915},has_touch=True,is_mobile=True,offline=True)
@@ -27,9 +27,9 @@ with sync_playwright() as play:
   opening=time.monotonic()
   last=None; last_action=0; changed=0
   while time.monotonic()-opening<560:
-   d=read(); now=time.monotonic(); sig=(d['m'],d['p'],d['zone'],d['x']//30,d['y']//30,d['modal'],d['reward'])
+   d=read(); now=time.monotonic(); sig=(d['m'],d['p'],d['zone'],d['x']//30,d['y']//30,d['track'],d['training'],d['trainButton'],d['modal'],d['reward'])
    if sig!=last:
-    if last is None or sig[:3]!=last[:3] or sig[-2:]!=last[-2:]:
+    if last is None or sig[:3]!=last[:3] or sig[-5:]!=last[-5:]:
      R.setdefault('unlock_trace',[]).append(d);dump();print('UNLOCK',d,flush=True)
     changed=now;last=sig
    if d['mode']=='dead' and p.locator('#respawn').is_visible():
@@ -37,10 +37,16 @@ with sync_playwright() as play:
    elif p.locator('#km325RewardOk').is_visible():
     R['before_unlock_panels'].append(d['reward']);p.locator('#km325RewardOk').tap()
    elif d['m']>=5 and not d['modal']:break
-   elif not d['modal'] and now-changed>3 and now-last_action>3 and not p.evaluate('kmP0QuestRunning()') and p.locator('#trackBtn').is_visible() and any(t in p.locator('#trackBtn').inner_text() for t in ('BAŞLA','DEVAM')):
+   elif d['modal'] and d['trainButton']=='GELİŞİM AVI BAŞLAT' and now-last_action>2:
+    R.setdefault('gate_actions',[]).append({'m':d['m'],'lv':d['lv'],'action':d['trainButton']});dump()
+    p.locator('#km3139Train').tap();last_action=now
+   elif not d['modal'] and now-changed>3 and now-last_action>3 and not d['training'] and not p.evaluate('kmP0QuestRunning()') and p.locator('#trackBtn').is_visible() and any(t in d['track'] for t in ('BAŞLA','DEVAM','GELİŞİM')):
+    R.setdefault('gate_actions',[]).append({'m':d['m'],'lv':d['lv'],'action':d['track']});dump()
     p.locator('#trackBtn').tap();last_action=now
    p.wait_for_timeout(220)
-  else: raise RuntimeError(('Fifth main quest did not complete',read()))
+  else:
+   p.screenshot(path=str(out/'unlock-stuck.jpg'),quality=85)
+   raise RuntimeError(('Fifth main quest did not complete',read()))
   assert p.evaluate("['mission-0','mission-1','mission-2','mission-3','mission-4'].every(id=>state.questRewards.filter(x=>x===id).length===1)")
   p.wait_for_function("!km325RewardOpen && state.missionIndex===5",timeout=10000)
   # A level-up receipt may already be queued after the second quest.
