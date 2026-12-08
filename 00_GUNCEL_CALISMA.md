@@ -162,3 +162,5 @@ Her yeni gerçek geliştirmede bu dosyada yalnız aktif durum, kanıt, yeni comm
 - V30a P0-T01 kader eritme ve Çifte Yankı: malzemeler yalnız kalıcı onay sonrası değişir, çift üretim engelli, 360/412px [kanıt ve tam ZIP](qa/P0-T01-Fate-Craft/RAPOR.md). Sırada `km3148Upgrade` İlahi Mühür. Fiziksel Android ve P0 genel kabul açık.
 
 - V30a P0-T01 ortak kayıt grubu: İlahi Mühür ve Meridyen aynı kalıcı onay yolunu kullanıyor; iki eski RED, dört yeni 360/412 GREEN, [kanıt ve tam ZIP](qa/P0-T01-Divine-Meridian/RAPOR.md). Sırada ruh donanımı, şekil ve gizleme kayıtları. Fiziksel Android ve P0 genel kabul açık.
+
+- V30a P0 ortak kayıt: ruh donanımı yükseltme/kuşanma ve kanat şekli/gizleme 4 ayrı RED/GREEN, İlahi Mühür/Meridyen 2 regresyon. [Kanıt ve tam ZIP](qa/P0-T01-Spirit-Wing-Settings/RAPOR.md). Sırada kader taşı ve mücevher kayıtları. Fiziksel Android ve P0 genel kabul açık.

@@ -1,0 +1,86 @@
+{
+  "case": "equip",
+  "width": 412,
+  "passed": false,
+  "before": {
+    "native": {
+      "lv": 1,
+      "worn": false,
+      "fragments": 8,
+      "shape": "base",
+      "hidden": false,
+      "wing": "feather",
+      "gold": 3000,
+      "dust": 200
+    },
+    "cache": {
+      "lv": 1,
+      "worn": false,
+      "fragments": 8,
+      "shape": "base",
+      "hidden": false,
+      "wing": "feather",
+      "gold": 3000,
+      "dust": 200
+    },
+    "ram": {
+      "lv": 1,
+      "worn": false,
+      "fragments": 8,
+      "shape": "base",
+      "hidden": false,
+      "wing": "feather",
+      "gold": 3000,
+      "dust": 200
+    },
+    "atk": 215,
+    "def": 75,
+    "maxHp": 1365,
+    "hp": 334,
+    "mp": 76,
+    "label": "KUŞAN",
+    "aria": null,
+    "abort": 0
+  },
+  "abort": {
+    "native": {
+      "lv": 1,
+      "worn": false,
+      "fragments": 8,
+      "shape": "base",
+      "hidden": false,
+      "wing": "feather",
+      "gold": 3000,
+      "dust": 200
+    },
+    "cache": {
+      "lv": 1,
+      "worn": true,
+      "fragments": 8,
+      "shape": "base",
+      "hidden": false,
+      "wing": "feather",
+      "gold": 3000,
+      "dust": 200
+    },
+    "ram": {
+      "lv": 1,
+      "worn": true,
+      "fragments": 8,
+      "shape": "base",
+      "hidden": false,
+      "wing": "feather",
+      "gold": 3000,
+      "dust": 200
+    },
+    "atk": 223,
+    "def": 75,
+    "maxHp": 1365,
+    "hp": 334,
+    "mp": 76,
+    "label": "ÇIKAR",
+    "aria": null,
+    "abort": 1
+  },
+  "errors": []
+}

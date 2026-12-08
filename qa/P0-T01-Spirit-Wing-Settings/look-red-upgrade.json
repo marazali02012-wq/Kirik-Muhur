@@ -1,0 +1,86 @@
+{
+  "case": "upgrade",
+  "width": 360,
+  "passed": false,
+  "before": {
+    "native": {
+      "lv": 1,
+      "worn": false,
+      "fragments": 8,
+      "shape": "base",
+      "hidden": false,
+      "wing": "feather",
+      "gold": 3000,
+      "dust": 200
+    },
+    "cache": {
+      "lv": 1,
+      "worn": false,
+      "fragments": 8,
+      "shape": "base",
+      "hidden": false,
+      "wing": "feather",
+      "gold": 3000,
+      "dust": 200
+    },
+    "ram": {
+      "lv": 1,
+      "worn": false,
+      "fragments": 8,
+      "shape": "base",
+      "hidden": false,
+      "wing": "feather",
+      "gold": 3000,
+      "dust": 200
+    },
+    "atk": 215,
+    "def": 75,
+    "maxHp": 1365,
+    "hp": 334,
+    "mp": 76,
+    "label": "YÜKSELT",
+    "aria": null,
+    "abort": 0
+  },
+  "abort": {
+    "native": {
+      "lv": 1,
+      "worn": false,
+      "fragments": 8,
+      "shape": "base",
+      "hidden": false,
+      "wing": "feather",
+      "gold": 3000,
+      "dust": 200
+    },
+    "cache": {
+      "lv": 2,
+      "worn": false,
+      "fragments": 7,
+      "shape": "base",
+      "hidden": false,
+      "wing": "feather",
+      "gold": 2900,
+      "dust": 195
+    },
+    "ram": {
+      "lv": 2,
+      "worn": false,
+      "fragments": 7,
+      "shape": "base",
+      "hidden": false,
+      "wing": "feather",
+      "gold": 2900,
+      "dust": 195
+    },
+    "atk": 215,
+    "def": 75,
+    "maxHp": 1365,
+    "hp": 334,
+    "mp": 76,
+    "label": "YÜKSELT",
+    "aria": null,
+    "abort": 1
+  },
+  "errors": []
+}
