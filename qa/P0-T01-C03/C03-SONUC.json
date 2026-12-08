@@ -1,0 +1,220 @@
+{
+  "two2-abort-360": {
+    "width": 360,
+    "mode": "abort",
+    "errors": [],
+    "passed": true,
+    "gate": {
+      "owner": true,
+      "pending": true,
+      "costume": false,
+      "coins": 2000
+    },
+    "newOwner": {
+      "owner": true,
+      "game": "game",
+      "local": [
+        2000,
+        100,
+        false
+      ],
+      "native": [
+        2000,
+        100,
+        false
+      ],
+      "memory": [
+        2000,
+        100,
+        false
+      ]
+    },
+    "oldOwner": {
+      "owner": false,
+      "game": "select",
+      "local": [
+        2000,
+        100,
+        false
+      ],
+      "native": [
+        2000,
+        100,
+        false
+      ],
+      "memory": [
+        2000,
+        100,
+        false
+      ]
+    }
+  },
+  "two2-abort-412": {
+    "width": 412,
+    "mode": "abort",
+    "errors": [],
+    "passed": true,
+    "gate": {
+      "owner": true,
+      "pending": true,
+      "costume": false,
+      "coins": 2000
+    },
+    "newOwner": {
+      "owner": true,
+      "game": "game",
+      "local": [
+        2000,
+        100,
+        false
+      ],
+      "native": [
+        2000,
+        100,
+        false
+      ],
+      "memory": [
+        2000,
+        100,
+        false
+      ]
+    },
+    "oldOwner": {
+      "owner": false,
+      "game": "select",
+      "local": [
+        2000,
+        100,
+        false
+      ],
+      "native": [
+        2000,
+        100,
+        false
+      ],
+      "memory": [
+        2000,
+        100,
+        false
+      ]
+    }
+  },
+  "two2-commit-360": {
+    "width": 360,
+    "mode": "commit",
+    "errors": [],
+    "passed": true,
+    "gate": {
+      "owner": true,
+      "pending": true,
+      "costume": false,
+      "coins": 2000
+    },
+    "newOwner": {
+      "owner": true,
+      "game": "game",
+      "local": [
+        1900,
+        92,
+        true
+      ],
+      "native": [
+        1900,
+        92,
+        true
+      ],
+      "memory": [
+        1900,
+        92,
+        true
+      ]
+    },
+    "oldOwner": {
+      "owner": false,
+      "game": "select",
+      "local": [
+        1900,
+        92,
+        true
+      ],
+      "native": [
+        1900,
+        92,
+        true
+      ],
+      "memory": [
+        1900,
+        92,
+        true
+      ]
+    }
+  },
+  "two2-commit-412": {
+    "width": 412,
+    "mode": "commit",
+    "errors": [],
+    "passed": true,
+    "gate": {
+      "owner": true,
+      "pending": true,
+      "costume": false,
+      "coins": 2000
+    },
+    "newOwner": {
+      "owner": true,
+      "game": "game",
+      "local": [
+        1900,
+        92,
+        true
+      ],
+      "native": [
+        1900,
+        92,
+        true
+      ],
+      "memory": [
+        1900,
+        92,
+        true
+      ]
+    },
+    "oldOwner": {
+      "owner": false,
+      "game": "select",
+      "local": [
+        1900,
+        92,
+        true
+      ],
+      "native": [
+        1900,
+        92,
+        true
+      ],
+      "memory": [
+        1900,
+        92,
+        true
+      ]
+    }
+  },
+  "fixture1-abort-360": {
+    "width": 360,
+    "mode": "abort",
+    "errors": [
+      "Failed to execute 'abort' on 'IDBTransaction': The transaction has finished."
+    ],
+    "passed": false,
+    "exception": "Page.wait_for_function: Timeout 30000ms exceeded."
+  },
+  "fixture1-abort-412": {
+    "width": 412,
+    "mode": "abort",
+    "errors": [
+      "Failed to execute 'abort' on 'IDBTransaction': The transaction has finished."
+    ],
+    "passed": false,
+    "exception": "Page.wait_for_function: Timeout 30000ms exceeded."
+  }
+}
