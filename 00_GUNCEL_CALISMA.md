@@ -145,3 +145,8 @@ Her yeni gerçek geliştirmede bu dosyada yalnız aktif durum, kanıt, yeni comm
 - V30a P0 Kor Yazması TEST · `handoff/claude-v30-20261207`. Kalıcı kayıt reddinde kitap/bonus yok. Chromium 360/412: 1 RED, 2 GREEN; koşul, tekrar, geri ve gerçek yeniden açma. [Rapor ve ekranlar](qa/P0-T01-Book-Native/RAPOR.md).
 - [Tam TEST ZIP](https://drive.google.com/file/d/1BxfARRMXtNNvu1fwXfq7p6XyRJihUS0A/view) • 53257464 B • SHA256 `5c9cc7c2f5576ae9f381ad69985ff0d7f83f746df8654a55f15574c5a919228f` • HTML SHA256 `9e9c5b693bcf35f6be9bf1b39f83f57c30a3e7f9917fd00528ee7e2d095412f6` • CRC32 `f9fd4c6d`.
 - Sırada: Mühür Yankısı `km193Learn` için aynı kayıt/tekrar denetimi. Düzen referans dallarına bakarak mevcut yerleşimi koru. P0, fiziksel Android ve canlı kabulü açık.
+
+## 08.12.2026 — P0 Mühür Yankısı öğrenme kaydı
+- V30a P0 Mühür Yankısı TEST · `handoff/claude-v30-20261207`. Kalıcı kayıt yoksa beceri açılmaz. Chromium 360/412: 1 RED, 2 GREEN ve Kor Yazması regresyonu. [Rapor ve görseller](qa/P0-T01-Echo-Native/RAPOR.md).
+- [Tam TEST ZIP](https://drive.google.com/file/d/1ef3xVUKSkHIQuaQbSqBKmIXhzVNRYLeX/view) • 53257556 B • SHA256 `27a103506eec65b5e1309ceba7f116bb82198ca3ef532d91a95f1c31dc8d2504` • HTML SHA256 `d91a9dfa4ff40efcdf2865a0a72954037f7a841c5ad47a5c78e6c5620622a1a9` • CRC32 `5a14aaea`.
+- Sırada: Otomatik beceri düzeninin aç/kapat ve öncelik kaydı (`km195AutoCommit`). P0 ve fiziksel Android kabulü açık.
