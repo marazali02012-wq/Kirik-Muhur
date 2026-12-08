@@ -8,3 +8,7 @@ Temiz kadın Kül İzci, saat/kayıt/güç enjekte edilmez. 13 ana görev gerçe
 ## İlk koşu ve ölçüm onarımı
 - Actions 48070696039: 320 ve 412 iki iş de RED. 13 ana görev tek makbuzla geçti; aynı haritada ilk av seçildikten sonra 110 ms dış örnekleme tam 1/4 anını yakalayamadı ve gerçek av 4/4 teslim gördü. Kül Nöbeti henüz alınmadı; çift sayaç testi kabul edilmedi. RED kaydı korunur.
 - Yeni denetim route tıklamasından önce oyun içi kare izleyicisini açar, kısmi sayaç sıçramasını kaydeder ve aynı gerçek HUD DURDUR düğmesini klikler; tam 1 yerine pozitif ve bitmemiş sayaç şartı. Aynı karede tamamlanırsa geçmez ve iz kaydedilir. Oyun saati, hasar, kayıt veya görev durumuna yazılmaz. Yeniden açılış ve iki makbuz koşulları değişmedi. 320/412 tekrar testi bekleniyor.
+
+## Doğrulanan sonuç: 320 ve 412 piksel
+- [Actions 48088838890](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/48088838890) iki iş PASS; 320 iş 147556607307, 412 iş 147556607873. İki av 1/1 kısmi ilerlemede birlikte yeniden yüklendi; ardından 4/4 ve 6/6 ayrı tamamlandı. Ödüller 130 altın/170 XP/4 malzeme ve 180 altın/350 XP/5 malzeme. Makbuzlar [1,1] ve ödüller iki yeniden açılışta değişmedi.
+- Görsel kanıt ve test çıktıları: [320](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/48088838890/artifacts/16182493073), [412](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/48088838890/artifacts/16181044502). Bunlar tarayıcı testleri, gerçek Android değil. Oyun kodu ve yayın değişmedi.
