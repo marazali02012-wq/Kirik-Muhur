@@ -1,0 +1,56 @@
+{
+  "width": 412,
+  "mode": "pending",
+  "commit": false,
+  "passed": true,
+  "errors": [],
+  "initial": {
+    "native": [
+      2000,
+      100,
+      false
+    ],
+    "local": [
+      2000,
+      100,
+      false
+    ],
+    "memory": [
+      2000,
+      100,
+      false
+    ]
+  },
+  "beforeKill": {
+    "local": [
+      2000,
+      100,
+      false
+    ],
+    "memory": [
+      2000,
+      100,
+      false
+    ],
+    "putAck": false,
+    "blockPulses": 863
+  },
+  "exitCode": -9,
+  "afterReopen": {
+    "native": [
+      2000,
+      100,
+      false
+    ],
+    "local": [
+      2000,
+      100,
+      false
+    ],
+    "memory": [
+      2000,
+      100,
+      false
+    ]
+  }
+}
