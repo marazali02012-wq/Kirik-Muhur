@@ -1,0 +1,6 @@
+# P0 toplu koşu + Şifalı Yosun / geç kayıt onayı
+Aynı V30a aday HTML SHA256 ed7c93505ee5e4d79262cb1ceafc99262084c24c2c5838731ef2abf03502a16f. Yeni oyun HTML'i veya ZIP yok. Fiziksel Android yok.
+- Arka plan: [GitHub Actions 48006886167](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/48006886167). 320, 360, 393 ve 412 px ölüm/dirilme, kayıt göçü, bozuk kayıt; 320/412 Fener Yağı, 320 durdur/aç/devam ve Kül Lordu dahil 16 görev. Kanıtlar koşunun artefaktına toplanır; sonuç bu kayıt hazırlanırken kesinleşmedi.
+- Şifalı Yosun, 412×915, Chromium, temiz profil, gerçek düğmeler. İlk ana görev tamamlanınca Köy → Ruh Ormanı → Otacı Lin → 3/3 yosun → Otacı Lin. Oyun durumu/test saati değiştirilmedi. Onaylı ödül 70 altın / 90 XP / 2 toz. İki yeniden açılışta 203 altın ve tek makbuz; yeniden pencere/ödül yok.
+- Fener Yağı gecikme deneyi, 320×568. Gerçek IndexedDB yazımı korunup yalnız testte makbuz onay sinyali yaklaşık 7,2 sn geciktirildi. Ana hikâye 4,75 sn ilk örneğinde devam ediyordu; onaysız ödül penceresi 0; onay ilk 7,42 sn örneğinde görüldü. Sonraki güvenli geçişte pencere tek kez, iki tekrar açılışta tek makbuz. Bu, gerçek Android disk gecikmesi ölçümü değildir.
+- Sonraki doğal NPC kontrolü Kayıp Sayfalar ve tam CI sonucu.

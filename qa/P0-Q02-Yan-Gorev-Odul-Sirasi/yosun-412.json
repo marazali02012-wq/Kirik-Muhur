@@ -1,0 +1,233 @@
+{
+  "source": "ed7c93505ee5e4d79262cb1ceafc99262084c24c2c5838731ef2abf03502a16f",
+  "width": 412,
+  "trace": [
+    {
+      "m": 1,
+      "p": "travel",
+      "zone": "village",
+      "mode": "game",
+      "x": 877,
+      "y": 478,
+      "lv": 2,
+      "gold": 133,
+      "xp": 45,
+      "mat": 7,
+      "sq": null,
+      "side": "moss",
+      "route": "sq-moss",
+      "receipt": 0,
+      "reward": null,
+      "modal": false
+    },
+    {
+      "m": 1,
+      "p": "travel",
+      "zone": "forest",
+      "mode": "game",
+      "x": 235,
+      "y": 610,
+      "lv": 2,
+      "gold": 133,
+      "xp": 45,
+      "mat": 7,
+      "sq": null,
+      "side": "moss",
+      "route": "sq-moss",
+      "receipt": 0,
+      "reward": null,
+      "modal": false
+    },
+    {
+      "m": 1,
+      "p": "travel",
+      "zone": "forest",
+      "mode": "game",
+      "x": 299,
+      "y": 389,
+      "lv": 2,
+      "gold": 133,
+      "xp": 45,
+      "mat": 7,
+      "sq": {
+        "st": "active",
+        "n": 0
+      },
+      "side": "moss",
+      "route": "sq-moss",
+      "receipt": 0,
+      "reward": null,
+      "modal": false
+    },
+    {
+      "m": 1,
+      "p": "travel",
+      "zone": "forest",
+      "mode": "game",
+      "x": 268,
+      "y": 448,
+      "lv": 2,
+      "gold": 133,
+      "xp": 45,
+      "mat": 7,
+      "sq": {
+        "st": "active",
+        "n": 1
+      },
+      "side": "moss",
+      "route": "sq-moss",
+      "receipt": 0,
+      "reward": null,
+      "modal": false
+    },
+    {
+      "m": 1,
+      "p": "travel",
+      "zone": "forest",
+      "mode": "game",
+      "x": 922,
+      "y": 555,
+      "lv": 2,
+      "gold": 133,
+      "xp": 45,
+      "mat": 7,
+      "sq": {
+        "st": "active",
+        "n": 2
+      },
+      "side": "moss",
+      "route": "sq-moss",
+      "receipt": 0,
+      "reward": null,
+      "modal": false
+    },
+    {
+      "m": 1,
+      "p": "travel",
+      "zone": "forest",
+      "mode": "game",
+      "x": 526,
+      "y": 359,
+      "lv": 2,
+      "gold": 133,
+      "xp": 45,
+      "mat": 7,
+      "sq": {
+        "st": "active",
+        "n": 3
+      },
+      "side": "moss",
+      "route": "sq-moss",
+      "receipt": 0,
+      "reward": null,
+      "modal": false
+    },
+    {
+      "m": 1,
+      "p": "travel",
+      "zone": "forest",
+      "mode": "game",
+      "x": 357,
+      "y": 357,
+      "lv": 2,
+      "gold": 203,
+      "xp": 135,
+      "mat": 9,
+      "sq": {
+        "st": "done",
+        "n": 3
+      },
+      "side": null,
+      "route": null,
+      "receipt": 1,
+      "reward": "side327-moss",
+      "modal": true
+    }
+  ],
+  "errors": [],
+  "start": {
+    "m": 1,
+    "p": "travel",
+    "zone": "village",
+    "mode": "game",
+    "x": 875,
+    "y": 477,
+    "lv": 2,
+    "gold": 133,
+    "xp": 45,
+    "mat": 7,
+    "sq": null,
+    "side": null,
+    "route": null,
+    "receipt": 0,
+    "reward": null,
+    "modal": false
+  },
+  "paid": {
+    "m": 1,
+    "p": "travel",
+    "zone": "forest",
+    "mode": "game",
+    "x": 357,
+    "y": 357,
+    "lv": 2,
+    "gold": 203,
+    "xp": 135,
+    "mat": 9,
+    "sq": {
+      "st": "done",
+      "n": 3
+    },
+    "side": null,
+    "route": null,
+    "receipt": 1,
+    "reward": "side327-moss",
+    "modal": true
+  },
+  "native_confirmed": true,
+  "reopen": [
+    {
+      "m": 1,
+      "p": "travel",
+      "zone": "forest",
+      "mode": "game",
+      "x": 357,
+      "y": 357,
+      "lv": 2,
+      "gold": 203,
+      "xp": 135,
+      "mat": 9,
+      "sq": {
+        "st": "done",
+        "n": 3
+      },
+      "side": null,
+      "route": null,
+      "receipt": 1,
+      "reward": null,
+      "modal": false
+    },
+    {
+      "m": 1,
+      "p": "travel",
+      "zone": "forest",
+      "mode": "game",
+      "x": 366,
+      "y": 362,
+      "lv": 2,
+      "gold": 203,
+      "xp": 135,
+      "mat": 9,
+      "sq": {
+        "st": "done",
+        "n": 3
+      },
+      "side": null,
+      "route": null,
+      "receipt": 1,
+      "reward": null,
+      "modal": false
+    }
+  ],
+  "pass": true
+}

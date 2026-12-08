@@ -17,6 +17,8 @@ Aktif dal: `handoff/claude-v30-20261207`. Son QA geliştirme commit: [9b43b10](h
 | 10 | Savaş Vadisi, kuşatma, lonca ve sunucular arası savaş | BEKLİYOR |
 
 ## Şu an yapılacak tek iş
+**P0 arka plan:** [toplu test 48006886167](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/48006886167) dört genişlikte başladı. Aynı adayda doğal Şifalı Yosun 3/3 ve gecikmiş kayıt onayı ayrı 412/320 koşularında geçti. [Kanıt](qa/P0-Q02-Yan-Gorev-Odul-Sirasi/EK-RAPOR.md). Sırada Kayıp Sayfalar ve CI sonucu; fiziksel Android açık.
+
 **Güncel V30a P0 yan görev adayı (08.12):** Fener Yağı tesliminde ödül penceresi ana hikâye tekrar başlamadan açılıyor; kalıcı onay şartı korundu. 320/412 doğal, 320 durdur/aç/devam, 360 ana görev ve Node 7/7. [Önce/sonra, testler ve tam ZIP](qa/P0-Q02-Yan-Gorev-Odul-Sirasi/RAPOR.md). Sırada Şifalı Yosun ve uzun kayıt gecikmesi. Fiziksel Android açık.
 
 320×568 temiz profilde kadın İzci ile doğal Kül Lordu dahil **16/16**; 14,0 dk, gün atlama ve oyuncu gücü enjeksiyonu yok. Tek boss, tek ödül, son yeniden açma 4.381 altın. [Rapor](qa/P0-Kopru-Kul-Lordu/DOGAL-IZCI.md). Fiziksel Android ve P0 genel kabulü açık.

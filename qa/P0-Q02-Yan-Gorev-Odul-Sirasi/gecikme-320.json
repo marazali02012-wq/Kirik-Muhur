@@ -1,0 +1,709 @@
+{
+  "source": "ed7c93505ee5e4d79262cb1ceafc99262084c24c2c5838731ef2abf03502a16f",
+  "width": 320,
+  "trace": [
+    {
+      "m": 0,
+      "p": "ready",
+      "zone": "village",
+      "mode": "game",
+      "x": 559,
+      "y": 546,
+      "lv": 1,
+      "gold": 45,
+      "xp": 0,
+      "mat": 3,
+      "sq": null,
+      "side": "lamp",
+      "route": "sq-lamp",
+      "receipt": 0,
+      "reward": null,
+      "modal": false
+    },
+    {
+      "m": 0,
+      "p": "ready",
+      "zone": "village",
+      "mode": "game",
+      "x": 746,
+      "y": 478,
+      "lv": 1,
+      "gold": 45,
+      "xp": 0,
+      "mat": 3,
+      "sq": {
+        "st": "active",
+        "n": 0
+      },
+      "side": "lamp",
+      "route": "sq-lamp",
+      "receipt": 0,
+      "reward": null,
+      "modal": false
+    },
+    {
+      "m": 0,
+      "p": "ready",
+      "zone": "village",
+      "mode": "game",
+      "x": 346,
+      "y": 693,
+      "lv": 1,
+      "gold": 45,
+      "xp": 0,
+      "mat": 3,
+      "sq": {
+        "st": "active",
+        "n": 1
+      },
+      "side": "lamp",
+      "route": "sq-lamp",
+      "receipt": 0,
+      "reward": null,
+      "modal": false
+    },
+    {
+      "m": 0,
+      "p": "ready",
+      "zone": "village",
+      "mode": "game",
+      "x": 1105,
+      "y": 809,
+      "lv": 1,
+      "gold": 45,
+      "xp": 0,
+      "mat": 3,
+      "sq": {
+        "st": "active",
+        "n": 2
+      },
+      "side": "lamp",
+      "route": "sq-lamp",
+      "receipt": 0,
+      "reward": null,
+      "modal": false
+    },
+    {
+      "m": 0,
+      "p": "ready",
+      "zone": "village",
+      "mode": "game",
+      "x": 839,
+      "y": 507,
+      "lv": 1,
+      "gold": 95,
+      "xp": 60,
+      "mat": 4,
+      "sq": {
+        "st": "done",
+        "n": 2
+      },
+      "side": null,
+      "route": null,
+      "receipt": 1,
+      "reward": null,
+      "modal": false
+    },
+    {
+      "m": 0,
+      "p": "hunt",
+      "zone": "forest",
+      "mode": "game",
+      "x": 279,
+      "y": 610,
+      "lv": 1,
+      "gold": 95,
+      "xp": 60,
+      "mat": 4,
+      "sq": {
+        "st": "done",
+        "n": 2
+      },
+      "side": null,
+      "route": null,
+      "receipt": 1,
+      "reward": null,
+      "modal": false
+    },
+    {
+      "m": 0,
+      "p": "return",
+      "zone": "village",
+      "mode": "game",
+      "x": 1068,
+      "y": 609,
+      "lv": 2,
+      "gold": 113,
+      "xp": 10,
+      "mat": 6,
+      "sq": {
+        "st": "done",
+        "n": 2
+      },
+      "side": null,
+      "route": null,
+      "receipt": 1,
+      "reward": null,
+      "modal": false
+    },
+    {
+      "m": 1,
+      "p": "ready",
+      "zone": "village",
+      "mode": "game",
+      "x": 861,
+      "y": 469,
+      "lv": 2,
+      "gold": 183,
+      "xp": 105,
+      "mat": 8,
+      "sq": {
+        "st": "done",
+        "n": 2
+      },
+      "side": null,
+      "route": null,
+      "receipt": 1,
+      "reward": "side327-lamp",
+      "modal": true
+    }
+  ],
+  "errors": [],
+  "start": {
+    "m": 0,
+    "p": "ready",
+    "zone": "village",
+    "mode": "game",
+    "x": 523,
+    "y": 561,
+    "lv": 1,
+    "gold": 45,
+    "xp": 0,
+    "mat": 3,
+    "sq": null,
+    "side": null,
+    "route": null,
+    "receipt": 0,
+    "reward": null,
+    "modal": false
+  },
+  "paid": {
+    "m": 1,
+    "p": "ready",
+    "zone": "village",
+    "mode": "game",
+    "x": 861,
+    "y": 469,
+    "lv": 2,
+    "gold": 183,
+    "xp": 105,
+    "mat": 8,
+    "sq": {
+      "st": "done",
+      "n": 2
+    },
+    "side": null,
+    "route": null,
+    "receipt": 1,
+    "reward": "side327-lamp",
+    "modal": true
+  },
+  "native_confirmed": true,
+  "hold_trace": [
+    {
+      "elapsed": 214.19999999995343,
+      "phase": "ready",
+      "modal": false,
+      "confirm": false
+    },
+    {
+      "elapsed": 482.69999999995343,
+      "phase": "ready",
+      "modal": false,
+      "confirm": false
+    },
+    {
+      "elapsed": 749,
+      "phase": "ready",
+      "modal": false,
+      "confirm": false
+    },
+    {
+      "elapsed": 1017.5,
+      "phase": "ready",
+      "modal": false,
+      "confirm": false
+    },
+    {
+      "elapsed": 1282.6999999999534,
+      "phase": "ready",
+      "modal": false,
+      "confirm": false
+    },
+    {
+      "elapsed": 1548.9000000000233,
+      "phase": "ready",
+      "modal": false,
+      "confirm": false
+    },
+    {
+      "elapsed": 1816.1999999999534,
+      "phase": "ready",
+      "modal": false,
+      "confirm": false
+    },
+    {
+      "elapsed": 2082.3000000000466,
+      "phase": "ready",
+      "modal": false,
+      "confirm": false
+    },
+    {
+      "elapsed": 2351.9000000000233,
+      "phase": "ready",
+      "modal": false,
+      "confirm": false
+    },
+    {
+      "elapsed": 2616.3000000000466,
+      "phase": "ready",
+      "modal": false,
+      "confirm": false
+    },
+    {
+      "elapsed": 2887.6999999999534,
+      "phase": "ready",
+      "modal": false,
+      "confirm": false
+    },
+    {
+      "elapsed": 3156.5999999999767,
+      "phase": "ready",
+      "modal": false,
+      "confirm": false
+    },
+    {
+      "elapsed": 3420.4000000000233,
+      "phase": "ready",
+      "modal": false,
+      "confirm": false
+    },
+    {
+      "elapsed": 3684.1999999999534,
+      "phase": "ready",
+      "modal": false,
+      "confirm": false
+    },
+    {
+      "elapsed": 3949.0999999999767,
+      "phase": "ready",
+      "modal": false,
+      "confirm": false
+    },
+    {
+      "elapsed": 4218.099999999977,
+      "phase": "ready",
+      "modal": false,
+      "confirm": false
+    },
+    {
+      "elapsed": 4483.400000000023,
+      "phase": "ready",
+      "modal": false,
+      "confirm": false
+    },
+    {
+      "elapsed": 4748.699999999953,
+      "phase": "travel",
+      "modal": false,
+      "confirm": false
+    },
+    {
+      "elapsed": 5015.400000000023,
+      "phase": "travel",
+      "modal": false,
+      "confirm": false
+    },
+    {
+      "elapsed": 5284.699999999953,
+      "phase": "travel",
+      "modal": false,
+      "confirm": false
+    },
+    {
+      "elapsed": 5548.699999999953,
+      "phase": "travel",
+      "modal": false,
+      "confirm": false
+    },
+    {
+      "elapsed": 5823.5,
+      "phase": "travel",
+      "modal": false,
+      "confirm": false
+    },
+    {
+      "elapsed": 6087.5,
+      "phase": "travel",
+      "modal": false,
+      "confirm": false
+    },
+    {
+      "elapsed": 6351.400000000023,
+      "phase": "travel",
+      "modal": false,
+      "confirm": false
+    },
+    {
+      "elapsed": 6615.699999999953,
+      "phase": "travel",
+      "modal": false,
+      "confirm": false
+    },
+    {
+      "elapsed": 6881.900000000023,
+      "phase": "travel",
+      "modal": false,
+      "confirm": false
+    },
+    {
+      "elapsed": 7148.900000000023,
+      "phase": "travel",
+      "modal": false,
+      "confirm": false
+    },
+    {
+      "elapsed": 7415.400000000023,
+      "phase": "travel",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 7876.400000000023,
+      "phase": "travel",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 8147.699999999953,
+      "phase": "hunt",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 8415.800000000047,
+      "phase": "hunt",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 8683.5,
+      "phase": "hunt",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 8948.5,
+      "phase": "hunt",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 9216.599999999977,
+      "phase": "hunt",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 9482.099999999977,
+      "phase": "hunt",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 9748.699999999953,
+      "phase": "hunt",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 10016.5,
+      "phase": "hunt",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 10284.300000000047,
+      "phase": "hunt",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 10549.099999999977,
+      "phase": "hunt",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 10816.099999999977,
+      "phase": "hunt",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 11082.699999999953,
+      "phase": "hunt",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 11349,
+      "phase": "hunt",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 11619.699999999953,
+      "phase": "hunt",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 11890.400000000023,
+      "phase": "hunt",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 12154.300000000047,
+      "phase": "hunt",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 12419.400000000023,
+      "phase": "hunt",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 12683.199999999953,
+      "phase": "hunt",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 12949,
+      "phase": "hunt",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 13215.5,
+      "phase": "hunt",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 13482.099999999977,
+      "phase": "hunt",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 13749.599999999977,
+      "phase": "hunt",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 14016,
+      "phase": "hunt",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 14282,
+      "phase": "hunt",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 14549.300000000047,
+      "phase": "hunt",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 14816,
+      "phase": "hunt",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 15082.199999999953,
+      "phase": "hunt",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 15349.900000000023,
+      "phase": "return",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 15615.300000000047,
+      "phase": "return",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 15881.900000000023,
+      "phase": "return",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 16153.800000000047,
+      "phase": "return",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 16417.699999999953,
+      "phase": "return",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 16682.099999999977,
+      "phase": "return",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 16949.099999999977,
+      "phase": "return",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 17214.800000000047,
+      "phase": "return",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 17503.300000000047,
+      "phase": "return",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 17766.900000000023,
+      "phase": "return",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 18030.599999999977,
+      "phase": "return",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 18294.5,
+      "phase": "return",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 18661.5,
+      "phase": "return",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 18925.599999999977,
+      "phase": "return",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 19190,
+      "phase": "return",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 19453.900000000023,
+      "phase": "return",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 19719.199999999953,
+      "phase": "return",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 19985.699999999953,
+      "phase": "return",
+      "modal": false,
+      "confirm": true
+    },
+    {
+      "elapsed": 20253.400000000023,
+      "phase": "ready",
+      "modal": true,
+      "confirm": true
+    }
+  ],
+  "reopen": [
+    {
+      "m": 1,
+      "p": "ready",
+      "zone": "village",
+      "mode": "game",
+      "x": 861,
+      "y": 469,
+      "lv": 2,
+      "gold": 183,
+      "xp": 105,
+      "mat": 8,
+      "sq": {
+        "st": "done",
+        "n": 2
+      },
+      "side": null,
+      "route": null,
+      "receipt": 1,
+      "reward": null,
+      "modal": false
+    },
+    {
+      "m": 1,
+      "p": "travel",
+      "zone": "village",
+      "mode": "game",
+      "x": 868,
+      "y": 473,
+      "lv": 2,
+      "gold": 183,
+      "xp": 105,
+      "mat": 8,
+      "sq": {
+        "st": "done",
+        "n": 2
+      },
+      "side": null,
+      "route": null,
+      "receipt": 1,
+      "reward": null,
+      "modal": false
+    }
+  ],
+  "pass": true
+}
