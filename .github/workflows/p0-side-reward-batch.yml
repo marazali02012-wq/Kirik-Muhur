@@ -1,0 +1,155 @@
+name: P0 batch (side reward, story, saves)
+on:
+  push:
+    branches: [handoff/claude-v30-20261207]
+    paths:
+      - '.github/workflows/p0-side-reward-batch.yml'
+      - 'qa/P0-Q02-Yan-Gorev-Odul-Sirasi/patch.py'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        width: [320, 360, 393, 412]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            qa
+            online/test
+            online/client
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: equipment-test-package-part*
+          run-id: 47857137260
+          github-token: ${{ github.token }}
+          path: /tmp/km-natural/source
+          merge-multiple: true
+      - name: Assemble and verify exact test candidate
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=/tmp/km-natural
+          mkdir -p "$d/evidence"
+          cat "$d/source/Kirik_Muhur_2026-12-07_Equipment_ACK_TEST.zip.part00" "$d/source/Kirik_Muhur_2026-12-07_Equipment_ACK_TEST.zip.part01" > "$d/source.zip"
+          echo "2e954fcee25bfcd6697874bbdb71f95b0105d06ff5df7482f4f08ac7cded238d  $d/source.zip" | sha256sum -c -
+          unzip -t "$d/source.zip"
+          unzip -p "$d/source.zip" index.html > "$d/base.html"
+          echo "8d9eb0d83a46c295805717c2e9e3fea2996ea6249597bf8017d3ff8004133936  $d/base.html" | sha256sum -c -
+          cur="$d/base.html"
+          n=0
+          for patch in \
+            qa/P0-T01-Seal-Native/patch_seal_native.py \
+            qa/P0-T01-Seal-Craft/patch_craft_native.py \
+            qa/P0-T01-Look-Native/patch_look_native.py \
+            qa/P0-T01-Smelt-Native/patch_smelt_native.py \
+            qa/P0-T01-Forge-Native/patch_forge_native.py \
+            qa/P0-T01-Forge-Quote/patch_forge_quote.py \
+            qa/P0-T01-Companion-Native/patch_pet_native.py \
+            qa/P0-T01-Companion-Quote/patch_companion_quote.py \
+            qa/P0-T01-Skill-Native/patch_skill_native.py \
+            qa/P0-T01-Event-Native/patch_event_native.py \
+            qa/P0-T01-Hunt-Native/patch_hunt_native.py \
+            qa/P0-T01-Hunt-Card/patch_hunt_card.py \
+            qa/P0-T01-Offline-Native/patch_offline_native.py \
+            qa/P0-T01-Peri-Native/patch_peri_native.py \
+            qa/P0-T01-Discipline-Native/patch_trial_native.py \
+            qa/P0-T01-Book-Native/patch_book_native.py \
+            qa/P0-T01-Echo-Native/patch_echo_native.py \
+            qa/P0-T01-Auto-Native/patch_auto_native.py \
+            qa/P0-T01-Tower-Daily/patch_tower_native.py \
+            qa/P0-T01-Growth-Reward/patch_growth_native.py \
+            qa/P0-T01-Rank-Talent/patch_rank_native.py \
+            qa/P0-T01-Fate-Craft/patch_fate_craft.py \
+            qa/P0-T01-Divine-Meridian/patch_divine_meridian.py \
+            qa/P0-T01-Spirit-Wing-Settings/patch_look_spirit.py \
+            qa/P0-T01-Fate-Gem/patch_fate_gem.py \
+            qa/P0-T01-Fusion-Native/patch_fusion_native.py
+          do
+            next="$d/candidate-$n.html"
+            python3 "$patch" "$cur" "$next"
+            rm "$cur"
+            cur="$next"
+            n=$((n+1))
+          done
+          python3 qa/P0-HUD-Diyalog-Ikon/patch_dialogue_rail.py "$cur" "$d/dialogue.html"
+          python3 qa/P0-Q03-Kopru-Takilma/patch_bridge.py "$d/dialogue.html" "$d/index.html"
+          echo "b1235418ac5e30f4c4d3f908aead05298e3685c5ae1b503f848c4b99974f3b47  $d/index.html" | sha256sum -c - | tee "$d/evidence/html-check.txt"
+          python3 qa/P0-Q02-Yan-Gorev-Odul-Sirasi/patch.py "$d/index.html" "$d/side.html"
+          echo "ed7c93505ee5e4d79262cb1ceafc99262084c24c2c5838731ef2abf03502a16f  $d/side.html" | sha256sum -c - | tee -a "$d/evidence/html-check.txt"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify bounded reward gate
+        run: node qa/P0-Q02-Yan-Gorev-Odul-Sirasi/test-gate.cjs /tmp/km-natural/side.html
+      - name: Install Chromium
+        run: |
+          python3 -m pip install --user playwright
+          python3 -m playwright install --with-deps chromium
+          echo "CHROME=$(python3 -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')" >> "$GITHUB_ENV"
+      - name: Death and respawn, migration and corrupt-save regression
+        shell: bash
+        env:
+          WIDTH: ${{ matrix.width }}
+        run: |
+          set -uo pipefail
+          h=/tmp/km-natural/side.html
+          s=qa/G01-Etkinlik-Takvimi/seed.json
+          o=/tmp/km-natural/evidence
+          rc=0
+          for item in 'qa/P0-Q01-Dogal-Zincir/olum_penceresi.py:olum' 'qa/P0-Gorev-Kayit-Regresyon/test_migration.py:goc' 'qa/P0-Gorev-Kayit-Regresyon/test_t01_kayit_dogrulama.py:t01'; do
+            script="${item%:*}"; name="${item#*:}"
+            mkdir -p "$o/$name"
+            timeout 360 python3 "$script" "$h" "$s" "$WIDTH" "$o/$name" 2>&1 | tee "$o/$name.log" || rc=1
+            python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); checks=d["checks"]; print("RESULT",sum(bool(c[1]) for c in checks),"/",len(checks)); assert checks and d["passed"] is True and all(c[1] is True for c in checks) and not d["errors"]' "$o/$name/$name-$WIDTH.json" || rc=1
+          done
+          exit "$rc"
+      - name: Natural NPC reward and persistence
+        if: ${{ !cancelled() && (matrix.width == 320 || matrix.width == 412) }}
+        env:
+          WIDTH: ${{ matrix.width }}
+        run: |
+          set -eu -o pipefail
+          out=/tmp/km-natural/evidence
+          python3 -u qa/P0-Q02-Yan-Gorev-Odul-Sirasi/natural.py /tmp/km-natural/side.html "$WIDTH" "$out/lamp" 2>&1 | tee "$out/lamp.log"
+          if [ "$WIDTH" = 320 ]; then
+            python3 -u qa/P0-Q02-Yan-Gorev-Odul-Sirasi/resume.py /tmp/km-natural/side.html "$WIDTH" "$out/lamp-resume" 2>&1 | tee "$out/lamp-resume.log"
+          fi
+      - name: Play the first 16 quests normally as a female scout
+        if: ${{ !cancelled() && matrix.width == 320 }}
+        run: |
+          set -euo pipefail
+          export CHROME="$(python3 -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
+          out=/tmp/km-natural/evidence
+          python3 -u qa/P0-Q01-Dogal-Zincir/natural_chain.py /tmp/km-natural/side.html 320 "$out" 15 25 1 scout f 2>&1 | tee "$out/browser.log"
+          python3 - "$out/sonuc.json" <<'PY'
+          import json, sys
+          r = json.load(open(sys.argv[1]))
+          assert (r['width'], r['classId'], r['gender']) == (320, 'scout', 'f'), r
+          assert r['passed'] and not r['fails'] and not r['errors'], r
+          assert [m['mission'] for m in r['missions']] == list(range(16)), r['missions']
+          assert all(m['receipt'] == 1 for m in r['missions'])
+          assert [x['at'] for x in r['reloads']] == [3, 6, 9, 12, 15]
+          assert all(not x['diff'] for x in r['reloads'])
+          seen = [x for row in r['boss'] for x in row['bosses']]
+          assert {x['id'] for x in seen if x['type']=='ashlord'} == {'ashlord1'}
+          assert any(x['type']=='ashlord' and x['hp']>0 and not x['dead'] for x in seen)
+          assert any(x['type']=='ashlord' and x['hp']<=0 and x['dead'] for x in seen)
+          assert all(sum(not x['dead'] for x in row['bosses']) <= 1 for row in r['boss'])
+          assert r['boss_capture'] and r['boss_reload']['after']['rc'].count('mission-15') == 1
+          assert not r['days'], r['days']
+          PY
+      - name: Preserve tests and screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: V30a-P0-batch-${{ matrix.width }}
+          path: /tmp/km-natural/evidence/
+          if-no-files-found: warn
+          retention-days: 30
