@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright,TimeoutError
 src=Path(sys.argv[1]).resolve(); w=int(sys.argv[2]); out=Path(sys.argv[3]); out.mkdir(parents=True,exist_ok=True)
 R={'source':hashlib.sha256(src.read_bytes()).hexdigest(),'width':w,'trace':[],'errors':[]}
 assert R['source']=='ed7c93505ee5e4d79262cb1ceafc99262084c24c2c5838731ef2abf03502a16f'
-READ="""()=>({m:state.missionIndex,p:state.questPhase,zone:state.zone,mode:state.mode,x:Math.round(state.player.x),y:Math.round(state.player.y),lv:state.level,totalXp:KM29_CUM[state.level]+state.xp,gold:state.coins,xp:state.xp,mat:state.materials,sq:state.sq?.forestHerbs||null,side:state.km3125Side,route:state.mapRoute?.id||null,lampSq:state.sq?.moss||null,lampStatus:km327Status(KM327_SIDE.find(q=>q.id==='moss')),lampReceipt:state.questRewards.filter(x=>x==='side327-moss').length,receipt:state.questRewards.filter(x=>x==='side327-forestHerbs').length,reward:km325RewardOpen ? window.__km325LastReward?.id : null,track:($('trackBtn')?.textContent||'').trim(),training:!!state.km3130Train,trainButton:($('km3139Train')?.textContent||'').trim(),modalTitle:($('modalBody')?.querySelector('h1,h2')?.textContent||'').trim(),modal:!$('modal').classList.contains('hidden')})"""
+READ="""()=>({m:state.missionIndex,p:state.questPhase,zone:state.zone,mode:state.mode,x:Math.round(state.player.x),y:Math.round(state.player.y),lv:state.level,totalXp:KM29_CUM[state.level]+state.xp,gold:state.coins,xp:state.xp,mat:state.materials,sq:state.sq?.forestHerbs||null,side:state.km3125Side,route:state.mapRoute?.id||null,lampSq:state.sq?.moss||null,lampStatus:km327Status(KM327_SIDE.find(q=>q.id==='moss')),milestone5:state.questRewards.filter(x=>x==='lv335-5').length,lampReceipt:state.questRewards.filter(x=>x==='side327-moss').length,receipt:state.questRewards.filter(x=>x==='side327-forestHerbs').length,reward:km325RewardOpen ? window.__km325LastReward?.id : null,track:($('trackBtn')?.textContent||'').trim(),training:!!state.km3130Train,trainButton:($('km3139Train')?.textContent||'').trim(),modalTitle:($('modalBody')?.querySelector('h1,h2')?.textContent||'').trim(),modal:!$('modal').classList.contains('hidden')})"""
 with sync_playwright() as play:
  b=play.chromium.launch(executable_path=os.environ['CHROME'],args=['--no-sandbox'])
  c=b.new_context(viewport={'width':w,'height':568 if w==320 else 915},has_touch=True,is_mobile=True,offline=True)
@@ -73,6 +73,7 @@ with sync_playwright() as play:
    if d['mode']=='dead' and p.locator('#respawn').is_visible():
     R.setdefault('respawns',[]).append(d);p.locator('#respawn').tap()
    if d['reward']=='side327-forestHerbs':
+    R['popup']=p.evaluate('()=>{const {id,coin,xp,mat}=window.__km325LastReward;return {id,coin,xp,mat}}')
     R['paid']=d;R['native_confirmed']=p.evaluate("kmP0RewardConfirmed.has('side327-forestHerbs')");p.screenshot(path=str(out/'reward.jpg'),quality=89);break
    p.wait_for_timeout(260)
   assert R.get('paid') and R['paid']['sq']=={'st':'done','n':3} and R['paid']['receipt']==1,R['trace'][-4:]
@@ -85,7 +86,12 @@ with sync_playwright() as play:
   assert any(x['sq']=={'st':'active','n':3} for x in R['trace'])
   delivers=next(x for x in reversed(R['trace']) if x['sq']=={'st':'active','n':3} and x['zone']=='forest')
   assert R['paid']['totalXp']-delivers['totalXp']==180,(delivers,R['paid'])
-  assert R['paid']['gold']-delivers['gold'] == 100 and R['paid']['mat']-delivers['mat']==3,(delivers,R['paid'])
+  assert R['popup']=={'id':'side327-forestHerbs','coin':100,'xp':180,'mat':3},R['popup']
+  assert delivers['lv']==4 and R['paid']['lv']==5,(delivers,R['paid'])
+  assert delivers['milestone5']==0 and R['paid']['milestone5']==1,(delivers,R['paid'])
+  assert all(x['milestone5']==1 for x in R['reopen']),R['reopen']
+  R['reward_split']={'side':{'gold':100,'xp':180,'mat':3},'level5':{'gold':150,'xp':0,'mat':4}}
+  assert R['paid']['gold']-delivers['gold']==250 and R['paid']['mat']-delivers['mat']==7,(delivers,R['paid'])
   assert all(x['gold']==R['paid']['gold'] and x['xp']==R['paid']['xp'] and x['mat']==R['paid']['mat'] for x in R['reopen'])
   assert all(x['lampStatus']=='available' and not x['lampReceipt'] for x in [R['paid'],*R['reopen']])
   for n,pt in enumerate(((230,470),(980,560),(560,330)),1):

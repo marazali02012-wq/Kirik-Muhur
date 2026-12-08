@@ -3,3 +3,6 @@ Aynı V30a adayının gerçek 320×568/412×915 dokunmatik tarayıcı testi. Be�
 
 ## İlk RED ve yeni denetim
 48123042656 iki işte de ilk üç ana görev ve makbuz ilerledi; iki genişlikte durum görev indeksi 3, hazır, Sv3 ve 426 altındayken test süresi doldu. Gece Otu açılmadı; bu çıktı Gece Otu'nun hatalı olduğunu göstermiyor. Aynı HTML'nin üçüncü indeksinde Sv4 gelişim kapısı var. Test yalnız BAŞLA/DEVAM seçiyordu, GELİŞİM düğmesini ve normal GELİŞİM AVI BAŞLAT seçeneğini kullanmıyordu. Düzeltme yalnız testte gerçek HUD hareketini ve doğal avı ekler, seviyeyi/sayacı enjekte etmez; bağlam ve son ekran arıza kanıtı olarak kaydedilir. Önceki RED korunur. Yeni koşu iki genişlikten sonuçlanmadan Gece Otu geçti sayılmaz.
+
+## İkinci RED: Sv5 ödülü ayrıştırılıyor
+48130410461 iki genişlikte beş ana görevi, 3/3 Gece Otu, gerçek Otacı teslimi ve bir yan görev makbuzuna ulaştı. 697→947 altın, +180 toplam XP, +7 toz ve Sv4→5 gördü. Beklenti yalnız Gece Otu +100/+180/+3 idi. Aynı SHA kaynağında `KM335_LVREW` Sv5 için +150/+4 ve `km223LevelGrant` ayrı `lv335-5` makbuzu veriyor. Bu yüzden yeni koşu yan görev penceresinin tutarını, Sv5 makbuzunu, toplam farkı, iki yeniden açılışta makbuzları ve Şifalı Yosun'un etkilenmemesini ayrı doğrular. Önceki RED korunur. Oyun kaynağı değişmedi; yeni CI tamamlanmadan kabul yok.
