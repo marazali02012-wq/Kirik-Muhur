@@ -1,0 +1,160 @@
+{
+  "width": 360,
+  "green": true,
+  "mode": "plain",
+  "errors": [],
+  "before": {
+    "native": {
+      "coins": 1000,
+      "dust": 10,
+      "xp": 0,
+      "level": 4,
+      "receipt": false,
+      "bank": 0,
+      "hp": 50,
+      "mp": 10
+    },
+    "local": {
+      "coins": 1000,
+      "dust": 10,
+      "xp": 0,
+      "level": 4,
+      "receipt": false,
+      "bank": 0,
+      "hp": 50,
+      "mp": 10
+    },
+    "memory": {
+      "coins": 1000,
+      "dust": 10,
+      "xp": 0,
+      "level": 4,
+      "receipt": false,
+      "bank": 0,
+      "hp": 50,
+      "mp": 10
+    },
+    "toast": "Bilge Işın’a otomatik gidiliyor.",
+    "aborts": 0
+  },
+  "reward": {
+    "gold": 120,
+    "dust": 2,
+    "xp": 182,
+    "level": 4
+  },
+  "abort": {
+    "native": {
+      "coins": 1000,
+      "dust": 10,
+      "xp": 0,
+      "level": 4,
+      "receipt": false,
+      "bank": 0,
+      "hp": 50,
+      "mp": 10
+    },
+    "local": {
+      "coins": 1000,
+      "dust": 10,
+      "xp": 0,
+      "level": 4,
+      "receipt": false,
+      "bank": 0,
+      "hp": 50,
+      "mp": 10
+    },
+    "memory": {
+      "coins": 1000,
+      "dust": 10,
+      "xp": 0,
+      "level": 4,
+      "receipt": false,
+      "bank": 0,
+      "hp": 50,
+      "mp": 10
+    },
+    "toast": "Kayıt yazılamadı; ödül geri alındı.",
+    "aborts": 1
+  },
+  "pending": {
+    "busy": true,
+    "dup": {
+      "ok": false,
+      "why": "busy"
+    },
+    "coins": 1000,
+    "receipt": false,
+    "level": 4
+  },
+  "confirmed": {
+    "native": {
+      "coins": 1120,
+      "dust": 12,
+      "xp": 182,
+      "level": 4,
+      "receipt": true,
+      "bank": 0,
+      "hp": 50,
+      "mp": 10
+    },
+    "local": {
+      "coins": 1120,
+      "dust": 12,
+      "xp": 182,
+      "level": 4,
+      "receipt": true,
+      "bank": 0,
+      "hp": 50,
+      "mp": 10
+    },
+    "memory": {
+      "coins": 1120,
+      "dust": 12,
+      "xp": 182,
+      "level": 4,
+      "receipt": true,
+      "bank": 0,
+      "hp": 50,
+      "mp": 10
+    },
+    "toast": "Av emri ödülü: +120 altın · +182 XP",
+    "aborts": 1
+  },
+  "reload": {
+    "native": {
+      "coins": 1120,
+      "dust": 12,
+      "xp": 182,
+      "level": 4,
+      "receipt": true,
+      "bank": 0,
+      "hp": 50,
+      "mp": 10
+    },
+    "local": {
+      "coins": 1120,
+      "dust": 12,
+      "xp": 182,
+      "level": 4,
+      "receipt": true,
+      "bank": 0,
+      "hp": 50,
+      "mp": 10
+    },
+    "memory": {
+      "coins": 1120,
+      "dust": 12,
+      "xp": 182,
+      "level": 4,
+      "receipt": true,
+      "bank": 0,
+      "hp": 50,
+      "mp": 11.799849999999994
+    },
+    "toast": "Kaldığın yerden devam",
+    "aborts": 0
+  },
+  "passed": false,
+  "exception": "{'native': {'coins': 1120, 'dust': 12, 'xp': 182, 'level': 4, 'receipt': True, 'bank': 0, 'hp': 50, 'mp': 10}, 'local': {'coins': 1120, 'dust': 12, 'xp': 182, 'level': 4, 'receipt': True, 'bank': 0, 'hp': 50, 'mp': 10}, 'memory': {'coins': 1120, 'dust': 12, 'xp': 182, 'level': 4, 'receipt': True, 'bank': 0, 'hp': 50, 'mp': 11.799849999999994}, 'toast': 'Kaldığın yerden devam', 'aborts': 0}"
+}
