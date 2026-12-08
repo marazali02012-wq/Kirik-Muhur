@@ -1,0 +1,70 @@
+[
+  {
+    "width": 320,
+    "source": "ed7c93505ee5e4d79262cb1ceafc99262084c24c2c5838731ef2abf03502a16f",
+    "requiredMainQuestReceipts": 8,
+    "storyIndexAtSideStart": 9,
+    "letterPoints": [
+      [
+        355,
+        476
+      ],
+      [
+        1123,
+        442
+      ]
+    ],
+    "earned": {
+      "gold": 120,
+      "totalXp": 220,
+      "soulDust": 3
+    },
+    "balance": {
+      "gold": 1816,
+      "totalXp": 2679,
+      "mat": 107
+    },
+    "sideReceipt": 1,
+    "reloads": 2,
+    "otherQuest": {
+      "id": "pages",
+      "status": "available",
+      "receipt": 0
+    },
+    "clientErrors": 0
+  },
+  {
+    "width": 412,
+    "source": "ed7c93505ee5e4d79262cb1ceafc99262084c24c2c5838731ef2abf03502a16f",
+    "requiredMainQuestReceipts": 8,
+    "storyIndexAtSideStart": 9,
+    "letterPoints": [
+      [
+        355,
+        478
+      ],
+      [
+        1116,
+        445
+      ]
+    ],
+    "earned": {
+      "gold": 120,
+      "totalXp": 220,
+      "soulDust": 3
+    },
+    "balance": {
+      "gold": 1816,
+      "totalXp": 2679,
+      "mat": 105
+    },
+    "sideReceipt": 1,
+    "reloads": 2,
+    "otherQuest": {
+      "id": "pages",
+      "status": "available",
+      "receipt": 0
+    },
+    "clientErrors": 0
+  }
+]

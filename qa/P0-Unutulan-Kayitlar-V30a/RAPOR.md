@@ -1,0 +1,6 @@
+# P0 V30a: Unutulan Kayıtlar
+- Oyun adayı SHA256: ed7c93505ee5e4d79262cb1ceafc99262084c24c2c5838731ef2abf03502a16f. Oyun kaynağı, ana dal ve canlı sürüm değişmedi.
+- 320×568 ve 412×915 gerçek çevrimdışı Chromium dokunma oturumları; temiz profil, kayıt/XP/zaman enjeksiyonu yok. İlk sekiz ana görev makbuzu tekil; otomatik hikâye akışı yan göreve geçilmeden önce bir sonraki aşamaya da ilerledi.
+- İki kayıt sırasıyla alındı ve Kırık Tapınak'ta Yazman Tara'ya teslim edildi. Tam teslimde +120 altın, +220 TP ve +3 Ruh Tozu; iki yeniden açılışta bu ödüller ve tek makbuz korundu. Aynı koordinatları kullanan Kayıp Sayfalar alınabilir kaldı, sayacı ve ödülü değişmedi.
+- İlk Playwright koşularındaki sabit hikâye indeksi 8 varsayımı hatalıydı: gerçek açılış 9'du ve yan görev boyunca 9 kaldı. Oyun hatası değildi. Koşucunun şartı düzeltilip aynı özgün tarayıcı kayıtlarına bağımsız doğrulama uygulandı; ilk kırmızı terminal sonucu başarılı çalışmış gibi sunulmadı.
+- Bu sonuç fiziksel Android veya canlı ortam kabulü değildir. [Oyun kareleri](ODEL.webp). [Resmi Kung Fu Saga referansı](https://play.google.com/store/apps/details?id=com.rxsjus.an.watt) incelendi; oynanış, varlık ve görsel değiştirilmedi. Geri dönüş: bu QA commit'ini geri al.
