@@ -1,0 +1,232 @@
+{
+  "red-final": {
+    "width": 360,
+    "errors": [],
+    "dialogue": {
+      "left": 8,
+      "right": 352,
+      "top": 131.390625,
+      "bottom": 179.765625,
+      "text": "Bilge Işın • [Kırık Tapınak] Mühür Kolosu bölgeyi tehdit ediyor. Yolu takip et ve köye dön.",
+      "scrollWidth": 342,
+      "clientWidth": 342,
+      "scrollHeight": 46,
+      "clientHeight": 46
+    },
+    "rail": {
+      "left": 263,
+      "right": 355
+    },
+    "controls": [
+      {
+        "id": "km3106BossBtn",
+        "x": 263,
+        "area": 994.8125,
+        "tapped": true
+      },
+      {
+        "id": "km3106DungeonBtn",
+        "x": 311,
+        "area": 926.984375,
+        "tapped": true
+      },
+      {
+        "id": "km3124ArenaBtn",
+        "x": 263,
+        "area": 957.6875,
+        "tapped": true
+      },
+      {
+        "id": "km3124EventBtn",
+        "x": 311,
+        "area": 892.390625,
+        "tapped": true
+      }
+    ],
+    "passed": false
+  },
+  "final320": {
+    "width": 320,
+    "errors": [],
+    "dialogue": {
+      "left": 8,
+      "right": 215,
+      "top": 123,
+      "bottom": 177.53125,
+      "text": "Bilge Işın • [Kırık Tapınak] Mühür Kolosu bölgeyi tehdit ediyor. Yolu takip et ve köye dön.",
+      "scrollWidth": 205,
+      "clientWidth": 205,
+      "scrollHeight": 53,
+      "clientHeight": 53
+    },
+    "rail": {
+      "left": 223,
+      "right": 315
+    },
+    "controls": [
+      {
+        "id": "km3106BossBtn",
+        "x": 223,
+        "area": 0,
+        "tapped": true
+      },
+      {
+        "id": "km3106DungeonBtn",
+        "x": 271,
+        "area": 0,
+        "tapped": true
+      },
+      {
+        "id": "km3124ArenaBtn",
+        "x": 223,
+        "area": 0,
+        "tapped": true
+      },
+      {
+        "id": "km3124EventBtn",
+        "x": 271,
+        "area": 0,
+        "tapped": true
+      }
+    ],
+    "passed": true
+  },
+  "final360": {
+    "width": 360,
+    "errors": [],
+    "dialogue": {
+      "left": 8,
+      "right": 255,
+      "top": 131.390625,
+      "bottom": 195.953125,
+      "text": "Bilge Işın • [Kırık Tapınak] Mühür Kolosu bölgeyi tehdit ediyor. Yolu takip et ve köye dön.",
+      "scrollWidth": 245,
+      "clientWidth": 245,
+      "scrollHeight": 63,
+      "clientHeight": 63
+    },
+    "rail": {
+      "left": 263,
+      "right": 355
+    },
+    "controls": [
+      {
+        "id": "km3106BossBtn",
+        "x": 263,
+        "area": 0,
+        "tapped": true
+      },
+      {
+        "id": "km3106DungeonBtn",
+        "x": 311,
+        "area": 0,
+        "tapped": true
+      },
+      {
+        "id": "km3124ArenaBtn",
+        "x": 263,
+        "area": 0,
+        "tapped": true
+      },
+      {
+        "id": "km3124EventBtn",
+        "x": 311,
+        "area": 0,
+        "tapped": true
+      }
+    ],
+    "passed": true
+  },
+  "final393": {
+    "width": 393,
+    "errors": [],
+    "dialogue": {
+      "left": 8,
+      "right": 288,
+      "top": 139.3125,
+      "bottom": 203.875,
+      "text": "Bilge Işın • [Kırık Tapınak] Mühür Kolosu bölgeyi tehdit ediyor. Yolu takip et ve köye dön.",
+      "scrollWidth": 278,
+      "clientWidth": 278,
+      "scrollHeight": 63,
+      "clientHeight": 63
+    },
+    "rail": {
+      "left": 296,
+      "right": 388
+    },
+    "controls": [
+      {
+        "id": "km3106BossBtn",
+        "x": 296,
+        "area": 0,
+        "tapped": true
+      },
+      {
+        "id": "km3106DungeonBtn",
+        "x": 344,
+        "area": 0,
+        "tapped": true
+      },
+      {
+        "id": "km3124ArenaBtn",
+        "x": 296,
+        "area": 0,
+        "tapped": true
+      },
+      {
+        "id": "km3124EventBtn",
+        "x": 344,
+        "area": 0,
+        "tapped": true
+      }
+    ],
+    "passed": true
+  },
+  "final412": {
+    "width": 412,
+    "errors": [],
+    "dialogue": {
+      "left": 8,
+      "right": 307,
+      "top": 141,
+      "bottom": 205.5625,
+      "text": "Bilge Işın • [Kırık Tapınak] Mühür Kolosu bölgeyi tehdit ediyor. Yolu takip et ve köye dön.",
+      "scrollWidth": 297,
+      "clientWidth": 297,
+      "scrollHeight": 63,
+      "clientHeight": 63
+    },
+    "rail": {
+      "left": 315,
+      "right": 407
+    },
+    "controls": [
+      {
+        "id": "km3106BossBtn",
+        "x": 315,
+        "area": 0,
+        "tapped": true
+      },
+      {
+        "id": "km3106DungeonBtn",
+        "x": 363,
+        "area": 0,
+        "tapped": true
+      },
+      {
+        "id": "km3124ArenaBtn",
+        "x": 315,
+        "area": 0,
+        "tapped": true
+      },
+      {
+        "id": "km3124EventBtn",
+        "x": 363,
+        "area": 0,
+        "tapped": true
+      }
+    ],
+    "passed": true
+  }
+}
