@@ -17,6 +17,8 @@ Aktif dal: `handoff/claude-v30-20261207`. Son QA geliştirme commit: [9b43b10](h
 | 10 | Savaş Vadisi, kuşatma, lonca ve sunucular arası savaş | BEKLİYOR |
 
 ## Şu an yapılacak tek iş
+320×568 kadın İzci, temiz tarayıcı profili: ilk 3 görev **3/3**, her ödül bir kez; Sv3, 426 altın, hata yok. [JSON](qa/P0-Kopru-Tam-Zincir/izci-320-ilk-uc.json) · [Gerçek oyun karesi](qa/P0-Kopru-Tam-Zincir/izci-320-ilk-uc.jpg). Bu kısa koşuda yeniden açılış yok; tam CI sürüyor. Oyun dosyası değişmedi, aynı V30a köprü adayı.
+
 320×568 yeni profil, kadın İzci: aynı `b1235418…` adayında [47992459802 numaralı CI koşusu](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/47992459802) sürüyor. Beklenen: 15 tekil görev ödülü, 3/6/9/12. görevlerde değişmeyen kayıt ve gerçek oyun kareleri. 360/412 sonuçları korunuyor; bu koşu yeni oyun sürümü veya fiziksel Android kabulü değildir.
 
 Güncel sonuç: köprü adayının 360/412 tam görev zinciri 2/2, 393 kayıt göçü/bozuk kayıt 30/30. [Tam kanıt ve aday](qa/P0-Kopru-Tam-Zincir/RAPOR.md). Fiziksel Android ve genel P0 kabulü açık. Aşağıdaki ilk koşular geçmiş kanıtlardır.

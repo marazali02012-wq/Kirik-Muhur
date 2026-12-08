@@ -1,0 +1,64 @@
+{
+ "width": 320,
+ "missions": [
+  {
+   "mission": 0,
+   "sec": 12.6,
+   "lv": 2,
+   "coins": 133,
+   "receipt": 1
+  },
+  {
+   "mission": 1,
+   "sec": 32.4,
+   "lv": 3,
+   "coins": 348,
+   "receipt": 1
+  },
+  {
+   "mission": 2,
+   "sec": 16.9,
+   "lv": 3,
+   "coins": 426,
+   "receipt": 1
+  }
+ ],
+ "reloads": [],
+ "actions": [],
+ "errors": [],
+ "fails": [],
+ "xp_runs": [],
+ "days": [],
+ "end": {
+  "cls": "scout",
+  "gen": "f",
+  "m": 3,
+  "ph": "ready",
+  "zone": "village",
+  "lv": 3,
+  "xp": 186,
+  "c": 426,
+  "rc": [
+   "mission-0",
+   "side324-regions",
+   "mission-1",
+   "mission-2"
+  ],
+  "auto": false,
+  "intro": false,
+  "train": false,
+  "paused": true,
+  "mode": "game",
+  "hp": 166,
+  "modal": true,
+  "title": "✦ GÖREV TAMAMLANDI",
+  "rw": true,
+  "trainBtn": null,
+  "track": "GELİŞİM ŞARTLARI ›",
+  "manual": false
+ },
+ "wall_min": 1.0,
+ "classId": "scout",
+ "gender": "f",
+ "passed": true
+}
