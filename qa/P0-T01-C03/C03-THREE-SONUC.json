@@ -1,0 +1,416 @@
+{
+  "c03-412-close": {
+    "width": 412,
+    "mode": "close",
+    "errors": [],
+    "passed": true,
+    "gate": [
+      {
+        "owner": true,
+        "blocked": false,
+        "mode": "game"
+      },
+      {
+        "owner": false,
+        "blocked": false,
+        "mode": "select"
+      },
+      {
+        "owner": false,
+        "blocked": false,
+        "mode": "select"
+      }
+    ],
+    "pending": {
+      "native": [
+        1900,
+        92,
+        true
+      ],
+      "local": [
+        2000,
+        100,
+        false
+      ],
+      "memory": [
+        2000,
+        100,
+        false
+      ]
+    },
+    "after": [
+      {
+        "owner": false,
+        "blocked": true,
+        "mode": "select"
+      },
+      {
+        "owner": true,
+        "blocked": false,
+        "mode": "game"
+      }
+    ],
+    "winner": {
+      "native": [
+        1900,
+        92,
+        true
+      ],
+      "local": [
+        1900,
+        92,
+        true
+      ],
+      "memory": [
+        1900,
+        92,
+        true
+      ]
+    }
+  },
+  "c03-360-commit": {
+    "width": 360,
+    "mode": "commit",
+    "errors": [],
+    "passed": true,
+    "gate": [
+      {
+        "owner": true,
+        "blocked": false,
+        "mode": "game"
+      },
+      {
+        "owner": false,
+        "blocked": false,
+        "mode": "select"
+      },
+      {
+        "owner": false,
+        "blocked": false,
+        "mode": "select"
+      }
+    ],
+    "pending": {
+      "native": [
+        1900,
+        92,
+        true
+      ],
+      "local": [
+        2000,
+        100,
+        false
+      ],
+      "memory": [
+        2000,
+        100,
+        false
+      ]
+    },
+    "after": [
+      {
+        "owner": true,
+        "blocked": false,
+        "mode": "game"
+      },
+      {
+        "owner": false,
+        "blocked": true,
+        "mode": "select"
+      }
+    ],
+    "winner": {
+      "native": [
+        1900,
+        92,
+        true
+      ],
+      "local": [
+        1900,
+        92,
+        true
+      ],
+      "memory": [
+        1900,
+        92,
+        true
+      ]
+    }
+  },
+  "c03-360-close": {
+    "width": 360,
+    "mode": "close",
+    "errors": [],
+    "passed": true,
+    "gate": [
+      {
+        "owner": true,
+        "blocked": false,
+        "mode": "game"
+      },
+      {
+        "owner": false,
+        "blocked": false,
+        "mode": "select"
+      },
+      {
+        "owner": false,
+        "blocked": false,
+        "mode": "select"
+      }
+    ],
+    "pending": {
+      "native": [
+        1900,
+        92,
+        true
+      ],
+      "local": [
+        2000,
+        100,
+        false
+      ],
+      "memory": [
+        2000,
+        100,
+        false
+      ]
+    },
+    "after": [
+      {
+        "owner": false,
+        "blocked": true,
+        "mode": "select"
+      },
+      {
+        "owner": true,
+        "blocked": false,
+        "mode": "game"
+      }
+    ],
+    "winner": {
+      "native": [
+        1900,
+        92,
+        true
+      ],
+      "local": [
+        1900,
+        92,
+        true
+      ],
+      "memory": [
+        1900,
+        92,
+        true
+      ]
+    }
+  },
+  "c03-360-abort": {
+    "width": 360,
+    "mode": "abort",
+    "errors": [],
+    "passed": true,
+    "gate": [
+      {
+        "owner": true,
+        "blocked": false,
+        "mode": "game"
+      },
+      {
+        "owner": false,
+        "blocked": false,
+        "mode": "select"
+      },
+      {
+        "owner": false,
+        "blocked": false,
+        "mode": "select"
+      }
+    ],
+    "pending": {
+      "native": [
+        2000,
+        100,
+        false
+      ],
+      "local": [
+        2000,
+        100,
+        false
+      ],
+      "memory": [
+        2000,
+        100,
+        false
+      ]
+    },
+    "after": [
+      {
+        "owner": true,
+        "blocked": false,
+        "mode": "game"
+      },
+      {
+        "owner": false,
+        "blocked": true,
+        "mode": "select"
+      }
+    ],
+    "winner": {
+      "native": [
+        2000,
+        100,
+        false
+      ],
+      "local": [
+        2000,
+        100,
+        false
+      ],
+      "memory": [
+        2000,
+        100,
+        false
+      ]
+    }
+  },
+  "c03-412-commit": {
+    "width": 412,
+    "mode": "commit",
+    "errors": [],
+    "passed": true,
+    "gate": [
+      {
+        "owner": true,
+        "blocked": false,
+        "mode": "game"
+      },
+      {
+        "owner": false,
+        "blocked": false,
+        "mode": "select"
+      },
+      {
+        "owner": false,
+        "blocked": false,
+        "mode": "select"
+      }
+    ],
+    "pending": {
+      "native": [
+        1900,
+        92,
+        true
+      ],
+      "local": [
+        2000,
+        100,
+        false
+      ],
+      "memory": [
+        2000,
+        100,
+        false
+      ]
+    },
+    "after": [
+      {
+        "owner": false,
+        "blocked": true,
+        "mode": "select"
+      },
+      {
+        "owner": true,
+        "blocked": false,
+        "mode": "game"
+      }
+    ],
+    "winner": {
+      "native": [
+        1900,
+        92,
+        true
+      ],
+      "local": [
+        1900,
+        92,
+        true
+      ],
+      "memory": [
+        1900,
+        92,
+        true
+      ]
+    }
+  },
+  "c03-412-abort": {
+    "width": 412,
+    "mode": "abort",
+    "errors": [],
+    "passed": true,
+    "gate": [
+      {
+        "owner": true,
+        "blocked": false,
+        "mode": "game"
+      },
+      {
+        "owner": false,
+        "blocked": false,
+        "mode": "select"
+      },
+      {
+        "owner": false,
+        "blocked": false,
+        "mode": "select"
+      }
+    ],
+    "pending": {
+      "native": [
+        2000,
+        100,
+        false
+      ],
+      "local": [
+        2000,
+        100,
+        false
+      ],
+      "memory": [
+        2000,
+        100,
+        false
+      ]
+    },
+    "after": [
+      {
+        "owner": false,
+        "blocked": true,
+        "mode": "select"
+      },
+      {
+        "owner": true,
+        "blocked": false,
+        "mode": "game"
+      }
+    ],
+    "winner": {
+      "native": [
+        2000,
+        100,
+        false
+      ],
+      "local": [
+        2000,
+        100,
+        false
+      ],
+      "memory": [
+        2000,
+        100,
+        false
+      ]
+    }
+  }
+}

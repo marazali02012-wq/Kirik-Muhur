@@ -1,0 +1,104 @@
+{
+  "firstRuns": {
+    "commit": {
+      "width": 412,
+      "commit": true,
+      "passed": false,
+      "errors": [],
+      "exception": "Locator.tap: The page does not support tap. Use hasTouch context option to enable touch support."
+    },
+    "abort": {
+      "width": 412,
+      "commit": false,
+      "passed": false,
+      "errors": [],
+      "exception": "Locator.tap: The page does not support tap. Use hasTouch context option to enable touch support."
+    }
+  },
+  "actualRuns": {
+    "commit": {
+      "width": 412,
+      "commit": true,
+      "passed": true,
+      "errors": [],
+      "beforeKill": {
+        "native": [
+          1900,
+          92,
+          true
+        ],
+        "local": [
+          2000,
+          100,
+          false
+        ],
+        "memory": [
+          2000,
+          100,
+          false
+        ]
+      },
+      "terminal": "complete",
+      "exitCode": -9,
+      "afterReopen": {
+        "native": [
+          1900,
+          92,
+          true
+        ],
+        "local": [
+          1900,
+          92,
+          true
+        ],
+        "memory": [
+          1900,
+          92,
+          true
+        ]
+      }
+    },
+    "abort": {
+      "width": 412,
+      "commit": false,
+      "passed": true,
+      "errors": [],
+      "beforeKill": {
+        "native": [
+          2000,
+          100,
+          false
+        ],
+        "local": [
+          2000,
+          100,
+          false
+        ],
+        "memory": [
+          2000,
+          100,
+          false
+        ]
+      },
+      "terminal": "abort",
+      "exitCode": -9,
+      "afterReopen": {
+        "native": [
+          2000,
+          100,
+          false
+        ],
+        "local": [
+          2000,
+          100,
+          false
+        ],
+        "memory": [
+          2000,
+          100,
+          false
+        ]
+      }
+    }
+  }
+}
