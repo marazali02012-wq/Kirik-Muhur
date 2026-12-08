@@ -1,0 +1,126 @@
+[
+  {
+    "test": "ash360",
+    "passed": false,
+    "before": {
+      "m": 15,
+      "phase": "hunt",
+      "zone": "ashpass",
+      "gold": 4042,
+      "receipt": 0,
+      "kills": 0,
+      "hp": 550,
+      "mode": "game",
+      "reward": false,
+      "popup": "",
+      "bosses": [
+        {
+          "id": "ashlord1",
+          "type": "ashlord",
+          "hp": 1265,
+          "maxHp": 1265,
+          "dead": false
+        }
+      ]
+    },
+    "delivered": null,
+    "errors": []
+  },
+  {
+    "test": "ash360-v2",
+    "passed": false,
+    "before": {
+      "m": 15,
+      "phase": "travel",
+      "zone": "arena",
+      "gold": 4042,
+      "receipt": 0,
+      "kills": 0,
+      "hp": 550,
+      "mode": "game",
+      "reward": false,
+      "popup": "",
+      "bosses": []
+    },
+    "delivered": {
+      "m": 15,
+      "phase": "travel",
+      "zone": "arena",
+      "gold": 4042,
+      "receipt": 0,
+      "kills": 0,
+      "hp": 550,
+      "mode": "game",
+      "reward": false,
+      "popup": "",
+      "bosses": []
+    },
+    "errors": []
+  },
+  {
+    "test": "ash412-direct",
+    "passed": false,
+    "before": {
+      "m": 15,
+      "phase": "ready",
+      "zone": "ashpass",
+      "gold": 4042,
+      "receipt": 0,
+      "kills": 0,
+      "hp": 550,
+      "mode": "game",
+      "reward": false,
+      "popup": "",
+      "bosses": []
+    },
+    "delivered": null,
+    "errors": []
+  },
+  {
+    "test": "ash412-v3",
+    "passed": false,
+    "before": {
+      "m": 15,
+      "phase": "hunt",
+      "zone": "ashpass",
+      "gold": 4042,
+      "receipt": 0,
+      "kills": 0,
+      "hp": 530,
+      "mode": "game",
+      "reward": false,
+      "popup": "",
+      "bosses": [
+        {
+          "id": "ashlord1",
+          "type": "ashlord",
+          "hp": 1059,
+          "maxHp": 1265,
+          "dead": false
+        }
+      ]
+    },
+    "delivered": {
+      "m": 15,
+      "phase": "hunt",
+      "zone": "ashpass",
+      "gold": 4042,
+      "receipt": 0,
+      "kills": 0,
+      "hp": 0,
+      "mode": "dead",
+      "reward": false,
+      "popup": "",
+      "bosses": [
+        {
+          "id": "ashlord1",
+          "type": "ashlord",
+          "hp": 1059,
+          "maxHp": 1265,
+          "dead": false
+        }
+      ]
+    },
+    "errors": []
+  }
+]

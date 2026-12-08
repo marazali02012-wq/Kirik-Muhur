@@ -1,0 +1,403 @@
+{
+  "width": 412,
+  "source_sha256": "b1235418ac5e30f4c4d3f908aead05298e3685c5ae1b503f848c4b99974f3b47",
+  "trace": [
+    {
+      "m": 15,
+      "phase": "hunt",
+      "zone": "ashpass",
+      "gold": 4042,
+      "receipt": 0,
+      "kills": 0,
+      "hp": 550,
+      "mode": "game",
+      "pos": [
+        945,
+        757
+      ],
+      "move": {
+        "x": 971.1721460417009,
+        "y": 788.7698248785093
+      },
+      "auto": true,
+      "intro": false,
+      "track": "Ⅱ DURDUR",
+      "reward": false,
+      "popup": "",
+      "bosses": [
+        {
+          "id": "ashlord1",
+          "type": "ashlord",
+          "hp": 1265,
+          "maxHp": 1265,
+          "dead": false
+        }
+      ]
+    },
+    {
+      "m": 15,
+      "phase": "hunt",
+      "zone": "ashpass",
+      "gold": 4042,
+      "receipt": 0,
+      "kills": 0,
+      "hp": 530,
+      "mode": "game",
+      "pos": [
+        973,
+        773
+      ],
+      "move": null,
+      "auto": true,
+      "intro": false,
+      "track": "Ⅱ DURDUR",
+      "reward": false,
+      "popup": "",
+      "bosses": [
+        {
+          "id": "ashlord1",
+          "type": "ashlord",
+          "hp": 1059,
+          "maxHp": 1265,
+          "dead": false
+        }
+      ]
+    },
+    {
+      "m": 15,
+      "phase": "hunt",
+      "zone": "ashpass",
+      "gold": 4042,
+      "receipt": 0,
+      "kills": 0,
+      "hp": 514,
+      "mode": "game",
+      "pos": [
+        973,
+        773
+      ],
+      "move": null,
+      "auto": true,
+      "intro": false,
+      "track": "Ⅱ DURDUR",
+      "reward": false,
+      "popup": "",
+      "bosses": [
+        {
+          "id": "ashlord1",
+          "type": "ashlord",
+          "hp": 853,
+          "maxHp": 1265,
+          "dead": false
+        }
+      ]
+    },
+    {
+      "m": 15,
+      "phase": "hunt",
+      "zone": "ashpass",
+      "gold": 4042,
+      "receipt": 0,
+      "kills": 0,
+      "hp": 494,
+      "mode": "game",
+      "pos": [
+        973,
+        773
+      ],
+      "move": null,
+      "auto": true,
+      "intro": false,
+      "track": "Ⅱ DURDUR",
+      "reward": false,
+      "popup": "",
+      "bosses": [
+        {
+          "id": "ashlord1",
+          "type": "ashlord",
+          "hp": 647,
+          "maxHp": 1265,
+          "dead": false
+        }
+      ]
+    },
+    {
+      "m": 15,
+      "phase": "hunt",
+      "zone": "ashpass",
+      "gold": 4042,
+      "receipt": 0,
+      "kills": 0,
+      "hp": 494,
+      "mode": "game",
+      "pos": [
+        973,
+        773
+      ],
+      "move": null,
+      "auto": true,
+      "intro": false,
+      "track": "Ⅱ DURDUR",
+      "reward": false,
+      "popup": "",
+      "bosses": [
+        {
+          "id": "ashlord1",
+          "type": "ashlord",
+          "hp": 441,
+          "maxHp": 1265,
+          "dead": false
+        }
+      ]
+    },
+    {
+      "m": 15,
+      "phase": "hunt",
+      "zone": "ashpass",
+      "gold": 4042,
+      "receipt": 0,
+      "kills": 0,
+      "hp": 443,
+      "mode": "game",
+      "pos": [
+        973,
+        773
+      ],
+      "move": null,
+      "auto": true,
+      "intro": false,
+      "track": "Ⅱ DURDUR",
+      "reward": false,
+      "popup": "",
+      "bosses": [
+        {
+          "id": "ashlord1",
+          "type": "ashlord",
+          "hp": 235,
+          "maxHp": 1265,
+          "dead": false
+        }
+      ]
+    },
+    {
+      "m": 15,
+      "phase": "hunt",
+      "zone": "ashpass",
+      "gold": 4042,
+      "receipt": 0,
+      "kills": 0,
+      "hp": 443,
+      "mode": "game",
+      "pos": [
+        973,
+        773
+      ],
+      "move": null,
+      "auto": true,
+      "intro": false,
+      "track": "Ⅱ DURDUR",
+      "reward": false,
+      "popup": "",
+      "bosses": [
+        {
+          "id": "ashlord1",
+          "type": "ashlord",
+          "hp": 29,
+          "maxHp": 1265,
+          "dead": false
+        }
+      ]
+    },
+    {
+      "m": 15,
+      "phase": "return",
+      "zone": "ashpass",
+      "gold": 4102,
+      "receipt": 0,
+      "kills": 1,
+      "hp": 392,
+      "mode": "game",
+      "pos": [
+        955,
+        771
+      ],
+      "move": {
+        "x": 330,
+        "y": 700
+      },
+      "auto": true,
+      "intro": false,
+      "track": "Ⅱ DURDUR",
+      "reward": false,
+      "popup": "",
+      "bosses": [
+        {
+          "id": "ashlord1",
+          "type": "ashlord",
+          "hp": 0,
+          "maxHp": 1265,
+          "dead": true
+        }
+      ]
+    },
+    {
+      "m": 16,
+      "phase": "ready",
+      "zone": "ashpass",
+      "gold": 4362,
+      "receipt": 1,
+      "kills": 0,
+      "hp": 392,
+      "mode": "game",
+      "pos": [
+        389,
+        702
+      ],
+      "move": null,
+      "auto": false,
+      "intro": false,
+      "track": "GELİŞİM ŞARTLARI ›",
+      "reward": true,
+      "popup": "",
+      "bosses": [
+        {
+          "id": "ashlord1",
+          "type": "ashlord",
+          "hp": 0,
+          "maxHp": 1265,
+          "dead": true
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "passed": true,
+  "fixture": {
+    "stats": {
+      "hp": 550,
+      "attack": 210,
+      "def": 28
+    },
+    "mission": {
+      "kind": "hunt",
+      "id": "ashlord",
+      "title": "KÜL LORDU",
+      "zone": "ashpass",
+      "count": 1,
+      "returnZone": "ashpass",
+      "returnNpc": "keeper",
+      "coin": 260,
+      "xp": 380,
+      "material": 6
+    },
+    "gate": null
+  },
+  "before": {
+    "m": 15,
+    "phase": "hunt",
+    "zone": "ashpass",
+    "gold": 4042,
+    "receipt": 0,
+    "kills": 0,
+    "hp": 550,
+    "mode": "game",
+    "pos": [
+      940,
+      755
+    ],
+    "move": null,
+    "auto": true,
+    "intro": false,
+    "track": "Ⅱ DURDUR",
+    "reward": false,
+    "popup": "",
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 1265,
+        "maxHp": 1265,
+        "dead": false
+      }
+    ]
+  },
+  "delivered": {
+    "m": 16,
+    "phase": "ready",
+    "zone": "ashpass",
+    "gold": 4362,
+    "receipt": 1,
+    "kills": 0,
+    "hp": 392,
+    "mode": "game",
+    "pos": [
+      389,
+      702
+    ],
+    "move": null,
+    "auto": false,
+    "intro": false,
+    "track": "GELİŞİM ŞARTLARI ›",
+    "reward": true,
+    "popup": "",
+    "bosses": [
+      {
+        "id": "ashlord1",
+        "type": "ashlord",
+        "hp": 0,
+        "maxHp": 1265,
+        "dead": true
+      }
+    ]
+  },
+  "reloads": [
+    {
+      "m": 16,
+      "phase": "ready",
+      "zone": "arena",
+      "gold": 4362,
+      "receipt": 1,
+      "kills": 0,
+      "hp": 370,
+      "mode": "game",
+      "pos": [
+        703,
+        335
+      ],
+      "move": {
+        "x": 170,
+        "y": 620
+      },
+      "auto": false,
+      "intro": false,
+      "track": "GELİŞİM ŞARTLARI ›",
+      "reward": false,
+      "popup": "",
+      "bosses": []
+    },
+    {
+      "m": 16,
+      "phase": "ready",
+      "zone": "arena",
+      "gold": 4362,
+      "receipt": 1,
+      "kills": 0,
+      "hp": 353,
+      "mode": "game",
+      "pos": [
+        554,
+        414
+      ],
+      "move": {
+        "x": 170,
+        "y": 620
+      },
+      "auto": false,
+      "intro": false,
+      "track": "GELİŞİM ŞARTLARI ›",
+      "reward": false,
+      "popup": "",
+      "bosses": []
+    }
+  ]
+}

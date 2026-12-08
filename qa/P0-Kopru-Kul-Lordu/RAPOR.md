@@ -1,0 +1,8 @@
+# Kırık Mühür V30a P0 · Kül Lordu (16. ana görev)
+- Dal: `handoff/claude-v30-20261207`. Son doğrulanmış temel: `4e6dfa5c35e0f1d8a60c871c399616e633ea8f54`. Oyun kodu, ganimet ve savaş dengesi değişmedi.
+- Aday HTML SHA256 `b1235418ac5e30f4c4d3f908aead05298e3685c5ae1b503f848c4b99974f3b47`. [Aynı TEST ZIP](https://drive.google.com/file/d/1ysSRncW9pe82wDRzEB4mXl-QWaOXFqTx/view) 53211550 bayt, CRC `50545fa5`, ZIP SHA256 `dae761af8efac9061f56cbfb720f30a28cd03ed564dc5431a640a214a3a24152`.
+- Chromium 142 dokunmatik görünüm, **2/2 kontrollü koşu**. 360×800 Kırık Tapınak'tan portalla; 412×915 Kül Geçidi içinden. Fikstür Sv11, önceki 15 ödül işaretli, test oyuncusu 550 HP/210 saldırı/28 savunma; düşman, hareket, ödül veya saat değiştirilmedi. Bu bir doğal zorluk/denge testi değil.
+- Tek `ashlord1` ortaya çıktı; 1265 HP → 0. Ganimet +60 altın, Geçit Bekçisi Varan teslimi +260 altın. 4042→4362; 16. görevin makbuzu bir kez. Her genişlikte iki yeniden açılışta aynı 4362 altın ve tek makbuz, Kül Lordu tekrar çıkmadı. Tarayıcı hatası yok.
+- İlk koşular: hazır aşamasını test kodu yanlış varsaydı; girişte otomatik görev bazı koşulda zaten başladığı için ikinci dokunuş görevi durdurdu. Düzeltilen test, otomatik rota açıkken tekrar basmıyor. Oyunda durdurma davranışı değişmedi. Başarısız kurulumlar [özet](ilk-teshis.json) olarak saklandı.
+- [360 ham sonuç](360.json), [412 ham sonuç](412.json), [savaş ve ödül ekranı](Kanit.webp). Çalıştırma: `CHROME=/tam/yol/chrome python test_ashlord.py index.html 360 out` (veya 412). Ayrı koşuların tek tekrarlanabilir araçta birleştirilmesi yalnız test dosyasını etkiler.
+- Sırada 320 px kadın İzci tam doğal 15 görev CI ve genel P0. Güncel adayda doğal Kül Lordu savaşı, fiziksel Android ve yayın kabulü açık.
