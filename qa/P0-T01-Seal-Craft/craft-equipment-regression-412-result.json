@@ -1,0 +1,807 @@
+{
+  "width": 412,
+  "mode": "green",
+  "errors": [],
+  "passed": true,
+  "before": {
+    "native": {
+      "equipment": {
+        "weapon": "sword",
+        "helm": null,
+        "armor": null,
+        "gloves": null,
+        "boots": null,
+        "talisman": null,
+        "necklace": null,
+        "ring": null,
+        "earring": null,
+        "legs": null
+      },
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g1"
+      ],
+      "gear": {
+        "g1": {
+          "name": "Çırak Eldiven",
+          "slot": "gloves",
+          "icon": "✋",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 4,
+          "bdef": 2,
+          "gen": true,
+          "atk": 4,
+          "def": 2
+        }
+      },
+      "coins": 45,
+      "materials": 3
+    },
+    "local": {
+      "equipment": {
+        "weapon": "sword",
+        "helm": null,
+        "armor": null,
+        "gloves": null,
+        "boots": null,
+        "talisman": null,
+        "necklace": null,
+        "ring": null,
+        "earring": null,
+        "legs": null
+      },
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g1"
+      ],
+      "gear": {
+        "g1": {
+          "name": "Çırak Eldiven",
+          "slot": "gloves",
+          "icon": "✋",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 4,
+          "bdef": 2,
+          "gen": true,
+          "atk": 4,
+          "def": 2
+        }
+      },
+      "coins": 45,
+      "materials": 3
+    },
+    "memory": {
+      "equipment": {
+        "weapon": "sword",
+        "helm": null,
+        "armor": null,
+        "gloves": null,
+        "boots": null,
+        "talisman": null,
+        "necklace": null,
+        "ring": null,
+        "earring": null,
+        "legs": null
+      },
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g1"
+      ],
+      "gear": {
+        "g1": {
+          "name": "Çırak Eldiven",
+          "slot": "gloves",
+          "icon": "✋",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 4,
+          "bdef": 2,
+          "gen": true,
+          "atk": 4,
+          "def": 2
+        }
+      },
+      "coins": 45,
+      "materials": 3
+    },
+    "stats": [
+      22,
+      8,
+      180,
+      68
+    ],
+    "aborts": 0
+  },
+  "returned": false,
+  "after_abort": {
+    "native": {
+      "equipment": {
+        "weapon": "sword",
+        "helm": null,
+        "armor": null,
+        "gloves": null,
+        "boots": null,
+        "talisman": null,
+        "necklace": null,
+        "ring": null,
+        "earring": null,
+        "legs": null
+      },
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g1"
+      ],
+      "gear": {
+        "g1": {
+          "name": "Çırak Eldiven",
+          "slot": "gloves",
+          "icon": "✋",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 4,
+          "bdef": 2,
+          "gen": true,
+          "atk": 4,
+          "def": 2
+        }
+      },
+      "coins": 45,
+      "materials": 3
+    },
+    "local": {
+      "equipment": {
+        "weapon": "sword",
+        "helm": null,
+        "armor": null,
+        "gloves": null,
+        "boots": null,
+        "talisman": null,
+        "necklace": null,
+        "ring": null,
+        "earring": null,
+        "legs": null
+      },
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g1"
+      ],
+      "gear": {
+        "g1": {
+          "name": "Çırak Eldiven",
+          "slot": "gloves",
+          "icon": "✋",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 4,
+          "bdef": 2,
+          "gen": true,
+          "atk": 4,
+          "def": 2
+        }
+      },
+      "coins": 45,
+      "materials": 3
+    },
+    "memory": {
+      "equipment": {
+        "weapon": "sword",
+        "helm": null,
+        "armor": null,
+        "gloves": null,
+        "boots": null,
+        "talisman": null,
+        "necklace": null,
+        "ring": null,
+        "earring": null,
+        "legs": null
+      },
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g1"
+      ],
+      "gear": {
+        "g1": {
+          "name": "Çırak Eldiven",
+          "slot": "gloves",
+          "icon": "✋",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 4,
+          "bdef": 2,
+          "gen": true,
+          "atk": 4,
+          "def": 2
+        }
+      },
+      "coins": 45,
+      "materials": 3
+    },
+    "stats": [
+      22,
+      8,
+      180,
+      68
+    ],
+    "aborts": 1
+  },
+  "safe": true,
+  "pending": {
+    "duplicate": false,
+    "guard": true,
+    "memory": null,
+    "save": false
+  },
+  "confirmed": {
+    "native": {
+      "equipment": {
+        "weapon": "sword",
+        "helm": null,
+        "armor": null,
+        "gloves": "g1",
+        "boots": null,
+        "talisman": null,
+        "necklace": null,
+        "ring": null,
+        "earring": null,
+        "legs": null
+      },
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g1"
+      ],
+      "gear": {
+        "g1": {
+          "name": "Çırak Eldiven",
+          "slot": "gloves",
+          "icon": "✋",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 4,
+          "bdef": 2,
+          "gen": true,
+          "atk": 4,
+          "def": 2
+        }
+      },
+      "coins": 45,
+      "materials": 3
+    },
+    "local": {
+      "equipment": {
+        "weapon": "sword",
+        "helm": null,
+        "armor": null,
+        "gloves": "g1",
+        "boots": null,
+        "talisman": null,
+        "necklace": null,
+        "ring": null,
+        "earring": null,
+        "legs": null
+      },
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g1"
+      ],
+      "gear": {
+        "g1": {
+          "name": "Çırak Eldiven",
+          "slot": "gloves",
+          "icon": "✋",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 4,
+          "bdef": 2,
+          "gen": true,
+          "atk": 4,
+          "def": 2
+        }
+      },
+      "coins": 45,
+      "materials": 3
+    },
+    "memory": {
+      "equipment": {
+        "weapon": "sword",
+        "helm": null,
+        "armor": null,
+        "gloves": "g1",
+        "boots": null,
+        "talisman": null,
+        "necklace": null,
+        "ring": null,
+        "earring": null,
+        "legs": null
+      },
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g1"
+      ],
+      "gear": {
+        "g1": {
+          "name": "Çırak Eldiven",
+          "slot": "gloves",
+          "icon": "✋",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 4,
+          "bdef": 2,
+          "gen": true,
+          "atk": 4,
+          "def": 2
+        }
+      },
+      "coins": 45,
+      "materials": 3
+    },
+    "stats": [
+      26,
+      10,
+      180,
+      68
+    ],
+    "aborts": 1
+  },
+  "reload": {
+    "native": {
+      "equipment": {
+        "weapon": "sword",
+        "helm": null,
+        "armor": null,
+        "gloves": "g1",
+        "boots": null,
+        "talisman": null,
+        "necklace": null,
+        "ring": null,
+        "earring": null,
+        "legs": null
+      },
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g1"
+      ],
+      "gear": {
+        "g1": {
+          "name": "Çırak Eldiven",
+          "slot": "gloves",
+          "icon": "✋",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 4,
+          "bdef": 2,
+          "gen": true,
+          "atk": 4,
+          "def": 2
+        }
+      },
+      "coins": 45,
+      "materials": 3
+    },
+    "local": {
+      "equipment": {
+        "weapon": "sword",
+        "helm": null,
+        "armor": null,
+        "gloves": "g1",
+        "boots": null,
+        "talisman": null,
+        "necklace": null,
+        "ring": null,
+        "earring": null,
+        "legs": null
+      },
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g1"
+      ],
+      "gear": {
+        "g1": {
+          "name": "Çırak Eldiven",
+          "slot": "gloves",
+          "icon": "✋",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 4,
+          "bdef": 2,
+          "gen": true,
+          "atk": 4,
+          "def": 2
+        }
+      },
+      "coins": 45,
+      "materials": 3
+    },
+    "memory": {
+      "equipment": {
+        "weapon": "sword",
+        "helm": null,
+        "armor": null,
+        "gloves": "g1",
+        "boots": null,
+        "talisman": null,
+        "necklace": null,
+        "ring": null,
+        "earring": null,
+        "legs": null
+      },
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g1"
+      ],
+      "gear": {
+        "g1": {
+          "name": "Çırak Eldiven",
+          "slot": "gloves",
+          "icon": "✋",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 4,
+          "bdef": 2,
+          "gen": true,
+          "atk": 4,
+          "def": 2
+        }
+      },
+      "coins": 45,
+      "materials": 3
+    },
+    "stats": [
+      26,
+      10,
+      180,
+      68
+    ],
+    "aborts": 0
+  },
+  "unequip_abort": {
+    "native": {
+      "equipment": {
+        "weapon": "sword",
+        "helm": null,
+        "armor": null,
+        "gloves": "g1",
+        "boots": null,
+        "talisman": null,
+        "necklace": null,
+        "ring": null,
+        "earring": null,
+        "legs": null
+      },
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g1"
+      ],
+      "gear": {
+        "g1": {
+          "name": "Çırak Eldiven",
+          "slot": "gloves",
+          "icon": "✋",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 4,
+          "bdef": 2,
+          "gen": true,
+          "atk": 4,
+          "def": 2
+        }
+      },
+      "coins": 45,
+      "materials": 3
+    },
+    "local": {
+      "equipment": {
+        "weapon": "sword",
+        "helm": null,
+        "armor": null,
+        "gloves": "g1",
+        "boots": null,
+        "talisman": null,
+        "necklace": null,
+        "ring": null,
+        "earring": null,
+        "legs": null
+      },
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g1"
+      ],
+      "gear": {
+        "g1": {
+          "name": "Çırak Eldiven",
+          "slot": "gloves",
+          "icon": "✋",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 4,
+          "bdef": 2,
+          "gen": true,
+          "atk": 4,
+          "def": 2
+        }
+      },
+      "coins": 45,
+      "materials": 3
+    },
+    "memory": {
+      "equipment": {
+        "weapon": "sword",
+        "helm": null,
+        "armor": null,
+        "gloves": "g1",
+        "boots": null,
+        "talisman": null,
+        "necklace": null,
+        "ring": null,
+        "earring": null,
+        "legs": null
+      },
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g1"
+      ],
+      "gear": {
+        "g1": {
+          "name": "Çırak Eldiven",
+          "slot": "gloves",
+          "icon": "✋",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 4,
+          "bdef": 2,
+          "gen": true,
+          "atk": 4,
+          "def": 2
+        }
+      },
+      "coins": 45,
+      "materials": 3
+    },
+    "stats": [
+      26,
+      10,
+      180,
+      68
+    ],
+    "aborts": 1
+  },
+  "unequipped": {
+    "native": {
+      "equipment": {
+        "weapon": "sword",
+        "helm": null,
+        "armor": null,
+        "gloves": null,
+        "boots": null,
+        "talisman": null,
+        "necklace": null,
+        "ring": null,
+        "earring": null,
+        "legs": null
+      },
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g1"
+      ],
+      "gear": {
+        "g1": {
+          "name": "Çırak Eldiven",
+          "slot": "gloves",
+          "icon": "✋",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 4,
+          "bdef": 2,
+          "gen": true,
+          "atk": 4,
+          "def": 2
+        }
+      },
+      "coins": 45,
+      "materials": 3
+    },
+    "local": {
+      "equipment": {
+        "weapon": "sword",
+        "helm": null,
+        "armor": null,
+        "gloves": null,
+        "boots": null,
+        "talisman": null,
+        "necklace": null,
+        "ring": null,
+        "earring": null,
+        "legs": null
+      },
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g1"
+      ],
+      "gear": {
+        "g1": {
+          "name": "Çırak Eldiven",
+          "slot": "gloves",
+          "icon": "✋",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 4,
+          "bdef": 2,
+          "gen": true,
+          "atk": 4,
+          "def": 2
+        }
+      },
+      "coins": 45,
+      "materials": 3
+    },
+    "memory": {
+      "equipment": {
+        "weapon": "sword",
+        "helm": null,
+        "armor": null,
+        "gloves": null,
+        "boots": null,
+        "talisman": null,
+        "necklace": null,
+        "ring": null,
+        "earring": null,
+        "legs": null
+      },
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g1"
+      ],
+      "gear": {
+        "g1": {
+          "name": "Çırak Eldiven",
+          "slot": "gloves",
+          "icon": "✋",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 4,
+          "bdef": 2,
+          "gen": true,
+          "atk": 4,
+          "def": 2
+        }
+      },
+      "coins": 45,
+      "materials": 3
+    },
+    "stats": [
+      22,
+      8,
+      180,
+      68
+    ],
+    "aborts": 1
+  },
+  "star_labels": [
+    {
+      "star": 1,
+      "text": "R3 · 1★",
+      "color": "rgb(255, 242, 204)",
+      "fill": "rgb(255, 242, 204)",
+      "visible": true
+    },
+    {
+      "star": 2,
+      "text": "R4 · 2★",
+      "color": "rgb(255, 242, 204)",
+      "fill": "rgb(255, 242, 204)",
+      "visible": true
+    },
+    {
+      "star": 3,
+      "text": "R5 · 3★",
+      "color": "rgb(255, 242, 204)",
+      "fill": "rgb(255, 242, 204)",
+      "visible": true
+    },
+    {
+      "star": 4,
+      "text": "R12 · 4★",
+      "color": "rgb(255, 242, 204)",
+      "fill": "rgb(255, 242, 204)",
+      "visible": true
+    },
+    {
+      "star": 5,
+      "text": "R20 · 5★",
+      "color": "rgb(255, 242, 204)",
+      "fill": "rgb(255, 242, 204)",
+      "visible": true
+    }
+  ]
+}

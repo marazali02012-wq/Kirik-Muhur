@@ -1,0 +1,502 @@
+[
+  {
+    "width": 360,
+    "mode": "red",
+    "errors": [],
+    "passed": true,
+    "before": {
+      "native": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 35,
+        "used": 0
+      },
+      "local": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 35,
+        "used": 0
+      },
+      "memory": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 35,
+        "used": 0
+      },
+      "aborts": 0,
+      "toast": "Bilge Işın’a otomatik gidiliyor."
+    },
+    "afterAbort": {
+      "native": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 35,
+        "used": 0
+      },
+      "local": {
+        "coins": 1800,
+        "dust": 3,
+        "tick": 1,
+        "buy": 0,
+        "frag": 25,
+        "used": 0
+      },
+      "memory": {
+        "coins": 1800,
+        "dust": 3,
+        "tick": 1,
+        "buy": 0,
+        "frag": 25,
+        "used": 0
+      },
+      "aborts": 1,
+      "toast": "Bilge Işın’a otomatik gidiliyor.",
+      "msg": "+1 Sınav Mührü üretildi"
+    }
+  },
+  {
+    "width": 360,
+    "mode": "green",
+    "errors": [],
+    "passed": true,
+    "before": {
+      "native": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 35,
+        "used": 0
+      },
+      "local": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 35,
+        "used": 0
+      },
+      "memory": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 35,
+        "used": 0
+      },
+      "aborts": 0,
+      "toast": "Bilge Işın’a otomatik gidiliyor."
+    },
+    "afterAbort": {
+      "native": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 35,
+        "used": 0
+      },
+      "local": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 35,
+        "used": 0
+      },
+      "memory": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 35,
+        "used": 0
+      },
+      "aborts": 1,
+      "toast": "KAYIT BAŞARISIZ — ilerleme henüz saklanmadı.",
+      "msg": "Kayıt yazılamadı; kırık ve altın geri verildi."
+    },
+    "pending": {
+      "guard": true,
+      "repeat": {
+        "ok": false,
+        "why": "busy"
+      },
+      "tick": 0,
+      "frag": 35,
+      "coins": 2000
+    },
+    "confirmed": {
+      "native": {
+        "coins": 1800,
+        "dust": 3,
+        "tick": 1,
+        "buy": 0,
+        "frag": 25,
+        "used": 0
+      },
+      "local": {
+        "coins": 1800,
+        "dust": 3,
+        "tick": 1,
+        "buy": 0,
+        "frag": 25,
+        "used": 0
+      },
+      "memory": {
+        "coins": 1800,
+        "dust": 3,
+        "tick": 1,
+        "buy": 0,
+        "frag": 25,
+        "used": 0
+      },
+      "aborts": 1,
+      "toast": "KAYIT BAŞARISIZ — ilerleme henüz saklanmadı."
+    },
+    "bulkAbort": {
+      "native": {
+        "coins": 1800,
+        "dust": 3,
+        "tick": 1,
+        "buy": 0,
+        "frag": 25,
+        "used": 0
+      },
+      "local": {
+        "coins": 1800,
+        "dust": 3,
+        "tick": 1,
+        "buy": 0,
+        "frag": 25,
+        "used": 0
+      },
+      "memory": {
+        "coins": 1800,
+        "dust": 3,
+        "tick": 1,
+        "buy": 0,
+        "frag": 25,
+        "used": 0
+      },
+      "aborts": 1,
+      "toast": "KAYIT BAŞARISIZ — ilerleme henüz saklanmadı.",
+      "msg": "Kayıt yazılamadı; kırık ve altın geri verildi."
+    },
+    "bulkConfirmed": {
+      "native": {
+        "coins": 1400,
+        "dust": 3,
+        "tick": 3,
+        "buy": 0,
+        "frag": 5,
+        "used": 0
+      },
+      "local": {
+        "coins": 1400,
+        "dust": 3,
+        "tick": 3,
+        "buy": 0,
+        "frag": 5,
+        "used": 0
+      },
+      "memory": {
+        "coins": 1400,
+        "dust": 3,
+        "tick": 3,
+        "buy": 0,
+        "frag": 5,
+        "used": 0
+      },
+      "aborts": 1,
+      "toast": "KAYIT BAŞARISIZ — ilerleme henüz saklanmadı.",
+      "msg": "+2 Sınav Mührü üretildi"
+    },
+    "reopened": {
+      "native": {
+        "coins": 1400,
+        "dust": 3,
+        "tick": 3,
+        "buy": 0,
+        "frag": 5,
+        "used": 0
+      },
+      "local": {
+        "coins": 1400,
+        "dust": 3,
+        "tick": 3,
+        "buy": 0,
+        "frag": 5,
+        "used": 0
+      },
+      "memory": {
+        "coins": 1400,
+        "dust": 3,
+        "tick": 3,
+        "buy": 0,
+        "frag": 5,
+        "used": 0
+      },
+      "aborts": 0,
+      "toast": "Kaldığın yerden devam"
+    }
+  },
+  {
+    "width": 412,
+    "mode": "red",
+    "errors": [],
+    "passed": true,
+    "before": {
+      "native": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 35,
+        "used": 0
+      },
+      "local": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 35,
+        "used": 0
+      },
+      "memory": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 35,
+        "used": 0
+      },
+      "aborts": 0,
+      "toast": "Bilge Işın’a otomatik gidiliyor."
+    },
+    "afterAbort": {
+      "native": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 35,
+        "used": 0
+      },
+      "local": {
+        "coins": 1800,
+        "dust": 3,
+        "tick": 1,
+        "buy": 0,
+        "frag": 25,
+        "used": 0
+      },
+      "memory": {
+        "coins": 1800,
+        "dust": 3,
+        "tick": 1,
+        "buy": 0,
+        "frag": 25,
+        "used": 0
+      },
+      "aborts": 1,
+      "toast": "Bilge Işın’a otomatik gidiliyor.",
+      "msg": "+1 Sınav Mührü üretildi"
+    }
+  },
+  {
+    "width": 412,
+    "mode": "green",
+    "errors": [],
+    "passed": true,
+    "before": {
+      "native": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 35,
+        "used": 0
+      },
+      "local": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 35,
+        "used": 0
+      },
+      "memory": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 35,
+        "used": 0
+      },
+      "aborts": 0,
+      "toast": "Bilge Işın’a otomatik gidiliyor."
+    },
+    "afterAbort": {
+      "native": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 35,
+        "used": 0
+      },
+      "local": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 35,
+        "used": 0
+      },
+      "memory": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 35,
+        "used": 0
+      },
+      "aborts": 1,
+      "toast": "KAYIT BAŞARISIZ — ilerleme henüz saklanmadı.",
+      "msg": "Kayıt yazılamadı; kırık ve altın geri verildi."
+    },
+    "pending": {
+      "guard": true,
+      "repeat": {
+        "ok": false,
+        "why": "busy"
+      },
+      "tick": 0,
+      "frag": 35,
+      "coins": 2000
+    },
+    "confirmed": {
+      "native": {
+        "coins": 1800,
+        "dust": 3,
+        "tick": 1,
+        "buy": 0,
+        "frag": 25,
+        "used": 0
+      },
+      "local": {
+        "coins": 1800,
+        "dust": 3,
+        "tick": 1,
+        "buy": 0,
+        "frag": 25,
+        "used": 0
+      },
+      "memory": {
+        "coins": 1800,
+        "dust": 3,
+        "tick": 1,
+        "buy": 0,
+        "frag": 25,
+        "used": 0
+      },
+      "aborts": 1,
+      "toast": "KAYIT BAŞARISIZ — ilerleme henüz saklanmadı."
+    },
+    "bulkAbort": {
+      "native": {
+        "coins": 1800,
+        "dust": 3,
+        "tick": 1,
+        "buy": 0,
+        "frag": 25,
+        "used": 0
+      },
+      "local": {
+        "coins": 1800,
+        "dust": 3,
+        "tick": 1,
+        "buy": 0,
+        "frag": 25,
+        "used": 0
+      },
+      "memory": {
+        "coins": 1800,
+        "dust": 3,
+        "tick": 1,
+        "buy": 0,
+        "frag": 25,
+        "used": 0
+      },
+      "aborts": 1,
+      "toast": "KAYIT BAŞARISIZ — ilerleme henüz saklanmadı.",
+      "msg": "Kayıt yazılamadı; kırık ve altın geri verildi."
+    },
+    "bulkConfirmed": {
+      "native": {
+        "coins": 1400,
+        "dust": 3,
+        "tick": 3,
+        "buy": 0,
+        "frag": 5,
+        "used": 0
+      },
+      "local": {
+        "coins": 1400,
+        "dust": 3,
+        "tick": 3,
+        "buy": 0,
+        "frag": 5,
+        "used": 0
+      },
+      "memory": {
+        "coins": 1400,
+        "dust": 3,
+        "tick": 3,
+        "buy": 0,
+        "frag": 5,
+        "used": 0
+      },
+      "aborts": 1,
+      "toast": "KAYIT BAŞARISIZ — ilerleme henüz saklanmadı.",
+      "msg": "+2 Sınav Mührü üretildi"
+    },
+    "reopened": {
+      "native": {
+        "coins": 1400,
+        "dust": 3,
+        "tick": 3,
+        "buy": 0,
+        "frag": 5,
+        "used": 0
+      },
+      "local": {
+        "coins": 1400,
+        "dust": 3,
+        "tick": 3,
+        "buy": 0,
+        "frag": 5,
+        "used": 0
+      },
+      "memory": {
+        "coins": 1400,
+        "dust": 3,
+        "tick": 3,
+        "buy": 0,
+        "frag": 5,
+        "used": 0
+      },
+      "aborts": 0,
+      "toast": "Kaldığın yerden devam"
+    }
+  }
+]
