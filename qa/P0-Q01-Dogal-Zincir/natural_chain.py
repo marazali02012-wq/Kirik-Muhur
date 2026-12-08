@@ -53,11 +53,24 @@ with sync_playwright() as p:
         after = t.evaluate(READ)
         row = {'name': name, 'm': before['m'], 'lv0': before['lv'], 'lv1': after['lv'], 'xp0': before['xp'], 'xp1': after['xp'], 'status': st_, 'sec': round(time.monotonic() - t1, 1)}
         R['xp_runs'].append(row); print('XPRUN', json.dumps(row, ensure_ascii=False), flush=True); return row
+    if last == 15:
+        # Read-only observer: no combat, timing, state or progression writes.
+        c.add_init_script("""window.__qaAsh=[];let signature='';setInterval(()=>{
+          if(typeof state==='undefined'||state.missionIndex!==15||state.zone!=='ashpass')return;
+          const a=state.enemies.filter(e=>e.boss).map(e=>({id:e.id,type:e.type,hp:e.hp,max:e.maxHp,dead:!!e.dead}));
+          const s=JSON.stringify([state.questPhase,a]);
+          if(a.length&&s!==signature&&window.__qaAsh.length<1000){
+            signature=s;window.__qaAsh.push({phase:state.questPhase,heroHp:state.player.hp,gold:state.coins,bosses:a});
+          }
+        },80)""")
     boot()
     day = 1; day_start_m = None
     t0 = time.monotonic(); st = t.evaluate(READ); m0 = st['m']; mt = time.monotonic(); last_act = 0; last_sig = None; since = time.monotonic()
     while time.monotonic() - t0 < minutes * 60:
         st = t.evaluate(READ)
+        if last == 15 and st['m'] == 15 and st['zone'] == 'ashpass' and not R.get('boss_capture') and t.evaluate('window.__qaAsh.some(a=>a.bosses.some(x=>!x.dead))'):
+            R['boss_capture'] = True
+            t.screenshot(path=f'{out}/boss.jpg', quality=75)
         if st['m'] > m0:
             prev = f'mission-{m0}'
             row = {'mission': m0, 'sec': round(time.monotonic() - mt, 1), 'lv': st['lv'], 'coins': st['c'], 'receipt': st['rc'].count(prev)}
@@ -129,7 +142,18 @@ with sync_playwright() as p:
             fail('görev 5 dk içinde ilerlemedi', st); t.screenshot(path=f'{out}/takildi-{st["m"]}.jpg', quality=70); break
         t.wait_for_timeout(250)
     R['end'] = t.evaluate(READ); R['wall_min'] = round((time.monotonic() - t0) / 60, 1)
-    t.screenshot(path=f'{out}/son.jpg', quality=70); br.close()
+    t.screenshot(path=f'{out}/son.jpg', quality=70)
+    if last == 15:
+        R['boss'] = t.evaluate('window.__qaAsh')
+        if R['end']['m'] == 16:
+            t.wait_for_timeout(1600)
+            before = t.evaluate(READ)
+            t.goto('about:blank'); boot()
+            after = t.evaluate(READ)
+            R['boss_reload'] = {'before': before, 'after': after}
+            if after['m'] != 16 or after['rc'] != before['rc'] or after['rc'].count('mission-15') != 1 or after['c'] < before['c']:
+                fail('Kül Lordu teslimi tekrar açılınca farklı', R['boss_reload'])
+    br.close()
 if R['errors']: fail('sayfa hatası', R['errors'][:5])
 R = {k: v for k, v in R.items() if not k.startswith('_gear_tried_')}
 R['classId'] = R['end'].get('cls'); R['gender'] = R['end'].get('gen')
