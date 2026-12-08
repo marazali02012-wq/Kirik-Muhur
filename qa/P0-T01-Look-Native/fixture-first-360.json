@@ -1,0 +1,155 @@
+{
+  "width": 360,
+  "green": true,
+  "errors": [],
+  "fixture": {
+    "native": [
+      2000,
+      100,
+      false,
+      null,
+      0,
+      null,
+      2
+    ],
+    "local": [
+      2000,
+      100,
+      false,
+      null,
+      0,
+      null,
+      2
+    ],
+    "memory": [
+      2000,
+      100,
+      false,
+      null,
+      0,
+      null,
+      2
+    ],
+    "aborts": 0,
+    "toast": "Bilge Işın’a otomatik gidiliyor.",
+    "stats": [
+      55,
+      19,
+      389,
+      180
+    ]
+  },
+  "costumeAbort": {
+    "native": [
+      2000,
+      100,
+      false,
+      null,
+      0,
+      null,
+      2
+    ],
+    "local": [
+      2000,
+      100,
+      false,
+      null,
+      0,
+      null,
+      2
+    ],
+    "memory": [
+      2000,
+      100,
+      false,
+      null,
+      0,
+      null,
+      2
+    ],
+    "aborts": 1,
+    "toast": "Kayıt doğrulanamadı; işlem iptal.",
+    "stats": [
+      55,
+      19,
+      389,
+      180
+    ]
+  },
+  "wingUpgradeAbort": {
+    "native": [
+      1740,
+      77,
+      true,
+      "traveler",
+      1,
+      "feather",
+      2
+    ],
+    "local": [
+      1740,
+      77,
+      true,
+      "traveler",
+      1,
+      "feather",
+      2
+    ],
+    "memory": [
+      1740,
+      77,
+      true,
+      "traveler",
+      1,
+      "feather",
+      2
+    ],
+    "aborts": 1,
+    "toast": "Kayıt doğrulanamadı; işlem iptal.",
+    "stats": [
+      57,
+      20,
+      397,
+      180
+    ]
+  },
+  "wingUpgrade": {
+    "native": [
+      1680,
+      77,
+      true,
+      "traveler",
+      2,
+      "feather",
+      1
+    ],
+    "local": [
+      1680,
+      77,
+      true,
+      "traveler",
+      2,
+      "feather",
+      1
+    ],
+    "memory": [
+      1680,
+      77,
+      true,
+      "traveler",
+      2,
+      "feather",
+      1
+    ],
+    "aborts": 0,
+    "toast": "Koleksiyon güncellendi",
+    "stats": [
+      59,
+      21,
+      405,
+      180
+    ]
+  },
+  "passed": false,
+  "exception": "{'native': [2130, 89, True, 'traveler', 2, None, 1], 'local': [2130, 89, True, 'traveler', 2, None, 1], 'memory': [2130, 89, True, 'traveler', 2, None, 1], 'aborts': 0, 'toast': 'Ödül kaydı doğrulanıyor; güvenli kayıt bekleniyor.', 'stats': [55, 19, 389, 180]}"
+}

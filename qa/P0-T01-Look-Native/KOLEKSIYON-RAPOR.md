@@ -1,0 +1,12 @@
+# V30a P0 — Kostüm ve kanat işlemleri için kalıcı kayıt onayı
+
+Devir dalı: `handoff/claude-v30-20261207`. Kaynak `eba83a60a9a42c5da5fabab5b57bd7355124218f` (önceki tam Sınav Mührü üretim adayı). Yalnız koleksiyonun mevcut açma/kuşanma/çıkarma/yükseltme yolu; art, kural, altın fiyatı, kanat bonusu ve gerçek para değişmedi.
+
+- **RED 360/412:** Gezgin Pelerini AÇ düğmesinin gerçek native IndexedDB işlemini reddettirdik. Kalıcı kayıt 2000 altın / 100 toz / pelerin yok iken oyun 1900 / 92 / pelerin var gösterip “Koleksiyon güncellendi” dedi. `save(false,null,true)` native terminali beklemiyordu.
+- **ALT3:** Yalnız başarı yazısını geciktirmek yanlış cüzdanı bırakır. Bütün kayıt sistemini değiştirmek regresyon alanını gereksiz büyütür. Mevcut kuşanma desenini bu dört işleme uyguladık: geçici durum üzerinde oyun hesabı, native commit, sonra oyun ve yerel kopya.
+- **GREEN 360/412:** Açma reddinde sandık/oyun cüzdanı değişmez; normal kostüm açma/kuşanma ve kanat açma onaylanır. Kanat kuşanma, çıkarma ve yükseltme reddinde görünüm/veriler ve bonus aynen korunur. Yükseltme beklerken düğme kapalı ve ikinci talep reddedildi; başarılı yükseltmede tam 60 altın ve 1 kanat özü kesildi. Yeniden başlatmada seviye, bakiye, kuşanma ve yerel/native eşitliği korundu. Mühür üretimi 360 regresyonu geçti.
+- **İlk koşu notu:** Yapay Sv12 test kaydında Sv5/Sv10 seviye ödülü makbuzları eksikti; açılışta normal +450 altın, +12 toz verdi. İki GREEN denemesi bu nedenle yanlış varsayımla kırıldı. Kurulumda ilgili önceki makbuzlar eklendi; oyun kodu değiştirilmeden nihai koşu 2/2 geçti.
+- [Gerçek önce/sonra Chromium görüntüsü](KOLEKSIYON-ONCE-SONRA.webp), [ham sonuç](KOLEKSIYON-SONUC.json), [ZIP/HTML SHA ve CRC](KOLEKSIYON-PAKET.json). [Kung Fu Saga resmî referansı](https://play.google.com/store/apps/details?id=com.rxsjus.an.watt) yeniden doğrulandı; bu onarım sanat/düzen değiştirmedi. Replica aracı ile ayrı ölçüm yapılmadı.
+- Geri dönüş: bu yama uygulanmadan önceki tam mühür adayı. Sırada C03 gerçek aynı köklü iki sekmede kalıcı kayıt devri ve bekleyen işlem; diğer senkron cüzdan yolları (örn. demirci) ile fiziksel Android/sunucu açık. Main ve canlı aynı.
+
+[Tam TEST ZIP](https://drive.google.com/file/d/14vBGefjXikUNZFPMYUyO7G1e0Lcp-_ap/view?usp=drivesdk), 53254926 B, ZIP SHA256 `5a5466a375892c8a591e4d7953a404e53c79426bcc5a16262fbef813eaeb8863` (Drive checksum eşit); HTML SHA256 `2a6d069ff92dd37f0beefa3e917b359fbc0036b240f57b54d4a3b373f5dabcb6`, CRC `114be15c`. Tek index.html arşiv doğrulandı.

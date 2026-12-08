@@ -1,0 +1,745 @@
+{
+  "look-red-360": {
+    "width": 360,
+    "green": false,
+    "errors": [],
+    "fixture": {
+      "native": [
+        2000,
+        100,
+        false,
+        null,
+        0,
+        null,
+        2
+      ],
+      "local": [
+        2000,
+        100,
+        false,
+        null,
+        0,
+        null,
+        2
+      ],
+      "memory": [
+        2000,
+        100,
+        false,
+        null,
+        0,
+        null,
+        2
+      ],
+      "aborts": 0,
+      "toast": "Bilge Işın’a otomatik gidiliyor.",
+      "stats": [
+        55,
+        19,
+        389,
+        180
+      ]
+    },
+    "costumeAbort": {
+      "native": [
+        2000,
+        100,
+        false,
+        null,
+        0,
+        null,
+        2
+      ],
+      "local": [
+        1900,
+        92,
+        true,
+        null,
+        0,
+        null,
+        2
+      ],
+      "memory": [
+        1900,
+        92,
+        true,
+        null,
+        0,
+        null,
+        2
+      ],
+      "aborts": 1,
+      "toast": "Koleksiyon güncellendi",
+      "stats": [
+        55,
+        19,
+        389,
+        180
+      ]
+    },
+    "passed": true
+  },
+  "look-red-412": {
+    "width": 412,
+    "green": false,
+    "errors": [],
+    "fixture": {
+      "native": [
+        2000,
+        100,
+        false,
+        null,
+        0,
+        null,
+        2
+      ],
+      "local": [
+        2000,
+        100,
+        false,
+        null,
+        0,
+        null,
+        2
+      ],
+      "memory": [
+        2000,
+        100,
+        false,
+        null,
+        0,
+        null,
+        2
+      ],
+      "aborts": 0,
+      "toast": "Bilge Işın’a otomatik gidiliyor.",
+      "stats": [
+        55,
+        19,
+        389,
+        180
+      ]
+    },
+    "costumeAbort": {
+      "native": [
+        2000,
+        100,
+        false,
+        null,
+        0,
+        null,
+        2
+      ],
+      "local": [
+        1900,
+        92,
+        true,
+        null,
+        0,
+        null,
+        2
+      ],
+      "memory": [
+        1900,
+        92,
+        true,
+        null,
+        0,
+        null,
+        2
+      ],
+      "aborts": 1,
+      "toast": "Koleksiyon güncellendi",
+      "stats": [
+        55,
+        19,
+        389,
+        180
+      ]
+    },
+    "passed": true
+  },
+  "look-green-360": {
+    "width": 360,
+    "green": true,
+    "errors": [],
+    "fixture": {
+      "native": [
+        2000,
+        100,
+        false,
+        null,
+        0,
+        null,
+        2
+      ],
+      "local": [
+        2000,
+        100,
+        false,
+        null,
+        0,
+        null,
+        2
+      ],
+      "memory": [
+        2000,
+        100,
+        false,
+        null,
+        0,
+        null,
+        2
+      ],
+      "aborts": 0,
+      "toast": "Bilge Işın’a otomatik gidiliyor.",
+      "stats": [
+        55,
+        19,
+        389,
+        180
+      ]
+    },
+    "costumeAbort": {
+      "native": [
+        2000,
+        100,
+        false,
+        null,
+        0,
+        null,
+        2
+      ],
+      "local": [
+        2000,
+        100,
+        false,
+        null,
+        0,
+        null,
+        2
+      ],
+      "memory": [
+        2000,
+        100,
+        false,
+        null,
+        0,
+        null,
+        2
+      ],
+      "aborts": 1,
+      "toast": "Kayıt doğrulanamadı; işlem iptal.",
+      "stats": [
+        55,
+        19,
+        389,
+        180
+      ]
+    },
+    "wingUpgradeAbort": {
+      "native": [
+        1740,
+        77,
+        true,
+        "traveler",
+        1,
+        "feather",
+        2
+      ],
+      "local": [
+        1740,
+        77,
+        true,
+        "traveler",
+        1,
+        "feather",
+        2
+      ],
+      "memory": [
+        1740,
+        77,
+        true,
+        "traveler",
+        1,
+        "feather",
+        2
+      ],
+      "aborts": 1,
+      "toast": "Kayıt doğrulanamadı; işlem iptal.",
+      "stats": [
+        57,
+        20,
+        397,
+        180
+      ]
+    },
+    "pending": {
+      "busy": true,
+      "disabled": true,
+      "repeat": false,
+      "coins": 1740,
+      "level": 1
+    },
+    "wingUpgrade": {
+      "native": [
+        1680,
+        77,
+        true,
+        "traveler",
+        2,
+        "feather",
+        1
+      ],
+      "local": [
+        1680,
+        77,
+        true,
+        "traveler",
+        2,
+        "feather",
+        1
+      ],
+      "memory": [
+        1680,
+        77,
+        true,
+        "traveler",
+        2,
+        "feather",
+        1
+      ],
+      "aborts": 1,
+      "toast": "Koleksiyon güncellendi",
+      "stats": [
+        59,
+        21,
+        405,
+        180
+      ]
+    },
+    "reload": {
+      "native": [
+        1680,
+        77,
+        true,
+        "traveler",
+        2,
+        null,
+        1
+      ],
+      "local": [
+        1680,
+        77,
+        true,
+        "traveler",
+        2,
+        null,
+        1
+      ],
+      "memory": [
+        1680,
+        77,
+        true,
+        "traveler",
+        2,
+        null,
+        1
+      ],
+      "aborts": 0,
+      "toast": "Kaldığın yerden devam",
+      "stats": [
+        55,
+        19,
+        389,
+        180
+      ]
+    },
+    "passed": true
+  },
+  "look-green-412": {
+    "width": 412,
+    "green": true,
+    "errors": [],
+    "fixture": {
+      "native": [
+        2000,
+        100,
+        false,
+        null,
+        0,
+        null,
+        2
+      ],
+      "local": [
+        2000,
+        100,
+        false,
+        null,
+        0,
+        null,
+        2
+      ],
+      "memory": [
+        2000,
+        100,
+        false,
+        null,
+        0,
+        null,
+        2
+      ],
+      "aborts": 0,
+      "toast": "Bilge Işın’a otomatik gidiliyor.",
+      "stats": [
+        55,
+        19,
+        389,
+        180
+      ]
+    },
+    "costumeAbort": {
+      "native": [
+        2000,
+        100,
+        false,
+        null,
+        0,
+        null,
+        2
+      ],
+      "local": [
+        2000,
+        100,
+        false,
+        null,
+        0,
+        null,
+        2
+      ],
+      "memory": [
+        2000,
+        100,
+        false,
+        null,
+        0,
+        null,
+        2
+      ],
+      "aborts": 1,
+      "toast": "Kayıt doğrulanamadı; işlem iptal.",
+      "stats": [
+        55,
+        19,
+        389,
+        180
+      ]
+    },
+    "wingUpgradeAbort": {
+      "native": [
+        1740,
+        77,
+        true,
+        "traveler",
+        1,
+        "feather",
+        2
+      ],
+      "local": [
+        1740,
+        77,
+        true,
+        "traveler",
+        1,
+        "feather",
+        2
+      ],
+      "memory": [
+        1740,
+        77,
+        true,
+        "traveler",
+        1,
+        "feather",
+        2
+      ],
+      "aborts": 1,
+      "toast": "Kayıt doğrulanamadı; işlem iptal.",
+      "stats": [
+        57,
+        20,
+        397,
+        180
+      ]
+    },
+    "pending": {
+      "busy": true,
+      "disabled": true,
+      "repeat": false,
+      "coins": 1740,
+      "level": 1
+    },
+    "wingUpgrade": {
+      "native": [
+        1680,
+        77,
+        true,
+        "traveler",
+        2,
+        "feather",
+        1
+      ],
+      "local": [
+        1680,
+        77,
+        true,
+        "traveler",
+        2,
+        "feather",
+        1
+      ],
+      "memory": [
+        1680,
+        77,
+        true,
+        "traveler",
+        2,
+        "feather",
+        1
+      ],
+      "aborts": 1,
+      "toast": "Koleksiyon güncellendi",
+      "stats": [
+        59,
+        21,
+        405,
+        180
+      ]
+    },
+    "reload": {
+      "native": [
+        1680,
+        77,
+        true,
+        "traveler",
+        2,
+        null,
+        1
+      ],
+      "local": [
+        1680,
+        77,
+        true,
+        "traveler",
+        2,
+        null,
+        1
+      ],
+      "memory": [
+        1680,
+        77,
+        true,
+        "traveler",
+        2,
+        null,
+        1
+      ],
+      "aborts": 0,
+      "toast": "Kaldığın yerden devam",
+      "stats": [
+        55,
+        19,
+        389,
+        180
+      ]
+    },
+    "passed": true
+  },
+  "look-craft-regression-360": {
+    "width": 360,
+    "mode": "green",
+    "errors": [],
+    "passed": true,
+    "before": {
+      "native": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 35,
+        "used": 0
+      },
+      "local": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 35,
+        "used": 0
+      },
+      "memory": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 35,
+        "used": 0
+      },
+      "aborts": 0,
+      "toast": "Bilge Işın’a otomatik gidiliyor."
+    },
+    "afterAbort": {
+      "native": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 35,
+        "used": 0
+      },
+      "local": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 35,
+        "used": 0
+      },
+      "memory": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 35,
+        "used": 0
+      },
+      "aborts": 1,
+      "toast": "KAYIT BAŞARISIZ — ilerleme henüz saklanmadı.",
+      "msg": "Kayıt yazılamadı; kırık ve altın geri verildi."
+    },
+    "pending": {
+      "guard": true,
+      "repeat": {
+        "ok": false,
+        "why": "busy"
+      },
+      "tick": 0,
+      "frag": 35,
+      "coins": 2000
+    },
+    "confirmed": {
+      "native": {
+        "coins": 1800,
+        "dust": 3,
+        "tick": 1,
+        "buy": 0,
+        "frag": 25,
+        "used": 0
+      },
+      "local": {
+        "coins": 1800,
+        "dust": 3,
+        "tick": 1,
+        "buy": 0,
+        "frag": 25,
+        "used": 0
+      },
+      "memory": {
+        "coins": 1800,
+        "dust": 3,
+        "tick": 1,
+        "buy": 0,
+        "frag": 25,
+        "used": 0
+      },
+      "aborts": 1,
+      "toast": "KAYIT BAŞARISIZ — ilerleme henüz saklanmadı."
+    },
+    "bulkAbort": {
+      "native": {
+        "coins": 1800,
+        "dust": 3,
+        "tick": 1,
+        "buy": 0,
+        "frag": 25,
+        "used": 0
+      },
+      "local": {
+        "coins": 1800,
+        "dust": 3,
+        "tick": 1,
+        "buy": 0,
+        "frag": 25,
+        "used": 0
+      },
+      "memory": {
+        "coins": 1800,
+        "dust": 3,
+        "tick": 1,
+        "buy": 0,
+        "frag": 25,
+        "used": 0
+      },
+      "aborts": 1,
+      "toast": "KAYIT BAŞARISIZ — ilerleme henüz saklanmadı.",
+      "msg": "Kayıt yazılamadı; kırık ve altın geri verildi."
+    },
+    "bulkConfirmed": {
+      "native": {
+        "coins": 1400,
+        "dust": 3,
+        "tick": 3,
+        "buy": 0,
+        "frag": 5,
+        "used": 0
+      },
+      "local": {
+        "coins": 1400,
+        "dust": 3,
+        "tick": 3,
+        "buy": 0,
+        "frag": 5,
+        "used": 0
+      },
+      "memory": {
+        "coins": 1400,
+        "dust": 3,
+        "tick": 3,
+        "buy": 0,
+        "frag": 5,
+        "used": 0
+      },
+      "aborts": 1,
+      "toast": "KAYIT BAŞARISIZ — ilerleme henüz saklanmadı.",
+      "msg": "+2 Sınav Mührü üretildi"
+    },
+    "reopened": {
+      "native": {
+        "coins": 1400,
+        "dust": 3,
+        "tick": 3,
+        "buy": 0,
+        "frag": 5,
+        "used": 0
+      },
+      "local": {
+        "coins": 1400,
+        "dust": 3,
+        "tick": 3,
+        "buy": 0,
+        "frag": 5,
+        "used": 0
+      },
+      "memory": {
+        "coins": 1400,
+        "dust": 3,
+        "tick": 3,
+        "buy": 0,
+        "frag": 5,
+        "used": 0
+      },
+      "aborts": 0,
+      "toast": "Kaldığın yerden devam"
+    }
+  }
+}
