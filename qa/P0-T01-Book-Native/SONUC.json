@@ -1,0 +1,137 @@
+[
+  {
+    "width": 360,
+    "passed": false,
+    "before": {
+      "native": [],
+      "cache": [],
+      "ram": [],
+      "atk": 136,
+      "toast": "Bilge Işın’a otomatik gidiliyor.",
+      "disabled": false,
+      "abort": 0
+    },
+    "abort": {
+      "native": [],
+      "cache": [
+        "scroll1"
+      ],
+      "ram": [
+        "scroll1"
+      ],
+      "atk": 142,
+      "toast": "Kor Yazması öğrenildi",
+      "disabled": true,
+      "abort": 1
+    },
+    "errors": []
+  },
+  {
+    "width": 360,
+    "passed": true,
+    "before": {
+      "native": [],
+      "cache": [],
+      "ram": [],
+      "atk": 136,
+      "toast": "Bilge Işın’a otomatik gidiliyor.",
+      "disabled": false,
+      "abort": 0
+    },
+    "abort": {
+      "native": [],
+      "cache": [],
+      "ram": [],
+      "atk": 136,
+      "toast": "Kayıt doğrulanamadı; kitap öğrenme iptal.",
+      "disabled": false,
+      "abort": 1
+    },
+    "errors": [],
+    "confirmed": {
+      "native": [
+        "scroll1"
+      ],
+      "cache": [
+        "scroll1"
+      ],
+      "ram": [
+        "scroll1"
+      ],
+      "atk": 142,
+      "toast": "Kor Yazması öğrenildi",
+      "disabled": true,
+      "abort": 1
+    },
+    "reopened": {
+      "native": [
+        "scroll1"
+      ],
+      "cache": [
+        "scroll1"
+      ],
+      "ram": [
+        "scroll1"
+      ],
+      "atk": 142,
+      "toast": "Ödül kaydı doğrulanıyor; güvenli kayıt bekleniyor.",
+      "disabled": true,
+      "abort": 0
+    },
+    "back": true
+  },
+  {
+    "width": 412,
+    "passed": true,
+    "before": {
+      "native": [],
+      "cache": [],
+      "ram": [],
+      "atk": 136,
+      "toast": "Bilge Işın’a otomatik gidiliyor.",
+      "disabled": false,
+      "abort": 0
+    },
+    "abort": {
+      "native": [],
+      "cache": [],
+      "ram": [],
+      "atk": 136,
+      "toast": "Kayıt doğrulanamadı; kitap öğrenme iptal.",
+      "disabled": false,
+      "abort": 1
+    },
+    "errors": [],
+    "confirmed": {
+      "native": [
+        "scroll1"
+      ],
+      "cache": [
+        "scroll1"
+      ],
+      "ram": [
+        "scroll1"
+      ],
+      "atk": 142,
+      "toast": "Kor Yazması öğrenildi",
+      "disabled": true,
+      "abort": 1
+    },
+    "reopened": {
+      "native": [
+        "scroll1"
+      ],
+      "cache": [
+        "scroll1"
+      ],
+      "ram": [
+        "scroll1"
+      ],
+      "atk": 142,
+      "toast": "Ödül kaydı doğrulanıyor; güvenli kayıt bekleniyor.",
+      "disabled": true,
+      "abort": 0
+    },
+    "back": true
+  }
+]
