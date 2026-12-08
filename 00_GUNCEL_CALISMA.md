@@ -152,3 +152,5 @@ Her yeni gerçek geliştirmede bu dosyada yalnız aktif durum, kanıt, yeni comm
 - Sırada: Otomatik beceri düzeninin aç/kapat ve öncelik kaydı (`km195AutoCommit`). P0 ve fiziksel Android kabulü açık.
 
 - V30a P0-T01 Otomatik Beceri: aç/kapat ve öncelik yalnız kalıcı yazım onayından sonra değişir. RED 360px; GREEN 360/412px; [kanıt ve tam ZIP](qa/P0-T01-Auto-Native/RAPOR.md). Sırada `km3159Claim` kalıcı ödül denetimi. Fiziksel Android ve P0 genel kabul açık.
+
+- V30a P0-T01 günlük kule ödülü: kayıt iptalinde ödül hakkı ve eşya korunur; boş çanta/dolu çanta → posta 360/412px, [rapor ve tam ZIP](qa/P0-T01-Tower-Daily/RAPOR.md). Sırada `km3142Claim` gelişim ödülü. Fiziksel Android ve P0 genel kabul açık.

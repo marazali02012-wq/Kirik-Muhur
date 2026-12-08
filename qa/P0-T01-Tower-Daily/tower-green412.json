@@ -1,0 +1,132 @@
+{
+  "width": 412,
+  "passed": true,
+  "before": {
+    "native": {
+      "total": 0,
+      "day": -1,
+      "seq": 57,
+      "inv": 60,
+      "mail": 0,
+      "gear": 57
+    },
+    "cache": {
+      "total": 0,
+      "day": -1,
+      "seq": 57,
+      "inv": 60,
+      "mail": 0,
+      "gear": 57
+    },
+    "ram": {
+      "total": 0,
+      "day": -1,
+      "seq": 57,
+      "inv": 60,
+      "mail": 0,
+      "gear": 57
+    },
+    "defs": true,
+    "text": "Günlük kule ödülü · 15/500 kat\n\n2 kader özü · Alınabilir\n\n+ 1 Turuncu 2★ ekipman · K5 · Tılsım\nÇanta doluysa ödül postasına gönderilir.\n\nÖdülü al",
+    "disabled": false,
+    "abort": 0
+  },
+  "abort": {
+    "native": {
+      "total": 0,
+      "day": -1,
+      "seq": 57,
+      "inv": 60,
+      "mail": 0,
+      "gear": 57
+    },
+    "cache": {
+      "total": 0,
+      "day": -1,
+      "seq": 57,
+      "inv": 60,
+      "mail": 0,
+      "gear": 57
+    },
+    "ram": {
+      "total": 0,
+      "day": -1,
+      "seq": 57,
+      "inv": 60,
+      "mail": 0,
+      "gear": 57
+    },
+    "defs": false,
+    "text": "Günlük kule ödülü · 15/500 kat\n\n2 kader özü · Alınabilir\n\n+ 1 Turuncu 2★ ekipman · K5 · Tılsım\nÇanta doluysa ödül postasına gönderilir.\n\nÖdülü al",
+    "disabled": false,
+    "abort": 1
+  },
+  "errors": [],
+  "reopened_item": [
+    "g58",
+    "talisman",
+    0,
+    1
+  ],
+  "confirmed": {
+    "native": {
+      "total": 2,
+      "day": 20795,
+      "seq": 58,
+      "inv": 60,
+      "mail": 1,
+      "gear": 58
+    },
+    "cache": {
+      "total": 2,
+      "day": 20795,
+      "seq": 58,
+      "inv": 60,
+      "mail": 1,
+      "gear": 58
+    },
+    "ram": {
+      "total": 2,
+      "day": 20795,
+      "seq": 58,
+      "inv": 60,
+      "mail": 1,
+      "gear": 58
+    },
+    "defs": true,
+    "text": "Günlük kule ödülü · 15/500 kat\n\n2 kader özü · Bugün alındı\n\n+ 1 Turuncu 2★ ekipman · K5 · Tılsım\nÇanta doluysa ödül postasına gönderilir.\n\nÖdülü al",
+    "disabled": true,
+    "abort": 1
+  },
+  "reopened": {
+    "native": {
+      "total": 2,
+      "day": 20795,
+      "seq": 60,
+      "inv": 60,
+      "mail": 3,
+      "gear": 60
+    },
+    "cache": {
+      "total": 2,
+      "day": 20795,
+      "seq": 60,
+      "inv": 60,
+      "mail": 3,
+      "gear": 60
+    },
+    "ram": {
+      "total": 2,
+      "day": 20795,
+      "seq": 60,
+      "inv": 60,
+      "mail": 3,
+      "gear": 60
+    },
+    "defs": true,
+    "text": "Günlük kule ödülü · 15/500 kat\n\n2 kader özü · Bugün alındı\n\n+ 1 Turuncu 2★ ekipman · K5 · Tılsım\nÇanta doluysa ödül postasına gönderilir.\n\nÖdülü al",
+    "disabled": true,
+    "abort": 0
+  },
+  "back": true
+}
