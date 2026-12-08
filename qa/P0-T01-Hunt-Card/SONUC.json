@@ -1,0 +1,50 @@
+[
+  {
+    "width": 360,
+    "passed": false,
+    "before": "Taş Nöbetçi avı · Kırık Tapınak\n◆ 120 altın · ❖ 2 ruh tozu · ✦ 182 XP\n6/6 av\nAl",
+    "after": "Taş Nöbetçi avı · Kırık Tapınak\n◆ 120 altın · ❖ 2 ruh tozu · ✦ 191 XP\n6/6 av\nAlındı",
+    "reopened": "Taş Nöbetçi avı · Kırık Tapınak\n◆ 120 altın · ❖ 2 ruh tozu · ✦ 191 XP\n6/6 av\nAlındı",
+    "saved": [
+      5,
+      181,
+      1120,
+      12,
+      true
+    ],
+    "neighbor": "Gölge avı · Ruh Ormanı\n◆ 96 altın · ❖ 4 ruh tozu · ✦ 191 XP\n0/8 av\nAvla",
+    "errors": []
+  },
+  {
+    "width": 360,
+    "passed": true,
+    "before": "Taş Nöbetçi avı · Kırık Tapınak\n◆ 120 altın · ❖ 2 ruh tozu · ✦ 182 XP\n6/6 av\nAl",
+    "after": "Taş Nöbetçi avı · Kırık Tapınak\nÖdül alındı\n6/6 av\nAlındı",
+    "reopened": "Taş Nöbetçi avı · Kırık Tapınak\nÖdül alındı\n6/6 av\nAlındı",
+    "saved": [
+      5,
+      181,
+      1120,
+      12,
+      true
+    ],
+    "neighbor": "Gölge avı · Ruh Ormanı\n◆ 96 altın · ❖ 4 ruh tozu · ✦ 191 XP\n0/8 av\nAvla",
+    "errors": []
+  },
+  {
+    "width": 412,
+    "passed": true,
+    "before": "Taş Nöbetçi avı · Kırık Tapınak\n◆ 120 altın · ❖ 2 ruh tozu · ✦ 182 XP\n6/6 av\nAl",
+    "after": "Taş Nöbetçi avı · Kırık Tapınak\nÖdül alındı\n6/6 av\nAlındı",
+    "reopened": "Taş Nöbetçi avı · Kırık Tapınak\nÖdül alındı\n6/6 av\nAlındı",
+    "saved": [
+      5,
+      181,
+      1120,
+      12,
+      true
+    ],
+    "neighbor": "Gölge avı · Ruh Ormanı\n◆ 96 altın · ❖ 4 ruh tozu · ✦ 191 XP\n0/8 av\nAvla",
+    "errors": []
+  }
+]
