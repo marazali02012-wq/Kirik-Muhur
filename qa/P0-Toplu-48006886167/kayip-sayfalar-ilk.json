@@ -1,0 +1,24 @@
+{
+  "source": "ed7c93505ee5e4d79262cb1ceafc99262084c24c2c5838731ef2abf03502a16f",
+  "width": 412,
+  "trace": [],
+  "errors": [],
+  "start": {
+    "m": 2,
+    "p": "ready",
+    "zone": "village",
+    "mode": "game",
+    "x": 861,
+    "y": 469,
+    "lv": 3,
+    "gold": 348,
+    "xp": 86,
+    "mat": 13,
+    "sq": null,
+    "side": null,
+    "route": null,
+    "receipt": 0,
+    "reward": null,
+    "modal": false
+  }
+}

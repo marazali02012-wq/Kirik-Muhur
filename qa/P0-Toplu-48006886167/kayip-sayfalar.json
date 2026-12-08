@@ -1,0 +1,233 @@
+{
+  "source": "ed7c93505ee5e4d79262cb1ceafc99262084c24c2c5838731ef2abf03502a16f",
+  "width": 412,
+  "trace": [
+    {
+      "m": 2,
+      "p": "hunt",
+      "zone": "village",
+      "mode": "game",
+      "x": 908,
+      "y": 730,
+      "lv": 3,
+      "gold": 348,
+      "xp": 86,
+      "mat": 13,
+      "sq": null,
+      "side": "pages",
+      "route": "sq-pages",
+      "receipt": 0,
+      "reward": null,
+      "modal": false
+    },
+    {
+      "m": 2,
+      "p": "hunt",
+      "zone": "forest",
+      "mode": "game",
+      "x": 235,
+      "y": 610,
+      "lv": 3,
+      "gold": 348,
+      "xp": 86,
+      "mat": 13,
+      "sq": null,
+      "side": "pages",
+      "route": "sq-pages",
+      "receipt": 0,
+      "reward": null,
+      "modal": false
+    },
+    {
+      "m": 2,
+      "p": "hunt",
+      "zone": "arena",
+      "mode": "game",
+      "x": 250,
+      "y": 635,
+      "lv": 3,
+      "gold": 348,
+      "xp": 86,
+      "mat": 13,
+      "sq": null,
+      "side": "pages",
+      "route": "sq-pages",
+      "receipt": 0,
+      "reward": null,
+      "modal": false
+    },
+    {
+      "m": 2,
+      "p": "hunt",
+      "zone": "arena",
+      "mode": "game",
+      "x": 371,
+      "y": 708,
+      "lv": 3,
+      "gold": 348,
+      "xp": 86,
+      "mat": 13,
+      "sq": {
+        "st": "active",
+        "n": 0
+      },
+      "side": "pages",
+      "route": "sq-pages",
+      "receipt": 0,
+      "reward": null,
+      "modal": false
+    },
+    {
+      "m": 2,
+      "p": "hunt",
+      "zone": "arena",
+      "mode": "game",
+      "x": 336,
+      "y": 478,
+      "lv": 3,
+      "gold": 348,
+      "xp": 86,
+      "mat": 13,
+      "sq": {
+        "st": "active",
+        "n": 1
+      },
+      "side": "pages",
+      "route": "sq-pages",
+      "receipt": 0,
+      "reward": null,
+      "modal": false
+    },
+    {
+      "m": 2,
+      "p": "hunt",
+      "zone": "arena",
+      "mode": "game",
+      "x": 1118,
+      "y": 444,
+      "lv": 3,
+      "gold": 348,
+      "xp": 86,
+      "mat": 13,
+      "sq": {
+        "st": "active",
+        "n": 2
+      },
+      "side": "pages",
+      "route": "sq-pages",
+      "receipt": 0,
+      "reward": null,
+      "modal": false
+    },
+    {
+      "m": 2,
+      "p": "hunt",
+      "zone": "arena",
+      "mode": "game",
+      "x": 441,
+      "y": 718,
+      "lv": 3,
+      "gold": 428,
+      "xp": 186,
+      "mat": 15,
+      "sq": {
+        "st": "done",
+        "n": 2
+      },
+      "side": null,
+      "route": null,
+      "receipt": 1,
+      "reward": "side327-pages",
+      "modal": true
+    }
+  ],
+  "errors": [],
+  "settled_reward_panels": [
+    "side324-regions"
+  ],
+  "start": {
+    "m": 2,
+    "p": "hunt",
+    "zone": "village",
+    "mode": "game",
+    "x": 908,
+    "y": 730,
+    "lv": 3,
+    "gold": 348,
+    "xp": 86,
+    "mat": 13,
+    "sq": null,
+    "side": null,
+    "route": null,
+    "receipt": 0,
+    "reward": null,
+    "modal": false
+  },
+  "paid": {
+    "m": 2,
+    "p": "hunt",
+    "zone": "arena",
+    "mode": "game",
+    "x": 441,
+    "y": 718,
+    "lv": 3,
+    "gold": 428,
+    "xp": 186,
+    "mat": 15,
+    "sq": {
+      "st": "done",
+      "n": 2
+    },
+    "side": null,
+    "route": null,
+    "receipt": 1,
+    "reward": "side327-pages",
+    "modal": true
+  },
+  "native_confirmed": true,
+  "reopen": [
+    {
+      "m": 2,
+      "p": "hunt",
+      "zone": "arena",
+      "mode": "game",
+      "x": 427,
+      "y": 712,
+      "lv": 3,
+      "gold": 428,
+      "xp": 186,
+      "mat": 15,
+      "sq": {
+        "st": "done",
+        "n": 2
+      },
+      "side": null,
+      "route": null,
+      "receipt": 1,
+      "reward": null,
+      "modal": false
+    },
+    {
+      "m": 2,
+      "p": "hunt",
+      "zone": "arena",
+      "mode": "game",
+      "x": 410,
+      "y": 705,
+      "lv": 3,
+      "gold": 428,
+      "xp": 186,
+      "mat": 15,
+      "sq": {
+        "st": "done",
+        "n": 2
+      },
+      "side": null,
+      "route": null,
+      "receipt": 1,
+      "reward": null,
+      "modal": false
+    }
+  ],
+  "pass": true
+}
