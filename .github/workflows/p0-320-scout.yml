@@ -1,0 +1,102 @@
+name: P0 320px scout natural quest chain
+on:
+  push:
+    branches: [handoff/claude-v30-20261207]
+    paths: ['.github/workflows/p0-320-scout.yml']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  chain:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 32
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: qa
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: equipment-test-package-part*
+          run-id: 47857137260
+          github-token: ${{ github.token }}
+          path: /tmp/km-natural/source
+          merge-multiple: true
+      - name: Assemble and verify exact test candidate
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=/tmp/km-natural
+          mkdir -p "$d/evidence"
+          cat "$d/source/Kirik_Muhur_2026-12-07_Equipment_ACK_TEST.zip.part00" "$d/source/Kirik_Muhur_2026-12-07_Equipment_ACK_TEST.zip.part01" > "$d/source.zip"
+          echo "2e954fcee25bfcd6697874bbdb71f95b0105d06ff5df7482f4f08ac7cded238d  $d/source.zip" | sha256sum -c -
+          unzip -t "$d/source.zip"
+          unzip -p "$d/source.zip" index.html > "$d/base.html"
+          echo "8d9eb0d83a46c295805717c2e9e3fea2996ea6249597bf8017d3ff8004133936  $d/base.html" | sha256sum -c -
+          cur="$d/base.html"
+          n=0
+          for patch in \
+            qa/P0-T01-Seal-Native/patch_seal_native.py \
+            qa/P0-T01-Seal-Craft/patch_craft_native.py \
+            qa/P0-T01-Look-Native/patch_look_native.py \
+            qa/P0-T01-Smelt-Native/patch_smelt_native.py \
+            qa/P0-T01-Forge-Native/patch_forge_native.py \
+            qa/P0-T01-Forge-Quote/patch_forge_quote.py \
+            qa/P0-T01-Companion-Native/patch_pet_native.py \
+            qa/P0-T01-Companion-Quote/patch_companion_quote.py \
+            qa/P0-T01-Skill-Native/patch_skill_native.py \
+            qa/P0-T01-Event-Native/patch_event_native.py \
+            qa/P0-T01-Hunt-Native/patch_hunt_native.py \
+            qa/P0-T01-Hunt-Card/patch_hunt_card.py \
+            qa/P0-T01-Offline-Native/patch_offline_native.py \
+            qa/P0-T01-Peri-Native/patch_peri_native.py \
+            qa/P0-T01-Discipline-Native/patch_trial_native.py \
+            qa/P0-T01-Book-Native/patch_book_native.py \
+            qa/P0-T01-Echo-Native/patch_echo_native.py \
+            qa/P0-T01-Auto-Native/patch_auto_native.py \
+            qa/P0-T01-Tower-Daily/patch_tower_native.py \
+            qa/P0-T01-Growth-Reward/patch_growth_native.py \
+            qa/P0-T01-Rank-Talent/patch_rank_native.py \
+            qa/P0-T01-Fate-Craft/patch_fate_craft.py \
+            qa/P0-T01-Divine-Meridian/patch_divine_meridian.py \
+            qa/P0-T01-Spirit-Wing-Settings/patch_look_spirit.py \
+            qa/P0-T01-Fate-Gem/patch_fate_gem.py \
+            qa/P0-T01-Fusion-Native/patch_fusion_native.py
+          do
+            next="$d/candidate-$n.html"
+            python3 "$patch" "$cur" "$next"
+            rm "$cur"
+            cur="$next"
+            n=$((n+1))
+          done
+          python3 qa/P0-HUD-Diyalog-Ikon/patch_dialogue_rail.py "$cur" "$d/dialogue.html"
+          python3 qa/P0-Q03-Kopru-Takilma/patch_bridge.py "$d/dialogue.html" "$d/index.html"
+          echo "b1235418ac5e30f4c4d3f908aead05298e3685c5ae1b503f848c4b99974f3b47  $d/index.html" | sha256sum -c - | tee "$d/evidence/html-check.txt"
+      - name: Install Chromium test dependency
+        run: |
+          python3 -m pip install --user playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Play as a female scout at 320px from a clean profile
+        run: |
+          set -euo pipefail
+          export CHROME="$(python3 -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
+          out=/tmp/km-natural/evidence
+          python3 -u qa/P0-Q01-Dogal-Zincir/natural_chain.py /tmp/km-natural/index.html 320 "$out" 14 22 4 scout f 2>&1 | tee "$out/browser.log"
+          python3 - "$out/sonuc.json" <<'PY'
+          import json, sys
+          r = json.load(open(sys.argv[1]))
+          assert (r['width'], r['classId'], r['gender']) == (320, 'scout', 'f'), r
+          assert r['passed'] and not r['fails'] and not r['errors'], r
+          assert [m['mission'] for m in r['missions']] == list(range(15)), r['missions']
+          assert all(m['receipt'] == 1 for m in r['missions'])
+          assert [x['at'] for x in r['reloads']] == [3, 6, 9, 12]
+          assert all(not x['diff'] for x in r['reloads'])
+          PY
+      - name: Preserve screenshots, logs and results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bridge-natural-320-scout-f
+          path: /tmp/km-natural/evidence/
+          if-no-files-found: warn
+          retention-days: 30
