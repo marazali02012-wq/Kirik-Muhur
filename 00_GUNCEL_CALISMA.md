@@ -129,3 +129,9 @@ Her yeni gerçek geliştirmede bu dosyada yalnız aktif durum, kanıt, yeni comm
 - Chromium 360/412: 1 RED, 4 GREEN (iki gerçek toplama/yeniden açma, Peri tavanı ve av kartı regresyonu). [Rapor](qa/P0-T01-Offline-Native/RAPOR.md).
 - [Tam TEST ZIP](https://drive.google.com/file/d/15ITImsF-0fn-UN4wnMQ6dxpAT-aDTzvd/view) • 53256659 B • SHA256 `fe2b1300e194b41f69b6762708c3f022ae31c2f674e8c1feabec0c0d545ecdb3` • HTML SHA256 `902327c5ee0597f67d15f3c9f317856daeb7cd33663e3fd8d1abcdb4d60b7846` • CRC32 `8e973cc6`.
 - Sırada: Peri dönüşümünün kalıcı sonucunu gerçek düğme ile doğrula, ret varsa P0 onar. Fiziksel Android/canlı ve P0 kabulü açık.
+
+## 08.12.2026 — P0 Sv500 Peri dönüşümü
+- V30a P0 PeriDönüşüm TEST · `handoff/claude-v30-20261207`. Kalıcı kayıt reddinde Sv500, can/mana ve nitelikler korunuyor; yalnız kayda geçmiş dönüşüm onaylanıyor.
+- Chromium 360/412: 1 beklenen RED, 2 GREEN, 1 çevrimdışı Peri tavanı regresyonu. [Rapor](qa/P0-T01-Peri-Native/RAPOR.md).
+- [Tam TEST ZIP](https://drive.google.com/file/d/1RiUEMtppZiHrC8Syo2C9vVcs_0MeWfm2/view) • 53257212 B • SHA256 `3e000738108f2661dfce2cb8fa5cb55a0e4ccdf6a6ec62683ce3557a1a3c217f` • HTML SHA256 `e45ea878d12659513a83bc0ebaa2ce49e3275771d280108b111e1438f7bf2603` • CRC32 `8e11be7e`.
+- Sırada: Mühür Disiplinleri `km3166Claim`, sıra/bonus ve kalıcı kayıt. P0 kabul, fiziksel Android ve canlı açık.

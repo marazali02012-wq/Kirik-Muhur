@@ -1,0 +1,372 @@
+[
+  {
+    "width": 360,
+    "before": {
+      "native": [
+        500,
+        0,
+        0,
+        80,
+        40
+      ],
+      "cache": [
+        500,
+        0,
+        0,
+        80,
+        40
+      ],
+      "ram": [
+        500,
+        0,
+        0,
+        80,
+        40
+      ],
+      "stats": [
+        9661,
+        3062,
+        1519,
+        507
+      ],
+      "toast": "Bilge Işın’a otomatik gidiliyor.",
+      "abort": 0,
+      "button": true
+    },
+    "abort": {
+      "native": [
+        500,
+        0,
+        0,
+        80,
+        40
+      ],
+      "cache": [
+        500,
+        1,
+        0,
+        80,
+        40
+      ],
+      "ram": [
+        500,
+        1,
+        0,
+        80,
+        40
+      ],
+      "stats": [
+        9686,
+        3070,
+        1523,
+        509
+      ],
+      "toast": "Peri dönüşümü tamamlandı",
+      "abort": 1,
+      "button": false
+    },
+    "passed": false,
+    "errors": []
+  },
+  {
+    "width": 360,
+    "before": {
+      "native": [
+        500,
+        0,
+        0,
+        80,
+        40
+      ],
+      "cache": [
+        500,
+        0,
+        0,
+        80,
+        40
+      ],
+      "ram": [
+        500,
+        0,
+        0,
+        80,
+        40
+      ],
+      "stats": [
+        9661,
+        3062,
+        1519,
+        507
+      ],
+      "toast": "Bilge Işın’a otomatik gidiliyor.",
+      "abort": 0,
+      "button": true
+    },
+    "abort": {
+      "native": [
+        500,
+        0,
+        0,
+        80,
+        40
+      ],
+      "cache": [
+        500,
+        0,
+        0,
+        80,
+        40
+      ],
+      "ram": [
+        500,
+        0,
+        0,
+        80,
+        40
+      ],
+      "stats": [
+        9661,
+        3062,
+        1519,
+        507
+      ],
+      "toast": "Kayıt doğrulanamadı; Peri dönüşümü yapılmadı. Sv500 korundu.",
+      "abort": 1,
+      "button": true
+    },
+    "passed": true,
+    "errors": [],
+    "pending": {
+      "twice": false,
+      "peri": 0,
+      "hp": 80,
+      "mp": 40,
+      "disabled": true
+    },
+    "confirmed": {
+      "native": [
+        500,
+        1,
+        0,
+        80,
+        40
+      ],
+      "cache": [
+        500,
+        1,
+        0,
+        80,
+        40
+      ],
+      "ram": [
+        500,
+        1,
+        0,
+        80,
+        40
+      ],
+      "stats": [
+        9686,
+        3070,
+        1523,
+        509
+      ],
+      "toast": "Peri dönüşümü tamamlandı",
+      "abort": 1,
+      "button": false
+    },
+    "reopened": {
+      "native": [
+        500,
+        1,
+        0,
+        80,
+        40
+      ],
+      "cache": [
+        500,
+        1,
+        0,
+        80,
+        40
+      ],
+      "ram": [
+        500,
+        1,
+        0,
+        80,
+        40.124950000000005
+      ],
+      "stats": [
+        9686,
+        3070,
+        1523,
+        509
+      ],
+      "toast": "Ödül kaydı doğrulanıyor; güvenli kayıt bekleniyor.",
+      "abort": 0,
+      "button": false
+    }
+  },
+  {
+    "width": 412,
+    "before": {
+      "native": [
+        500,
+        0,
+        0,
+        80,
+        40
+      ],
+      "cache": [
+        500,
+        0,
+        0,
+        80,
+        40
+      ],
+      "ram": [
+        500,
+        0,
+        0,
+        80,
+        40
+      ],
+      "stats": [
+        9661,
+        3062,
+        1519,
+        507
+      ],
+      "toast": "Bilge Işın’a otomatik gidiliyor.",
+      "abort": 0,
+      "button": true
+    },
+    "abort": {
+      "native": [
+        500,
+        0,
+        0,
+        80,
+        40
+      ],
+      "cache": [
+        500,
+        0,
+        0,
+        80,
+        40
+      ],
+      "ram": [
+        500,
+        0,
+        0,
+        80,
+        40
+      ],
+      "stats": [
+        9661,
+        3062,
+        1519,
+        507
+      ],
+      "toast": "Kayıt doğrulanamadı; Peri dönüşümü yapılmadı. Sv500 korundu.",
+      "abort": 1,
+      "button": true
+    },
+    "passed": true,
+    "errors": [],
+    "pending": {
+      "twice": false,
+      "peri": 0,
+      "hp": 80,
+      "mp": 40,
+      "disabled": true
+    },
+    "confirmed": {
+      "native": [
+        500,
+        1,
+        0,
+        80,
+        40
+      ],
+      "cache": [
+        500,
+        1,
+        0,
+        80,
+        40
+      ],
+      "ram": [
+        500,
+        1,
+        0,
+        80,
+        40
+      ],
+      "stats": [
+        9686,
+        3070,
+        1523,
+        509
+      ],
+      "toast": "Peri dönüşümü tamamlandı",
+      "abort": 1,
+      "button": false
+    },
+    "reopened": {
+      "native": [
+        500,
+        1,
+        0,
+        80,
+        40
+      ],
+      "cache": [
+        500,
+        1,
+        0,
+        80,
+        40
+      ],
+      "ram": [
+        500,
+        1,
+        0,
+        80,
+        40.17490000000001
+      ],
+      "stats": [
+        9686,
+        3070,
+        1523,
+        509
+      ],
+      "toast": "Ödül kaydı doğrulanıyor; güvenli kayıt bekleniyor.",
+      "abort": 0,
+      "button": false
+    }
+  },
+  {
+    "width": 412,
+    "passed": true,
+    "rates": {
+      "rate": 175,
+      "want": 140599
+    },
+    "confirmed": {
+      "p": {
+        "lv": 100,
+        "xp": 0,
+        "legacyLevel": 0
+      },
+      "min": 0,
+      "j": 2,
+      "text": "+1 XP · Seviye +1 · 2:00 eğitim toplandı",
+      "disabled": true
+    },
+    "blockedMinutes": 60,
+    "errors": []
+  }
+]
