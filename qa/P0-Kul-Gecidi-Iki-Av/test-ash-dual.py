@@ -174,10 +174,40 @@ with sync_playwright() as p:
     log('start',side())
     assert not side()['ember'] and not side()['patrol']
     assert t.evaluate("['ember','ashPatrol'].every(id=>km327Status(KM327_SIDE.find(q=>q.id===id))==='available')")
-    select_hunt('ember')
-    one=checkpoint('ember1',lambda d:d['ember']=={'st':'active','n':1},'patrol',None,pause=True)
-    select_hunt('ashPatrol')
-    onep=checkpoint('patrol1',lambda d:d['patrol']=={'st':'active','n':1},'ember',one['ember'],pause=True)
+    def pause_partial(key, other, expected, target, tag):
+        # Same-map encounters may begin on the route click. Arm observation before
+        # the tap, and click the real HUD stop button at the first partial count.
+        # No game state, HP, clock, kills or receipts are edited.
+        t.evaluate("""([id,cap])=>{
+            const qa=window.__qaPartial={id,seen:[],clicked:false};
+            const start=performance.now();
+            function watch(){
+                const q=state.sq?.[id], n=q?.n||0, track=state.km3125Side;
+                const sig=[q?.st||null,n,track,km3156Manual()];
+                if(JSON.stringify(sig)!==JSON.stringify(qa.seen.at(-1)))qa.seen.push(sig);
+                if(!qa.clicked&&q?.st==='active'&&n>0&&n<cap&&track===id&&kmP0QuestRunning()){
+                    qa.clicked=true;
+                    document.getElementById('trackBtn').click();
+                }
+                if(q?.st==='done'||n>=cap||(qa.clicked&&km3156Manual())||performance.now()-start>240000){
+                    qa.finished=true;return;
+                }
+                requestAnimationFrame(watch);
+            }
+            requestAnimationFrame(watch);
+        }""",[key,target])
+        select_hunt(key)
+        t.wait_for_function("window.__qaPartial.finished",timeout=245000)
+        d=side(); trace=t.evaluate("window.__qaPartial")
+        log(tag+'-trace',trace)
+        assert trace['clicked'] and t.evaluate('km3156Manual()'), (tag,d,trace)
+        k='ember' if key=='ember' else 'patrol'
+        assert d[other]==expected and d[k]['st']=='active' and 0<d[k]['n']<target and d['receipt']==[0,0],(tag,d,trace)
+        log(tag,d)
+        t.screenshot(path=f'{out}/{tag}.jpg',quality=85)
+        return d
+    one=pause_partial('ember','patrol',None,4,'ember1')
+    onep=pause_partial('ashPatrol','ember',one['ember'],6,'patrol1')
     t.goto('about:blank');boot()
     d=side(); log('reload-mid',d)
     assert d['patrol']==onep['patrol'] and d['ember']==one['ember'] and d['receipt']==[0,0] and d['zone']=='ashpass' and t.evaluate('km3156Manual()'),d
