@@ -1,0 +1,59 @@
+{
+  "width": 360,
+  "green": true,
+  "case": "single",
+  "errors": [],
+  "fixture": {
+    "ids": [
+      "g3"
+    ],
+    "protectedIds": [
+      "g1",
+      "g2"
+    ],
+    "gold": 5,
+    "dust": 1
+  },
+  "abort": {
+    "native": [
+      2000,
+      100,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      "g1"
+    ],
+    "local": [
+      2000,
+      100,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      "g1"
+    ],
+    "memory": [
+      2000,
+      100,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      "g1"
+    ],
+    "defs": [
+      true
+    ],
+    "toast": "Kayıt doğrulanamadı • eritme iptal.",
+    "aborts": 1
+  },
+  "passed": false,
+  "exception": "Page.evaluate: TypeError: Illegal invocation\n    at UtilityScript.evaluate (<anonymous>:318:18)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+}
