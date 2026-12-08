@@ -1,0 +1,840 @@
+{
+  "passed": true,
+  "before": {
+    "native": {
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g1",
+        "g2",
+        "g3"
+      ],
+      "gear": {
+        "g1": {
+          "name": "Çırak Kılıç",
+          "slot": "weapon",
+          "icon": "⚔",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 8,
+          "bdef": 0,
+          "gen": true,
+          "weaponClass": "guardian",
+          "atk": 8,
+          "def": 0
+        },
+        "g2": {
+          "name": "Çırak Kılıç",
+          "slot": "weapon",
+          "icon": "⚔",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 8,
+          "bdef": 0,
+          "gen": true,
+          "weaponClass": "guardian",
+          "atk": 8,
+          "def": 0
+        },
+        "g3": {
+          "name": "Çırak Kılıç",
+          "slot": "weapon",
+          "icon": "⚔",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 8,
+          "bdef": 0,
+          "gen": true,
+          "weaponClass": "guardian",
+          "atk": 8,
+          "def": 0
+        }
+      },
+      "seq": 3,
+      "gold": 3000,
+      "dust": 200
+    },
+    "cache": {
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g1",
+        "g2",
+        "g3"
+      ],
+      "gear": {
+        "g1": {
+          "name": "Çırak Kılıç",
+          "slot": "weapon",
+          "icon": "⚔",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 8,
+          "bdef": 0,
+          "gen": true,
+          "weaponClass": "guardian",
+          "atk": 8,
+          "def": 0
+        },
+        "g2": {
+          "name": "Çırak Kılıç",
+          "slot": "weapon",
+          "icon": "⚔",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 8,
+          "bdef": 0,
+          "gen": true,
+          "weaponClass": "guardian",
+          "atk": 8,
+          "def": 0
+        },
+        "g3": {
+          "name": "Çırak Kılıç",
+          "slot": "weapon",
+          "icon": "⚔",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 8,
+          "bdef": 0,
+          "gen": true,
+          "weaponClass": "guardian",
+          "atk": 8,
+          "def": 0
+        }
+      },
+      "seq": 3,
+      "gold": 3000,
+      "dust": 200
+    },
+    "ram": {
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g1",
+        "g2",
+        "g3"
+      ],
+      "gear": {
+        "g1": {
+          "name": "Çırak Kılıç",
+          "slot": "weapon",
+          "icon": "⚔",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 8,
+          "bdef": 0,
+          "gen": true,
+          "weaponClass": "guardian",
+          "atk": 8,
+          "def": 0
+        },
+        "g2": {
+          "name": "Çırak Kılıç",
+          "slot": "weapon",
+          "icon": "⚔",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 8,
+          "bdef": 0,
+          "gen": true,
+          "weaponClass": "guardian",
+          "atk": 8,
+          "def": 0
+        },
+        "g3": {
+          "name": "Çırak Kılıç",
+          "slot": "weapon",
+          "icon": "⚔",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 8,
+          "bdef": 0,
+          "gen": true,
+          "weaponClass": "guardian",
+          "atk": 8,
+          "def": 0
+        }
+      },
+      "seq": 3,
+      "gold": 3000,
+      "dust": 200
+    },
+    "defs": {
+      "g1": {
+        "name": "Çırak Kılıç",
+        "slot": "weapon",
+        "icon": "⚔",
+        "rarity": 1,
+        "tier": 1,
+        "req": 1,
+        "ench": 0,
+        "stars": 0,
+        "batk": 8,
+        "bdef": 0,
+        "gen": true,
+        "weaponClass": "guardian",
+        "atk": 8,
+        "def": 0
+      },
+      "g2": {
+        "name": "Çırak Kılıç",
+        "slot": "weapon",
+        "icon": "⚔",
+        "rarity": 1,
+        "tier": 1,
+        "req": 1,
+        "ench": 0,
+        "stars": 0,
+        "batk": 8,
+        "bdef": 0,
+        "gen": true,
+        "weaponClass": "guardian",
+        "atk": 8,
+        "def": 0
+      },
+      "g3": {
+        "name": "Çırak Kılıç",
+        "slot": "weapon",
+        "icon": "⚔",
+        "rarity": 1,
+        "tier": 1,
+        "req": 1,
+        "ench": 0,
+        "stars": 0,
+        "batk": 8,
+        "bdef": 0,
+        "gen": true,
+        "weaponClass": "guardian",
+        "atk": 8,
+        "def": 0
+      }
+    },
+    "last": null,
+    "abort": 0
+  },
+  "aborted": {
+    "native": {
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g1",
+        "g2",
+        "g3"
+      ],
+      "gear": {
+        "g1": {
+          "name": "Çırak Kılıç",
+          "slot": "weapon",
+          "icon": "⚔",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 8,
+          "bdef": 0,
+          "gen": true,
+          "weaponClass": "guardian",
+          "atk": 8,
+          "def": 0
+        },
+        "g2": {
+          "name": "Çırak Kılıç",
+          "slot": "weapon",
+          "icon": "⚔",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 8,
+          "bdef": 0,
+          "gen": true,
+          "weaponClass": "guardian",
+          "atk": 8,
+          "def": 0
+        },
+        "g3": {
+          "name": "Çırak Kılıç",
+          "slot": "weapon",
+          "icon": "⚔",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 8,
+          "bdef": 0,
+          "gen": true,
+          "weaponClass": "guardian",
+          "atk": 8,
+          "def": 0
+        }
+      },
+      "seq": 3,
+      "gold": 3000,
+      "dust": 200
+    },
+    "cache": {
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g1",
+        "g2",
+        "g3"
+      ],
+      "gear": {
+        "g1": {
+          "name": "Çırak Kılıç",
+          "slot": "weapon",
+          "icon": "⚔",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 8,
+          "bdef": 0,
+          "gen": true,
+          "weaponClass": "guardian",
+          "atk": 8,
+          "def": 0
+        },
+        "g2": {
+          "name": "Çırak Kılıç",
+          "slot": "weapon",
+          "icon": "⚔",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 8,
+          "bdef": 0,
+          "gen": true,
+          "weaponClass": "guardian",
+          "atk": 8,
+          "def": 0
+        },
+        "g3": {
+          "name": "Çırak Kılıç",
+          "slot": "weapon",
+          "icon": "⚔",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 8,
+          "bdef": 0,
+          "gen": true,
+          "weaponClass": "guardian",
+          "atk": 8,
+          "def": 0
+        }
+      },
+      "seq": 3,
+      "gold": 3000,
+      "dust": 200
+    },
+    "ram": {
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g1",
+        "g2",
+        "g3"
+      ],
+      "gear": {
+        "g1": {
+          "name": "Çırak Kılıç",
+          "slot": "weapon",
+          "icon": "⚔",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 8,
+          "bdef": 0,
+          "gen": true,
+          "weaponClass": "guardian",
+          "atk": 8,
+          "def": 0
+        },
+        "g2": {
+          "name": "Çırak Kılıç",
+          "slot": "weapon",
+          "icon": "⚔",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 8,
+          "bdef": 0,
+          "gen": true,
+          "weaponClass": "guardian",
+          "atk": 8,
+          "def": 0
+        },
+        "g3": {
+          "name": "Çırak Kılıç",
+          "slot": "weapon",
+          "icon": "⚔",
+          "rarity": 1,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 8,
+          "bdef": 0,
+          "gen": true,
+          "weaponClass": "guardian",
+          "atk": 8,
+          "def": 0
+        }
+      },
+      "seq": 3,
+      "gold": 3000,
+      "dust": 200
+    },
+    "defs": {
+      "g1": {
+        "name": "Çırak Kılıç",
+        "slot": "weapon",
+        "icon": "⚔",
+        "rarity": 1,
+        "tier": 1,
+        "req": 1,
+        "ench": 0,
+        "stars": 0,
+        "batk": 8,
+        "bdef": 0,
+        "gen": true,
+        "weaponClass": "guardian",
+        "atk": 8,
+        "def": 0
+      },
+      "g2": {
+        "name": "Çırak Kılıç",
+        "slot": "weapon",
+        "icon": "⚔",
+        "rarity": 1,
+        "tier": 1,
+        "req": 1,
+        "ench": 0,
+        "stars": 0,
+        "batk": 8,
+        "bdef": 0,
+        "gen": true,
+        "weaponClass": "guardian",
+        "atk": 8,
+        "def": 0
+      },
+      "g3": {
+        "name": "Çırak Kılıç",
+        "slot": "weapon",
+        "icon": "⚔",
+        "rarity": 1,
+        "tier": 1,
+        "req": 1,
+        "ench": 0,
+        "stars": 0,
+        "batk": 8,
+        "bdef": 0,
+        "gen": true,
+        "weaponClass": "guardian",
+        "atk": 8,
+        "def": 0
+      }
+    },
+    "last": null,
+    "abort": 1
+  },
+  "errors": [],
+  "pending": {
+    "held": true,
+    "gold": 3000,
+    "dupe": null,
+    "last": null
+  },
+  "confirmed": {
+    "native": {
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g4"
+      ],
+      "gear": {
+        "g4": {
+          "name": "Çırak Kılıç",
+          "slot": "weapon",
+          "icon": "⚔",
+          "rarity": 2,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 11,
+          "bdef": 0,
+          "gen": true,
+          "weaponClass": "guardian",
+          "atk": 11,
+          "def": 0
+        }
+      },
+      "seq": 4,
+      "gold": 2960,
+      "dust": 198
+    },
+    "cache": {
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g4"
+      ],
+      "gear": {
+        "g4": {
+          "name": "Çırak Kılıç",
+          "slot": "weapon",
+          "icon": "⚔",
+          "rarity": 2,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 11,
+          "bdef": 0,
+          "gen": true,
+          "weaponClass": "guardian",
+          "atk": 11,
+          "def": 0
+        }
+      },
+      "seq": 4,
+      "gold": 2960,
+      "dust": 198
+    },
+    "ram": {
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g4"
+      ],
+      "gear": {
+        "g4": {
+          "name": "Çırak Kılıç",
+          "slot": "weapon",
+          "icon": "⚔",
+          "rarity": 2,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 11,
+          "bdef": 0,
+          "gen": true,
+          "weaponClass": "guardian",
+          "atk": 11,
+          "def": 0
+        }
+      },
+      "seq": 4,
+      "gold": 2960,
+      "dust": 198
+    },
+    "defs": {
+      "g4": {
+        "name": "Çırak Kılıç",
+        "slot": "weapon",
+        "icon": "⚔",
+        "rarity": 2,
+        "tier": 1,
+        "req": 1,
+        "ench": 0,
+        "stars": 0,
+        "batk": 11,
+        "bdef": 0,
+        "gen": true,
+        "weaponClass": "guardian",
+        "atk": 11,
+        "def": 0
+      }
+    },
+    "last": "g4",
+    "abort": 1
+  },
+  "reopened": {
+    "native": {
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g4",
+        "g5",
+        "g6"
+      ],
+      "gear": {
+        "g4": {
+          "name": "Çırak Kılıç",
+          "slot": "weapon",
+          "icon": "⚔",
+          "rarity": 2,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 11,
+          "bdef": 0,
+          "gen": true,
+          "weaponClass": "guardian",
+          "atk": 11,
+          "def": 0
+        },
+        "g5": {
+          "name": "Kül Dövme Zırh",
+          "slot": "armor",
+          "icon": "▣",
+          "rarity": 3,
+          "tier": 3,
+          "req": 11,
+          "ench": 0,
+          "stars": 0,
+          "batk": 0,
+          "bdef": 35,
+          "gen": true,
+          "atk": 0,
+          "def": 35
+        },
+        "g6": {
+          "name": "Kadim Eldiven",
+          "slot": "gloves",
+          "icon": "✋",
+          "rarity": 4,
+          "tier": 4,
+          "req": 16,
+          "ench": 0,
+          "stars": 0,
+          "batk": 27,
+          "bdef": 12,
+          "gen": true,
+          "atk": 27,
+          "def": 12
+        }
+      },
+      "seq": 6,
+      "gold": 3910,
+      "dust": 222
+    },
+    "cache": {
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g4",
+        "g5",
+        "g6"
+      ],
+      "gear": {
+        "g4": {
+          "name": "Çırak Kılıç",
+          "slot": "weapon",
+          "icon": "⚔",
+          "rarity": 2,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 11,
+          "bdef": 0,
+          "gen": true,
+          "weaponClass": "guardian",
+          "atk": 11,
+          "def": 0
+        },
+        "g5": {
+          "name": "Kül Dövme Zırh",
+          "slot": "armor",
+          "icon": "▣",
+          "rarity": 3,
+          "tier": 3,
+          "req": 11,
+          "ench": 0,
+          "stars": 0,
+          "batk": 0,
+          "bdef": 35,
+          "gen": true,
+          "atk": 0,
+          "def": 35
+        },
+        "g6": {
+          "name": "Kadim Eldiven",
+          "slot": "gloves",
+          "icon": "✋",
+          "rarity": 4,
+          "tier": 4,
+          "req": 16,
+          "ench": 0,
+          "stars": 0,
+          "batk": 27,
+          "bdef": 12,
+          "gen": true,
+          "atk": 27,
+          "def": 12
+        }
+      },
+      "seq": 6,
+      "gold": 3910,
+      "dust": 222
+    },
+    "ram": {
+      "inv": [
+        "sword",
+        "armor",
+        "boots",
+        "g4",
+        "g5",
+        "g6"
+      ],
+      "gear": {
+        "g4": {
+          "name": "Çırak Kılıç",
+          "slot": "weapon",
+          "icon": "⚔",
+          "rarity": 2,
+          "tier": 1,
+          "req": 1,
+          "ench": 0,
+          "stars": 0,
+          "batk": 11,
+          "bdef": 0,
+          "gen": true,
+          "weaponClass": "guardian",
+          "atk": 11,
+          "def": 0
+        },
+        "g5": {
+          "name": "Kül Dövme Zırh",
+          "slot": "armor",
+          "icon": "▣",
+          "rarity": 3,
+          "tier": 3,
+          "req": 11,
+          "ench": 0,
+          "stars": 0,
+          "batk": 0,
+          "bdef": 35,
+          "gen": true,
+          "atk": 0,
+          "def": 35
+        },
+        "g6": {
+          "name": "Kadim Eldiven",
+          "slot": "gloves",
+          "icon": "✋",
+          "rarity": 4,
+          "tier": 4,
+          "req": 16,
+          "ench": 0,
+          "stars": 0,
+          "batk": 27,
+          "bdef": 12,
+          "gen": true,
+          "atk": 27,
+          "def": 12
+        }
+      },
+      "seq": 6,
+      "gold": 3910,
+      "dust": 222
+    },
+    "defs": {
+      "g4": {
+        "name": "Çırak Kılıç",
+        "slot": "weapon",
+        "icon": "⚔",
+        "rarity": 2,
+        "tier": 1,
+        "req": 1,
+        "ench": 0,
+        "stars": 0,
+        "batk": 11,
+        "bdef": 0,
+        "gen": true,
+        "weaponClass": "guardian",
+        "atk": 11,
+        "def": 0
+      },
+      "g5": {
+        "name": "Kül Dövme Zırh",
+        "slot": "armor",
+        "icon": "▣",
+        "rarity": 3,
+        "tier": 3,
+        "req": 11,
+        "ench": 0,
+        "stars": 0,
+        "batk": 0,
+        "bdef": 35,
+        "gen": true,
+        "atk": 0,
+        "def": 35
+      },
+      "g6": {
+        "name": "Kadim Eldiven",
+        "slot": "gloves",
+        "icon": "✋",
+        "rarity": 4,
+        "tier": 4,
+        "req": 16,
+        "ench": 0,
+        "stars": 0,
+        "batk": 27,
+        "bdef": 12,
+        "gen": true,
+        "atk": 27,
+        "def": 12
+      }
+    },
+    "last": null,
+    "abort": 0
+  }
+}
