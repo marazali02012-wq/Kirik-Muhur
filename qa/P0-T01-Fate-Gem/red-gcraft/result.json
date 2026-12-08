@@ -1,0 +1,258 @@
+{
+  "case": "gcraft",
+  "width": 360,
+  "passed": false,
+  "before": {
+    "native": {
+      "f": {
+        "lv": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "slots": [
+          0,
+          null,
+          null
+        ],
+        "craft": {
+          "melted": [
+            0,
+            0
+          ],
+          "fused": false,
+          "dailyDay": -1,
+          "dailyTotal": 0
+        }
+      },
+      "g": {
+        "bag": {
+          "atk1": 3
+        },
+        "slots": {}
+      },
+      "j": {
+        "seq": 0,
+        "entries": []
+      },
+      "gold": 3000,
+      "dust": 200
+    },
+    "cache": {
+      "f": {
+        "lv": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "slots": [
+          0,
+          null,
+          null
+        ],
+        "craft": {
+          "melted": [
+            0,
+            0
+          ],
+          "fused": false,
+          "dailyDay": -1,
+          "dailyTotal": 0
+        }
+      },
+      "g": {
+        "bag": {
+          "atk1": 3
+        },
+        "slots": {}
+      },
+      "j": {
+        "seq": 0,
+        "entries": []
+      },
+      "gold": 3000,
+      "dust": 200
+    },
+    "ram": {
+      "f": {
+        "lv": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "slots": [
+          0,
+          null,
+          null
+        ],
+        "craft": {
+          "melted": [
+            0,
+            0
+          ],
+          "fused": false,
+          "dailyDay": -1,
+          "dailyTotal": 0
+        }
+      },
+      "g": {
+        "bag": {
+          "atk1": 3
+        },
+        "slots": {}
+      },
+      "j": {
+        "seq": 0,
+        "entries": []
+      },
+      "gold": 3000,
+      "dust": 200
+    },
+    "attack": 215,
+    "abort": 0
+  },
+  "aborted": {
+    "native": {
+      "f": {
+        "lv": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "slots": [
+          0,
+          null,
+          null
+        ],
+        "craft": {
+          "melted": [
+            0,
+            0
+          ],
+          "fused": false,
+          "dailyDay": -1,
+          "dailyTotal": 0
+        }
+      },
+      "g": {
+        "bag": {
+          "atk1": 3
+        },
+        "slots": {}
+      },
+      "j": {
+        "seq": 0,
+        "entries": []
+      },
+      "gold": 3000,
+      "dust": 200
+    },
+    "cache": {
+      "f": {
+        "lv": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "slots": [
+          0,
+          null,
+          null
+        ],
+        "craft": {
+          "melted": [
+            0,
+            0
+          ],
+          "fused": false,
+          "dailyDay": -1,
+          "dailyTotal": 0
+        }
+      },
+      "g": {
+        "bag": {
+          "atk1": 4
+        },
+        "slots": {}
+      },
+      "j": {
+        "seq": 1,
+        "entries": [
+          {
+            "seq": 1,
+            "action": "craft",
+            "id": "atk1",
+            "slot": null,
+            "at": 1796700494465
+          }
+        ]
+      },
+      "gold": 2940,
+      "dust": 194
+    },
+    "ram": {
+      "f": {
+        "lv": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "slots": [
+          0,
+          null,
+          null
+        ],
+        "craft": {
+          "melted": [
+            0,
+            0
+          ],
+          "fused": false,
+          "dailyDay": -1,
+          "dailyTotal": 0
+        }
+      },
+      "g": {
+        "bag": {
+          "atk1": 4
+        },
+        "slots": {}
+      },
+      "j": {
+        "seq": 1,
+        "entries": [
+          {
+            "seq": 1,
+            "action": "craft",
+            "id": "atk1",
+            "slot": null,
+            "at": 1796700494465
+          }
+        ]
+      },
+      "gold": 2940,
+      "dust": 194
+    },
+    "attack": 215,
+    "abort": 1
+  },
+  "errors": []
+}

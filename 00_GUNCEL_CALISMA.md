@@ -164,3 +164,5 @@ Her yeni gerçek geliştirmede bu dosyada yalnız aktif durum, kanıt, yeni comm
 - V30a P0-T01 ortak kayıt grubu: İlahi Mühür ve Meridyen aynı kalıcı onay yolunu kullanıyor; iki eski RED, dört yeni 360/412 GREEN, [kanıt ve tam ZIP](qa/P0-T01-Divine-Meridian/RAPOR.md). Sırada ruh donanımı, şekil ve gizleme kayıtları. Fiziksel Android ve P0 genel kabul açık.
 
 - V30a P0 ortak kayıt: ruh donanımı yükseltme/kuşanma ve kanat şekli/gizleme 4 ayrı RED/GREEN, İlahi Mühür/Meridyen 2 regresyon. [Kanıt ve tam ZIP](qa/P0-T01-Spirit-Wing-Settings/RAPOR.md). Sırada kader taşı ve mücevher kayıtları. Fiziksel Android ve P0 genel kabul açık.
+
+- V30a P0-T01 Kader + Mücevher: 7/7 ayrı işlem, 2/2 gecikme/çift işlem, 2/2 önceki ekran regresyonu. [Rapor ve görsel](qa/P0-T01-Fate-Gem/RAPOR.md), [tam TEST ZIP](https://drive.google.com/file/d/1xENUtxKu0dIHdcP2PpvfVJrKA8bnhXK-/view), 53260132 B, CRC32 `682366c2`, ZIP SHA256 `877261727e6fca613b033b66ff1e9630327dd7afc4a8d9e602ac7a389e8196dc`, HTML SHA256 `75e19bb96e2c5edc0949628124fe04909fa5d3b423e2ccb39ab0ea49c2fe78e8`. Sırada ekipman füzyonu ve doğal görev/savaş/ödül. Fiziksel Android ve P0 genel kabul açık.
