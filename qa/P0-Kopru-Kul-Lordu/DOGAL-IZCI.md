@@ -1,0 +1,5 @@
+# V30a · Kadın İzci 320 px doğal Kül Lordu
+- [GitHub Actions 47995423561](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/47995423561), dal `handoff/claude-v30-20261207`, yürütme `3fd71ae6ff4f55e636239a1832c1d055c21e4d1b`. Aday SHA `b1235418ac5e30f4c4d3f908aead05298e3685c5ae1b503f848c4b99974f3b47`. Oyun değişmedi.
+- Boş dokunmatik Chromium profili, kadın İzci, normal hız ve düğmeler. 16/16 ana görev 14,0 dk; gün atlama, güç müdahalesi ve JS hatası yok. Kül Lordu görevi 21,5 sn. 20 okuma örneği, bir `ashlord1`, canlıdan ölüye dönüş; aynı anda ikinci boss yok. Geçit Bekçisi Varan'dan görev ödülü +260 altın, +380 XP, +6 ruh tozu. Son 4.381 altın ve bir makbuz; 3/6/9/12/15 yanında teslim sonrası tekrar açılış da geçti.
+- Artifact 16139762036 SHA256 `b0bd7e1564953d66c29d3ce078da981c9860033a45af103336022242222f8194` eşleşti. [Doğal sonuç](dogal-izci-16.json) · [teslim ekranı](dogal-izci-teslim.jpg). Giriş karesindeki boss ekranda görünmüyor; tek canlı boss sayısı JSON'dan denetlendi.
+- Fiziksel Android ve genel P0 kabulü açık. Önceki kontrollü testler değişmedi.

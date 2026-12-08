@@ -1,0 +1,722 @@
+{
+ "width": 320,
+ "missions": [
+  {
+   "mission": 0,
+   "sec": 12.2,
+   "lv": 2,
+   "coins": 133,
+   "receipt": 1
+  },
+  {
+   "mission": 1,
+   "sec": 31.5,
+   "lv": 3,
+   "coins": 348,
+   "receipt": 1
+  },
+  {
+   "mission": 2,
+   "sec": 17.0,
+   "lv": 3,
+   "coins": 426,
+   "receipt": 1
+  },
+  {
+   "mission": 3,
+   "sec": 29.5,
+   "lv": 4,
+   "coins": 601,
+   "receipt": 1
+  },
+  {
+   "mission": 4,
+   "sec": 12.9,
+   "lv": 4,
+   "coins": 697,
+   "receipt": 1
+  },
+  {
+   "mission": 5,
+   "sec": 17.0,
+   "lv": 5,
+   "coins": 965,
+   "receipt": 1
+  },
+  {
+   "mission": 6,
+   "sec": 9.4,
+   "lv": 5,
+   "coins": 1095,
+   "receipt": 1
+  },
+  {
+   "mission": 7,
+   "sec": 228.7,
+   "lv": 7,
+   "coins": 1585,
+   "receipt": 1
+  },
+  {
+   "mission": 8,
+   "sec": 7.1,
+   "lv": 7,
+   "coins": 1696,
+   "receipt": 1
+  },
+  {
+   "mission": 9,
+   "sec": 11.2,
+   "lv": 7,
+   "coins": 1861,
+   "receipt": 1
+  },
+  {
+   "mission": 10,
+   "sec": 193.6,
+   "lv": 9,
+   "coins": 2437,
+   "receipt": 1
+  },
+  {
+   "mission": 11,
+   "sec": 10.3,
+   "lv": 9,
+   "coins": 2639,
+   "receipt": 1
+  },
+  {
+   "mission": 12,
+   "sec": 9.0,
+   "lv": 9,
+   "coins": 2809,
+   "receipt": 1
+  },
+  {
+   "mission": 13,
+   "sec": 211.7,
+   "lv": 11,
+   "coins": 3841,
+   "receipt": 1
+  },
+  {
+   "mission": 14,
+   "sec": 17.2,
+   "lv": 11,
+   "coins": 4052,
+   "receipt": 1
+  },
+  {
+   "mission": 15,
+   "sec": 21.5,
+   "lv": 11,
+   "coins": 4381,
+   "receipt": 1
+  }
+ ],
+ "reloads": [
+  {
+   "at": 3,
+   "diff": {}
+  },
+  {
+   "at": 6,
+   "diff": {}
+  },
+  {
+   "at": 9,
+   "diff": {}
+  },
+  {
+   "at": 12,
+   "diff": {}
+  },
+  {
+   "at": 15,
+   "diff": {}
+  }
+ ],
+ "actions": [
+  {
+   "m": 3,
+   "lv": 3,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 3,
+   "lv": 3,
+   "act": "gelisim-avi"
+  },
+  {
+   "m": 7,
+   "lv": 5,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 7,
+   "lv": 5,
+   "act": "gelisim-avi"
+  },
+  {
+   "m": 7,
+   "lv": 5,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 7,
+   "lv": 5,
+   "act": "gelisim-avi"
+  },
+  {
+   "m": 7,
+   "lv": 5,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 7,
+   "lv": 5,
+   "act": "gelisim-avi"
+  },
+  {
+   "m": 7,
+   "lv": 5,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 7,
+   "lv": 5,
+   "act": "gelisim-avi"
+  },
+  {
+   "m": 7,
+   "lv": 5,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 7,
+   "lv": 5,
+   "act": "gelisim-avi"
+  },
+  {
+   "m": 7,
+   "lv": 5,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 7,
+   "lv": 5,
+   "act": "gelisim-avi"
+  },
+  {
+   "m": 10,
+   "lv": 7,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 10,
+   "lv": 7,
+   "act": "gelisim-avi"
+  },
+  {
+   "m": 10,
+   "lv": 8,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 10,
+   "lv": 8,
+   "act": "gelisim-avi"
+  },
+  {
+   "m": 10,
+   "lv": 8,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 10,
+   "lv": 8,
+   "act": "gelisim-avi"
+  },
+  {
+   "m": 10,
+   "lv": 8,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 10,
+   "lv": 8,
+   "act": "gelisim-avi"
+  },
+  {
+   "m": 13,
+   "lv": 9,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 13,
+   "lv": 9,
+   "act": "gelisim-avi"
+  },
+  {
+   "m": 13,
+   "lv": 10,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 13,
+   "lv": 10,
+   "act": "gelisim-avi"
+  }
+ ],
+ "errors": [],
+ "fails": [],
+ "xp_runs": [],
+ "days": [],
+ "boss_capture": true,
+ "end": {
+  "cls": "scout",
+  "gen": "f",
+  "m": 16,
+  "ph": "ready",
+  "zone": "ashpass",
+  "lv": 11,
+  "xp": 1053,
+  "c": 4381,
+  "rc": [
+   "mission-0",
+   "side324-regions",
+   "mission-1",
+   "mission-2",
+   "side324-shadows",
+   "mission-3",
+   "mission-4",
+   "mission-5",
+   "lv335-5",
+   "mission-6",
+   "mission-7",
+   "mission-8",
+   "mission-9",
+   "mission-10",
+   "mission-11",
+   "mission-12",
+   "lv335-10",
+   "mission-13",
+   "mission-14",
+   "mission-15"
+  ],
+  "auto": false,
+  "intro": false,
+  "train": false,
+  "paused": true,
+  "mode": "game",
+  "hp": 212,
+  "modal": true,
+  "title": "✦ GÖREV TAMAMLANDI",
+  "rw": true,
+  "trainBtn": null,
+  "track": "GELİŞİM ŞARTLARI ›",
+  "manual": false
+ },
+ "wall_min": 14.0,
+ "boss": [
+  {
+   "phase": "hunt",
+   "heroHp": 296,
+   "gold": 4052,
+   "bosses": [
+    {
+     "id": "ashlord1",
+     "type": "ashlord",
+     "hp": 1265,
+     "max": 1265,
+     "dead": false
+    }
+   ]
+  },
+  {
+   "phase": "hunt",
+   "heroHp": 296,
+   "gold": 4052,
+   "bosses": [
+    {
+     "id": "ashlord1",
+     "type": "ashlord",
+     "hp": 1080,
+     "max": 1265,
+     "dead": false
+    }
+   ]
+  },
+  {
+   "phase": "hunt",
+   "heroHp": 296,
+   "gold": 4052,
+   "bosses": [
+    {
+     "id": "ashlord1",
+     "type": "ashlord",
+     "hp": 1015,
+     "max": 1265,
+     "dead": false
+    }
+   ]
+  },
+  {
+   "phase": "hunt",
+   "heroHp": 282,
+   "gold": 4052,
+   "bosses": [
+    {
+     "id": "ashlord1",
+     "type": "ashlord",
+     "hp": 950,
+     "max": 1265,
+     "dead": false
+    }
+   ]
+  },
+  {
+   "phase": "hunt",
+   "heroHp": 282,
+   "gold": 4052,
+   "bosses": [
+    {
+     "id": "ashlord1",
+     "type": "ashlord",
+     "hp": 885,
+     "max": 1265,
+     "dead": false
+    }
+   ]
+  },
+  {
+   "phase": "hunt",
+   "heroHp": 268,
+   "gold": 4052,
+   "bosses": [
+    {
+     "id": "ashlord1",
+     "type": "ashlord",
+     "hp": 820,
+     "max": 1265,
+     "dead": false
+    }
+   ]
+  },
+  {
+   "phase": "hunt",
+   "heroHp": 268,
+   "gold": 4052,
+   "bosses": [
+    {
+     "id": "ashlord1",
+     "type": "ashlord",
+     "hp": 794,
+     "max": 1265,
+     "dead": false
+    }
+   ]
+  },
+  {
+   "phase": "hunt",
+   "heroHp": 268,
+   "gold": 4052,
+   "bosses": [
+    {
+     "id": "ashlord1",
+     "type": "ashlord",
+     "hp": 729,
+     "max": 1265,
+     "dead": false
+    }
+   ]
+  },
+  {
+   "phase": "hunt",
+   "heroHp": 268,
+   "gold": 4052,
+   "bosses": [
+    {
+     "id": "ashlord1",
+     "type": "ashlord",
+     "hp": 664,
+     "max": 1265,
+     "dead": false
+    }
+   ]
+  },
+  {
+   "phase": "hunt",
+   "heroHp": 254,
+   "gold": 4052,
+   "bosses": [
+    {
+     "id": "ashlord1",
+     "type": "ashlord",
+     "hp": 599,
+     "max": 1265,
+     "dead": false
+    }
+   ]
+  },
+  {
+   "phase": "hunt",
+   "heroHp": 254,
+   "gold": 4052,
+   "bosses": [
+    {
+     "id": "ashlord1",
+     "type": "ashlord",
+     "hp": 534,
+     "max": 1265,
+     "dead": false
+    }
+   ]
+  },
+  {
+   "phase": "hunt",
+   "heroHp": 240,
+   "gold": 4052,
+   "bosses": [
+    {
+     "id": "ashlord1",
+     "type": "ashlord",
+     "hp": 469,
+     "max": 1265,
+     "dead": false
+    }
+   ]
+  },
+  {
+   "phase": "hunt",
+   "heroHp": 240,
+   "gold": 4052,
+   "bosses": [
+    {
+     "id": "ashlord1",
+     "type": "ashlord",
+     "hp": 443,
+     "max": 1265,
+     "dead": false
+    }
+   ]
+  },
+  {
+   "phase": "hunt",
+   "heroHp": 240,
+   "gold": 4052,
+   "bosses": [
+    {
+     "id": "ashlord1",
+     "type": "ashlord",
+     "hp": 378,
+     "max": 1265,
+     "dead": false
+    }
+   ]
+  },
+  {
+   "phase": "hunt",
+   "heroHp": 240,
+   "gold": 4052,
+   "bosses": [
+    {
+     "id": "ashlord1",
+     "type": "ashlord",
+     "hp": 313,
+     "max": 1265,
+     "dead": false
+    }
+   ]
+  },
+  {
+   "phase": "hunt",
+   "heroHp": 226,
+   "gold": 4052,
+   "bosses": [
+    {
+     "id": "ashlord1",
+     "type": "ashlord",
+     "hp": 248,
+     "max": 1265,
+     "dead": false
+    }
+   ]
+  },
+  {
+   "phase": "hunt",
+   "heroHp": 226,
+   "gold": 4052,
+   "bosses": [
+    {
+     "id": "ashlord1",
+     "type": "ashlord",
+     "hp": 183,
+     "max": 1265,
+     "dead": false
+    }
+   ]
+  },
+  {
+   "phase": "hunt",
+   "heroHp": 212,
+   "gold": 4061,
+   "bosses": [
+    {
+     "id": "ashlord1",
+     "type": "ashlord",
+     "hp": 118,
+     "max": 1265,
+     "dead": false
+    }
+   ]
+  },
+  {
+   "phase": "hunt",
+   "heroHp": 212,
+   "gold": 4061,
+   "bosses": [
+    {
+     "id": "ashlord1",
+     "type": "ashlord",
+     "hp": 27,
+     "max": 1265,
+     "dead": false
+    }
+   ]
+  },
+  {
+   "phase": "return",
+   "heroHp": 212,
+   "gold": 4121,
+   "bosses": [
+    {
+     "id": "ashlord1",
+     "type": "ashlord",
+     "hp": 0,
+     "max": 1265,
+     "dead": true
+    }
+   ]
+  }
+ ],
+ "boss_reload": {
+  "before": {
+   "cls": "scout",
+   "gen": "f",
+   "m": 16,
+   "ph": "ready",
+   "zone": "ashpass",
+   "lv": 11,
+   "xp": 1053,
+   "c": 4381,
+   "rc": [
+    "mission-0",
+    "side324-regions",
+    "mission-1",
+    "mission-2",
+    "side324-shadows",
+    "mission-3",
+    "mission-4",
+    "mission-5",
+    "lv335-5",
+    "mission-6",
+    "mission-7",
+    "mission-8",
+    "mission-9",
+    "mission-10",
+    "mission-11",
+    "mission-12",
+    "lv335-10",
+    "mission-13",
+    "mission-14",
+    "mission-15"
+   ],
+   "auto": false,
+   "intro": false,
+   "train": false,
+   "paused": true,
+   "mode": "game",
+   "hp": 212,
+   "modal": true,
+   "title": "✦ GÖREV TAMAMLANDI",
+   "rw": true,
+   "trainBtn": null,
+   "track": "GELİŞİM ŞARTLARI ›",
+   "manual": false
+  },
+  "after": {
+   "cls": "scout",
+   "gen": "f",
+   "m": 16,
+   "ph": "ready",
+   "zone": "ashpass",
+   "lv": 11,
+   "xp": 1053,
+   "c": 4381,
+   "rc": [
+    "mission-0",
+    "side324-regions",
+    "mission-1",
+    "mission-2",
+    "side324-shadows",
+    "mission-3",
+    "mission-4",
+    "mission-5",
+    "lv335-5",
+    "mission-6",
+    "mission-7",
+    "mission-8",
+    "mission-9",
+    "mission-10",
+    "mission-11",
+    "mission-12",
+    "lv335-10",
+    "mission-13",
+    "mission-14",
+    "mission-15"
+   ],
+   "auto": false,
+   "intro": false,
+   "train": false,
+   "paused": false,
+   "mode": "game",
+   "hp": 212,
+   "modal": false,
+   "title": "KIRIK MÜHÜR",
+   "rw": false,
+   "trainBtn": null,
+   "track": "GELİŞİM ŞARTLARI ›",
+   "manual": false
+  }
+ },
+ "classId": "scout",
+ "gender": "f",
+ "passed": true
+}
