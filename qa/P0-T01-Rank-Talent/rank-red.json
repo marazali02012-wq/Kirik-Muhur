@@ -1,0 +1,81 @@
+{
+  "width": 360,
+  "passed": false,
+  "before": {
+    "native": {
+      "rank": 0,
+      "tal": {
+        "atk": 0,
+        "def": 0,
+        "hp": 0
+      }
+    },
+    "cache": {
+      "rank": 0,
+      "tal": {
+        "atk": 0,
+        "def": 0,
+        "hp": 0
+      }
+    },
+    "ram": {
+      "rank": 0,
+      "tal": {
+        "atk": 0,
+        "def": 0,
+        "hp": 0
+      }
+    },
+    "bonus": {
+      "atk": 0,
+      "def": 0,
+      "hp": 0
+    },
+    "free": 3,
+    "hp": 251,
+    "mp": 25,
+    "maxHp": 503,
+    "atk": 73,
+    "def": 25,
+    "abort": 0
+  },
+  "abort": {
+    "native": {
+      "rank": 0,
+      "tal": {
+        "atk": 0,
+        "def": 0,
+        "hp": 0
+      }
+    },
+    "cache": {
+      "rank": 1,
+      "tal": {
+        "atk": 0,
+        "def": 0,
+        "hp": 0
+      }
+    },
+    "ram": {
+      "rank": 1,
+      "tal": {
+        "atk": 0,
+        "def": 0,
+        "hp": 0
+      }
+    },
+    "bonus": {
+      "atk": 6,
+      "def": 4,
+      "hp": 30
+    },
+    "free": 3,
+    "hp": 251,
+    "mp": 25,
+    "maxHp": 533,
+    "atk": 79,
+    "def": 29,
+    "abort": 1
+  },
+  "errors": []
+}
