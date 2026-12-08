@@ -1,0 +1,388 @@
+[
+  {
+    "width": 360,
+    "before": {
+      "native": [
+        12,
+        0,
+        120,
+        0
+      ],
+      "cache": [
+        12,
+        0,
+        120,
+        0
+      ],
+      "ram": [
+        12,
+        0,
+        120,
+        0
+      ],
+      "r": null,
+      "abort": 0
+    },
+    "after": {
+      "native": [
+        12,
+        0,
+        120,
+        0
+      ],
+      "cache": [
+        12,
+        120,
+        0,
+        {
+          "frag": 2,
+          "tick": 0,
+          "day": 20795,
+          "used": 0,
+          "buy": 0,
+          "lastAt": 1796694447361
+        }
+      ],
+      "ram": [
+        12,
+        120,
+        0,
+        {
+          "frag": 2,
+          "tick": 0,
+          "day": 20795,
+          "used": 0,
+          "buy": 0,
+          "lastAt": 1796694447361
+        }
+      ],
+      "r": "+120 XP · 2:00 eğitim toplandı",
+      "abort": 1
+    },
+    "passed": false,
+    "errors": []
+  },
+  {
+    "width": 360,
+    "before": {
+      "native": [
+        12,
+        0,
+        120,
+        0
+      ],
+      "cache": [
+        12,
+        0,
+        120,
+        0
+      ],
+      "ram": [
+        12,
+        0,
+        120,
+        0
+      ],
+      "r": null,
+      "abort": 0
+    },
+    "after": {
+      "native": [
+        12,
+        0,
+        120,
+        0
+      ],
+      "cache": [
+        12,
+        0,
+        120,
+        0
+      ],
+      "ram": [
+        12,
+        0,
+        120,
+        0
+      ],
+      "r": "Kayıt yazılamadı; ödül geri alındı, süre korunuyor.",
+      "abort": 1
+    },
+    "pending": {
+      "dupe": {
+        "ok": false,
+        "why": "busy"
+      },
+      "min": 120,
+      "xp": 0
+    },
+    "confirmed": {
+      "native": [
+        12,
+        120,
+        0,
+        {
+          "frag": 2,
+          "tick": 0,
+          "day": 20795,
+          "used": 0,
+          "buy": 0,
+          "lastAt": 1796694491891
+        }
+      ],
+      "cache": [
+        12,
+        120,
+        0,
+        {
+          "frag": 2,
+          "tick": 0,
+          "day": 20795,
+          "used": 0,
+          "buy": 0,
+          "lastAt": 1796694491891
+        }
+      ],
+      "ram": [
+        12,
+        120,
+        0,
+        {
+          "frag": 2,
+          "tick": 0,
+          "day": 20795,
+          "used": 0,
+          "buy": 0,
+          "lastAt": 1796694491891
+        }
+      ],
+      "r": "+120 XP · 2:00 eğitim toplandı",
+      "abort": 1
+    },
+    "reopened": {
+      "native": [
+        12,
+        120,
+        0,
+        {
+          "frag": 2,
+          "tick": 0,
+          "day": 20795,
+          "used": 0,
+          "buy": 0,
+          "lastAt": 1796694491891
+        }
+      ],
+      "cache": [
+        12,
+        120,
+        0,
+        {
+          "frag": 2,
+          "tick": 0,
+          "day": 20795,
+          "used": 0,
+          "buy": 0,
+          "lastAt": 1796694491891
+        }
+      ],
+      "ram": [
+        12,
+        120,
+        0,
+        {
+          "frag": 2,
+          "tick": 0,
+          "day": 20795,
+          "used": 0,
+          "buy": 0,
+          "lastAt": 1796694491891
+        }
+      ],
+      "r": null,
+      "abort": 0
+    },
+    "passed": true,
+    "errors": []
+  },
+  {
+    "width": 412,
+    "before": {
+      "native": [
+        12,
+        0,
+        120,
+        0
+      ],
+      "cache": [
+        12,
+        0,
+        120,
+        0
+      ],
+      "ram": [
+        12,
+        0,
+        120,
+        0
+      ],
+      "r": null,
+      "abort": 0
+    },
+    "after": {
+      "native": [
+        12,
+        0,
+        120,
+        0
+      ],
+      "cache": [
+        12,
+        0,
+        120,
+        0
+      ],
+      "ram": [
+        12,
+        0,
+        120,
+        0
+      ],
+      "r": "Kayıt yazılamadı; ödül geri alındı, süre korunuyor.",
+      "abort": 1
+    },
+    "pending": {
+      "dupe": {
+        "ok": false,
+        "why": "busy"
+      },
+      "min": 120,
+      "xp": 0
+    },
+    "confirmed": {
+      "native": [
+        12,
+        120,
+        0,
+        {
+          "frag": 2,
+          "tick": 0,
+          "day": 20795,
+          "used": 0,
+          "buy": 0,
+          "lastAt": 1796694492136
+        }
+      ],
+      "cache": [
+        12,
+        120,
+        0,
+        {
+          "frag": 2,
+          "tick": 0,
+          "day": 20795,
+          "used": 0,
+          "buy": 0,
+          "lastAt": 1796694492136
+        }
+      ],
+      "ram": [
+        12,
+        120,
+        0,
+        {
+          "frag": 2,
+          "tick": 0,
+          "day": 20795,
+          "used": 0,
+          "buy": 0,
+          "lastAt": 1796694492136
+        }
+      ],
+      "r": "+120 XP · 2:00 eğitim toplandı",
+      "abort": 1
+    },
+    "reopened": {
+      "native": [
+        12,
+        120,
+        0,
+        {
+          "frag": 2,
+          "tick": 0,
+          "day": 20795,
+          "used": 0,
+          "buy": 0,
+          "lastAt": 1796694492136
+        }
+      ],
+      "cache": [
+        12,
+        120,
+        0,
+        {
+          "frag": 2,
+          "tick": 0,
+          "day": 20795,
+          "used": 0,
+          "buy": 0,
+          "lastAt": 1796694492136
+        }
+      ],
+      "ram": [
+        12,
+        120,
+        0,
+        {
+          "frag": 2,
+          "tick": 0,
+          "day": 20795,
+          "used": 0,
+          "buy": 0,
+          "lastAt": 1796694492136
+        }
+      ],
+      "r": null,
+      "abort": 0
+    },
+    "passed": true,
+    "errors": []
+  },
+  {
+    "width": 412,
+    "passed": true,
+    "rates": {
+      "rate": 175,
+      "want": 140599
+    },
+    "confirmed": {
+      "p": {
+        "lv": 100,
+        "xp": 0,
+        "legacyLevel": 0
+      },
+      "min": 0,
+      "j": 2,
+      "text": "+1 XP · Seviye +1 · 2:00 eğitim toplandı",
+      "disabled": true
+    },
+    "blockedMinutes": 60,
+    "errors": []
+  },
+  {
+    "width": 360,
+    "passed": true,
+    "before": "Taş Nöbetçi avı · Kırık Tapınak\n◆ 120 altın · ❖ 2 ruh tozu · ✦ 182 XP\n6/6 av\nAl",
+    "after": "Taş Nöbetçi avı · Kırık Tapınak\nÖdül alındı\n6/6 av\nAlındı",
+    "reopened": "Taş Nöbetçi avı · Kırık Tapınak\nÖdül alındı\n6/6 av\nAlındı",
+    "saved": [
+      5,
+      181,
+      1120,
+      12,
+      true
+    ],
+    "neighbor": "Gölge avı · Ruh Ormanı\n◆ 96 altın · ❖ 4 ruh tozu · ✦ 191 XP\n0/8 av\nAvla",
+    "errors": []
+  }
+]

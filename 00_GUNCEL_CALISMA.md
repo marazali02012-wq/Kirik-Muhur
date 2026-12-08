@@ -123,3 +123,9 @@ Her yeni gerçek geliştirmede bu dosyada yalnız aktif durum, kanıt, yeni comm
 - Chromium 360/412 px: 1 beklenen RED, 2/2 GREEN; yeniden açma, komşu kart, IndexedDB ve ikinci toplama korunuyor. [Rapor ve görsel](qa/P0-T01-Hunt-Card/RAPOR.md).
 - [Tam TEST ZIP](https://drive.google.com/file/d/1uyoEs8Dx5T2G6fGVVEamHwfAxE__oBOy/view) • 53256402 B • SHA256 `1bdf579973bc6e23ff5590a4c119baccb89427ab498fecd34741faa474485d6d` • HTML SHA256 `e936d320d97b197126b465a5f12366fe66065df42c4f6a9df91e7164ee2a3717` • CRC32 `22aee60d`.
 - Sırada: Çevrim Dışı Eğitim ödülünün yerel diske onaylanmadan gösterilmesini yeniden üret ve doğrulanırsa onar. P0 kabulü, fiziksel Android ve canlı yayın açık.
+
+## 08.12.2026 — P0 Çevrim Dışı Eğitim kaydı
+- V30a P0 Çevrimdışı Eğitim TEST · `handoff/claude-v30-20261207`. Düğme yalnız XP, yeşim ve süre birlikte kalıcı yazılırsa başarılı. Başarısızlık süreyi ve ödülü değiştirmez.
+- Chromium 360/412: 1 RED, 4 GREEN (iki gerçek toplama/yeniden açma, Peri tavanı ve av kartı regresyonu). [Rapor](qa/P0-T01-Offline-Native/RAPOR.md).
+- [Tam TEST ZIP](https://drive.google.com/file/d/15ITImsF-0fn-UN4wnMQ6dxpAT-aDTzvd/view) • 53256659 B • SHA256 `fe2b1300e194b41f69b6762708c3f022ae31c2f674e8c1feabec0c0d545ecdb3` • HTML SHA256 `902327c5ee0597f67d15f3c9f317856daeb7cd33663e3fd8d1abcdb4d60b7846` • CRC32 `8e973cc6`.
+- Sırada: Peri dönüşümünün kalıcı sonucunu gerçek düğme ile doğrula, ret varsa P0 onar. Fiziksel Android/canlı ve P0 kabulü açık.
