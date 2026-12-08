@@ -1,0 +1,438 @@
+[
+  {
+    "width": 360,
+    "mode": "red",
+    "errors": [],
+    "passed": true,
+    "before": {
+      "native": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 4,
+        "used": 0
+      },
+      "local": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 4,
+        "used": 0
+      },
+      "memory": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 4,
+        "used": 0
+      },
+      "aborts": 0,
+      "toast": "Bilge Işın’a otomatik gidiliyor."
+    },
+    "afterAbort": {
+      "native": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 4,
+        "used": 0
+      },
+      "local": {
+        "coins": 1840,
+        "dust": 3,
+        "tick": 1,
+        "buy": 1,
+        "frag": 4,
+        "used": 0
+      },
+      "memory": {
+        "coins": 1840,
+        "dust": 3,
+        "tick": 1,
+        "buy": 1,
+        "frag": 4,
+        "used": 0
+      },
+      "aborts": 1,
+      "toast": "+1 Sınav Mührü • -160 altın"
+    }
+  },
+  {
+    "width": 360,
+    "mode": "green",
+    "errors": [],
+    "passed": true,
+    "before": {
+      "native": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 4,
+        "used": 0
+      },
+      "local": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 4,
+        "used": 0
+      },
+      "memory": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 4,
+        "used": 0
+      },
+      "aborts": 0,
+      "toast": "Bilge Işın’a otomatik gidiliyor."
+    },
+    "afterAbort": {
+      "native": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 4,
+        "used": 0
+      },
+      "local": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 4,
+        "used": 0
+      },
+      "memory": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 4,
+        "used": 0
+      },
+      "aborts": 1,
+      "toast": "Kayıt başarısız • alım geri alındı"
+    },
+    "pending": {
+      "guard": true,
+      "repeat": {
+        "ok": false,
+        "why": "busy"
+      },
+      "tick": 0,
+      "buy": 0,
+      "coins": 2000
+    },
+    "confirmed": {
+      "native": {
+        "coins": 1840,
+        "dust": 3,
+        "tick": 1,
+        "buy": 1,
+        "frag": 4,
+        "used": 0
+      },
+      "local": {
+        "coins": 1840,
+        "dust": 3,
+        "tick": 1,
+        "buy": 1,
+        "frag": 4,
+        "used": 0
+      },
+      "memory": {
+        "coins": 1840,
+        "dust": 3,
+        "tick": 1,
+        "buy": 1,
+        "frag": 4,
+        "used": 0
+      },
+      "aborts": 1,
+      "toast": "Kayıt başarısız • alım geri alındı"
+    },
+    "reopened": {
+      "native": {
+        "coins": 1840,
+        "dust": 3,
+        "tick": 1,
+        "buy": 1,
+        "frag": 4,
+        "used": 0
+      },
+      "local": {
+        "coins": 1840,
+        "dust": 3,
+        "tick": 1,
+        "buy": 1,
+        "frag": 4,
+        "used": 0
+      },
+      "memory": {
+        "coins": 1840,
+        "dust": 3,
+        "tick": 1,
+        "buy": 1,
+        "frag": 4,
+        "used": 0
+      },
+      "aborts": 0,
+      "toast": "Kaldığın yerden devam"
+    },
+    "limit": {
+      "native": {
+        "coins": 1520,
+        "dust": 3,
+        "tick": 2,
+        "buy": 2,
+        "frag": 4,
+        "used": 0
+      },
+      "local": {
+        "coins": 1520,
+        "dust": 3,
+        "tick": 2,
+        "buy": 2,
+        "frag": 4,
+        "used": 0
+      },
+      "memory": {
+        "coins": 1520,
+        "dust": 3,
+        "tick": 2,
+        "buy": 2,
+        "frag": 4,
+        "used": 0
+      },
+      "aborts": 0,
+      "toast": "+1 Sınav Mührü • -320 altın"
+    }
+  },
+  {
+    "width": 412,
+    "mode": "red",
+    "errors": [],
+    "passed": true,
+    "before": {
+      "native": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 4,
+        "used": 0
+      },
+      "local": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 4,
+        "used": 0
+      },
+      "memory": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 4,
+        "used": 0
+      },
+      "aborts": 0,
+      "toast": "Bilge Işın’a otomatik gidiliyor."
+    },
+    "afterAbort": {
+      "native": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 4,
+        "used": 0
+      },
+      "local": {
+        "coins": 1840,
+        "dust": 3,
+        "tick": 1,
+        "buy": 1,
+        "frag": 4,
+        "used": 0
+      },
+      "memory": {
+        "coins": 1840,
+        "dust": 3,
+        "tick": 1,
+        "buy": 1,
+        "frag": 4,
+        "used": 0
+      },
+      "aborts": 1,
+      "toast": "+1 Sınav Mührü • -160 altın"
+    }
+  },
+  {
+    "width": 412,
+    "mode": "green",
+    "errors": [],
+    "passed": true,
+    "before": {
+      "native": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 4,
+        "used": 0
+      },
+      "local": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 4,
+        "used": 0
+      },
+      "memory": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 4,
+        "used": 0
+      },
+      "aborts": 0,
+      "toast": "Bilge Işın’a otomatik gidiliyor."
+    },
+    "afterAbort": {
+      "native": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 4,
+        "used": 0
+      },
+      "local": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 4,
+        "used": 0
+      },
+      "memory": {
+        "coins": 2000,
+        "dust": 3,
+        "tick": 0,
+        "buy": 0,
+        "frag": 4,
+        "used": 0
+      },
+      "aborts": 1,
+      "toast": "Kayıt başarısız • alım geri alındı"
+    },
+    "pending": {
+      "guard": true,
+      "repeat": {
+        "ok": false,
+        "why": "busy"
+      },
+      "tick": 0,
+      "buy": 0,
+      "coins": 2000
+    },
+    "confirmed": {
+      "native": {
+        "coins": 1840,
+        "dust": 3,
+        "tick": 1,
+        "buy": 1,
+        "frag": 4,
+        "used": 0
+      },
+      "local": {
+        "coins": 1840,
+        "dust": 3,
+        "tick": 1,
+        "buy": 1,
+        "frag": 4,
+        "used": 0
+      },
+      "memory": {
+        "coins": 1840,
+        "dust": 3,
+        "tick": 1,
+        "buy": 1,
+        "frag": 4,
+        "used": 0
+      },
+      "aborts": 1,
+      "toast": "Kayıt başarısız • alım geri alındı"
+    },
+    "reopened": {
+      "native": {
+        "coins": 1840,
+        "dust": 3,
+        "tick": 1,
+        "buy": 1,
+        "frag": 4,
+        "used": 0
+      },
+      "local": {
+        "coins": 1840,
+        "dust": 3,
+        "tick": 1,
+        "buy": 1,
+        "frag": 4,
+        "used": 0
+      },
+      "memory": {
+        "coins": 1840,
+        "dust": 3,
+        "tick": 1,
+        "buy": 1,
+        "frag": 4,
+        "used": 0
+      },
+      "aborts": 0,
+      "toast": "Kaldığın yerden devam"
+    },
+    "limit": {
+      "native": {
+        "coins": 1520,
+        "dust": 3,
+        "tick": 2,
+        "buy": 2,
+        "frag": 4,
+        "used": 0
+      },
+      "local": {
+        "coins": 1520,
+        "dust": 3,
+        "tick": 2,
+        "buy": 2,
+        "frag": 4,
+        "used": 0
+      },
+      "memory": {
+        "coins": 1520,
+        "dust": 3,
+        "tick": 2,
+        "buy": 2,
+        "frag": 4,
+        "used": 0
+      },
+      "aborts": 0,
+      "toast": "+1 Sınav Mührü • -320 altın"
+    }
+  }
+]
