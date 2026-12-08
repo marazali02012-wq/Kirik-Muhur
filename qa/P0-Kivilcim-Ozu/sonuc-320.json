@@ -1,0 +1,383 @@
+{
+ "width": 320,
+ "missions": [
+  {
+   "mission": 0,
+   "sec": 12.0,
+   "lv": 2,
+   "coins": 133,
+   "receipt": 1
+  },
+  {
+   "mission": 1,
+   "sec": 31.7,
+   "lv": 3,
+   "coins": 348,
+   "receipt": 1
+  },
+  {
+   "mission": 2,
+   "sec": 17.2,
+   "lv": 3,
+   "coins": 426,
+   "receipt": 1
+  },
+  {
+   "mission": 3,
+   "sec": 29.5,
+   "lv": 4,
+   "coins": 601,
+   "receipt": 1
+  },
+  {
+   "mission": 4,
+   "sec": 12.9,
+   "lv": 4,
+   "coins": 697,
+   "receipt": 1
+  },
+  {
+   "mission": 5,
+   "sec": 17.0,
+   "lv": 5,
+   "coins": 965,
+   "receipt": 1
+  },
+  {
+   "mission": 6,
+   "sec": 9.4,
+   "lv": 5,
+   "coins": 1095,
+   "receipt": 1
+  },
+  {
+   "mission": 7,
+   "sec": 185.6,
+   "lv": 7,
+   "coins": 1591,
+   "receipt": 1
+  },
+  {
+   "mission": 8,
+   "sec": 7.1,
+   "lv": 7,
+   "coins": 1702,
+   "receipt": 1
+  },
+  {
+   "mission": 9,
+   "sec": 11.2,
+   "lv": 7,
+   "coins": 1867,
+   "receipt": 1
+  },
+  {
+   "mission": 10,
+   "sec": 163.4,
+   "lv": 9,
+   "coins": 2443,
+   "receipt": 1
+  }
+ ],
+ "reloads": [
+  {
+   "at": 3,
+   "diff": {}
+  },
+  {
+   "at": 6,
+   "diff": {}
+  },
+  {
+   "at": 9,
+   "diff": {}
+  }
+ ],
+ "actions": [
+  {
+   "m": 3,
+   "lv": 3,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 3,
+   "lv": 3,
+   "act": "gelisim-avi"
+  },
+  {
+   "m": 7,
+   "lv": 5,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 7,
+   "lv": 5,
+   "act": "gelisim-avi"
+  },
+  {
+   "m": 7,
+   "lv": 5,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 7,
+   "lv": 5,
+   "act": "gelisim-avi"
+  },
+  {
+   "m": 7,
+   "lv": 5,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 7,
+   "lv": 5,
+   "act": "gelisim-avi"
+  },
+  {
+   "m": 10,
+   "lv": 7,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 10,
+   "lv": 7,
+   "act": "gelisim-avi"
+  },
+  {
+   "m": 10,
+   "lv": 8,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 10,
+   "lv": 8,
+   "act": "gelisim-avi"
+  },
+  {
+   "m": 10,
+   "lv": 8,
+   "act": "gelisim-sartlari",
+   "ph": "ready",
+   "manual": false
+  },
+  {
+   "m": 10,
+   "lv": 8,
+   "act": "gelisim-avi"
+  }
+ ],
+ "errors": [],
+ "fails": [],
+ "xp_runs": [],
+ "days": [],
+ "idb_load": [
+  {
+   "at": 3,
+   "ls": null,
+   "loaded": {
+    "m": 3,
+    "c": 426,
+    "lv": 3
+   }
+  }
+ ],
+ "locked_before": "locked",
+ "hunt": {
+  "baslangic": {
+   "st": null,
+   "other": null,
+   "track": null,
+   "zone": "ashpass",
+   "mode": "game",
+   "m": 11,
+   "gold": 2479,
+   "totalXp": 4057,
+   "mat": 142,
+   "rw": null,
+   "receipt": 0,
+   "native": false,
+   "manual": false,
+   "status": "available"
+  },
+  "kabul": {
+   "st": {
+    "st": "active",
+    "n": 0
+   },
+   "other": null,
+   "track": "ember",
+   "zone": "ashpass",
+   "mode": "game",
+   "m": 11,
+   "gold": 2479,
+   "totalXp": 4057,
+   "mat": 142,
+   "rw": null,
+   "receipt": 0,
+   "native": false,
+   "manual": false,
+   "status": "active"
+  },
+  "ara-av": {
+   "st": {
+    "st": "active",
+    "n": 1
+   },
+   "other": null,
+   "track": "ember",
+   "zone": "ashpass",
+   "mode": "game",
+   "m": 11,
+   "gold": 2488,
+   "totalXp": 4079,
+   "mat": 142,
+   "rw": null,
+   "receipt": 0,
+   "native": false,
+   "manual": true,
+   "status": "active"
+  },
+  "ara-acilis": {
+   "st": {
+    "st": "active",
+    "n": 1
+   },
+   "other": null,
+   "track": "ember",
+   "zone": "ashpass",
+   "mode": "game",
+   "m": 11,
+   "gold": 2488,
+   "totalXp": 4079,
+   "mat": 142,
+   "rw": null,
+   "receipt": 0,
+   "native": false,
+   "manual": true,
+   "status": "active"
+  },
+  "odul": {
+   "st": {
+    "st": "done",
+    "n": 4
+   },
+   "other": null,
+   "track": null,
+   "zone": "ashpass",
+   "mode": "game",
+   "m": 11,
+   "gold": 2645,
+   "totalXp": 4315,
+   "mat": 148,
+   "rw": "side327-ember",
+   "receipt": 1,
+   "native": true,
+   "manual": false,
+   "status": "done",
+   "values": {
+    "ALTIN": "+130",
+    "XP": "+170",
+    "RUH TOZU": "+4",
+    "GÜÇ": "294 → 294"
+   },
+   "payout": {
+    "coin": 130,
+    "xp": 170,
+    "mat": 4,
+    "npcId": "hermit"
+   }
+  },
+  "son-acilis-1": {
+   "st": {
+    "st": "done",
+    "n": 4
+   },
+   "other": null,
+   "track": null,
+   "zone": "ashpass",
+   "mode": "game",
+   "m": 11,
+   "gold": 2645,
+   "totalXp": 4315,
+   "mat": 148,
+   "rw": null,
+   "receipt": 1,
+   "native": false,
+   "manual": false,
+   "status": "done"
+  },
+  "son-acilis-2": {
+   "st": {
+    "st": "done",
+    "n": 4
+   },
+   "other": null,
+   "track": null,
+   "zone": "ashpass",
+   "mode": "game",
+   "m": 11,
+   "gold": 2645,
+   "totalXp": 4315,
+   "mat": 148,
+   "rw": null,
+   "receipt": 1,
+   "native": false,
+   "manual": false,
+   "status": "done"
+  }
+ },
+ "end": {
+  "cls": "scout",
+  "gen": "f",
+  "m": 11,
+  "ph": "return",
+  "zone": "ashpass",
+  "lv": 9,
+  "xp": 582,
+  "c": 2645,
+  "rc": [
+   "mission-0",
+   "side324-regions",
+   "mission-1",
+   "mission-2",
+   "side324-shadows",
+   "mission-3",
+   "mission-4",
+   "mission-5",
+   "lv335-5",
+   "mission-6",
+   "mission-7",
+   "mission-8",
+   "mission-9",
+   "mission-10",
+   "side327-ember"
+  ],
+  "auto": true,
+  "intro": false,
+  "train": false,
+  "paused": false,
+  "mode": "game",
+  "hp": 248,
+  "modal": false,
+  "title": "KIRIK MÜHÜR",
+  "rw": false,
+  "trainBtn": null,
+  "track": "Ⅱ DURDUR",
+  "manual": false
+ },
+ "wall_min": 8.5,
+ "passed": true
+}
