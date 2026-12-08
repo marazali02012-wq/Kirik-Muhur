@@ -1,0 +1,146 @@
+{
+  "width": 412,
+  "passed": true,
+  "before": {
+    "native": [
+      "s3",
+      "s1",
+      "s2"
+    ],
+    "cache": [
+      "s3",
+      "s1",
+      "s2"
+    ],
+    "ram": [
+      "s3",
+      "s1",
+      "s2"
+    ],
+    "visible": [
+      "s3",
+      "s1",
+      "s2"
+    ],
+    "button": "true",
+    "abort": 0
+  },
+  "abort": {
+    "native": [
+      "s3",
+      "s1",
+      "s2"
+    ],
+    "cache": [
+      "s3",
+      "s1",
+      "s2"
+    ],
+    "ram": [
+      "s3",
+      "s1",
+      "s2"
+    ],
+    "visible": [
+      "s3",
+      "s1",
+      "s2"
+    ],
+    "button": "true",
+    "abort": 1
+  },
+  "errors": [],
+  "pending": {
+    "order": [
+      "s2",
+      "s3"
+    ],
+    "dupe": false,
+    "busy": true
+  },
+  "long_press": {
+    "native": [
+      "s2",
+      "s3"
+    ],
+    "cache": [
+      "s2",
+      "s3"
+    ],
+    "ram": [
+      "s2",
+      "s3"
+    ],
+    "visible": [
+      "s2",
+      "s3",
+      "s1"
+    ],
+    "button": "false",
+    "abort": 1
+  },
+  "confirmed": {
+    "native": [
+      "s3",
+      "s2"
+    ],
+    "cache": [
+      "s3",
+      "s2"
+    ],
+    "ram": [
+      "s3",
+      "s2"
+    ],
+    "visible": [
+      "s3",
+      "s2",
+      "s1"
+    ],
+    "button": "false",
+    "abort": 1
+  },
+  "priority": {
+    "native": [
+      "s2",
+      "s3"
+    ],
+    "cache": [
+      "s2",
+      "s3"
+    ],
+    "ram": [
+      "s2",
+      "s3"
+    ],
+    "visible": [
+      "s2",
+      "s3",
+      "s1"
+    ],
+    "button": "false",
+    "abort": 1
+  },
+  "reopened": {
+    "native": [
+      "s2",
+      "s3"
+    ],
+    "cache": [
+      "s2",
+      "s3"
+    ],
+    "ram": [
+      "s2",
+      "s3"
+    ],
+    "visible": [
+      "s2",
+      "s3",
+      "s1"
+    ],
+    "button": "false",
+    "abort": 0
+  },
+  "back": true
+}

@@ -1,0 +1,51 @@
+{
+  "width": 360,
+  "passed": false,
+  "before": {
+    "native": [
+      "s3",
+      "s1",
+      "s2"
+    ],
+    "cache": [
+      "s3",
+      "s1",
+      "s2"
+    ],
+    "ram": [
+      "s3",
+      "s1",
+      "s2"
+    ],
+    "visible": [
+      "s3",
+      "s1",
+      "s2"
+    ],
+    "button": "true",
+    "abort": 0
+  },
+  "abort": {
+    "native": [
+      "s3",
+      "s1",
+      "s2"
+    ],
+    "cache": [
+      "s3",
+      "s2"
+    ],
+    "ram": [
+      "s3",
+      "s2"
+    ],
+    "visible": [
+      "s3",
+      "s2",
+      "s1"
+    ],
+    "button": "false",
+    "abort": 1
+  },
+  "errors": []
+}

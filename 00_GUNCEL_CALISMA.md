@@ -150,3 +150,5 @@ Her yeni gerçek geliştirmede bu dosyada yalnız aktif durum, kanıt, yeni comm
 - V30a P0 Mühür Yankısı TEST · `handoff/claude-v30-20261207`. Kalıcı kayıt yoksa beceri açılmaz. Chromium 360/412: 1 RED, 2 GREEN ve Kor Yazması regresyonu. [Rapor ve görseller](qa/P0-T01-Echo-Native/RAPOR.md).
 - [Tam TEST ZIP](https://drive.google.com/file/d/1ef3xVUKSkHIQuaQbSqBKmIXhzVNRYLeX/view) • 53257556 B • SHA256 `27a103506eec65b5e1309ceba7f116bb82198ca3ef532d91a95f1c31dc8d2504` • HTML SHA256 `d91a9dfa4ff40efcdf2865a0a72954037f7a841c5ad47a5c78e6c5620622a1a9` • CRC32 `5a14aaea`.
 - Sırada: Otomatik beceri düzeninin aç/kapat ve öncelik kaydı (`km195AutoCommit`). P0 ve fiziksel Android kabulü açık.
+
+- V30a P0-T01 Otomatik Beceri: aç/kapat ve öncelik yalnız kalıcı yazım onayından sonra değişir. RED 360px; GREEN 360/412px; [kanıt ve tam ZIP](qa/P0-T01-Auto-Native/RAPOR.md). Sırada `km3159Claim` kalıcı ödül denetimi. Fiziksel Android ve P0 genel kabul açık.
