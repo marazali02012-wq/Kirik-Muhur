@@ -1,0 +1,50 @@
+{
+  "width": 412,
+  "mode": "retry",
+  "errors": [],
+  "passed": true,
+  "gate": {
+    "owner": true,
+    "rejected": 2,
+    "coins": 1900,
+    "pausing": true
+  },
+  "newOwner": {
+    "owner": true,
+    "game": "game",
+    "local": [
+      1900,
+      92,
+      true
+    ],
+    "native": [
+      1900,
+      92,
+      true
+    ],
+    "memory": [
+      1900,
+      92,
+      true
+    ]
+  },
+  "oldOwner": {
+    "owner": false,
+    "game": "select",
+    "local": [
+      1900,
+      92,
+      true
+    ],
+    "native": [
+      1900,
+      92,
+      true
+    ],
+    "memory": [
+      1900,
+      92,
+      true
+    ]
+  }
+}
