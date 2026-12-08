@@ -1,0 +1,147 @@
+[
+  {
+    "width": 360,
+    "before": {
+      "native": 0,
+      "cache": 0,
+      "ram": 0,
+      "stats": [
+        883,
+        133,
+        45
+      ],
+      "toast": "Bilge Işın’a otomatik gidiliyor.",
+      "abort": 0
+    },
+    "abort": {
+      "native": 0,
+      "cache": 1,
+      "ram": 1,
+      "stats": [
+        903,
+        136,
+        47
+      ],
+      "toast": "Taş Nefesi öğrenildi",
+      "abort": 1
+    },
+    "passed": false,
+    "errors": []
+  },
+  {
+    "width": 360,
+    "before": {
+      "native": 0,
+      "cache": 0,
+      "ram": 0,
+      "stats": [
+        883,
+        133,
+        45
+      ],
+      "toast": "Bilge Işın’a otomatik gidiliyor.",
+      "abort": 0
+    },
+    "abort": {
+      "native": 0,
+      "cache": 0,
+      "ram": 0,
+      "stats": [
+        883,
+        133,
+        45
+      ],
+      "toast": "Kayıt doğrulanamadı; Mühür Disiplini açılmadı. Tekrar dene.",
+      "abort": 1
+    },
+    "passed": true,
+    "errors": [],
+    "pending": {
+      "twice": false,
+      "cleared": 0,
+      "disabled": true
+    },
+    "confirmed": {
+      "native": 1,
+      "cache": 1,
+      "ram": 1,
+      "stats": [
+        903,
+        136,
+        47
+      ],
+      "toast": "Taş Nefesi öğrenildi",
+      "abort": 1
+    },
+    "reopened": {
+      "native": 1,
+      "cache": 1,
+      "ram": 1,
+      "stats": [
+        903,
+        136,
+        47
+      ],
+      "toast": "Ödül kaydı doğrulanıyor; güvenli kayıt bekleniyor.",
+      "abort": 0
+    }
+  },
+  {
+    "width": 412,
+    "before": {
+      "native": 0,
+      "cache": 0,
+      "ram": 0,
+      "stats": [
+        883,
+        133,
+        45
+      ],
+      "toast": "Bilge Işın’a otomatik gidiliyor.",
+      "abort": 0
+    },
+    "abort": {
+      "native": 0,
+      "cache": 0,
+      "ram": 0,
+      "stats": [
+        883,
+        133,
+        45
+      ],
+      "toast": "Kayıt doğrulanamadı; Mühür Disiplini açılmadı. Tekrar dene.",
+      "abort": 1
+    },
+    "passed": true,
+    "errors": [],
+    "pending": {
+      "twice": false,
+      "cleared": 0,
+      "disabled": true
+    },
+    "confirmed": {
+      "native": 1,
+      "cache": 1,
+      "ram": 1,
+      "stats": [
+        903,
+        136,
+        47
+      ],
+      "toast": "Taş Nefesi öğrenildi",
+      "abort": 1
+    },
+    "reopened": {
+      "native": 1,
+      "cache": 1,
+      "ram": 1,
+      "stats": [
+        903,
+        136,
+        47
+      ],
+      "toast": "Ödül kaydı doğrulanıyor; güvenli kayıt bekleniyor.",
+      "abort": 0
+    }
+  }
+]

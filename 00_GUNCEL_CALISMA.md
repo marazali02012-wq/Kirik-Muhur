@@ -135,3 +135,8 @@ Her yeni gerçek geliştirmede bu dosyada yalnız aktif durum, kanıt, yeni comm
 - Chromium 360/412: 1 beklenen RED, 2 GREEN, 1 çevrimdışı Peri tavanı regresyonu. [Rapor](qa/P0-T01-Peri-Native/RAPOR.md).
 - [Tam TEST ZIP](https://drive.google.com/file/d/1RiUEMtppZiHrC8Syo2C9vVcs_0MeWfm2/view) • 53257212 B • SHA256 `3e000738108f2661dfce2cb8fa5cb55a0e4ccdf6a6ec62683ce3557a1a3c217f` • HTML SHA256 `e45ea878d12659513a83bc0ebaa2ce49e3275771d280108b111e1438f7bf2603` • CRC32 `8e11be7e`.
 - Sırada: Mühür Disiplinleri `km3166Claim`, sıra/bonus ve kalıcı kayıt. P0 kabul, fiziksel Android ve canlı açık.
+
+## 08.12.2026 — P0 Mühür Disiplinleri kayıt onarımı
+- V30a P0 Mühür Disiplinleri TEST · `handoff/claude-v30-20261207`. Kalıcı kayıt reddinde aşama/bonus değişmez; kayıt onayında tek kez açılır. Chromium 360/412: 1 RED, 2 GREEN (sıra, tekrar, gerçek yeniden açma). [Rapor](qa/P0-T01-Discipline-Native/RAPOR.md).
+- [Tam TEST ZIP](https://drive.google.com/file/d/1aV43NmWJFsXqwCJ-cetAshhzd_jxB34R/view) • 53257345 B • SHA256 `fd48258796195add0343c4c2f2f890192cd6e212dcc881b09fcee124688fa376` • HTML SHA256 `682651497e24146a74c3fefdce1074757d96a5f4e46e7f0cede76217250487e8` • CRC32 `eda95778`.
+- Sırada: Öğrenilen kitap becerisinde `km194Learn` kayıt reddi, hak ve bonus kontrolü. P0, fiziksel Android ve canlı kabulü açık.
