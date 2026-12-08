@@ -1,0 +1,660 @@
+{
+  "width": 360,
+  "passed": true,
+  "before": {
+    "native": {
+      "res": {
+        "stock": [
+          2,
+          2
+        ],
+        "essence": 0,
+        "fused": false
+      },
+      "d": {
+        "lv": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "slots": [
+          0,
+          null,
+          null
+        ],
+        "craft": {
+          "melted": [
+            0,
+            0
+          ],
+          "fused": false,
+          "dailyDay": -1,
+          "dailyTotal": 0
+        }
+      }
+    },
+    "cache": {
+      "res": {
+        "stock": [
+          2,
+          2
+        ],
+        "essence": 0,
+        "fused": false
+      },
+      "d": {
+        "lv": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "slots": [
+          0,
+          null,
+          null
+        ],
+        "craft": {
+          "melted": [
+            0,
+            0
+          ],
+          "fused": false,
+          "dailyDay": -1,
+          "dailyTotal": 0
+        }
+      }
+    },
+    "ram": {
+      "res": {
+        "stock": [
+          2,
+          2
+        ],
+        "essence": 0,
+        "fused": false
+      },
+      "d": {
+        "lv": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "slots": [
+          0,
+          null,
+          null
+        ],
+        "craft": {
+          "melted": [
+            0,
+            0
+          ],
+          "fused": false,
+          "dailyDay": -1,
+          "dailyTotal": 0
+        }
+      }
+    },
+    "attack": 115,
+    "def": 37,
+    "abort": 0
+  },
+  "abort": {
+    "native": {
+      "res": {
+        "stock": [
+          2,
+          2
+        ],
+        "essence": 0,
+        "fused": false
+      },
+      "d": {
+        "lv": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "slots": [
+          0,
+          null,
+          null
+        ],
+        "craft": {
+          "melted": [
+            0,
+            0
+          ],
+          "fused": false,
+          "dailyDay": -1,
+          "dailyTotal": 0
+        }
+      }
+    },
+    "cache": {
+      "res": {
+        "stock": [
+          2,
+          2
+        ],
+        "essence": 0,
+        "fused": false
+      },
+      "d": {
+        "lv": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "slots": [
+          0,
+          null,
+          null
+        ],
+        "craft": {
+          "melted": [
+            0,
+            0
+          ],
+          "fused": false,
+          "dailyDay": -1,
+          "dailyTotal": 0
+        }
+      }
+    },
+    "ram": {
+      "res": {
+        "stock": [
+          2,
+          2
+        ],
+        "essence": 0,
+        "fused": false
+      },
+      "d": {
+        "lv": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "slots": [
+          0,
+          null,
+          null
+        ],
+        "craft": {
+          "melted": [
+            0,
+            0
+          ],
+          "fused": false,
+          "dailyDay": -1,
+          "dailyTotal": 0
+        }
+      }
+    },
+    "attack": 115,
+    "def": 37,
+    "abort": 1
+  },
+  "errors": [],
+  "pending": {
+    "res": {
+      "stock": [
+        1,
+        1
+      ],
+      "essence": 2,
+      "fused": false
+    },
+    "dupe": false,
+    "busy": true
+  },
+  "melt": {
+    "native": {
+      "res": {
+        "stock": [
+          1,
+          1
+        ],
+        "essence": 2,
+        "fused": false
+      },
+      "d": {
+        "lv": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "slots": [
+          0,
+          null,
+          null
+        ],
+        "craft": {
+          "melted": [
+            1,
+            1
+          ],
+          "fused": false,
+          "dailyDay": -1,
+          "dailyTotal": 0
+        }
+      }
+    },
+    "cache": {
+      "res": {
+        "stock": [
+          1,
+          1
+        ],
+        "essence": 2,
+        "fused": false
+      },
+      "d": {
+        "lv": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "slots": [
+          0,
+          null,
+          null
+        ],
+        "craft": {
+          "melted": [
+            1,
+            1
+          ],
+          "fused": false,
+          "dailyDay": -1,
+          "dailyTotal": 0
+        }
+      }
+    },
+    "ram": {
+      "res": {
+        "stock": [
+          1,
+          1
+        ],
+        "essence": 2,
+        "fused": false
+      },
+      "d": {
+        "lv": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "slots": [
+          0,
+          null,
+          null
+        ],
+        "craft": {
+          "melted": [
+            1,
+            1
+          ],
+          "fused": false,
+          "dailyDay": -1,
+          "dailyTotal": 0
+        }
+      }
+    },
+    "attack": 115,
+    "def": 37,
+    "abort": 1
+  },
+  "fuse_abort": {
+    "native": {
+      "res": {
+        "stock": [
+          1,
+          1
+        ],
+        "essence": 2,
+        "fused": false
+      },
+      "d": {
+        "lv": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "slots": [
+          0,
+          null,
+          null
+        ],
+        "craft": {
+          "melted": [
+            1,
+            1
+          ],
+          "fused": false,
+          "dailyDay": -1,
+          "dailyTotal": 0
+        }
+      }
+    },
+    "cache": {
+      "res": {
+        "stock": [
+          1,
+          1
+        ],
+        "essence": 2,
+        "fused": false
+      },
+      "d": {
+        "lv": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "slots": [
+          0,
+          null,
+          null
+        ],
+        "craft": {
+          "melted": [
+            1,
+            1
+          ],
+          "fused": false,
+          "dailyDay": -1,
+          "dailyTotal": 0
+        }
+      }
+    },
+    "ram": {
+      "res": {
+        "stock": [
+          1,
+          1
+        ],
+        "essence": 2,
+        "fused": false
+      },
+      "d": {
+        "lv": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "slots": [
+          0,
+          null,
+          null
+        ],
+        "craft": {
+          "melted": [
+            1,
+            1
+          ],
+          "fused": false,
+          "dailyDay": -1,
+          "dailyTotal": 0
+        }
+      }
+    },
+    "attack": 115,
+    "def": 37,
+    "abort": 1
+  },
+  "confirmed": {
+    "native": {
+      "res": {
+        "stock": [
+          0,
+          0
+        ],
+        "essence": 0,
+        "fused": true
+      },
+      "d": {
+        "lv": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "slots": [
+          0,
+          null,
+          null
+        ],
+        "craft": {
+          "melted": [
+            1,
+            1
+          ],
+          "fused": true,
+          "dailyDay": -1,
+          "dailyTotal": 0
+        }
+      }
+    },
+    "cache": {
+      "res": {
+        "stock": [
+          0,
+          0
+        ],
+        "essence": 0,
+        "fused": true
+      },
+      "d": {
+        "lv": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "slots": [
+          0,
+          null,
+          null
+        ],
+        "craft": {
+          "melted": [
+            1,
+            1
+          ],
+          "fused": true,
+          "dailyDay": -1,
+          "dailyTotal": 0
+        }
+      }
+    },
+    "ram": {
+      "res": {
+        "stock": [
+          0,
+          0
+        ],
+        "essence": 0,
+        "fused": true
+      },
+      "d": {
+        "lv": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "slots": [
+          0,
+          null,
+          null
+        ],
+        "craft": {
+          "melted": [
+            1,
+            1
+          ],
+          "fused": true,
+          "dailyDay": -1,
+          "dailyTotal": 0
+        }
+      }
+    },
+    "attack": 115,
+    "def": 37,
+    "abort": 1
+  },
+  "reopened": {
+    "native": {
+      "res": {
+        "stock": [
+          0,
+          0
+        ],
+        "essence": 0,
+        "fused": true
+      },
+      "d": {
+        "lv": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "slots": [
+          0,
+          null,
+          null
+        ],
+        "craft": {
+          "melted": [
+            1,
+            1
+          ],
+          "fused": true,
+          "dailyDay": -1,
+          "dailyTotal": 0
+        }
+      }
+    },
+    "cache": {
+      "res": {
+        "stock": [
+          0,
+          0
+        ],
+        "essence": 0,
+        "fused": true
+      },
+      "d": {
+        "lv": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "slots": [
+          0,
+          null,
+          null
+        ],
+        "craft": {
+          "melted": [
+            1,
+            1
+          ],
+          "fused": true,
+          "dailyDay": -1,
+          "dailyTotal": 0
+        }
+      }
+    },
+    "ram": {
+      "res": {
+        "stock": [
+          0,
+          0
+        ],
+        "essence": 0,
+        "fused": true
+      },
+      "d": {
+        "lv": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "slots": [
+          0,
+          null,
+          null
+        ],
+        "craft": {
+          "melted": [
+            1,
+            1
+          ],
+          "fused": true,
+          "dailyDay": -1,
+          "dailyTotal": 0
+        }
+      }
+    },
+    "attack": 115,
+    "def": 37,
+    "abort": 0
+  },
+  "back": true
+}

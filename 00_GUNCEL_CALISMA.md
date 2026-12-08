@@ -158,3 +158,5 @@ Her yeni gerçek geliştirmede bu dosyada yalnız aktif durum, kanıt, yeni comm
 - V30a P0-T01 gelişim ödülü: +90 altın, +8 ruh tozu ve makbuz tek yazım. 360/412 RED/GREEN ve yeniden açma; [rapor ve tam ZIP](qa/P0-T01-Growth-Reward/RAPOR.md). Sırada `km3135Change` terfi/yetenek kaydı. Fiziksel Android ve P0 genel kabul açık.
 
 - V30a P0-T01 terfi/yetenek: kalıcı onaydan sonra terfi, puan ekleme ve sıfırlama uygulanır. RED 360px, GREEN 360/412px, [rapor ve tam ZIP](qa/P0-T01-Rank-Talent/RAPOR.md). Sırada `km3158Craft` kader eritme/Çifte Yankı. Fiziksel Android ve P0 genel kabul açık.
+
+- V30a P0-T01 kader eritme ve Çifte Yankı: malzemeler yalnız kalıcı onay sonrası değişir, çift üretim engelli, 360/412px [kanıt ve tam ZIP](qa/P0-T01-Fate-Craft/RAPOR.md). Sırada `km3148Upgrade` İlahi Mühür. Fiziksel Android ve P0 genel kabul açık.
