@@ -1,0 +1,157 @@
+{
+  "width": 393,
+  "checks": [
+    [
+      "M1-eski-yuklendi-kirikMuhurQuestFlowV323Test",
+      true,
+      {
+        "m": 16,
+        "c": 4509,
+        "lv": 1,
+        "rc": 16,
+        "dup": 0,
+        "mode": "game"
+      }
+    ],
+    [
+      "M1-guncel-anahtara-yazildi-kirikMuhurQuestFlowV323Test",
+      true,
+      {
+        "m": 16,
+        "c": 4509
+      }
+    ],
+    [
+      "M1-eski-anahtar-korundu-kirikMuhurQuestFlowV323Test",
+      true,
+      null
+    ],
+    [
+      "M1-yeniden-acilis-kirikMuhurQuestFlowV323Test",
+      true,
+      {
+        "m": 16,
+        "c": 4509,
+        "lv": 1,
+        "rc": 16,
+        "dup": 0,
+        "mode": "game"
+      }
+    ],
+    [
+      "M1-eski-yuklendi-kirikMuhurQuestFlowV32",
+      true,
+      {
+        "m": 16,
+        "c": 4509,
+        "lv": 1,
+        "rc": 16,
+        "dup": 0,
+        "mode": "game"
+      }
+    ],
+    [
+      "M1-guncel-anahtara-yazildi-kirikMuhurQuestFlowV32",
+      true,
+      {
+        "m": 16,
+        "c": 4509
+      }
+    ],
+    [
+      "M1-eski-anahtar-korundu-kirikMuhurQuestFlowV32",
+      true,
+      null
+    ],
+    [
+      "M1-yeniden-acilis-kirikMuhurQuestFlowV32",
+      true,
+      {
+        "m": 16,
+        "c": 4509,
+        "lv": 1,
+        "rc": 16,
+        "dup": 0,
+        "mode": "game"
+      }
+    ],
+    [
+      "M1-eski-yuklendi-kirikMuhurStep3TestV1",
+      true,
+      {
+        "m": 16,
+        "c": 4509,
+        "lv": 1,
+        "rc": 16,
+        "dup": 0,
+        "mode": "game"
+      }
+    ],
+    [
+      "M1-guncel-anahtara-yazildi-kirikMuhurStep3TestV1",
+      true,
+      {
+        "m": 16,
+        "c": 4509
+      }
+    ],
+    [
+      "M1-eski-anahtar-korundu-kirikMuhurStep3TestV1",
+      true,
+      null
+    ],
+    [
+      "M1-yeniden-acilis-kirikMuhurStep3TestV1",
+      true,
+      {
+        "m": 16,
+        "c": 4509,
+        "lv": 1,
+        "rc": 16,
+        "dup": 0,
+        "mode": "game"
+      }
+    ],
+    [
+      "M2-guncel-kazanir",
+      true,
+      {
+        "m": 16,
+        "c": 4509,
+        "lv": 1,
+        "rc": 16,
+        "dup": 0,
+        "mode": "game"
+      }
+    ],
+    [
+      "M3-yeni-oyunda-eski-canlanmaz",
+      true,
+      {
+        "m": 0,
+        "c": 45,
+        "lv": 1,
+        "rc": 0,
+        "dup": 0,
+        "mode": "select"
+      }
+    ],
+    [
+      "M4-bozuk-eski-cokmez-ham-korunur",
+      true,
+      {
+        "raw": "{\"missionIndex\":3,\"coins\":",
+        "issue": "Kayıt okunamadı. Eski kayıt silinmedi ve güvenlik kopyası alındı.",
+        "mode": "select",
+        "m": 0
+      }
+    ],
+    [
+      "js-hata-yok",
+      true,
+      []
+    ]
+  ],
+  "errors": [],
+  "passed": true
+}

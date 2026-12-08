@@ -1,0 +1,240 @@
+{
+  "width": 360,
+  "missions": [
+    {
+      "mission": 0,
+      "sec": 16.6,
+      "lv": 2,
+      "coins": 133,
+      "receipt": 1
+    },
+    {
+      "mission": 1,
+      "sec": 37,
+      "lv": 3,
+      "coins": 348,
+      "receipt": 1
+    },
+    {
+      "mission": 2,
+      "sec": 17.7,
+      "lv": 3,
+      "coins": 426,
+      "receipt": 1
+    },
+    {
+      "mission": 3,
+      "sec": 33.8,
+      "lv": 4,
+      "coins": 601,
+      "receipt": 1
+    },
+    {
+      "mission": 4,
+      "sec": 14.2,
+      "lv": 4,
+      "coins": 697,
+      "receipt": 1
+    },
+    {
+      "mission": 5,
+      "sec": 18,
+      "lv": 5,
+      "coins": 965,
+      "receipt": 1
+    },
+    {
+      "mission": 6,
+      "sec": 10.9,
+      "lv": 5,
+      "coins": 1095,
+      "receipt": 1
+    },
+    {
+      "mission": 7,
+      "sec": 252.5,
+      "lv": 7,
+      "coins": 1585,
+      "receipt": 1
+    },
+    {
+      "mission": 8,
+      "sec": 8.7,
+      "lv": 7,
+      "coins": 1696,
+      "receipt": 1
+    },
+    {
+      "mission": 9,
+      "sec": 13.2,
+      "lv": 7,
+      "coins": 1861,
+      "receipt": 1
+    },
+    {
+      "mission": 10,
+      "sec": 217.7,
+      "lv": 9,
+      "coins": 2443,
+      "receipt": 1
+    },
+    {
+      "mission": 11,
+      "sec": 12.7,
+      "lv": 9,
+      "coins": 2645,
+      "receipt": 1
+    },
+    {
+      "mission": 12,
+      "sec": 10.1,
+      "lv": 9,
+      "coins": 2815,
+      "receipt": 1
+    },
+    {
+      "mission": 13,
+      "sec": 268,
+      "lv": 11,
+      "coins": 3831,
+      "receipt": 1
+    },
+    {
+      "mission": 14,
+      "sec": 20.5,
+      "lv": 11,
+      "coins": 4036,
+      "receipt": 1
+    }
+  ],
+  "reloads": [
+    {
+      "at": 3,
+      "diff": {}
+    },
+    {
+      "at": 6,
+      "diff": {}
+    },
+    {
+      "at": 9,
+      "diff": {}
+    },
+    {
+      "at": 12,
+      "diff": {}
+    }
+  ],
+  "actions": [
+    {
+      "m": 3,
+      "lv": 3,
+      "act": "gelisim-sartlari",
+      "ph": "ready",
+      "manual": false
+    },
+    {
+      "m": 3,
+      "lv": 3,
+      "act": "gelisim-avi"
+    },
+    {
+      "m": 7,
+      "lv": 5,
+      "act": "gelisim-sartlari",
+      "ph": "ready",
+      "manual": false
+    },
+    {
+      "m": 7,
+      "lv": 5,
+      "act": "gelisim-avi"
+    },
+    {
+      "m": 10,
+      "lv": 7,
+      "act": "gelisim-sartlari",
+      "ph": "ready",
+      "manual": false
+    },
+    {
+      "m": 10,
+      "lv": 7,
+      "act": "gelisim-avi"
+    },
+    {
+      "m": 13,
+      "lv": 9,
+      "act": "gelisim-sartlari",
+      "ph": "ready",
+      "manual": false
+    },
+    {
+      "m": 13,
+      "lv": 9,
+      "act": "gelisim-avi"
+    }
+  ],
+  "errors": [],
+  "fails": [],
+  "xp_runs": [],
+  "days": [],
+  "idb_load": [
+    {
+      "at": 12,
+      "ls": null,
+      "loaded": {
+        "m": 12,
+        "c": 2645,
+        "lv": 9
+      }
+    }
+  ],
+  "end": {
+    "cls": "guardian",
+    "gen": "m",
+    "m": 15,
+    "ph": "ready",
+    "zone": "arena",
+    "lv": 11,
+    "xp": 611,
+    "c": 4036,
+    "rc": [
+      "mission-0",
+      "side324-regions",
+      "mission-1",
+      "mission-2",
+      "side324-shadows",
+      "mission-3",
+      "mission-4",
+      "mission-5",
+      "lv335-5",
+      "mission-6",
+      "mission-7",
+      "mission-8",
+      "mission-9",
+      "mission-10",
+      "mission-11",
+      "mission-12",
+      "lv335-10",
+      "mission-13",
+      "mission-14"
+    ],
+    "auto": false,
+    "intro": false,
+    "train": false,
+    "paused": true,
+    "mode": "game",
+    "hp": 337,
+    "modal": true,
+    "title": "✦ GÖREV TAMAMLANDI",
+    "rw": true,
+    "trainBtn": null,
+    "track": "▶ GÖREVE BAŞLA",
+    "manual": false
+  },
+  "wall_min": 15.9,
+  "classId": "guardian",
+  "gender": "m",
+  "passed": true
+}
