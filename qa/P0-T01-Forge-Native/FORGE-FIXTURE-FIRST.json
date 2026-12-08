@@ -1,0 +1,162 @@
+{
+  "width": 360,
+  "green": true,
+  "limit": 1,
+  "errors": [],
+  "fixture": {
+    "id": "g1",
+    "unworn": "g2",
+    "plan": {
+      "id": "g1",
+      "k": "gloves",
+      "l": 0,
+      "count": 1,
+      "gold": 20,
+      "dust": 0,
+      "stones": 1,
+      "wallet": {
+        "route": "forge",
+        "gold": 20,
+        "dust": 0,
+        "oldCoins": 5000,
+        "oldMaterials": 100,
+        "coins": 4980,
+        "materials": 100
+      }
+    }
+  },
+  "before": {
+    "native": [
+      5000,
+      100,
+      2,
+      0,
+      0,
+      "g1"
+    ],
+    "local": [
+      5000,
+      100,
+      2,
+      0,
+      0,
+      "g1"
+    ],
+    "memory": [
+      5000,
+      100,
+      2,
+      0,
+      0,
+      "g1"
+    ],
+    "stats": [
+      10,
+      180,
+      68
+    ],
+    "toast": "Bilge Işın’a otomatik gidiliyor.",
+    "aborts": 0
+  },
+  "abort": {
+    "native": [
+      5000,
+      100,
+      2,
+      0,
+      0,
+      "g1"
+    ],
+    "local": [
+      5000,
+      100,
+      2,
+      0,
+      0,
+      "g1"
+    ],
+    "memory": [
+      5000,
+      100,
+      2,
+      0,
+      0,
+      "g1"
+    ],
+    "stats": [
+      10,
+      180,
+      68
+    ],
+    "toast": "Kayıt doğrulanamadı • yükseltme iptal.",
+    "aborts": 1
+  },
+  "accepted": {
+    "native": [
+      4980,
+      100,
+      1,
+      1,
+      1,
+      "g1"
+    ],
+    "local": [
+      4980,
+      100,
+      1,
+      1,
+      1,
+      "g1"
+    ],
+    "memory": [
+      4980,
+      100,
+      1,
+      1,
+      1,
+      "g1"
+    ],
+    "stats": [
+      11,
+      180,
+      68
+    ],
+    "toast": "Eldiven yuvası +1",
+    "aborts": 1
+  },
+  "reload": {
+    "native": [
+      5045,
+      101,
+      1,
+      1,
+      1,
+      "g1"
+    ],
+    "local": [
+      5045,
+      101,
+      1,
+      1,
+      1,
+      "g1"
+    ],
+    "memory": [
+      5045,
+      101,
+      1,
+      1,
+      1,
+      "g1"
+    ],
+    "stats": [
+      11,
+      180,
+      68
+    ],
+    "toast": "Ödül kaydı doğrulanıyor; güvenli kayıt bekleniyor.",
+    "aborts": 0
+  },
+  "passed": false,
+  "exception": "{'native': [5045, 101, 1, 1, 1, 'g1'], 'local': [5045, 101, 1, 1, 1, 'g1'], 'memory': [5045, 101, 1, 1, 1, 'g1'], 'stats': [11, 180, 68], 'toast': 'Ödül kaydı doğrulanıyor; güvenli kayıt bekleniyor.', 'aborts': 0}"
+}
