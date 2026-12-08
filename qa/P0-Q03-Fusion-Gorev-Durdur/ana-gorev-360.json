@@ -1,0 +1,108 @@
+{
+ "width": 360,
+ "missions": [
+  {
+   "mission": 0,
+   "sec": 17.5,
+   "lv": 2,
+   "coins": 133,
+   "receipt": 1
+  },
+  {
+   "mission": 1,
+   "sec": 39.3,
+   "lv": 3,
+   "coins": 348,
+   "receipt": 1
+  },
+  {
+   "mission": 2,
+   "sec": 17.8,
+   "lv": 3,
+   "coins": 426,
+   "receipt": 1
+  }
+ ],
+ "reloads": [],
+ "actions": [],
+ "errors": [],
+ "fails": [],
+ "xp_runs": [],
+ "days": [],
+ "pause_check": {
+  "stopped": {
+   "m": 1,
+   "p": "travel",
+   "k": 0,
+   "g": 133,
+   "rc": [
+    "mission-0"
+   ],
+   "a": false,
+   "r": false,
+   "manual": true,
+   "x": 907,
+   "y": 494
+  },
+  "held": {
+   "m": 1,
+   "p": "travel",
+   "k": 0,
+   "g": 133,
+   "rc": [
+    "mission-0"
+   ],
+   "a": false,
+   "r": false,
+   "manual": true,
+   "x": 907,
+   "y": 494
+  },
+  "resumed": {
+   "m": 1,
+   "p": "travel",
+   "k": 0,
+   "g": 133,
+   "rc": [
+    "mission-0"
+   ],
+   "a": false,
+   "r": true,
+   "manual": false,
+   "x": 911,
+   "y": 496
+  }
+ },
+ "end": {
+  "cls": "guardian",
+  "gen": "m",
+  "m": 3,
+  "ph": "ready",
+  "zone": "village",
+  "lv": 3,
+  "xp": 186,
+  "c": 426,
+  "rc": [
+   "mission-0",
+   "side324-regions",
+   "mission-1",
+   "mission-2"
+  ],
+  "auto": false,
+  "intro": false,
+  "train": false,
+  "paused": true,
+  "mode": "game",
+  "hp": 218,
+  "modal": true,
+  "title": "✦ GÖREV TAMAMLANDI",
+  "rw": true,
+  "trainBtn": null,
+  "track": "GELİŞİM ŞARTLARI ›",
+  "manual": false
+ },
+ "wall_min": 1.2,
+ "classId": "guardian",
+ "gender": "m",
+ "passed": true
+}
