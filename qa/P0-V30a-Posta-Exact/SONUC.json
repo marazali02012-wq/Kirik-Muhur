@@ -1,0 +1,42 @@
+[
+  {
+    "width": 360,
+    "source": "a0e23986ffbbaef865fb95532195668046a86688256bd9509dd62578d91b3350",
+    "full": "42/42",
+    "item": "g40",
+    "rejection": {
+      "success": false,
+      "aborts": 1,
+      "nativeUnchanged": true,
+      "cacheUnchanged": true
+    },
+    "gold": [
+      2500,
+      2850
+    ],
+    "receiptCount": 1,
+    "restored": true,
+    "duplicate": true,
+    "errors": []
+  },
+  {
+    "width": 412,
+    "source": "a0e23986ffbbaef865fb95532195668046a86688256bd9509dd62578d91b3350",
+    "full": "42/42",
+    "item": "g40",
+    "rejection": {
+      "success": false,
+      "aborts": 1,
+      "nativeUnchanged": true,
+      "cacheUnchanged": true
+    },
+    "gold": [
+      2500,
+      2850
+    ],
+    "receiptCount": 1,
+    "restored": true,
+    "duplicate": true,
+    "errors": []
+  }
+]
