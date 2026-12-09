@@ -1,0 +1,424 @@
+{
+ "actions_run": 48213155200,
+ "html_sha256": "ed7c93505ee5e4d79262cb1ceafc99262084c24c2c5838731ef2abf03502a16f",
+ "runs": [
+  {
+   "width": 320,
+   "mission_receipts": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "hunts": {
+    "pack1": {
+     "pack": {
+      "st": "active",
+      "n": 1
+     },
+     "patrol": null,
+     "track": "pack",
+     "zone": "forest",
+     "mode": "game",
+     "m": 11,
+     "gold": 2467,
+     "totalXp": 4028,
+     "mat": 150,
+     "rw": null,
+     "receipt": [
+      0,
+      0
+     ],
+     "native": [
+      false,
+      false
+     ]
+    },
+    "patrol1": {
+     "pack": {
+      "st": "active",
+      "n": 1
+     },
+     "patrol": {
+      "st": "active",
+      "n": 1
+     },
+     "track": "thornPatrol",
+     "zone": "forest",
+     "mode": "game",
+     "m": 11,
+     "gold": 2481,
+     "totalXp": 4063,
+     "mat": 151,
+     "rw": null,
+     "receipt": [
+      0,
+      0
+     ],
+     "native": [
+      false,
+      false
+     ]
+    },
+    "reload-mid": {
+     "pack": {
+      "st": "active",
+      "n": 1
+     },
+     "patrol": {
+      "st": "active",
+      "n": 1
+     },
+     "track": "thornPatrol",
+     "zone": "forest",
+     "mode": "game",
+     "m": 11,
+     "gold": 2481,
+     "totalXp": 4063,
+     "mat": 151,
+     "rw": null,
+     "receipt": [
+      0,
+      0
+     ],
+     "native": [
+      false,
+      false
+     ]
+    },
+    "pack-paid": {
+     "pack": {
+      "st": "done",
+      "n": 3
+     },
+     "patrol": {
+      "st": "active",
+      "n": 1
+     },
+     "track": null,
+     "zone": "forest",
+     "mode": "game",
+     "m": 11,
+     "gold": 2607,
+     "totalXp": 4243,
+     "mat": 154,
+     "rw": "side327-pack",
+     "receipt": [
+      1,
+      0
+     ],
+     "native": [
+      true,
+      false
+     ]
+    },
+    "pack-payout": [
+     110,
+     140,
+     3,
+     "ranger"
+    ],
+    "patrol-paid": {
+     "pack": {
+      "st": "done",
+      "n": 3
+     },
+     "patrol": {
+      "st": "done",
+      "n": 5
+     },
+     "track": null,
+     "zone": "forest",
+     "mode": "game",
+     "m": 11,
+     "gold": 2806,
+     "totalXp": 4653,
+     "mat": 163,
+     "rw": "side327-thornPatrol",
+     "receipt": [
+      1,
+      1
+     ],
+     "native": [
+      true,
+      true
+     ]
+    },
+    "patrol-payout": [
+     155,
+     300,
+     4,
+     "ranger"
+    ],
+    "reopen-1": {
+     "pack": {
+      "st": "done",
+      "n": 3
+     },
+     "patrol": {
+      "st": "done",
+      "n": 5
+     },
+     "track": null,
+     "zone": "forest",
+     "mode": "game",
+     "m": 11,
+     "gold": 2806,
+     "totalXp": 4653,
+     "mat": 163,
+     "rw": null,
+     "receipt": [
+      1,
+      1
+     ],
+     "native": [
+      false,
+      false
+     ]
+    },
+    "reopen-2": {
+     "pack": {
+      "st": "done",
+      "n": 3
+     },
+     "patrol": {
+      "st": "done",
+      "n": 5
+     },
+     "track": null,
+     "zone": "forest",
+     "mode": "game",
+     "m": 11,
+     "gold": 2806,
+     "totalXp": 4653,
+     "mat": 163,
+     "rw": null,
+     "receipt": [
+      1,
+      1
+     ],
+     "native": [
+      false,
+      false
+     ]
+    }
+   }
+  },
+  {
+   "width": 412,
+   "mission_receipts": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "hunts": {
+    "pack1": {
+     "pack": {
+      "st": "active",
+      "n": 1
+     },
+     "patrol": null,
+     "track": "pack",
+     "zone": "forest",
+     "mode": "game",
+     "m": 11,
+     "gold": 2496,
+     "totalXp": 4100,
+     "mat": 147,
+     "rw": null,
+     "receipt": [
+      0,
+      0
+     ],
+     "native": [
+      false,
+      false
+     ]
+    },
+    "patrol1": {
+     "pack": {
+      "st": "active",
+      "n": 1
+     },
+     "patrol": {
+      "st": "active",
+      "n": 1
+     },
+     "track": "thornPatrol",
+     "zone": "forest",
+     "mode": "game",
+     "m": 11,
+     "gold": 2504,
+     "totalXp": 4120,
+     "mat": 147,
+     "rw": null,
+     "receipt": [
+      0,
+      0
+     ],
+     "native": [
+      false,
+      false
+     ]
+    },
+    "reload-mid": {
+     "pack": {
+      "st": "active",
+      "n": 1
+     },
+     "patrol": {
+      "st": "active",
+      "n": 1
+     },
+     "track": "thornPatrol",
+     "zone": "forest",
+     "mode": "game",
+     "m": 11,
+     "gold": 2504,
+     "totalXp": 4120,
+     "mat": 147,
+     "rw": null,
+     "receipt": [
+      0,
+      0
+     ],
+     "native": [
+      false,
+      false
+     ]
+    },
+    "pack-paid": {
+     "pack": {
+      "st": "done",
+      "n": 3
+     },
+     "patrol": {
+      "st": "active",
+      "n": 1
+     },
+     "track": null,
+     "zone": "forest",
+     "mode": "game",
+     "m": 11,
+     "gold": 2636,
+     "totalXp": 4315,
+     "mat": 150,
+     "rw": "side327-pack",
+     "receipt": [
+      1,
+      0
+     ],
+     "native": [
+      true,
+      false
+     ]
+    },
+    "pack-payout": [
+     110,
+     140,
+     3,
+     "ranger"
+    ],
+    "patrol-paid": {
+     "pack": {
+      "st": "done",
+      "n": 3
+     },
+     "patrol": {
+      "st": "done",
+      "n": 5
+     },
+     "track": null,
+     "zone": "forest",
+     "mode": "game",
+     "m": 11,
+     "gold": 2823,
+     "totalXp": 4695,
+     "mat": 158,
+     "rw": "side327-thornPatrol",
+     "receipt": [
+      1,
+      1
+     ],
+     "native": [
+      true,
+      true
+     ]
+    },
+    "patrol-payout": [
+     155,
+     300,
+     4,
+     "ranger"
+    ],
+    "reopen-1": {
+     "pack": {
+      "st": "done",
+      "n": 3
+     },
+     "patrol": {
+      "st": "done",
+      "n": 5
+     },
+     "track": null,
+     "zone": "forest",
+     "mode": "game",
+     "m": 11,
+     "gold": 2823,
+     "totalXp": 4695,
+     "mat": 158,
+     "rw": null,
+     "receipt": [
+      1,
+      1
+     ],
+     "native": [
+      false,
+      false
+     ]
+    },
+    "reopen-2": {
+     "pack": {
+      "st": "done",
+      "n": 3
+     },
+     "patrol": {
+      "st": "done",
+      "n": 5
+     },
+     "track": null,
+     "zone": "forest",
+     "mode": "game",
+     "m": 11,
+     "gold": 2823,
+     "totalXp": 4695,
+     "mat": 158,
+     "rw": null,
+     "receipt": [
+      1,
+      1
+     ],
+     "native": [
+      false,
+      false
+     ]
+    }
+   }
+  }
+ ]
+}
