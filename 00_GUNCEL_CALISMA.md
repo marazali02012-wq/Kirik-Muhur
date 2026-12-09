@@ -195,3 +195,32 @@ Her yeni gerçek geliştirmede bu dosyada yalnız aktif durum, kanıt, yeni comm
 - Dikenli Tehdit köprü adayı: 360/412 kontrollü görev 0→2, Otacı Lin'e teslim, tek ödül ve yeniden açılış geçti. [Kanıt](qa/P0-Q03-Kopru-Takilma/RAPOR.md). [Temiz profilden tam zincir](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/47987466439) ayrı ve açık; oyun SHA değişmedi.
 
 - Köprü test adayında 393 px kontrollü dolu çanta/ödül postası ve atomik yan görev 2/2 geçti. [Rapor ve ekranlar](qa/P0-Q02-Kopru-Posta-Odul/RAPOR.md). IndexedDB iptali gözlendi; oyun SHA değişmedi.
+
+## 09.12.2026 — Çapraz dal ve son QA kanıtı devralma
+Denetim tabanı [6a4833c](https://github.com/marazali02012-wq/Kirik-Muhur/commit/6a4833c70a7052677b372917fc77f9d9b8a5fd82) (06:37 TSİ). GitHub bağlantısı ile 24 dal listelendi ve aktif dala göre 23 diğer dalın ayrışması sorgulandı. Sayılar ilgili karşılaştırma anına aittir; aynı commitler birden fazla dalda bulunabilir, toplanamaz. Yerel git klonlama DNS nedeniyle çalışmadı; tüm commit gövdeleri ayrı ayrı okunmadı.
+
+| Dal | İleri | Geri | Karar |
+|---|---:|---:|---|
+| main | 8 | 564 | Eski ana dal; belge içeriği için önceki 08.12 denetimi, toplu merge yok |
+| handoff/v30a-ekonomi-dogrulama | 3 | 259 | Ekonomi simülasyonu ve testleri ayrı kabul |
+| claude/new-session-asfkbr | 22 | 208 | C01–C07 adayları, P0 sonrası çakışma ve test ile ayrı aktarım |
+| claude/new-session-5q0boy | 0 | 259 | Ata, tekrar aktarılmaz |
+| ccr-73eb4179-ft2htl | 0 | 301 | Ata |
+| ccr-8065385b-gkmyx1 | 7 | 747 | Forge arşivi; taşınmaz |
+| claude/claude-onarim-komutu-3dd6oy | 38 | 748 | Eski onarım adayları |
+| g01-gorsel-varliklar | 0 | 568 | Ata |
+| kaykit-archive | 3 | 747 | Varlık arşivi |
+| kirik-muhur/fbx15-p0-savas-duraklatma | 0 | 390 | Ata |
+| kirik-muhur-3-224-superpowers-qa | 19 | 374 | XP QA, yalnız gerekli regresyon |
+| stage3-reward-ui-314 | 34 | 759 | Eski ödül adayı |
+| referans/kung-fu-saga | 9 | 710 | Referans |
+| referans/kung-fu-saga-01…07 (7 dal) | 2/dal | 710/dal | Referans |
+| referans/kung-fu-saga-08…10 (3 dal) | 8/dal | 710/dal | Referans |
+
+### CI ve bağımsız kanıt denetimi
+- [47987466439](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/47987466439): 360/412 tam doğal zincir iki iş başarıyla tamamlanmış.
+- [48006886167](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/48006886167): dört iş başarılı.
+- [48088838890](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/48088838890): Kül Geçidi iki av, 320/412 iki iş başarılı. Rapor güncel.
+- [48213155200](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/48213155200): Diken Sürüsü ve Dikenli Sınır, 320/412 iki iş başarılı. Mevcut CI-SONUC.json bağımsız 12 koşul × iki genişlik: 24/24. Koşullar 11 tekil ana görev makbuzu, bağımsız sayaçlar, ara açılış, iki ayrı ödül ve native makbuz, iki son açılışta sabit altın/XP/malzeme/makbuz ve tamamlanmış durum. İkinci açılışta makbuzu [2,1] yapan iki sentetik bozulma da reddedildi. Bu **kanıt verisi testi**, yeni Chromium koşusu değildir.
+- Güncel aday HTML SHA256 `ed7c93505ee5e4d79262cb1ceafc99262084c24c2c5838731ef2abf03502a16f`; [tam TEST ZIP](https://drive.google.com/file/d/10Ixt-qbM-tuFQTz2mkdnbWAHdcEsWHwh/view) önceki rapordan, bu tur yeniden indirilmedi.
+- Sırada: aynı SHA ile mevcut yan görev listesindeki henüz kanıtlanmamış rotaları belirle, uzun IndexedDB gecikmesini gerçek tarayıcıda test et, ardından P0 birleşik regresyonu ve fiziksel Android. P0 genel kabulü açık. C01–C07 ve ekonomi adayları otomatik merge edilmez. Oyun kaynağı, main, yayın, kayıt anahtarı değişmedi; yeni ZIP yok.
