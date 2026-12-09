@@ -62,6 +62,17 @@ with sync_playwright() as play:
   p.locator('[data-sq-route="moss"]').wait_for(state='visible')
   assert p.locator('[data-sq-route="forestHerbs"]').count()==1 and read()['lampStatus']=='available'
   p.screenshot(path=str(out/'accept.jpg'),quality=89)
+  # Observe actual collection tick coordinates; polling can see a later movement frame.
+  p.evaluate("""()=>{const original=km327Tick;window.__mossTickQA=[];
+    km327Tick=function(...args){
+      const before=state.sq?.moss?.n??0;
+      const {x,y}=state.player,zone=state.zone,tracking=state.km3125Side;
+      const result=original.apply(this,args);
+      const after=state.sq?.moss?.n??0;
+      if(after>before)window.__mossTickQA.push({before,after,x,y,zone,tracking});
+      return result;
+    };
+  }""")
   p.locator('[data-sq-route="moss"]').tap()
   start=time.monotonic(); last=None; savedOne=False
   while time.monotonic()-start<240:
@@ -77,6 +88,7 @@ with sync_playwright() as play:
    p.wait_for_timeout(260)
   assert R.get('paid') and R['paid']['sq']=={'st':'done','n':3} and R['paid']['receipt']==1,R['trace'][-4:]
   assert savedOne and any(x['sq']=={'st':'active','n':0} for x in R['trace'])
+  R['collection_ticks']=p.evaluate("window.__mossTickQA")
   for i in range(2):
    boot(False);d=read();R.setdefault('reopen',[]).append(d)
    assert d['receipt']==1 and d['sq']==R['paid']['sq'],d
@@ -88,9 +100,10 @@ with sync_playwright() as play:
   assert R['paid']['gold']-delivers['gold'] == 70 and R['paid']['mat']-delivers['mat']==2,(delivers,R['paid'])
   assert all(x['gold']==R['paid']['gold'] and x['xp']==R['paid']['xp'] and x['mat']==R['paid']['mat'] for x in R['reopen'])
   assert all(x['lampStatus']=='available' and not x['lampReceipt'] for x in [R['paid'],*R['reopen']])
-  for n,pt in enumerate(((230,470),(980,560),(560,330)),1):
-   row=next(x for x in R['trace'] if x['sq']=={'st':'active','n':n})
-   assert (row['x']-pt[0])**2+(row['y']-pt[1])**2<=65**2,row
+  assert [(x['before'],x['after']) for x in R['collection_ticks']]==[(0,1),(1,2),(2,3)]
+  for row,pt in zip(R['collection_ticks'],((230,470),(980,560),(560,330))):
+   assert row['zone']=='forest' and row['tracking']=='moss'
+   assert (row['x']-pt[0])**2+(row['y']-pt[1])**2<46**2,row
   assert all(not x['lampReceipt'] and x['lampSq'] is None for x in R['trace'])
   assert not R['errors'],R['errors']
   R['pass']=True
