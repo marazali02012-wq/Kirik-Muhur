@@ -5,6 +5,7 @@ on:
     paths:
       - '.github/workflows/p0-passive-field.yml'
       - 'qa/P0-Passive-Field/**'
+      - 'qa/P0-Sifali-Yosun-V30a/test-moss.py'
 permissions:
   actions: read
   contents: read
@@ -111,6 +112,7 @@ jobs:
       - name: Natural five quests and moss on passive field
         env:
           WIDTH: ${{ matrix.width }}
+          KM_PASSIVE_AUDIT: '1'
         run: |
           set -euo pipefail
           d=/tmp/km-natural
