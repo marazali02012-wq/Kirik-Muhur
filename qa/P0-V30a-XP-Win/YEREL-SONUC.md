@@ -1,0 +1,7 @@
+# V30a P0 · Normal XP Zindanı zaferi ve kayıt (09.12.2026)
+
+- Kaynak HTML SHA-256: `a0e23986ffbbaef865fb95532195668046a86688256bd9509dd62578d91b3350`. Oyun kodu, ödül değerleri ve kayıt biçimi değiştirilmedi.
+- Yerel Chromium, 360×778 ve 412×890, ayrı temiz profiller. Kontrollü Sv29 Muhafız kaydında meşru 10 R5/nadirlik 2 eşya, yıldız/geliştirme yok, Şifalı Yosun 1/3 duraklatılmış. Savaşa gerçek MÜCADELEYE GİR düğmesiyle girildi; HP, süre, öldürme veya sonuç savaş sırasında değiştirilmedi.
+- İki koşu da 150 sn sonunda dalga 23, 87 öldürme ve +2.958 XP (87 × 34) ile ZAFER. Sonuç kaydı onaylandı. İki genişlikte de gerçek İÇERİK MENÜSÜNE DÖN düğmesi; 50→3.008 XP, hak 2→1, kayıtlı zafer 0→1. Fener Köyü, 45 altın, kuşanılan eşyalar, görev makbuzları, duraklatılmış 1/3 aynı. İki yeniden açılışta yeni ödül, ikinci zafer veya ikinci hak harcaması yok; 0 sayfa hatası. Altı savaş/zafer/dönüş karesi gözle incelendi.
+- Aynı seviye başlangıç ekipmanıyla tanılama iki genişlikte dalga 7'de yenildi. Bu iyi ekipmanlı senaryo, başlangıç ekipmanının veya seviye 9'un denge kabulü değildir. Eski üç dalga zaferi bu sürüme uygulanmaz: güncel normal XP Zindanı 150 sn boyunca sürekli dalga, süre sonunda hayattaysa kazanır.
+- Tekrarlanabilir [CI](https://github.com/marazali02012-wq/Kirik-Muhur/actions/runs/48382803359) koşusu ayrı; ilk yerel sonuç yazımında henüz bitmemişti. Canlı hesap ve fiziksel Android test edilmedi.
