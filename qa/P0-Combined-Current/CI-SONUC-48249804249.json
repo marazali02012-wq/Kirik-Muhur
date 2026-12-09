@@ -1,0 +1,59 @@
+{
+  "run": 48249804249,
+  "sizes": [
+    {
+      "width": 320,
+      "zip_sha256": "48966a62fbb7b8f3e5380d683625278c6d2d7d4741e1080315eb3a55b1312a2e",
+      "checks": [
+        6,
+        16,
+        14,
+        9
+      ]
+    },
+    {
+      "width": 360,
+      "zip_sha256": "3c4df112cca7d2720dca5bd8fead2e9ea0bf21c5c4b9a66368be6b665a7318f2",
+      "checks": [
+        6,
+        16,
+        14,
+        9
+      ]
+    },
+    {
+      "width": 393,
+      "zip_sha256": "7d5cec3ad3c130b2ed7f91ef84bd1166bc66f83f5d389a025331909585128a9d",
+      "checks": [
+        6,
+        16,
+        14,
+        9
+      ]
+    },
+    {
+      "width": 412,
+      "zip_sha256": "64dc8b54a8121d42087dfcc81a801cfc18a02d3893391a2846d69bf0a454fe34",
+      "checks": [
+        6,
+        16,
+        14,
+        9
+      ]
+    }
+  ],
+  "story": {
+    "width": 320,
+    "count": 16,
+    "unique_receipts": 16,
+    "reloads": [
+      3,
+      6,
+      9,
+      12,
+      15
+    ],
+    "boss": "ashlord1",
+    "errors": 0
+  }
+}
