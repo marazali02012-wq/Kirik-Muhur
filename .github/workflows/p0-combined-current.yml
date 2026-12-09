@@ -119,7 +119,7 @@ jobs:
           s=qa/G01-Etkinlik-Takvimi/seed.json
           o=/tmp/km-natural/evidence
           rc=0
-          for item in 'qa/P0-Q01-Dogal-Zincir/olum_penceresi.py:olum' 'qa/P0-Gorev-Kayit-Regresyon/test_migration.py:goc' 'qa/P0-Gorev-Kayit-Regresyon/test_t01_kayit_dogrulama.py:t01'; do
+          for item in 'qa/P0-Combined-Current/olum_pasif_alan.py:olum' 'qa/P0-Gorev-Kayit-Regresyon/test_migration.py:goc' 'qa/P0-Gorev-Kayit-Regresyon/test_t01_kayit_dogrulama.py:t01'; do
             script="${item%:*}"; name="${item#*:}"
             mkdir -p "$o/$name"
             timeout 360 python3 "$script" "$h" "$s" "$WIDTH" "$o/$name" 2>&1 | tee "$o/$name.log" || rc=1
