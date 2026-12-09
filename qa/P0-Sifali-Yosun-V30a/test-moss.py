@@ -22,6 +22,24 @@ with sync_playwright() as play:
  def dump(): (out/'result.json').write_text(json.dumps(R,ensure_ascii=False,indent=2)+'\n')
  try:
   boot(True)
+  if os.environ.get('KM_PASSIVE_AUDIT')=='1':
+   # Read-only audit of real game frames, no simulated damage or position injection.
+   p.evaluate("""()=>{const original=km3108BaseEnemy;
+     const report=window.__fieldAudit={nearUntouched:0,untouchedFrames:0,hitFrames:0,retaliations:0,violations:[]};
+     km3108BaseEnemy=function(dt){
+       if(km388Run)return original(dt);
+       const before=state.enemies.filter(e=>!e.dead&&!e.boss).map(e=>({e,hit:e.kmPlayerHit===true,x:e.x,y:e.y,cd:e.cd||0,near:dist(e,state.player)<=e.range+8}));
+       const result=original(dt);
+       for(const b of before){
+         const e=b.e,attack=e.cd>Math.max(0,b.cd-dt)+0.00001;
+         if(!b.hit){
+           report.untouchedFrames++;if(b.near)report.nearUntouched++;
+           if(attack||e.x!==b.x||e.y!==b.y){if(report.violations.length<20)report.violations.push({id:e.id,attack,moved:e.x!==b.x||e.y!==b.y});}
+         }else{report.hitFrames++;if(attack)report.retaliations++;}
+       }
+       return result;
+     };
+   }""")
   # Progress only via the same controls a player can use.
   R['before_unlock_panels']=[]
   opening=time.monotonic()
@@ -89,6 +107,12 @@ with sync_playwright() as play:
   assert R.get('paid') and R['paid']['sq']=={'st':'done','n':3} and R['paid']['receipt']==1,R['trace'][-4:]
   assert savedOne and any(x['sq']=={'st':'active','n':0} for x in R['trace'])
   R['collection_ticks']=p.evaluate("window.__mossTickQA")
+  if os.environ.get('KM_PASSIVE_AUDIT')=='1':
+   R['field_audit']=p.evaluate("window.__fieldAudit");dump()
+   assert R['field_audit']['nearUntouched']>0 and R['field_audit']['hitFrames']>0,R['field_audit']
+   assert not R['field_audit']['violations'],R['field_audit']
+   # Retaliation counts are reported; explicit retaliation is checked separately by Node.
+   print('FIELD AUDIT',R['field_audit'],flush=True)
   for i in range(2):
    boot(False);d=read();R.setdefault('reopen',[]).append(d)
    assert d['receipt']==1 and d['sq']==R['paid']['sq'],d
