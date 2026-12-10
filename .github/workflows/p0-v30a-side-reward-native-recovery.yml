@@ -1,0 +1,112 @@
+name: P0 V30a side reward boot recovery diagnostic
+on:
+  push:
+    branches: [handoff/claude-v30-20261207]
+    paths:
+      - '.github/workflows/p0-v30a-side-reward-native-recovery.yml'
+      - 'qa/P0-V30a-Side-Reward-Native-Recovery/verify.py'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 22
+    strategy:
+      fail-fast: false
+      matrix:
+        width: [320, 412]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            qa
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: equipment-test-package-part*
+          run-id: 47857137260
+          github-token: ${{ github.token }}
+          path: /tmp/km-natural/source
+          merge-multiple: true
+      - name: Assemble and verify exact test candidate
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=/tmp/km-natural
+          mkdir -p "$d/evidence"
+          cat "$d/source/Kirik_Muhur_2026-12-07_Equipment_ACK_TEST.zip.part00" "$d/source/Kirik_Muhur_2026-12-07_Equipment_ACK_TEST.zip.part01" > "$d/source.zip"
+          echo "2e954fcee25bfcd6697874bbdb71f95b0105d06ff5df7482f4f08ac7cded238d  $d/source.zip" | sha256sum -c -
+          unzip -t "$d/source.zip"
+          unzip -p "$d/source.zip" index.html > "$d/base.html"
+          echo "8d9eb0d83a46c295805717c2e9e3fea2996ea6249597bf8017d3ff8004133936  $d/base.html" | sha256sum -c -
+          cur="$d/base.html"
+          n=0
+          for patch in \
+            qa/P0-T01-Seal-Native/patch_seal_native.py \
+            qa/P0-T01-Seal-Craft/patch_craft_native.py \
+            qa/P0-T01-Look-Native/patch_look_native.py \
+            qa/P0-T01-Smelt-Native/patch_smelt_native.py \
+            qa/P0-T01-Forge-Native/patch_forge_native.py \
+            qa/P0-T01-Forge-Quote/patch_forge_quote.py \
+            qa/P0-T01-Companion-Native/patch_pet_native.py \
+            qa/P0-T01-Companion-Quote/patch_companion_quote.py \
+            qa/P0-T01-Skill-Native/patch_skill_native.py \
+            qa/P0-T01-Event-Native/patch_event_native.py \
+            qa/P0-T01-Hunt-Native/patch_hunt_native.py \
+            qa/P0-T01-Hunt-Card/patch_hunt_card.py \
+            qa/P0-T01-Offline-Native/patch_offline_native.py \
+            qa/P0-T01-Peri-Native/patch_peri_native.py \
+            qa/P0-T01-Discipline-Native/patch_trial_native.py \
+            qa/P0-T01-Book-Native/patch_book_native.py \
+            qa/P0-T01-Echo-Native/patch_echo_native.py \
+            qa/P0-T01-Auto-Native/patch_auto_native.py \
+            qa/P0-T01-Tower-Daily/patch_tower_native.py \
+            qa/P0-T01-Growth-Reward/patch_growth_native.py \
+            qa/P0-T01-Rank-Talent/patch_rank_native.py \
+            qa/P0-T01-Fate-Craft/patch_fate_craft.py \
+            qa/P0-T01-Divine-Meridian/patch_divine_meridian.py \
+            qa/P0-T01-Spirit-Wing-Settings/patch_look_spirit.py \
+            qa/P0-T01-Fate-Gem/patch_fate_gem.py \
+            qa/P0-T01-Fusion-Native/patch_fusion_native.py
+          do
+            next="$d/candidate-$n.html"
+            python3 "$patch" "$cur" "$next"
+            rm "$cur"
+            cur="$next"
+            n=$((n+1))
+          done
+          python3 qa/P0-HUD-Diyalog-Ikon/patch_dialogue_rail.py "$cur" "$d/dialogue.html"
+          python3 qa/P0-Q03-Kopru-Takilma/patch_bridge.py "$d/dialogue.html" "$d/index.html"
+          echo "b1235418ac5e30f4c4d3f908aead05298e3685c5ae1b503f848c4b99974f3b47  $d/index.html" | sha256sum -c - | tee "$d/evidence/html-check.txt"
+          python3 qa/P0-Q02-Yan-Gorev-Odul-Sirasi/patch.py "$d/index.html" "$d/side.html"
+          echo "ed7c93505ee5e4d79262cb1ceafc99262084c24c2c5838731ef2abf03502a16f  $d/side.html" | sha256sum -c - | tee -a "$d/evidence/html-check.txt"
+          python3 qa/P0-Side-Turnin-Reject/patch_side_turnin_reject.py "$d/side.html" "$d/reject-fixed.html"
+          python3 qa/P0-Passive-Field/patch_passive_field.py "$d/reject-fixed.html" "$d/current.html"
+          echo "a0e23986ffbbaef865fb95532195668046a86688256bd9509dd62578d91b3350  $d/current.html" | sha256sum -c - | tee -a "$d/evidence/html-check.txt"
+      - name: Install Chromium
+        run: |
+          python3 -m pip install --user playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Run natural quest, abort native reward save and classify boot recovery
+        env:
+          WIDTH: ${{ matrix.width }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=/tmp/km-natural
+          mkdir -p "$d/browser"
+          cd "$d/browser"
+          ln -s ../current.html index.html
+          python3 -u "$GITHUB_WORKSPACE/qa/P0-V30a-Side-Reward-Native-Recovery/verify.py" "$WIDTH" 2>&1 | tee ../evidence/browser.log
+      - name: Preserve results on failure or success
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: V30a-Side-Reward-Native-Recovery-${{ matrix.width }}
+          path: |
+            /tmp/km-natural/evidence/
+            /tmp/km-natural/browser/*/*.json
+            /tmp/km-natural/browser/*/*.jpg
+          if-no-files-found: warn
+          retention-days: 30
