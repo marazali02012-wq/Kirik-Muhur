@@ -116,7 +116,7 @@ with sync_playwright() as play:
 
   c,p=open_chromium()
   # Observe, without changing reads/writes, the first native saved profile before game boot can reconcile.
-  p.add_init_script("""()=>{
+  p.add_init_script("""(()=>{
     const events=[];window.qaMossBoot=events;
     function save(v,depth=0){
       if(depth>3||!v)return null;
@@ -139,15 +139,16 @@ with sync_playwright() as play:
       if(v)this.transaction.addEventListener('complete',()=>{if(events.length<100)events.push({kind:'commit',...v})},{once:true});
       return req;
     };
-  }""")
+  })()""")
   p.goto(src.as_uri(),wait_until='load',timeout=160000)
   p.wait_for_function("typeof km328Booted!=='undefined'&&km328Booted",timeout=45000)
-  R['boot_trace']=p.evaluate("qaMossBoot.slice()")
+  R['boot_trace']=p.evaluate("() => Array.isArray(window.qaMossBoot) ? window.qaMossBoot.slice() : null")
+  assert R['boot_trace'] is not None, "init observer did not run on new page"
   R['disk_reopened']=p.evaluate(disk);dump()
   b=R['disk_before'];q=R['disk_reopened']
   recovered=q['receipts'].count('side327-moss')==1
   if recovered:
-   assert (q['gold']-b['gold'],q['xp']-b['xp'])==(70,90) and any(isinstance(v,(int,float)) and v-b['material'].get(k,0)==2 for k,v in q['material'].items()),R
+   assert (q['gold']-b['gold'],q['xp']-b['xp'])==(70,90) and q['material']-b['material']==2,R
    assert q['side']=={'st':'done','n':3},q
    first=next((x for x in R['boot_trace'] if x['kind']=='read'),None)
    if first is None or R['boot_trace'][0]['kind']!='read':R['recovery_path']='unresolved_initial_native_snapshot'
