@@ -93,3 +93,49 @@ Kaynak: https://ijcai.org/proceedings/2025/1250 ; https://onlinelibrary.wiley.co
 
 ### 11.10 Öncelik ve uygulama koşulu
 Arena: mevcut sıradaki minyonda GAME-FEEL + TRACE-DEBUG; sonra COMBAT-LAB üzerinde SELF-PLAY, SPATIAL-GRID ve NETCODE-SYNC yalnız ölçüm/gerçek ihtiyaca göre. Kırık Mühür: P0 görev/kayıt/ödül önceliğinde TRACE-DEBUG, AI-EXPLORER, PAIRWISE-TEST, NETCODE-SYNC; görsel aşamada GAME-FEEL ve TEXTURE-COMPRESS. Her iki oyunda regresyon kökü için GIT-BISECT. Ücretli GPU, yeni motor, büyük bağımlılık veya canlı değişiklik bu ekle yetkilendirilmez. Yöntemleri aynı anda zorla uygulama; en küçük pilot, gerçek kanıt, önce/sonra ve geri dönüş şart.
+
+## 12. R1.2 — Az bilinen ileri mühendislik teknikleri (10.12.2026)
+Zorunlu rehberin devamıdır. Kaynaklar araştırıldı; yöntemler oyunlarda henüz uygulanmadı. Mevcut HTML5/2.5D görünümü, kurallar, görev sırası ve bütçe korunur. Aşağıdaki adlar çalışma etiketidir, hazır araç değildir.
+
+### 12.1 DISTANCE-STRIDE — Mesafeye bağlı animasyon ve adım düzeltme
+Epic'in Distance Matching/Stride Warping yaklaşımını mevcut FBX/atlas motoruna uyarla; Unreal'a geçme. Her yürüme klibi için kök mesafe eğrisi, sol/sağ temas aralığı ve doğal hız çıkar. Motorun gerçek katettiği mesafeye göre klip fazını seç, hız oranını makul sınırda tut. 3D rig varsa küçük adım/IK düzeltmesi; atlas ise çevrim fazı ve uygun hız varyantı kullan, kemik varmış gibi davranma. Hareket otoritesi oyun motorunda kalır. Kabul: aynı hız ve kamera ile önce/sonra temas sırasında ayağın dünya koordinatı sapması, klip sıçraması, duruş ve dönüş videosu; vuruş/menzil/tick değişmez.
+Kaynak: https://dev.epicgames.com/documentation/unreal-engine/distance-matching-in-unreal-engine ; https://dev.epicgames.com/documentation/en-us/unreal-engine/pose-warping-in-unreal-engine
+
+### 12.2 INERTIAL-BLEND — Kesintisiz poz geçişi
+Gears of War 4'te kullanılan inertialization: geçiş anındaki eski ve yeni poz/hız farkını sakla ve kısa sürede sıfıra sönümle. 3D kemik dönüşlerinde quaternion uyumunu, kök ve ayak temasını koru. Önce tek karakterin yürüme-durma-atak geçişinde ölç; 2D atlaslarda gerçek kemik geçişi mümkün değilse yalnız uygun ara kareleri kullan. Ölüm ve isabet olaylarını geciktirme. Kabul: poz sıçraması ve geçiş CPU maliyeti önce/sonra; kesilen saldırı, ardışık yön değiştirme, gerçek video. Yumuşama vuruş hissini zayıflatıyorsa geri al.
+Kaynak: https://gdcvault.com/play/1025165/Inertialization-High-Performance-Animation-Transitions
+
+### 12.3 MOTION-SELECT / WARP — Hareket seçme ve temas uyumu
+Ubisoft Motion Matching yaklaşımından küçük pilot: mevcut lisanslı FBX arşivinde hız, yön, poz ve temas fazı özelliklerini önceden çıkar; uygun klip parçasını düşük maliyetli arama ile seç. Sürekli klip değiştirmeyi engelle; az klipli minyonlarda basit state machine daha iyi olabilir. Saldırıda yalnız görsel silah/kol pozunu belirlenmiş temas noktasına sınırlı düzelt; motorun menzil, konum, hedef ve isabet otoritesini değiştirme. Geniş hareket verisi gerektiren learned motion matching veya eğitim zorunlu değil. Kabul: doğal geçiş, silah teması, orijinal mekanik sonuç ve mobil maliyet; mevcut animasyondan daha iyi değilse reddet.
+Kaynak: https://www.ubisoft.com/en-us/studio/laforge/news/6xXL85Q3bF2vEj76xmnmIu/introducing-learned-motion-matching ; https://dev.epicgames.com/documentation/en-us/unreal-engine/motion-warping-in-unreal-engine
+
+### 12.4 GPU-BAKE — Kemik/vertex animasyon dokuları
+NVIDIA GPU Gems yaklaşımı: aynı rig/modelin animasyon matrislerini offline dokuya pişir, vertex shader'da karakter başına klip/faz ile örnekle; alternatif VAT vertex konumlarını saklar ve farklı bellek maliyeti taşır. Önce tek tekrarlanan 3D modelle test, CPU skinning ve mevcut atlas ile kıyasla. Shader/float texture desteği, bellek, doku boyutu, geçiş ve ekipman bağlantılarını denetle. Runtime IK/kişiye özel deformasyon gereken modelde klasik rig veya atlas kalabilir. Kabul: gerçek Android'de aynı görüntüyle p95 frame-time, RAM ve çizim çağrıları; kazanç yoksa ekleme. 2D oyun için zorunlu değil.
+Kaynak: https://developer.nvidia.com/gpugems/gpugems3/part-i-geometry/chapter-2-animated-crowd-rendering
+
+### 12.5 DELTA-DEBUG — En küçük hata tekrarını bul
+Hatalı maçın seed, başlangıç kaydı ve eylem listesini dondur. ddmin yaklaşımıyla komut parçalarını kaldırıp aynı hata imzasını yeniden ara; bağımlı eylemler ve geçersiz durumları UNRESOLVED olarak ayır. Önce hata tekrarı tutarlı olmalı. Sadece herhangi bir hata çıkması yeterli değil. Örnek hedef: uzun maçta çift ödül oluşturan eylemleri birkaç adıma düşür. Kabul: minimal senaryo, orijinal hatayla aynı assertion/iz, düzeltme öncesi kırmızı sonrası yeşil; regresyon fixture'ı kaydet. Git bisect kaynak değişimini, ddmin hata girdisini daraltır.
+Kaynak: https://pm.st.cs.uni-sb.de/dd/ ; https://www.debuggingbook.org/html/DeltaDebugger.html
+
+### 12.6 META-TEST — Metamorfik oyun testi
+Kesin beklenen çıktı zor olduğunda şartnameden ilişkiler kur. Aynı seed/komutla 30 ve 60 FPS sonuçları aynı olmalı; yalnız görsel kalite ayarı değişince HP/ödül aynı kalmalı; eşdeğer snapshot yükleme sonrası devam aynı olmalı; taraf değişimi yalnız kurallar simetrikse eşdeğer olmalı. Her ilişkinin istisnasını yaz (özel koridor, yetenek, RNG sırası vb.). Kabul: gerçek motorla iki koşulun normalize state/olay karşılaştırması, kasıtlı hata ile testin yakalama gücü; ilişkiler mutlak doğru sonucu kanıtlamaz.
+Kaynak: https://www.nist.gov/publications/metamorphic-testing-hybrid-simulation-validation
+
+### 12.7 DESYNC-FINGERPRINT — İlk ayrışan tick ve alan
+COMBAT-LAB/NETCODE-SYNC üzerine ekle: test ortamında kanonik state serialize et; entity ID sırası, RNG, tick, HP, hedef, ödül niyeti ayrı hash grupları. İki istemci ile sunucu yalnız eşdeğer otoritatif snapshot/tick üzerinde karşılaştırılır; görsel ve geçici tahmin alanları dışarıda. Kayıtlı komutları yeniden oynat; ilk ayrışan tick'i kümülatif hash veya sıralı tarama ile bul (tekil hash'ler tekrar eşitlenebileceği için kör ikili arama yapma). Ardından alan diff'i çıkar. Kabul: yapay desync'i ilk tick ve ilgili alanıyla yakala; gerçek iki cihaz testinde tek sonuç/ödül. Hash güvenlik veya anti-cheat yerine geçmez.
+Kaynak: https://docs.coherence.io/2.0/manual/advanced-topics/competitive-games/determinism-prediction-rollback
+
+### 12.8 QD-MAP — MAP-Elites ile sıra dışı deste/strateji keşfi
+SELF-PLAY üzerinde CPU ile küçük arşiv kur. Arena'da davranış eksenleri örneğin ortalama kart maliyeti, savunma/agresiflik veya koridor kullanımı; her hücrede çeşitli seed/rakibe karşı iyi performans veren geçerli 12 kartlık deste sakla. Rastgele başlangıç, geçerli kart değişimi, yeniden değerlendirme, hücre güncellemesi. Kırık Mühür'de geçerli ekipman/beceri kombinasyonlarının aşırı güç veya ilerleme tıkanmasını araştır. İlk pilot rastgele arama ile aynı maç bütçesinde kıyaslanır; ayrı seed/rakip doğrulaması, kapsama ve kazanma oranı belirsizliği raporlanır. Dengeyi canlıda otomatik değiştirme; bot başarısı insan deneyimi değildir.
+Kaynak: https://quality-diversity.github.io/papers.html
+
+### 12.9 ASSET-GATE — 3D/atlas varlıklarının otomatik kabul kapısı
+Blender export sonrası Khronos glTF Validator ile GLB/glTF doğrula; biçim hatası, eksik kaynak, bozuk accessor, desteklenmeyen extension engellensin. Ek proje kontrolü: kemik/weight, bind pose, NaN, boyut, eksen, klip/olay adı, sınır kutusu, şeffaf atlas kareleri ve lisans kaydı. Her varlığın hash ve üretim parametresini manifestte sakla. Test yükleyicide gerçek render/video ve karaktere özgü temas incelemesi şart; validator yeşili kalite onayı değildir. Forge Studio çıktıları varsa yalnız izinli kopyada aynı kontroller uygulanabilir, başka projeye izinsiz değişiklik yok.
+Kaynak: https://www.khronos.org/gltf/ ; https://github.khronos.org/Vulkan-Site/tutorial/latest/Advanced_glTF/Tooling_Production_Pipeline/03_validation.html
+
+### 12.10 WORKER-RENDER — OffscreenCanvas ve çizim ayrıştırma
+Önce ana thread uzun görevlerini ve render maliyetini ölç. Android WebView'de Worker/OffscreenCanvas/transferControlToOffscreen desteğini gerçek cihazda dene; destek yoksa mevcut çizici. Ayrı adayda ağır çizim veya atlas hazırlığını worker'a aktar, UI ve input ana thread'de kalır; mesaj aktarımı, snapshot sırası, yaşam döngüsü ve context loss kontrol edilir. Transfer edilen canvas aynı anda ana thread'de çizilemez; fallback için yeniden canvas oluşturma gerekebilir. Tek HTML/CSP ve offline çalışmayı koru; SharedArrayBuffer veya WebGPU zorunlu değil. Kabul: aynı sahnede input gecikmesi, p95 frame-time, RAM ve açılış; gerçek cihaz faydası yoksa geri al.
+Kaynak: https://developer.mozilla.org/en-US/docs/Web/API/OffscreenCanvas ; https://developer.chrome.com/docs/modern-web-guidance/guides/performance/large-scene-rendering
+
+### 12.11 Uygulama sırası
+En yüksek kısa vadeli fayda: Arena mevcut sıradaki minyonda DISTANCE-STRIDE + ASSET-GATE + INERTIAL-BLEND pilotu; online hata için DESYNC-FINGERPRINT ve DELTA-DEBUG; Kırık Mühür mevcut P0 sırasında META-TEST + DELTA-DEBUG + ASSET-GATE. QD-MAP, GPU-BAKE, MOTION-SELECT ve WORKER-RENDER ölçüm ve altyapı hazırsa sonraki pilotlardır. Mevcut şartname ve AGENTS.md önceliği değişmez. Her görevde ilgili teknik seçilir; ilgisiz veya pahalı olan zorlanmaz. GPU gerektirmeyen seçenek öncelikli; motor değişimi, ücretli hizmet, canlı yayın ve yeni oyun kuralı onayı bu rehberden çıkmaz.
